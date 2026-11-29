@@ -77,7 +77,7 @@ It aims to keep the cancer under control for as long as possible and ease its sy
 
 ## Will morphine make my father addicted?
 
-Morphine is one of the essential medicines for strong pain in serious illness. Talk to the doctor openly about the worry, and do not change or stop it on your own.
+Morphine is one of the essential medicines for strong pain in serious illness. It is possible to become addicted to morphine, so talk to the doctor openly about the worry, and say if your father has ever had a problem with alcohol, prescription medicines or other drugs. Do not change it or stop it suddenly on your own, because stopping suddenly can bring on withdrawal symptoms. When it is time to stop, the doctor lowers it slowly.
 
 # Sources
 
@@ -85,3 +85,4 @@ Morphine is one of the essential medicines for strong pain in serious illness. T
 - National Cancer Institute: Palliative care in cancer | https://www.cancer.gov/about-cancer/advanced-cancer/care-choices/palliative-care-fact-sheet
 - World Health Organization: Palliative care | https://www.who.int/news-room/fact-sheets/detail/palliative-care
 - NHS: Chemotherapy | https://www.nhs.uk/tests-and-treatments/chemotherapy/
+- NHS: Morphine | https://www.nhs.uk/medicines/morphine/
