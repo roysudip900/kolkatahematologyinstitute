@@ -80,10 +80,10 @@ const ORG_SAME_AS = [];
 const au = (l) => SAME_AS.length
   ? `<a class="au" href="${SAME_AS[0]}" target="_blank" rel="noopener">${AUTHOR[l]}</a>` : AUTHOR[l];
 // Co-authors (Dr. Roy, 2026-11-22): a chapter's line in chapters/list.json may carry "coauthor": "<key>".
-// Dr. Srejita Mridha co-authors the hematopathology topics (the blood report, the bone marrow test and other lab pages).
+// Dr. Sreejita Mridha co-authors the hematopathology topics (the blood report, the bone marrow test and other lab pages).
 // She is named first on those pages, then Dr. Roy; both are in the home page author list.
 const COAUTHORS = {
-  mridha: { bn: 'ডাঃ শ্রীজিতা মৃধা', en: 'Dr. Srejita Mridha', cred: { bn: 'এমবিবিএস, এমডি (প্যাথোলজি)', en: 'MBBS, MD (Pathology)' },
+  mridha: { bn: 'ডাঃ শ্রীজিতা মৃধা', en: 'Dr. Sreejita Mridha', cred: { bn: 'এমবিবিএস, এমডি (প্যাথোলজি)', en: 'MBBS, MD (Pathology)' },
     job: 'Pathologist', id: `${SITE}/#author-mridha`,
     // Her Google Business Profile (Dr. Roy, 2026-11-29: "Include this also").
     sameAs: ['https://www.google.com/maps/place/Dr+Sreejita+Mridha+-+%E2%81%A0Intervention+Pathologist/@22.4719226,88.3637493,17z/data=!3m1!4b1!4m6!3m5!1s0x3a0271971589d6a7:0xdf568c7f0e59fa51!8m2!3d22.4719226!4d88.3663242!16s%2Fg%2F11_0kt3xrs'] },
