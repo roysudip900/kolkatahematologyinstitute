@@ -74,7 +74,7 @@ const AREA = { '@type': 'City', name: 'Kolkata' };
 // which lets search engines and AI systems confirm the author is a real doctor.
 // SAME_AS: Dr. Roy's own profiles (Google Business Profile, LinkedIn, YouTube...).
 // ORG_SAME_AS: profiles in the institute's own name, once they exist.
-const SAME_AS = ['https://share.google/OLTZr4ebHj8UmXFnB']; // Google Business Profile (Dr. Sudip Roy)
+const SAME_AS = ['https://www.google.com/maps/place/Dr.+Sudip+Roy/@22.4719226,88.3637493,17z/data=!3m1!4b1!4m6!3m5!1s0x3a027127a19053f5:0x37b199c15044db0b!8m2!3d22.4719226!4d88.3663242!16s%2Fg%2F11z_gmzhyh']; // Google Business Profile (Dr. Sudip Roy)
 const ORG_SAME_AS = [];
 // The author's name on chapter pages links to the first profile in SAME_AS (Dr. Roy, 2026-11-21).
 const au = (l) => SAME_AS.length
