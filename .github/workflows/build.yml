@@ -1,31 +1,41 @@
-# Rebuilds the chapter pages, the home page grid and sitemap.xml whenever a
-# chapter .txt file (or the design in index.html) changes, then commits the result.
-# This is what lets a chapter edited on the phone appear on its own page.
-name: Build chapter pages
+# Builds the site (chapter pages, home page grid, sitemap.xml, search.json) on
+# every change to main and publishes it straight to GitHub Pages.
+# Nothing is committed back to main, so main can require a pull request
+# for every change (plan/WEB-BACKLOG.md item 6, step 2; Dr. Roy, 2026-11-29).
+# Needs Settings > Pages > Source: "GitHub Actions".
+name: Build and publish site
 on:
   push:
     branches: [main]
-    paths: ['chapters/**', 'index.html', 'tools/**']
   workflow_dispatch:
 permissions:
-  contents: write
-concurrency: build-pages
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          fetch-depth: 0   # the build reads git history for datePublished
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - run: node tools/build.mjs
-      - name: Commit the rebuilt pages if anything changed
-        run: |
-          git config user.name "site-builder"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then echo "Nothing to rebuild."; exit 0; fi
-          git commit -m "Rebuild chapter pages"
-          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
