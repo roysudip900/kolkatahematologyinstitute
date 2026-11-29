@@ -84,9 +84,14 @@ const au = (l) => SAME_AS.length
 // She is named first on those pages, then Dr. Roy; both are in the home page author list.
 const COAUTHORS = {
   mridha: { bn: 'ডাঃ শ্রীজিতা মৃধা', en: 'Dr. Srejita Mridha', cred: { bn: 'এমবিবিএস, এমডি (প্যাথোলজি)', en: 'MBBS, MD (Pathology)' },
-    job: 'Pathologist', id: `${SITE}/#author-mridha` },
+    job: 'Pathologist', id: `${SITE}/#author-mridha`,
+    // Her Google Business Profile (Dr. Roy, 2026-11-29: "Include this also").
+    sameAs: ['https://www.google.com/maps/place/Dr+Sreejita+Mridha+-+%E2%81%A0Intervention+Pathologist/@22.4719226,88.3637493,17z/data=!3m1!4b1!4m6!3m5!1s0x3a0271971589d6a7:0xdf568c7f0e59fa51!8m2!3d22.4719226!4d88.3663242!16s%2Fg%2F11_0kt3xrs'] },
 };
-const coPerson = (k) => ({ '@type': 'Person', '@id': COAUTHORS[k].id, name: COAUTHORS[k].en, jobTitle: COAUTHORS[k].job, honorificSuffix: COAUTHORS[k].cred.en });
+// A co-author's name links to her first profile, like Dr. Roy's. Class "au au-co" so the home page rewrite of a.au (below) leaves it alone.
+const coau = (co, l) => co.sameAs && co.sameAs.length
+  ? `<a class="au au-co" href="${co.sameAs[0]}" target="_blank" rel="noopener">${co[l]}</a>` : co[l];
+const coPerson = (k) => ({ '@type': 'Person', '@id': COAUTHORS[k].id, name: COAUTHORS[k].en, jobTitle: COAUTHORS[k].job, honorificSuffix: COAUTHORS[k].cred.en, ...(COAUTHORS[k].sameAs ? { sameAs: COAUTHORS[k].sameAs } : {}) });
 
 const STROKE = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
 const RIGHT = `<svg viewBox="0 0 16 16" ${STROKE}><path d="M3 8h10M9 4l4 4-4 4"/></svg>`;
@@ -356,12 +361,12 @@ for (const c of chapters) {
       kick = root ? `${esc(short(root, l))} · ${readTime(text[l], l)}` : readTime(text[l], l);
       const co = c.coauthor && COAUTHORS[c.coauthor];
       body = `<div class="by">${AVATAR}<div>` + (co
-        ? `<b>${l === 'bn' ? `লিখেছেন ${co[l]} ও ${au('bn')}` : `By ${co[l]} and ${au('en')}`}</b>${co[l]}: ${co.cred[l]}<br>${AUTHOR[l]}: ${CRED[l]}<br>`
+        ? `<b>${l === 'bn' ? `লিখেছেন ${coau(co, l)} ও ${au('bn')}` : `By ${coau(co, l)} and ${au('en')}`}</b>${co[l]}: ${co.cred[l]}<br>${AUTHOR[l]}: ${CRED[l]}<br>`
         : `<b>${l === 'bn' ? `লিখেছেন ${au('bn')}` : `By ${au('en')}`}</b>${CRED[l]}<br>`) + `${l === 'bn' ? `শেষ আপডেট ${niceDate(date, 'bn')}` : `Last updated ${niceDate(date, 'en')}`}</div></div>` +
         partsNav(c, l) +
         `<article>${b.html}</article>` + nextPart(c, l) +
         `<aside class="endcard">${AVATAR}<div><div class="k">${l === 'bn' ? 'লেখক' : (co ? 'Authors' : 'Author')}</div>` +
-        (co ? `<div class="who">${co[l]}</div><div class="cred">${co.cred[l]}</div>` : '') +
+        (co ? `<div class="who">${coau(co, l)}</div><div class="cred">${co.cred[l]}</div>` : '') +
         `<div class="who">${au(l)}</div><div class="cred">${CRED[l]}</div></div></aside>` +
         `<a class="allbtn" href="${HOME[l]}#g-${(c.parent ? byId[c.parent] : c).group}">${LEFT}${l === 'bn' ? 'সব অধ্যায়' : 'All chapters'}</a>`;
       schema = ld({
@@ -687,7 +692,7 @@ writeFileSync(join(ROOT, 'llms.txt'), `# ${SITE_NAME.en} (${SITE_NAME.bn})
 
 > ${SITE_DESC}
 
-Author: ${SAME_AS.length ? `[${AUTHOR.en}](${SAME_AS[0]})` : AUTHOR.en}, ${CRED.en}, clinical hematologist in Kolkata. Co-author of the blood report and other hematopathology pages: ${COAUTHORS.mridha.en}, ${COAUTHORS.mridha.cred.en}, pathologist. Every chapter exists in Bengali and in English, and each one ends with when to go to hospital and which questions to take to a doctor.
+Author: ${SAME_AS.length ? `[${AUTHOR.en}](${SAME_AS[0]})` : AUTHOR.en}, ${CRED.en}, clinical hematologist in Kolkata. Co-author of the blood report and other hematopathology pages: ${COAUTHORS.mridha.sameAs ? `[${COAUTHORS.mridha.en}](${COAUTHORS.mridha.sameAs[0]})` : COAUTHORS.mridha.en}, ${COAUTHORS.mridha.cred.en}, pathologist. Every chapter exists in Bengali and in English, and each one ends with when to go to hospital and which questions to take to a doctor.
 
 English home page: ${SITE}/en/ (Bengali home page: ${SITE}/)
 
