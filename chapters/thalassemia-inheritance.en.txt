@@ -81,6 +81,10 @@ It can seem to. Carriers are healthy and can pass the gene on for generations wi
 
 No, but they are related. Each is harmless in a carrier. If one partner has HbE trait and the other has beta thalassemia trait, their child can be born with HbE beta thalassemia, so both reports should be read together by a doctor.
 
+## Before marriage, is a CBC enough to know if we are carriers?
+
+Not on its own. A CBC can hint that someone may be a carrier, but the test that usually tells is a separate hemoglobin test, often called HPLC. If that result is unclear, the doctor may advise a DNA test. Anaemia can change the results, so the doctor may add an iron test; do not start iron tablets on your own before the test. Both partners should have it, and a doctor should read the two reports together.
+
 # Sources
 
 - NHS: Thalassaemia, causes | https://www.nhs.uk/conditions/thalassaemia/causes/
@@ -88,3 +92,4 @@ No, but they are related. Each is harmless in a carrier. If one partner has HbE 
 - NHS: Thalassaemia, diagnosis | https://www.nhs.uk/conditions/thalassaemia/diagnosis/
 - MedlinePlus Genetics: Beta thalassemia | https://medlineplus.gov/genetics/condition/beta-thalassemia/
 - Thalassaemia International Federation: Guidelines for the Management of Transfusion Dependent Thalassaemia, 4th edition (2021) | https://thalassaemia.org.cy/wp-content/uploads/2021/06/GUIDELINE-4th-SINGLE-PAGE.pdf
+- National Health Mission: Guidelines for Prevention and Control of Hemoglobinopathies in India | https://nhm.gov.in/images/pdf/in-focus/NHM_Guidelines_on_Hemoglobinopathies_in_India.pdf
