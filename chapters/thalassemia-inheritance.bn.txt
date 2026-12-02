@@ -81,6 +81,10 @@
 
 না, তবে দুটো সম্পর্কিত। বাহকের শরীরে দুটোই নিরীহ। কিন্তু এক জনের HbE ট্রেট আর অন্য জনের বিটা থ্যালাসেমিয়া ট্রেট থাকলে বাচ্চার এইচবিই বিটা থ্যালাসেমিয়া হতে পারে। তাই দুজনের রিপোর্ট একসঙ্গে ডাক্তারকে দেখান।
 
+## বিয়ের আগে শুধু CBC করলেই কি জানা যাবে আমরা বাহক কিনা?
+
+শুধু CBC-তে হবে না। CBC দেখে বাহক হওয়ার একটা আন্দাজ পাওয়া যায়, কিন্তু ঠিকঠাক ধরা পড়ে হিমোগ্লোবিনের একটা আলাদা পরীক্ষায়, ফর্মে যার নাম সাধারণত লেখা থাকে HPLC। রক্তাল্পতা থাকলে রিপোর্ট বদলে যেতে পারে, তাই দরকার হলে ডাক্তার আয়রনের পরীক্ষাও করাতে পারেন। দুজনেই পরীক্ষাটা করান, আর দুজনের রিপোর্ট একসঙ্গে ডাক্তারকে দেখান।
+
 # তথ্যসূত্র
 
 - NHS: Thalassaemia, causes | https://www.nhs.uk/conditions/thalassaemia/causes/
@@ -88,3 +92,4 @@
 - NHS: Thalassaemia, diagnosis | https://www.nhs.uk/conditions/thalassaemia/diagnosis/
 - MedlinePlus Genetics: Beta thalassemia | https://medlineplus.gov/genetics/condition/beta-thalassemia/
 - Thalassaemia International Federation: Guidelines for the Management of Transfusion Dependent Thalassaemia, 4th edition (2021) | https://thalassaemia.org.cy/wp-content/uploads/2021/06/GUIDELINE-4th-SINGLE-PAGE.pdf
+- National Health Mission: Guidelines for Prevention and Control of Hemoglobinopathies in India | https://nhm.gov.in/images/pdf/in-focus/NHM_Guidelines_on_Hemoglobinopathies_in_India.pdf
