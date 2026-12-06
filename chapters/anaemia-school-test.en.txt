@@ -92,4 +92,4 @@ It could be. Anaemia is more common in girls once their periods start, and it ca
 - World Health Organization: Anaemia | https://www.who.int/news-room/fact-sheets/detail/anaemia
 - NHS: Iron deficiency anaemia | https://www.nhs.uk/conditions/iron-deficiency-anaemia/
 - NHS: Side effects of ferrous sulfate | https://www.nhs.uk/medicines/ferrous-sulfate/side-effects-of-ferrous-sulfate/
-- NHS: Tiredness and fatigue | https://www.nhs.uk/conditions/tiredness-and-fatigue/
+- NHS: Tiredness and fatigue | https://www.nhs.uk/symptoms/tiredness-and-fatigue/
