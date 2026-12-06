@@ -82,9 +82,9 @@ h1,h2,h3{text-wrap:balance}
 /* header */
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:11px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.95rem;line-height:1.25;min-width:0}
-.brand svg{width:36px;height:36px;flex:none}
-.brand .nm{display:block;max-width:11.5em}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:clamp(1.1rem,4.4vw,1.75rem);line-height:1.25;min-width:0}
+.brand svg{width:clamp(40px,10vw,48px);height:clamp(40px,10vw,48px);flex:none}
+.brand .nm{display:block;max-width:13em}
 .right{display:flex;align-items:center;gap:22px;flex:none}
 .right a.nav{font-size:1rem;font-weight:500;min-height:44px;display:flex;align-items:center}
 .right a.nav:hover{color:var(--teal-2)}
@@ -133,6 +133,7 @@ html[data-lang="bn"] .hero h1 .hl{padding-bottom:.2em}
 .snone{margin-top:12px;color:var(--ink-2)}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .sbtn{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--sand);color:var(--teal)}
+@media (max-width:760px){.sb-home{display:none}}
 .sbtn svg{width:19px;height:19px}
 .sbtn:hover{color:var(--teal-2)}
 .search,.group{scroll-margin-top:84px}
@@ -483,7 +484,7 @@ footer p{max-width:36em}
     <span class="nm" lang="bn">কলকাতা হেমাটোলজি ইনস্টিটিউট</span><span class="nm" lang="en">Kolkata Hematology Institute</span></a>
   <div class="right">
     <a class="nav" href="#about"><span lang="bn">পরিচিতি</span><span lang="en">About</span></a>
-    <a class="sbtn" href="#find"><span class="sr" lang="bn">খুঁজুন</span><span class="sr" lang="en">Search</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg></a>
+    <a class="sbtn sb-home" href="#find"><span class="sr" lang="bn">খুঁজুন</span><span class="sr" lang="en">Search</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg></a>
     <div class="lang" role="group" aria-label="Language">
       <button type="button" id="btn-bn" aria-pressed="true">বাং</button>
       <button type="button" id="btn-en" aria-pressed="false">EN</button>
