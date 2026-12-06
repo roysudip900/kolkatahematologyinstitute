@@ -434,6 +434,44 @@ const FIG = {
         body),
     };
   },
+  // Thalassemia, the sugar test: sugar (amber dots) slowly sticks to the hemoglobin in a red cell, and the HbA1c dial reads it.
+  // Top lane, usual red cells: the dial settles in the middle and matches the sugar. Lower lane, thalassemia, a variant such as
+  // HbE, or transfused blood: the dial swings between low and high, because the reading may not match. No numbers.
+  'hba1c-cells'(l) {
+    const t = l === 'bn'
+      ? { a: 'সাধারণ লোহিত কণিকা', b: 'থ্যালাসেমিয়া, HbE, বা রক্ত নেওয়া', sug: 'সুগার', dial: 'HbA1c', ok: 'মিলে যায়', no: 'কম বা বেশি আসতে পারে', lo: 'কম', hi: 'বেশি',
+          cap: 'রক্তের সুগার (হলুদ) ধীরে ধীরে লোহিত কণিকার হিমোগ্লোবিনে লেগে যায়, আর HbA1c সেটাই মাপে। সাধারণ কণিকায় রিপোর্ট আসল সুগারের সঙ্গে মেলে। থ্যালাসেমিয়ায়, HbE-র মতো ভ্যারিয়েন্টে, বা রক্ত নিলে রিপোর্ট আসলের চেয়ে কম বা বেশি আসতে পারে। ছবিতে কোনো আসল মাপ নেই।' }
+      : { a: 'Usual red cells', b: 'Thalassemia, HbE, transfusion', sug: 'sugar', dial: 'HbA1c', ok: 'matches', no: 'may read low or high', lo: 'low', hi: 'high',
+          cap: 'Sugar in the blood (yellow) slowly sticks to the hemoglobin in red cells, and HbA1c measures it. With usual red cells the report matches the real sugar. In thalassemia, with a variant such as HbE, or after transfusions, it may read lower or higher than the real sugar. The drawing has no real numbers.' };
+    const lane = (y, title, odd) => {
+      let g = T(20, y - 40, title, { a: 'start', size: 13.5, fill: odd ? C.red : C.teal2, w: 700 });
+      g += `<g transform="translate(70,${y})">${cell(22, false)}` + (odd ? `<circle r="22" fill="none" stroke="${C.amber}" stroke-width="3" stroke-dasharray="5 4"/>` : '') + `</g>`;
+      [[-14, -18], [12, -16], [18, 8], [-6, 16], [-18, 4]].forEach(([dx, dy], i) => {
+        g += `<circle class="hc-s hc-s${i}" cx="${70 + dx}" cy="${y + dy}" r="4.5" fill="${C.amber}" stroke="#fff" stroke-width="1.2"/>`;
+      });
+      g += T(70, y + 40, t.sug, { size: 12, fill: '#9A5A0C', w: 600 });
+      g += `<path d="M104 ${y}h90" stroke="${C.mintLine}" stroke-width="3" stroke-dasharray="4 5"/><path d="M190 ${y - 5}l8 5-8 5" fill="none" stroke="${C.mintLine}" stroke-width="3"/>`;
+      const cx = 268, cy = y + 12;
+      g += `<path d="M${cx - 44} ${cy}a44 44 0 0 1 88 0" fill="none" stroke="${C.mint}" stroke-width="12"/>`;
+      g += `<path d="M${cx - 10} ${cy - 43}a44 44 0 0 1 20 0" fill="none" stroke="${C.teal2}" stroke-width="12"/>`;
+      g += T(cx - 44, cy + 18, t.lo, { size: 11.5, fill: C.muted }) + T(cx + 44, cy + 18, t.hi, { size: 11.5, fill: C.muted });
+      g += `<g class="${odd ? 'hc-swing' : 'hc-settle'}" style="transform-origin:${cx}px ${cy}px"><path d="M${cx} ${cy}V${cy - 38}" stroke="${odd ? C.red : C.teal}" stroke-width="3.5" stroke-linecap="round"/></g><circle cx="${cx}" cy="${cy}" r="5" fill="${C.teal}"/>`;
+      g += T(cx, cy - 54, t.dial, { size: 12.5, fill: C.teal, w: 700 });
+      g += T(cx, cy + 36, odd ? t.no : t.ok, { size: 12.5, fill: odd ? C.red : C.teal2, w: 600 });
+      return g;
+    };
+    const body = lane(74, t.a, false) + lane(212, t.b, true);
+    const dots = [0, 1, 2, 3, 4].map((i) => `.hc-s${i}{animation-delay:${i * 0.9}s}`).join('');
+    return {
+      cap: t.cap,
+      svg: svg('hc', 360, 270, t.cap,
+        `.hc-s{opacity:0;animation:hcs 9s ease-in-out infinite}${dots}@keyframes hcs{0%,10%{opacity:0;transform:scale(.4)}25%,85%{opacity:1;transform:scale(1)}100%{opacity:0}}` +
+        `.hc-settle{animation:hcset 9s ease-in-out infinite}@keyframes hcset{0%{transform:rotate(-70deg)}50%,100%{transform:rotate(0deg)}}` +
+        `.hc-swing{animation:hcsw 6s ease-in-out infinite}@keyframes hcsw{0%,100%{transform:rotate(-55deg)}50%{transform:rotate(55deg)}}` +
+        `@media (prefers-reduced-motion:reduce){.hc-s{opacity:1}.hc-settle{transform:none}.hc-swing{transform:rotate(45deg)}}`,
+        body),
+    };
+  },
   // Thalassemia, Hemoglobin E: three people and their two copies. E with a normal copy (trait), E with E (HbE disease),
   // E with beta (HbE beta thalassemia). The bar under each shows how much it affects life: none, a little, and for
   // HbE beta a bar that swings between mild and severe, because it varies. No numbers.
