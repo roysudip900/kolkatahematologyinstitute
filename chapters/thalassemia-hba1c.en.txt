@@ -2,7 +2,7 @@
 
 His HbA1c was good, but his glucometer kept saying otherwise.
 
-He is forty-eight and works in a government office. He found out he carries thalassemia years ago, when his daughter was tested before her wedding. His fasting sugar at home is often high, his feet have started to burn at night, and yet the three-month sugar report he took to his doctor was close to perfect. His wife says the machine at home must be faulty.
+He is forty-eight and works in a government office. Years ago he was told he has a mild thalassemia, one that does not need blood transfusions. His fasting sugar at home is often high, his feet have started to burn at night, and yet the three-month sugar report he took to his doctor was close to perfect. His wife says the machine at home must be faulty.
 
 His cousin's wife is thirty-five. At an office health check, her HbA1c came back in the diabetes range, though the sugar test done on the same morning was normal. She has HbE trait, and she has also been low in iron since her second child. Now she is afraid she has diabetes at thirty-five.
 
@@ -18,7 +18,7 @@ That picture is only right if the red cells live their usual length of time and 
 
 # Why thalassemia and HbE can upset it
 
-The US National Institute of Diabetes and Digestive and Kidney Diseases says that for people of Southeast Asian descent, and for people with thalassemia in the family, an HbA1c test can be unreliable for diagnosing or watching diabetes. Some people carry a different kind of hemoglobin, called a hemoglobin variant, which can interfere with some HbA1c tests. Most people with a variant feel nothing and do not know they have it. HbE is a variant common across eastern India, including West Bengal.
+The US National Institute of Diabetes and Digestive and Kidney Diseases says that for people of Southeast Asian descent, and for people with thalassemia in the family, an HbA1c test can be unreliable for diagnosing or watching diabetes. Some people carry a different kind of hemoglobin, called a hemoglobin variant, which can interfere with some HbA1c tests. Most people with a variant feel nothing and do not know they have it. HbE is one such variant. It is common in the North Eastern states and is also found in West Bengal.
 
 Other things change the result too:
 
@@ -49,7 +49,7 @@ Which test, and how often, is the doctor's choice. Your part is to make sure the
 
 # How the stories go on
 
-The man takes his glucometer readings, his old HbA1c reports and his daughter's thalassemia report to his doctor. The doctor checks his sugar directly and adds fructosamine. His treatment is adjusted by the doctor, and his feet are examined.
+The man takes his glucometer readings, his old HbA1c reports and his old thalassemia report to his doctor. The doctor checks his sugar directly and adds fructosamine. His treatment is adjusted by the doctor, and his feet are examined.
 
 The woman tells the doctor about her HbE and her low iron. Her iron is treated first, her sugar is checked again by another test, and the word diabetes is not written on her file until the reports agree.
 
@@ -61,13 +61,13 @@ For anyone with diabetes, or with high sugar readings:
 - breathing faster than usual, or a racing heart
 - drowsiness, confusion, or trouble staying awake
 - breath that smells fruity
-- someone with diabetes who is not responding normally, or cannot be woken
+- someone with diabetes who has a fit (seizure), is not responding normally, or cannot be woken
 
 # Take these questions to your doctor
 
 Take every sugar report, your glucometer readings, and any thalassemia or HbE report, and ask:
 
-- I carry thalassemia (or HbE). Is my HbA1c reliable?
+- I have thalassemia, or carry it, or have HbE. Is my HbA1c reliable?
 - Which test should we use to diagnose or watch my diabetes?
 - Can the laboratory use an HbA1c method that suits my hemoglobin?
 - Could my iron level be changing the result?
