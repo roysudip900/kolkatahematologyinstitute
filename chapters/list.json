@@ -154,6 +154,17 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FFF3D6\"/><circle cx=\"26\" cy=\"26\" r=\"15\" fill=\"#D93A4A\"/><circle cx=\"26\" cy=\"26\" r=\"10\" fill=\"#FFF3D6\"/><circle cx=\"26\" cy=\"26\" r=\"4.5\" fill=\"#D93A4A\"/>"
  },
  {
+  "id": "thalassemia-hba1c",
+  "parent": "thalassemia",
+  "bn": "থ্যালাসেমিয়া: সুগারের HbA1c পরীক্ষা",
+  "en": "Thalassemia: the sugar test (HbA1c)",
+  "desc_bn": "থ্যালাসেমিয়া, বাহক বা HbE থাকলে সুগারের HbA1c রিপোর্ট কেন ভুল আসতে পারে, ডাক্তারবাবু বদলে কোন পরীক্ষা দেখেন, আর কখন সেদিনই হাসপাতাল।",
+  "desc_en": "Carry thalassemia or HbE? Why the HbA1c sugar test can read too high or too low, which other tests the doctor may use, and when to go to hospital.",
+  "card_bn": "থ্যালাসেমিয়ার বাহক বা HbE আছে? HbA1c ভালো, অথচ বাড়িতে সুগার বেশি আসছে?",
+  "card_en": "Carry thalassemia or HbE? HbA1c looks fine, but your sugar at home is high?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FFF3D6\"/><circle cx=\"26\" cy=\"26\" r=\"15\" fill=\"#D93A4A\"/><circle cx=\"26\" cy=\"26\" r=\"10\" fill=\"#FFF3D6\"/><circle cx=\"26\" cy=\"26\" r=\"4.5\" fill=\"#D93A4A\"/>"
+ },
+ {
   "id": "low-platelets",
   "bn": "প্লেটলেট কম ও আইটিপি",
   "en": "Low platelets and ITP",

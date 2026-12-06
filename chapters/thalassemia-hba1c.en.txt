@@ -1,0 +1,98 @@
+> HbA1c, the usual three-month sugar test, depends on red blood cells and hemoglobin, so in thalassemia, in a carrier, or with a hemoglobin variant such as HbE, it can read too high or too low. Tell your doctor about the thalassemia or variant, and let them choose the right sugar test; never change your diabetes medicine on your own because of one report.
+
+His HbA1c was good, but his glucometer kept saying otherwise.
+
+He is forty-eight and works in a government office. He found out he carries thalassemia years ago, when his daughter was tested before her wedding. His fasting sugar at home is often high, his feet have started to burn at night, and yet the three-month sugar report he took to his doctor was close to perfect. His wife says the machine at home must be faulty.
+
+His cousin's wife is thirty-five. At an office health check, her HbA1c came back in the diabetes range, though the sugar test done on the same morning was normal. She has HbE trait, and she has also been low in iron since her second child. Now she is afraid she has diabetes at thirty-five.
+
+He wants to know which report to believe. She wants to know whether she really has diabetes.
+
+# What HbA1c measures
+
+Hemoglobin is the part of a red blood cell that carries oxygen. Sugar in the blood sticks to it, slowly, over the life of the cell. HbA1c measures how much hemoglobin has sugar stuck to it, and so it gives a picture of the average sugar over the past three months or so.
+
+That picture is only right if the red cells live their usual length of time and the hemoglobin is the usual kind. When either changes, the number can mislead.
+
+[figure: hba1c-cells]
+
+# Why thalassemia and HbE can upset it
+
+The US National Institute of Diabetes and Digestive and Kidney Diseases says that for people of Southeast Asian descent, and for people with thalassemia in the family, an HbA1c test can be unreliable for diagnosing or watching diabetes. Some people carry a different kind of hemoglobin, called a hemoglobin variant, which can interfere with some HbA1c tests. Most people with a variant feel nothing and do not know they have it. HbE is a variant common across eastern India, including West Bengal.
+
+Other things change the result too:
+
+- anything that shortens or changes the life of red cells, such as recent blood loss or a blood transfusion
+- being very low in iron, which can make HbA1c read falsely high
+- kidney failure or liver disease
+
+Not every HbA1c test is affected. A laboratory may use a different method that suits the variant.
+
+So the man's good HbA1c may be wrong, and the burning in his feet needs a doctor's look whatever the number says. The woman's high HbA1c may be pushed up by her low iron or her HbE, and her diagnosis needs other tests before anyone decides.
+
+# For families living with thalassemia major
+
+In thalassemia major, diabetes becomes more common with age, and iron that is not removed well enough is one cause. Here HbA1c is even less useful. Much of the hemoglobin in the body comes from donated blood, and an Indian study from Amritsar found HbA1c in people on regular transfusions could be falsely high. The study advised against using it alone in this group.
+
+The thalassemia guidelines advise checking sugar at home with a glucometer, and say a blood test called fructosamine is useful for watching diabetes in thalassemia. Diabetes in thalassemia major is best looked after by a team that knows both conditions. Taking the iron medicine well can help protect the pancreas.
+
+# What the doctor may use instead
+
+Depending on the person, the doctor may:
+
+- rely on blood sugar measured directly, fasting or after food
+- ask the laboratory to use a different HbA1c method
+- add fructosamine, which comes from proteins in the blood rather than red cells and shows sugar over the past few weeks, or glycated albumin
+- suggest continuous glucose monitoring
+
+Which test, and how often, is the doctor's choice. Your part is to make sure they know about the thalassemia or the variant.
+
+# How the stories go on
+
+The man takes his glucometer readings, his old HbA1c reports and his daughter's thalassemia report to his doctor. The doctor checks his sugar directly and adds fructosamine. His treatment is adjusted by the doctor, and his feet are examined.
+
+The woman tells the doctor about her HbE and her low iron. Her iron is treated first, her sugar is checked again by another test, and the word diabetes is not written on her file until the reports agree.
+
+# Go to a hospital now if
+
+For anyone with diabetes, or with high sugar readings:
+
+- feeling sick, vomiting or stomach pain with high sugar
+- breathing faster than usual, or a racing heart
+- drowsiness, confusion, or trouble staying awake
+- breath that smells fruity
+- someone with diabetes who is not responding normally, or cannot be woken
+
+# Take these questions to your doctor
+
+Take every sugar report, your glucometer readings, and any thalassemia or HbE report, and ask:
+
+- I carry thalassemia (or HbE). Is my HbA1c reliable?
+- Which test should we use to diagnose or watch my diabetes?
+- Can the laboratory use an HbA1c method that suits my hemoglobin?
+- Could my iron level be changing the result?
+- Should I check my sugar at home, and when?
+- If my child has thalassemia major, how and when should their sugar be checked?
+
+# Common questions
+
+## My HbA1c is normal but my home sugar is high. Which one is right?
+
+In thalassemia or with a hemoglobin variant, HbA1c may not match your real sugar. Show both to your doctor, who may check your sugar directly or use another test. Do not change your medicine on your own.
+
+## Does HbE trait affect my sugar test?
+
+HbE is a hemoglobin variant, and variants can interfere with some HbA1c tests. Tell your doctor and the laboratory that you have HbE trait, so the right method or another test is used.
+
+## Should a child with thalassemia major have HbA1c to check for diabetes?
+
+In people on regular transfusions, HbA1c can be falsely high and is not a good test on its own. Their hematologist will decide how to check for diabetes, usually with direct sugar tests and sometimes fructosamine.
+
+# Sources
+
+- NIDDK (US National Institutes of Health): The A1C Test and Diabetes | https://www.niddk.nih.gov/health-information/diagnostic-tests/a1c-test
+- Bhatti PK, et al. Estimation of HbA1c Levels in Transfusion-Dependent Thalassemia Patients in Comparison With Normal Healthy Individuals. Cureus 2024 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11624970/
+- HbA1C as a marker of retrograde glycaemic control in diabetes patient with co-existed beta-thalassaemia: a case report. J Clin Pharm Ther 2020 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7384187/
+- Thalassaemia International Federation: Guidelines for the Management of Transfusion Dependent Thalassaemia, 4th edition (2021) | https://thalassaemia.org.cy/wp-content/uploads/2021/06/GUIDELINE-4th-SINGLE-PAGE.pdf
+- NHS: High blood sugar (hyperglycaemia) | https://www.nhs.uk/conditions/high-blood-sugar-hyperglycaemia/
+- NHS: Low blood sugar (hypoglycaemia) | https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/
