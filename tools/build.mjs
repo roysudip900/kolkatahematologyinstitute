@@ -450,9 +450,18 @@ ${footer}
 <script>
 (function(){
 document.documentElement.classList.add('js');
-/* Remember the language this reader chose, so the home page opens in it next time. */
-try{localStorage.setItem('khi-lang','${l}');}catch(e){}
-document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('khi-lang',a.getAttribute('data-l'));}catch(e){}});});
+/* The header's blur traps fixed things inside it, so the floating language switch moves out to the page. */
+var fl=document.querySelector('header .lang');if(fl)document.body.appendChild(fl);
+/* Language for this visit only (Dr. Roy, 2026-12-07): the first page of a visit asks with a bar at the bottom;
+   the choice is kept in this tab until it is closed. */
+function pick(l){try{sessionStorage.setItem('khi-lang',l);}catch(e){}}
+document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){pick(a.getAttribute('data-l'));});});
+var asked='x';try{asked=sessionStorage.getItem('khi-lang');}catch(e){}
+if(!asked){var root=document.documentElement;root.classList.add('ask');var lp=document.createElement('div');lp.className='lpick';lp.setAttribute('role','dialog');lp.setAttribute('aria-label','ভাষা / Language');
+  lp.innerHTML='<p><span lang="bn">ভাষা বেছে নিন</span> · <span lang="en">Choose language</span></p><button type="button" lang="bn" data-l="bn">বাংলা</button><button type="button" lang="en" data-l="en">English</button>';
+  document.body.appendChild(lp);
+  lp.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var l=b.getAttribute('data-l');pick(l);root.classList.remove('ask');lp.remove();
+    var a=document.querySelector('.lang a[data-l="'+l+'"]');if(l!=='${l}'&&a)location.href=a.href;});}
 /* The thin line at the top grows as the reader moves down the chapter. */
 var bar=document.querySelector('.progress'),art=document.querySelector('article');
 function grow(){if(!art)return;var r=art.getBoundingClientRect(),total=r.height-window.innerHeight*0.6;
