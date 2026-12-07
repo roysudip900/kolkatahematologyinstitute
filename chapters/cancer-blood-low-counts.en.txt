@@ -1,4 +1,4 @@
-> Chemotherapy and radiotherapy can lower the white cells, platelets and red cells for a while, and they usually come back up in the rest between cycles. Let the cancer team decide what the report means, and go to a hospital now for a fever, bleeding that will not stop, or new breathlessness.
+> Chemotherapy can lower the white cells, platelets and red cells for a while, and radiotherapy can lower the red cells. The counts usually come back up in the rest between cycles. Let the cancer team decide what the report means, and go to a hospital now for a fever, bleeding that will not stop, or new breathlessness.
 
 The chemotherapy was postponed by a week, and the family thought the worst.
 
@@ -22,7 +22,7 @@ Chemotherapy is given in cycles, with a rest in between. The rest gives the marr
 
 [figure: cb-counts-cycle]
 
-The site's pages on chemotherapy and on infection during treatment explain fever and keeping germs away in more detail.
+The site's pages "Chemotherapy" and "Blood cancers: low white cells and infection" explain fever and keeping germs away in more detail.
 
 # A postponed cycle does not mean the cancer is winning
 
@@ -103,5 +103,5 @@ Ask the team before any painkiller, because many sold over the counter make blee
 - National Cancer Institute: Infection and neutropenia during cancer treatment | https://www.cancer.gov/about-cancer/treatment/side-effects/infection
 - National Cancer Institute: Bleeding and bruising (thrombocytopenia) and cancer treatment | https://www.cancer.gov/about-cancer/treatment/side-effects/bleeding-bruising
 - National Cancer Institute: Anemia, cancer treatment side effect | https://www.cancer.gov/about-cancer/treatment/side-effects/anemia
-- NHS: Chemotherapy, side effects | https://www.nhs.uk/conditions/chemotherapy/side-effects/
+- NHS: Chemotherapy | https://www.nhs.uk/tests-and-treatments/chemotherapy/
 - NHS: Radiotherapy, side effects | https://www.nhs.uk/tests-and-treatments/radiotherapy/side-effects/

@@ -2715,13 +2715,13 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['cal', 'কেমো পিছিয়েছে মানে ক্যান্সার জিতে যাচ্ছে', 'সত্যি?', 'কাউন্ট কম মানে অস্থিমজ্জার আরও সময় লাগবে। শুধু এটুকু দেখে চিকিৎসা কাজ করছে কিনা বলা যায় না।'],
-            ['leaf', 'পেঁপে পাতার রসেই কাউন্ট বাড়বে', 'সত্যি?', 'কাউন্ট ফেরে বিরতিতে, কখনও ডাক্তারের দেওয়া ওষুধে। কোনো রস বা জড়িবুটির আগে ক্যান্সারের টিমকে জিজ্ঞেস করুন।'],
-            ['pill', 'মুখে ব্যথা? দোকান থেকে একটা ব্যথার ওষুধ কিনে নিলেই হল', 'সত্যি?', 'প্লেটলেট কম থাকলে অনেক ব্যথার ওষুধে রক্ত পড়া বাড়ে। কোনটা নিরাপদ, টিমের কাছে জেনে নিন।']],
+            ['leaf', 'টিমকে না জিজ্ঞেস করেও পেঁপে পাতার রস খাওয়া যায়', 'সত্যি?', 'কোনো রস, টনিক বা জড়িবুটির আগে ক্যান্সারের টিমকে জিজ্ঞেস করুন। কাউন্ট সাধারণত ফেরে দুই সাইকেলের মাঝের বিরতিতে।'],
+            ['pill', 'মুখে ব্যথা? দোকান থেকে একটা ব্যথার ওষুধ কিনে নিলেই হল', 'সত্যি?', 'প্লেটলেট কম থাকলে দোকানের অনেক ব্যথার ওষুধে রক্ত পড়া বাড়ে। কোনটা নিরাপদ, টিমের কাছে জেনে নিন।']],
           cap: 'চিকিৎসার মধ্যে জ্বর, না থামা রক্তপাত, রক্তবমি বা কালো পায়খানা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['cal', 'Chemo was postponed, so the cancer is winning', 'True?', 'A low count means the marrow needs more time. On its own, it does not tell whether the treatment is working.'],
-            ['leaf', 'Papaya leaf juice will bring the counts up', 'True?', 'The counts come back in the rest, sometimes with a medicine the doctor gives. Ask the cancer team before any juice or herbal remedy.'],
-            ['pill', 'A sore mouth? Just buy a painkiller from the shop', 'True?', 'With low platelets, many painkillers make bleeding more likely. Ask the team which one is safe.']],
+            ['leaf', 'Papaya leaf juice is fine to take without asking the team', 'True?', 'Ask the cancer team before any juice, tonic or herbal remedy. The counts usually come back in the rest between cycles.'],
+            ['pill', 'A sore mouth? Just buy a painkiller from the shop', 'True?', 'With low platelets, many painkillers from the shop make bleeding more likely. Ask the team which one is safe.']],
           cap: 'A fever during treatment, bleeding that will not stop, vomiting blood or black stools needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +

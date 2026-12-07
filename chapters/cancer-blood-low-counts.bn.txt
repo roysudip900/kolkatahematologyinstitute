@@ -1,4 +1,4 @@
-> কেমোথেরাপি আর রেডিওথেরাপিতে কিছুদিনের জন্য শ্বেত কণিকা, প্লেটলেট আর লোহিত কণিকা কমে যেতে পারে, আর দুই সাইকেলের মাঝের বিরতিতে সাধারণত আবার বেড়ে ওঠে। রিপোর্টের মানে কী, সেটা ক্যান্সারের টিমকে ঠিক করতে দিন। জ্বর, না থামা রক্তপাত বা নতুন শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।
+> কেমোথেরাপিতে কিছুদিনের জন্য শ্বেত কণিকা, প্লেটলেট আর লোহিত কণিকা কমে যেতে পারে, আর রেডিওথেরাপিতে লোহিত কণিকা কমতে পারে। দুই সাইকেলের মাঝের বিরতিতে কাউন্ট সাধারণত আবার বেড়ে ওঠে। রিপোর্টের মানে কী, সেটা ক্যান্সারের টিমকে ঠিক করতে দিন। জ্বর, না থামা রক্তপাত বা নতুন শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।
 
 কেমোথেরাপি এক সপ্তাহ পিছিয়ে গেল, আর বাড়ির লোক সবচেয়ে খারাপটাই ভেবে বসলেন।
 
@@ -22,7 +22,7 @@
 
 [figure: cb-counts-cycle]
 
-জ্বর হলে কী করবেন আর জীবাণু কীভাবে দূরে রাখবেন, এই সাইটের কেমোথেরাপি আর চিকিৎসার সময় সংক্রমণের অধ্যায়ে আরও বিস্তারিত লেখা আছে।
+জ্বর হলে কী করবেন আর জীবাণু কীভাবে দূরে রাখবেন, এই সাইটের "কেমোথেরাপি" আর "রক্তের ক্যান্সার: শ্বেতকণিকা কম ও সংক্রমণ" অধ্যায়ে আরও বিস্তারিত লেখা আছে।
 
 # সাইকেল পিছোনো মানে ক্যান্সার জিতে যাচ্ছে না
 
@@ -103,5 +103,5 @@
 - National Cancer Institute: Infection and neutropenia during cancer treatment | https://www.cancer.gov/about-cancer/treatment/side-effects/infection
 - National Cancer Institute: Bleeding and bruising (thrombocytopenia) and cancer treatment | https://www.cancer.gov/about-cancer/treatment/side-effects/bleeding-bruising
 - National Cancer Institute: Anemia, cancer treatment side effect | https://www.cancer.gov/about-cancer/treatment/side-effects/anemia
-- NHS: Chemotherapy, side effects | https://www.nhs.uk/conditions/chemotherapy/side-effects/
+- NHS: Chemotherapy | https://www.nhs.uk/tests-and-treatments/chemotherapy/
 - NHS: Radiotherapy, side effects | https://www.nhs.uk/tests-and-treatments/radiotherapy/side-effects/
