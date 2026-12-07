@@ -496,6 +496,39 @@ const FIG = {
         body),
     };
   },
+  // Cancer and clots: red cells flow along a vein; at one spot they slow and a clot builds up. Below, the four things in
+  // cancer that push the blood towards clotting light up in turn. No numbers. Says only what the chapter says.
+  'cb-clots-why'(l) {
+    const t = l === 'bn'
+      ? { v: 'শিরা', c: 'জমাট রক্ত', k: ['ক্যান্সার নিজেই', 'কেমোথেরাপি', 'অপারেশন', 'শুয়ে থাকা'],
+          cap: 'ক্যান্সার নিজে, কেমোথেরাপি, অপারেশন আর অনেকক্ষণ শুয়ে থাকা, প্রত্যেকটাই শিরায় রক্ত জমাট বাঁধার দিকে ঠেলে দিতে পারে, প্রায়ই একসঙ্গে। এক পা বা হাত ফুলে ব্যথা হলে এখনই হাসপাতালে যান।' }
+      : { v: 'A vein', c: 'a clot', k: ['The cancer', 'Chemotherapy', 'An operation', 'Lying still'],
+          cap: 'The cancer, chemotherapy, an operation and lying still for long can each push the blood in a vein towards clotting, often together. A painful swollen leg or arm needs a hospital now.' };
+    let body = `<rect x="14" y="38" width="332" height="50" rx="25" fill="${C.vessel}"/>`;
+    body += T(22, 26, t.v, { a: 'start', size: 13.5, w: 700, fill: C.teal2 }) + T(262, 26, t.c, { size: 13, w: 700, fill: C.red });
+    [0, 1, 2, 3].forEach((i) => {
+      body += `<g transform="translate(30,${63 + ((i % 2) ? 8 : -8)})"><g class="cc-mv" style="transform:translateX(${i * 48}px);animation-delay:-${i * 1.5}s">${cell(9, false)}</g></g>`;
+    });
+    body += `<g transform="translate(262,63)"><g class="cc-clot">` +
+      `<path d="M-26-12l52 24M-26 12l52-24M-30 0h60" stroke="${C.amber}" stroke-width="2.4" stroke-linecap="round"/>` +
+      [[-12, -6], [4, -10], [14, 4], [-4, 8], [-18, 6]].map(([x, y]) => `<g transform="translate(${x},${y})">${cell(8, false)}</g>`).join('') +
+      `</g></g>`;
+    const P = [[14, 106], [190, 106], [14, 152], [190, 152]];
+    P.forEach(([x, y], i) => {
+      body += `<rect x="${x}" y="${y}" width="156" height="38" rx="12" fill="${C.mint}" stroke="${C.mintLine}" stroke-width="1.5"/>`;
+      body += `<rect class="cc-hi" style="animation-delay:${i * 2}s" x="${x}" y="${y}" width="156" height="38" rx="12" fill="${C.roseBg}" stroke="${C.red}" stroke-width="2"/>`;
+      body += T(x + 78, y + 24, t.k[i], { size: 13.5, w: 700, fill: C.teal });
+    });
+    return {
+      cap: t.cap,
+      svg: svg('cc', 360, 202, t.cap,
+        '.cc-mv{animation:ccmv 6s linear infinite}@keyframes ccmv{0%{transform:translateX(0);opacity:0}8%{opacity:1}85%{opacity:1}100%{transform:translateX(190px);opacity:0}}' +
+        '.cc-clot{transform-origin:0 0;animation:ccclot 8s ease-in-out infinite}@keyframes ccclot{0%{transform:scale(.45)}60%,100%{transform:scale(1)}}' +
+        '.cc-hi{opacity:0;animation:cchi 8s ease-in-out infinite}@keyframes cchi{0%{opacity:0}6%,22%{opacity:1}30%,100%{opacity:0}}' +
+        '@media (prefers-reduced-motion:reduce){.cc-mv,.cc-clot{animation:none}.cc-hi{animation:none;opacity:0}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -2614,6 +2647,29 @@ const TRY = {
             ['pill', 'Black, tar-like stools? That is only the iron', 'True?', 'Iron makes stools darker, but black and tar-like can be bleeding. Go to a hospital now.'],
             ['drop', 'A bottle of blood will set it right', 'True?', 'Blood tides over an emergency. It does not treat the cause, and the cause still has to be found and treated.']],
           cap: 'Black tar-like or bloody stools, vomiting blood, or fainting needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'cb-clots-cards'(l) {
+    const ic = {
+      drop: `<path d="M20 6c-6 9-10 15-10 20a10 10 0 0 0 20 0c0-5-4-11-10-20z" fill="${C.o2}" opacity=".7"/>`,
+      leg: `<path d="M15 3h9v20c0 4 2 7 6 9v4H15c-2 0-3-2-3-4V12c0-5 1-9 3-9z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="19" cy="20" r="3.5" fill="${C.red}"/>`,
+      bed: `<rect x="5" y="20" width="30" height="8" rx="2" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><rect x="7" y="14" width="9" height="6" rx="2" fill="${C.teal2}"/><path d="M5 28v6M35 28v6" stroke="${C.teal2}" stroke-width="2"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['drop', 'রক্ত পাতলা করার ওষুধে রক্ত জল হয়ে যায়, কদিন বন্ধ রাখো', 'সত্যি?', 'রক্ত জল হয় না। নিজে বন্ধ করবেন না। রক্ত পড়লে বা কালশিটে হলে আজই ক্যান্সারের টিমকে জানান।'],
+            ['leg', 'অপারেশনের পরে পা ফোলা চেক-আপ অবধি রেখে দেওয়া যায়', 'সত্যি?', 'এক পায়ে ফোলা, ব্যথা আর গরম ভাব জমাট রক্ত হতে পারে। এখনই হাসপাতালে যান।'],
+            ['bed', 'অপারেশনের পরে শুধু শুয়ে থাকাই বিশ্রাম', 'সত্যি?', 'নড়াচড়াও দরকার। কতটা হাঁটবেন, সার্জেনের কাছে জেনে নিন।']],
+          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা কাশির সঙ্গে রক্ত হলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['drop', 'A blood thinner turns the blood to water, so stop it for a few days', 'True?', 'It does not turn the blood to water. Do not stop it yourself. Tell your cancer team today about bleeding or bruises.'],
+            ['leg', 'A swollen leg after an operation can wait for the check-up', 'True?', 'Swelling, pain and warmth in one leg can be a clot. Go to a hospital now.'],
+            ['bed', 'After an operation, rest means lying in bed all day', 'True?', 'Moving matters too. Ask the surgeon how much to walk.']],
+          cap: 'A painful swollen leg or arm, sudden breathlessness, chest pain or coughing up blood needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
