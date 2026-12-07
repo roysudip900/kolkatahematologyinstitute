@@ -2515,18 +2515,18 @@ const TRY = {
   'thick-cards'(l) {
     const ic = {
       drop: `<path d="M20 6c-6 9-10 15-10 20a10 10 0 0 0 20 0c0-5-4-11-10-20z" fill="${C.red}" opacity=".8"/>`,
-      bag: `<rect x="11" y="6" width="18" height="24" rx="5" fill="${C.mint}" stroke="${C.red}" stroke-width="2"/><rect x="14" y="15" width="12" height="12" rx="3" fill="${C.red}"/><path d="M20 30v6" stroke="${C.red}" stroke-width="2"/>`,
+      calm: `<circle cx="20" cy="20" r="13" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="15" cy="17" r="1.8" fill="${C.teal2}"/><circle cx="25" cy="17" r="1.8" fill="${C.teal2}"/><path d="M14 24h12" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
       glass: `<path d="M11 8h18l-3 26H14z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M13 18h14l-2 16H15z" fill="${C.o2}" opacity=".5"/>`,
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['drop', 'হিমোগ্লোবিন বেশি মানে তো রক্ত ভালো', 'সত্যি?', 'লোহিত কণিকা বেশি হলে রক্ত ঘন হয়, আর ঘন রক্তে জমাট বাঁধতে পারে। রিপোর্টটা ডাক্তারকে দেখান।'],
-            ['bag', 'ক্যাম্পে রক্ত দিলেই সংখ্যা কমে যাবে', 'সত্যি?', 'রক্ত বের করে নেওয়াটা একটা চিকিৎসা। কার দরকার, সেটা ডাক্তার ঠিক করেন।'],
+            ['calm', 'কোনো কষ্ট না থাকলে চিন্তার কিছু নেই', 'সত্যি?', 'কারও কারও কোনো কষ্ট থাকে না, রুটিন টেস্টে ধরা পড়ে। তবু রিপোর্ট বেশি এলে ডাক্তারকে দেখান।'],
             ['glass', 'বেশি জল খেলেই সব ঠিক হয়ে যাবে', 'সত্যি?', 'কম জল খাওয়া একটা কারণ হতে পারে, কিন্তু অন্য কারণও থাকে। কেন হয়েছে, ডাক্তার খুঁজে বের করবেন।']],
           cap: 'হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা, বা মুখ বেঁকে যাওয়া কিংবা হাত দুর্বল লাগলে তখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['drop', 'High hemoglobin means strong blood', 'True?', 'Too many red cells make the blood thicker, and thick blood can lead to a clot. Show the report to a doctor.'],
-            ['bag', 'Giving blood at a camp will bring the number down', 'True?', 'Taking blood off is a treatment. A doctor decides who needs it.'],
+            ['calm', 'No symptoms means nothing to worry about', 'True?', 'Some people feel nothing and it is found on a routine test. A high report should still go to a doctor.'],
             ['glass', 'Drinking more water will fix it', 'True?', 'Too little water can be one reason, but there are others. A doctor finds out why.']],
           cap: 'Sudden breathlessness, chest pain, or a drooping face or weak arm needs a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
