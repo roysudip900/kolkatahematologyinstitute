@@ -353,6 +353,17 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><path d=\"M21 10h8v20c0 4 2 6 6 8v4H21c-2 0-3-2-3-4V18c0-5 1-8 3-8z\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"28\" r=\"4\" fill=\"#D8323F\"/>"
  },
  {
+  "id": "cancer-blood-low-counts",
+  "parent": "cancer-blood",
+  "bn": "অন্য ক্যান্সারে রক্তের সমস্যা: চিকিৎসার পরে রক্তকণিকা কমা",
+  "en": "Blood problems with other cancers: low counts after treatment",
+  "desc_bn": "কাউন্ট কম বলে কেমো পিছিয়েছে? চামড়ায় লাল দানা? কেমো আর রেডিওথেরাপিতে কাউন্ট কেন কমে, কীভাবে ফেরে, আর কখন এখনই হাসপাতাল।",
+  "desc_en": "Chemotherapy postponed for low counts? Tiny red spots on the skin? Why treatment lowers the counts, how they come back, and when to go now.",
+  "card_bn": "কাউন্ট কম বলে কেমো পিছিয়েছে? চামড়ায় ছোট লাল দানা?",
+  "card_en": "Chemo postponed for low counts? Tiny red spots on the skin?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><rect x=\"14\" y=\"16\" width=\"24\" height=\"22\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M14 22h24\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"21\" cy=\"30\" r=\"2.5\" fill=\"#D8323F\"/><circle cx=\"31\" cy=\"30\" r=\"2.5\" fill=\"#D8323F\"/>"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",

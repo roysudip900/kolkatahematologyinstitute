@@ -529,6 +529,36 @@ const FIG = {
         body),
     };
   },
+  // Low counts after treatment: a line of the counts dips after each chemotherapy cycle and comes back up in the rest
+  // before the next. The line draws itself left to right. No numbers, no axis. Says only what the chapter says.
+  'cb-counts-cycle'(l) {
+    const t = l === 'bn'
+      ? { k: 'কাউন্ট', low: 'কম থাকার দিন', r: 'বিরতি', c: 'কেমো',
+          cap: 'প্রতিটা কেমোথেরাপি সাইকেলের পরে কয়েকদিন কাউন্ট কমে যেতে পারে, আর পরের সাইকেলের আগের বিরতিতে সাধারণত আবার বেড়ে ওঠে। জ্বর বা না থামা রক্তপাত হলে এখনই হাসপাতালে যান।' }
+      : { k: 'Counts', low: 'Low days', r: 'Rest', c: 'Chemo',
+          cap: 'After each chemotherapy cycle the counts can fall for some days, and in the rest before the next cycle they usually come back up. A fever or bleeding that will not stop needs a hospital now.' };
+    let body = '';
+    [95, 205].forEach((x) => {
+      body += `<rect x="${x}" y="40" width="55" height="104" rx="10" fill="${C.mint}"/>` + T(x + 27, 32, t.r, { size: 13, w: 700, fill: C.teal2 });
+    });
+    const d = 'M20 60H40C70 60 70 122 95 122C120 122 120 60 150 60C180 60 180 122 205 122C230 122 230 60 260 60C290 60 290 122 315 122C332 122 336 96 344 84';
+    body += `<path d="${d}" fill="none" stroke="${C.mintLine}" stroke-width="4" stroke-linecap="round"/>`;
+    body += `<path class="cbct-ln" d="${d}" pathLength="100" fill="none" stroke="${C.teal2}" stroke-width="4" stroke-linecap="round" stroke-dasharray="100"/>`;
+    body += T(20, 48, t.k, { a: 'start', size: 13, w: 700, fill: C.teal });
+    [95, 205, 315].forEach((x) => { body += `<circle cx="${x}" cy="122" r="5" fill="${C.red}"/>`; });
+    body += T(95, 140, t.low, { size: 12.5, w: 700, fill: C.red });
+    [40, 150, 260].forEach((x) => {
+      body += `<g transform="translate(${x - 9},150)"><rect width="18" height="22" rx="4" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><path d="M9 22v8" stroke="${C.amber}" stroke-width="2"/></g>`;
+      body += T(x, 196, t.c, { size: 12.5, w: 700, fill: C.muted });
+    });
+    return {
+      cap: t.cap,
+      svg: svg('cbct', 360, 206, t.cap,
+        '.cbct-ln{stroke-dashoffset:100;animation:cbctln 9s linear infinite}@keyframes cbctln{0%{stroke-dashoffset:100}80%,100%{stroke-dashoffset:0}}' +
+        '@media (prefers-reduced-motion:reduce){.cbct-ln{animation:none;stroke-dashoffset:0}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -2670,6 +2700,29 @@ const TRY = {
             ['leg', 'A swollen leg after an operation can wait for the check-up', 'True?', 'Swelling, pain and warmth in one leg can be a clot. Go to a hospital now.'],
             ['bed', 'After an operation, rest means lying in bed all day', 'True?', 'Moving matters too. Ask the surgeon how much to walk.']],
           cap: 'A painful swollen leg or arm, sudden breathlessness, chest pain or coughing up blood needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'cb-counts-cards'(l) {
+    const ic = {
+      leaf: `<path d="M8 32C8 16 18 7 33 7c0 15-9 25-25 25z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 32L26 14" stroke="${C.teal2}" stroke-width="2"/>`,
+      pill: `<rect x="8" y="14" width="24" height="12" rx="6" fill="${C.roseBg}" stroke="${C.red}" stroke-width="2"/><path d="M20 14v12" stroke="${C.red}" stroke-width="2"/>`,
+      cal: `<rect x="7" y="9" width="26" height="24" rx="3" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M7 16h26M13 5v7M27 5v7" stroke="${C.teal2}" stroke-width="2"/><path d="M15 21l10 8M25 21l-10 8" stroke="${C.amber}" stroke-width="2"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['cal', 'কেমো পিছিয়েছে মানে ক্যান্সার জিতে যাচ্ছে', 'সত্যি?', 'কাউন্ট কম মানে অস্থিমজ্জার আরও সময় লাগবে। শুধু এটুকু দেখে চিকিৎসা কাজ করছে কিনা বলা যায় না।'],
+            ['leaf', 'পেঁপে পাতার রসেই কাউন্ট বাড়বে', 'সত্যি?', 'কাউন্ট ফেরে বিরতিতে, কখনও ডাক্তারের দেওয়া ওষুধে। কোনো রস বা জড়িবুটির আগে ক্যান্সারের টিমকে জিজ্ঞেস করুন।'],
+            ['pill', 'মুখে ব্যথা? দোকান থেকে একটা ব্যথার ওষুধ কিনে নিলেই হল', 'সত্যি?', 'প্লেটলেট কম থাকলে অনেক ব্যথার ওষুধে রক্ত পড়া বাড়ে। কোনটা নিরাপদ, টিমের কাছে জেনে নিন।']],
+          cap: 'চিকিৎসার মধ্যে জ্বর, না থামা রক্তপাত, রক্তবমি বা কালো পায়খানা হলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['cal', 'Chemo was postponed, so the cancer is winning', 'True?', 'A low count means the marrow needs more time. On its own, it does not tell whether the treatment is working.'],
+            ['leaf', 'Papaya leaf juice will bring the counts up', 'True?', 'The counts come back in the rest, sometimes with a medicine the doctor gives. Ask the cancer team before any juice or herbal remedy.'],
+            ['pill', 'A sore mouth? Just buy a painkiller from the shop', 'True?', 'With low platelets, many painkillers make bleeding more likely. Ask the team which one is safe.']],
+          cap: 'A fever during treatment, bleeding that will not stop, vomiting blood or black stools needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
