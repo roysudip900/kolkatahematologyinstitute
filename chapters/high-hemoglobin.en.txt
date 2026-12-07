@@ -16,13 +16,13 @@ Either way, the blood is thicker and flows more slowly. Your doctor may call it 
 
 [figure: thick-blood]
 
-Many people feel nothing, and it turns up on a routine test, as it did for the supervisor. Others have headaches, a red face, tiredness, dizziness or itching after a bath, as the teacher does.
+Some people feel nothing, and it is sometimes found on a routine test, as it was for the supervisor. Others have headaches, a red face, tiredness, dizziness or itching after a bath, as the teacher does.
 
 # The supervisor's report may have a simple reason
 
 Not drinking enough water, smoking, drinking too much alcohol, being overweight, and some medicines, including water tablets for blood pressure, can all push the report up. With these, the red cells may not be too many at all. The blood has lost some of its liquid, so they look crowded.
 
-This can get better once the cause is dealt with. Stopping smoking and cutting down alcohol may help. Medicines are different. Do not stop or change any medicine because of the report. Tell your doctor every medicine you take and let them decide.
+This can get better once the cause is dealt with. Stopping smoking and cutting down alcohol may help. Medicines are different. Do not start, stop or change any medicine because of the report. Tell your doctor every medicine you take and let them decide.
 
 Giving blood at a camp to bring the number down is not something to do on your own. Taking blood off is a treatment, and a doctor decides who needs it.
 
@@ -42,7 +42,7 @@ The first step is finding out why, because the treatment depends on the reason.
 - When the marrow is making too many red cells, some blood may be taken off from time to time, much as it is when someone gives blood.
 - Some people also need a medicine that slows down the making of red cells, or one that lowers the chance of a clot.
 
-Which of these you need, and how often, is different for each person. That is what the visits are for. Many cases are mild. When it is well controlled, most people can live a normal life, though some need treatment for many years.
+Which of these you need, and how often, is different for each person. That is what the visits are for. Many cases are mild. When it is well controlled, many people can live a normal life, though some need treatment for many years.
 
 # How the stories go on
 
@@ -50,7 +50,7 @@ The supervisor does not go to the blood camp. He shows the report to his doctor,
 
 The teacher's doctor sends her to a hematologist. More tests follow. If her marrow turns out to be the cause, she may need blood taken off now and then, regular visits, and medicines for years. Her son takes her to the appointments, and her daughter-in-law keeps an eye out for the warning signs below.
 
-# Go to a hospital the same day if
+# Go to a hospital now if
 
 - One leg is painful, swollen, red or tender, especially the calf.
 - Breathlessness comes on suddenly, or there is pain in the chest or upper back.
@@ -72,7 +72,7 @@ A hematologist can work out why your report is high. Take all your reports and e
 
 ## Is high hemoglobin a sign of good health?
 
-Not always. Too many red cells make the blood thicker, and thick blood can lead to a clot. Show the report to a doctor.
+No, not by itself. Too many red cells make the blood thicker, and thick blood can lead to a clot. Show the report to a doctor.
 
 ## Can drinking more water bring hemoglobin down?
 
@@ -84,7 +84,7 @@ It can be, but that is rare. In one rare cause the marrow makes too many cells, 
 
 # Sources
 
-- NHS: Erythrocytosis (polycythaemia) | https://www.nhs.uk/conditions/polycythaemia/
+- NHS: Erythrocytosis (polycythaemia) | https://www.nhs.uk/conditions/erythrocytosis/
 - NHS: DVT (deep vein thrombosis) | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
 - NHS: Pulmonary embolism | https://www.nhs.uk/conditions/pulmonary-embolism/
 - NHS: Symptoms of a stroke | https://www.nhs.uk/conditions/stroke/symptoms/

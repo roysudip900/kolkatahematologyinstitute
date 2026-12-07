@@ -434,9 +434,6 @@ const FIG = {
         body),
     };
   },
-  // Thalassemia, the sugar test: sugar (amber dots) slowly sticks to the hemoglobin in a red cell, and the HbA1c dial reads it.
-  // Top lane, usual red cells: the dial settles in the middle and matches the sugar. Lower lane, thalassemia, a variant such as
-  // HbE, or transfused blood: the dial swings between low and high, because the reading may not match. No numbers.
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -466,6 +463,9 @@ const FIG = {
         body),
     };
   },
+  // Thalassemia, the sugar test: sugar (amber dots) slowly sticks to the hemoglobin in a red cell, and the HbA1c dial reads it.
+  // Top lane, usual red cells: the dial settles in the middle and matches the sugar. Lower lane, thalassemia, a variant such as
+  // HbE, or transfused blood: the dial swings between low and high, because the reading may not match. No numbers.
   'hba1c-cells'(l) {
     const t = l === 'bn'
       ? { a: 'সাধারণ লোহিত কণিকা', b: 'থ্যালাসেমিয়া, HbE, বা রক্ত নেওয়া', sug: 'সুগার', dial: 'HbA1c', ok: 'মিলে যায়', no: 'কম বা বেশি আসতে পারে', lo: 'কম', hi: 'বেশি',
@@ -2520,7 +2520,7 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['drop', 'হিমোগ্লোবিন বেশি মানে রক্ত জোরালো', 'সত্যি?', 'লোহিত কণিকা বেশি হলে রক্ত ঘন হয়, আর ঘন রক্তে জমাট বাঁধতে পারে। রিপোর্টটা ডাক্তারকে দেখান।'],
+          c: [['drop', 'হিমোগ্লোবিন বেশি মানে তো রক্ত ভালো', 'সত্যি?', 'লোহিত কণিকা বেশি হলে রক্ত ঘন হয়, আর ঘন রক্তে জমাট বাঁধতে পারে। রিপোর্টটা ডাক্তারকে দেখান।'],
             ['bag', 'ক্যাম্পে রক্ত দিলেই সংখ্যা কমে যাবে', 'সত্যি?', 'রক্ত বের করে নেওয়াটা একটা চিকিৎসা। কার দরকার, সেটা ডাক্তার ঠিক করেন।'],
             ['glass', 'বেশি জল খেলেই সব ঠিক হয়ে যাবে', 'সত্যি?', 'কম জল খাওয়া একটা কারণ হতে পারে, কিন্তু অন্য কারণও থাকে। কেন হয়েছে, ডাক্তার খুঁজে বের করবেন।']],
           cap: 'হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা, বা মুখ বেঁকে যাওয়া কিংবা হাত দুর্বল লাগলে তখনই হাসপাতালে যান।' }
