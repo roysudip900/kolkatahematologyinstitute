@@ -437,6 +437,35 @@ const FIG = {
   // Thalassemia, the sugar test: sugar (amber dots) slowly sticks to the hemoglobin in a red cell, and the HbA1c dial reads it.
   // Top lane, usual red cells: the dial settles in the middle and matches the sugar. Lower lane, thalassemia, a variant such as
   // HbE, or transfused blood: the dial swings between low and high, because the reading may not match. No numbers.
+  // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
+  // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
+  'thick-blood'(l) {
+    const t = l === 'bn'
+      ? { a: 'সাধারণ রক্ত', b: 'ঘন রক্ত', fast: 'সহজে বয়', slow: 'ধীরে বয়',
+          cap: 'লোহিত কণিকা বেশি হলে, বা তাদের চারপাশের জলীয় অংশ কমে গেলে, রক্ত ঘন হয়ে ধীরে বয়। ঘন রক্তে জমাট বাঁধার সম্ভাবনা বাড়তে পারে, তাই রিপোর্ট বেশি এলে ডাক্তার দেখান। ছবিতে কোনো আসল মাপ নেই।' }
+      : { a: 'Usual blood', b: 'Thick blood', fast: 'flows easily', slow: 'flows slowly',
+          cap: 'With more red cells, or less liquid around them, the blood gets thicker and flows more slowly. Thick blood can raise the chance of a clot, so a high report needs a doctor. The drawing has no real numbers.' };
+    const lane = (y, n, dur, r) => {
+      let g = `<rect x="20" y="${y - 24}" width="320" height="48" rx="24" fill="${C.vessel}"/>`;
+      for (let i = 0; i < n; i++) {
+        const dy = n > 8 ? ((i % 3) - 1) * 12 : 0;
+        const x = Math.round((292 / n) * i);
+        g += `<g transform="translate(34,${y + dy})"><g class="tb-mv" style="transform:translateX(${x}px);animation-duration:${dur}s;animation-delay:-${((dur / n) * i).toFixed(2)}s">${cell(r, false)}</g></g>`;
+      }
+      return g;
+    };
+    const body =
+      T(20, 22, t.a, { a: 'start', size: 13.5, w: 700, fill: C.teal2 }) + T(340, 22, t.fast, { a: 'end', size: 12.5, fill: C.muted }) +
+      lane(60, 5, 6, 10) +
+      T(20, 128, t.b, { a: 'start', size: 13.5, w: 700, fill: C.red }) + T(340, 128, t.slow, { a: 'end', size: 12.5, fill: C.muted }) +
+      lane(166, 18, 16, 10);
+    return {
+      cap: t.cap,
+      svg: svg('tb', 360, 204, t.cap,
+        '.tb-mv{animation:tbdrive linear infinite}@keyframes tbdrive{0%{transform:translateX(0);opacity:0}6%{opacity:1}92%{opacity:1}100%{transform:translateX(292px);opacity:0}}',
+        body),
+    };
+  },
   'hba1c-cells'(l) {
     const t = l === 'bn'
       ? { a: 'সাধারণ লোহিত কণিকা', b: 'থ্যালাসেমিয়া, HbE, বা রক্ত নেওয়া', sug: 'সুগার', dial: 'HbA1c', ok: 'মিলে যায়', no: 'কম বা বেশি আসতে পারে', lo: 'কম', hi: 'বেশি',
@@ -2477,6 +2506,29 @@ const TRY = {
             ['pill', 'Feeling well means the blood thinner can stop', 'True?', 'Only stop on your doctor\'s advice. Stopping early can let a clot form again.'],
             ['drop', 'Blood thinners make the blood watery', 'True?', 'They slow down clotting, which is why bleeding is the main side effect.']],
           cap: 'Ask your doctor or pharmacist before taking any other medicine.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'thick-cards'(l) {
+    const ic = {
+      drop: `<path d="M20 6c-6 9-10 15-10 20a10 10 0 0 0 20 0c0-5-4-11-10-20z" fill="${C.red}" opacity=".8"/>`,
+      bag: `<rect x="11" y="6" width="18" height="24" rx="5" fill="${C.mint}" stroke="${C.red}" stroke-width="2"/><rect x="14" y="15" width="12" height="12" rx="3" fill="${C.red}"/><path d="M20 30v6" stroke="${C.red}" stroke-width="2"/>`,
+      glass: `<path d="M11 8h18l-3 26H14z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M13 18h14l-2 16H15z" fill="${C.o2}" opacity=".5"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['drop', 'হিমোগ্লোবিন বেশি মানে রক্ত জোরালো', 'সত্যি?', 'লোহিত কণিকা বেশি হলে রক্ত ঘন হয়, আর ঘন রক্তে জমাট বাঁধতে পারে। রিপোর্টটা ডাক্তারকে দেখান।'],
+            ['bag', 'ক্যাম্পে রক্ত দিলেই সংখ্যা কমে যাবে', 'সত্যি?', 'রক্ত বের করে নেওয়াটা একটা চিকিৎসা। কার দরকার, সেটা ডাক্তার ঠিক করেন।'],
+            ['glass', 'বেশি জল খেলেই সব ঠিক হয়ে যাবে', 'সত্যি?', 'কম জল খাওয়া একটা কারণ হতে পারে, কিন্তু অন্য কারণও থাকে। কেন হয়েছে, ডাক্তার খুঁজে বের করবেন।']],
+          cap: 'হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা, বা মুখ বেঁকে যাওয়া কিংবা হাত দুর্বল লাগলে তখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['drop', 'High hemoglobin means strong blood', 'True?', 'Too many red cells make the blood thicker, and thick blood can lead to a clot. Show the report to a doctor.'],
+            ['bag', 'Giving blood at a camp will bring the number down', 'True?', 'Taking blood off is a treatment. A doctor decides who needs it.'],
+            ['glass', 'Drinking more water will fix it', 'True?', 'Too little water can be one reason, but there are others. A doctor finds out why.']],
+          cap: 'Sudden breathlessness, chest pain, or a drooping face or weak arm needs a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +

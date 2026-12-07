@@ -77,6 +77,17 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><path d=\"M17 28h18l-3 12H20z\" fill=\"#C9744A\"/><path d=\"M26 28c-1-6-4-9-9-10 1 6 4 9 9 10zM26 28c1-7 4-11 9-12-1 6-4 10-9 12z\" fill=\"#2E8B57\"/><circle cx=\"26\" cy=\"14\" r=\"3\" fill=\"#D93A4A\"/>"
  },
  {
+  "id": "high-hemoglobin",
+  "bn": "হিমোগ্লোবিন বেশি",
+  "en": "High hemoglobin",
+  "desc_bn": "রিপোর্টে হিমোগ্লোবিন বেশি? রক্ত কি ঘন হয়ে গেছে? কেন বাড়ে, কখন চিন্তার, আর কখন সেদিনই হাসপাতালে যেতে হয়, লিখেছেন কলকাতার হেমাটোলজিস্ট।",
+  "desc_en": "Hemoglobin high on your report? Is your blood too thick? A Kolkata hematologist on why it rises, when it matters and when to go to hospital.",
+  "card_bn": "রিপোর্টে হিমোগ্লোবিনের পাশে H লেখা? মাথাব্যথা, মুখ লাল? রক্ত কি ঘন হয়ে গেছে?",
+  "card_en": "An H next to hemoglobin on your report? Headaches, a red face? Is your blood too thick?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"17\" cy=\"19\" r=\"6\" fill=\"#D8323F\"/><circle cx=\"30\" cy=\"16\" r=\"6\" fill=\"#D8323F\"/><circle cx=\"36\" cy=\"29\" r=\"6\" fill=\"#D8323F\"/><circle cx=\"24\" cy=\"30\" r=\"6\" fill=\"#D8323F\"/><circle cx=\"16\" cy=\"36\" r=\"5\" fill=\"#D8323F\"/><circle cx=\"29\" cy=\"40\" r=\"5\" fill=\"#D8323F\"/>",
+  "group": "red"
+ },
+ {
   "id": "thalassemia",
   "bn": "থ্যালাসেমিয়া",
   "en": "Thalassemia",
