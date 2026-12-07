@@ -69,6 +69,8 @@ const GROUPS = [
 const ID = { org: `${SITE}/#org`, author: `${SITE}/#author`, site: `${SITE}/#website` };
 // Same words as the home page's meta description.
 const SITE_DESC = 'Blood diseases explained in plain words, in Bengali and English, by a clinical hematologist.';
+// The Bengali home page's own description (Dr. Roy, 2026-12-07: Google saw / and /en/ as copies).
+const SITE_DESC_BN = 'রক্তের রোগ সহজ ভাষায়, বাংলায় ও ইংরেজিতে, একজন ক্লিনিক্যাল হেমাটোলজিস্টের লেখা।';
 const AREA = { '@type': 'City', name: 'Kolkata' };
 // Profile links go into the schema as sameAs ("this is the same person / organization"),
 // which lets search engines and AI systems confirm the author is a real doctor.
@@ -640,8 +642,8 @@ let home = index.replace(/(<!-- grid:start[^>]*-->\n)[\s\S]*?(<!-- grid:end -->)
 if (SAME_AS.length) home = home.replace(/(<a class="au" href=")[^"]*(")/g, (m, x, y) => x + SAME_AS[0] + y);
 if (!/rel="canonical"/.test(home)) home = home.replace('</title>', `</title>\n<link rel="canonical" href="${SITE}/">`);
 const homeHead = `<!-- site:start (written by tools/build.mjs) -->
-<meta property="og:title" content="${SITE_NAME.en}">
-<meta property="og:description" content="${esc(SITE_DESC)}">
+<meta property="og:title" content="${SITE_NAME.bn}">
+<meta property="og:description" content="${esc(SITE_DESC_BN)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${SITE}/">
 <link rel="alternate" hreflang="bn" href="${SITE}/">
@@ -669,16 +671,43 @@ ${ld({
 home = /<!-- site:start[\s\S]*?<!-- site:end -->/.test(home)
   ? home.replace(/<!-- site:start[\s\S]*?<!-- site:end -->/, () => homeHead)
   : home.replace('</head>', () => homeHead + '\n</head>');
+// The Bengali home page (/) has a Bengali title and description; the English one (/en/) gets English ones below.
+home = home.replace(/<title>[^<]*<\/title>/, `<title>${SITE_NAME.bn}</title>`)
+  .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(SITE_DESC_BN)}">`);
 writeFileSync(join(ROOT, 'index.html'), home);
+// Takes out every element in the other language (lang="bn" on the English home page), outside scripts, so
+// Google sees /en/ as an English page and not a copy of / (Search Console, 2026-12-07: "Duplicate, Google chose
+// different canonical than user" for /en/). The language switch opens the other home page, so nothing is lost.
+function dropLang(html, l) {
+  return html.split(/(<script[\s\S]*?<\/script>)/).map((part) => {
+    if (part.startsWith('<script')) return part;
+    const open = new RegExp(`<(a|span|button|div|p|h[1-6]|li|section)\\b[^>]*\\blang="${l}"[^>]*>`);
+    let m;
+    while ((m = open.exec(part))) {
+      const tag = m[1], re = new RegExp(`<${tag}\\b[^>]*>|</${tag}>`, 'g');
+      re.lastIndex = m.index + m[0].length;
+      let depth = 1, t;
+      while (depth && (t = re.exec(part))) depth += t[0][1] === '/' ? -1 : 1;
+      if (depth) throw new Error(`dropLang: no closing </${tag}> for ${m[0]}`);
+      part = part.slice(0, m.index) + part.slice(re.lastIndex);
+    }
+    return part;
+  }).join('');
+}
 // The English home page: the same page, opening in English at its own address, so English searchers land on
 // an English page. It always opens in English (data-fixed), whatever the reader chose before.
-const homeEn = home
+let homeEn = home
   .replace('<html lang="bn" data-lang="bn">', '<html lang="en" data-lang="en" data-fixed="en">')
   .replace(`<link rel="canonical" href="${SITE}/">`, `<link rel="canonical" href="${SITE}/en/">`)
   .replace(`<meta property="og:url" content="${SITE}/">`, `<meta property="og:url" content="${SITE}/en/">`)
   .replace('<button type="button" id="btn-bn" aria-pressed="true">', '<button type="button" id="btn-bn" aria-pressed="false">')
   .replace('<button type="button" id="btn-en" aria-pressed="false">', '<button type="button" id="btn-en" aria-pressed="true">')
+  .replace(`<title>${SITE_NAME.bn}</title>`, `<title>${SITE_NAME.en}</title>`)
+  .replace(`<meta name="description" content="${esc(SITE_DESC_BN)}">`, `<meta name="description" content="${esc(SITE_DESC)}">`)
+  .replace(`<meta property="og:title" content="${SITE_NAME.bn}">`, `<meta property="og:title" content="${SITE_NAME.en}">`)
+  .replace(`<meta property="og:description" content="${esc(SITE_DESC_BN)}">`, `<meta property="og:description" content="${esc(SITE_DESC)}">`)
   .replace('<head>', '<head>\n<!-- Written by tools/build.mjs from index.html: the English home page. Do not edit by hand. -->');
+homeEn = dropLang(homeEn, 'bn');
 if (!/data-fixed="en"/.test(homeEn) || !homeEn.includes(`${SITE}/en/"`)) throw new Error('English home page: index.html did not have the expected lines');
 mkdirSync(join(ROOT, 'en'), { recursive: true });
 writeFileSync(join(ROOT, 'en', 'index.html'), homeEn);
