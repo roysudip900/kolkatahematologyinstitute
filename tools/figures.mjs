@@ -470,7 +470,7 @@ const FIG = {
   'cb-anaemia-why'(l) {
     const t = l === 'bn'
       ? { m: 'বোন ম্যারো', b: 'রক্ত', s1: 'ধীরে তৈরি', s2: 'চিকিৎসা, ম্যারোতে', s3: 'ক্যান্সার, অসুখ', f: 'কম খাওয়া', d: 'রক্ত পড়ে কমে',
-          cap: 'বোন ম্যারো লোহিত কণিকা বানিয়ে রক্তে পাঠায়। চিকিৎসা, ম্যারোতে ক্যান্সার বা অসুখ নিজে তৈরি ধীর করে, কম খেলে কাঁচামাল কমে, আর রক্ত পড়লে কণিকা বেরিয়ে যায়। কারণ খুঁজবেন ডাক্তার।' }
+          cap: 'বোন ম্যারো লোহিত কণিকা বানিয়ে রক্তে পাঠায়। চিকিৎসা, ম্যারোতে ক্যান্সার বা অসুখ নিজেই তৈরি ধীর করে দিতে পারে, কম খেলে কাঁচামাল কমে, আর রক্ত পড়লে কণিকা বেরিয়ে যায়। কারণ খুঁজবেন ডাক্তার।' }
       : { m: 'Bone marrow', b: 'Blood', s1: 'Made slowly', s2: 'treatment, cancer', s3: 'in marrow, illness', f: 'Too little food', d: 'Lost by bleeding',
           cap: 'The bone marrow makes red cells and sends them into the blood. Treatment, cancer in the marrow or the illness itself can slow it, too little food leaves less to build with, and bleeding loses cells. The doctor finds which.' };
     let body = `<rect x="14" y="40" width="100" height="86" rx="14" fill="${C.mint}" stroke="${C.mintLine}" stroke-width="1.5"/>`;

@@ -335,8 +335,8 @@
   "parent": "cancer-blood",
   "bn": "অন্য ক্যান্সারে রক্তের সমস্যা: রক্তাল্পতা",
   "en": "Blood problems with other cancers: anaemia",
-  "desc_bn": "ক্যান্সারের চিকিৎসার মধ্যে হিমোগ্লোবিন কমেছে, ক্লান্তি, হাঁফ? কেন কমে, টনিকে কেন হয় না, আর কালো পায়খানা হলে কেন এখনই হাসপাতালে যেতে হয়।",
-  "desc_en": "Low hemoglobin during cancer treatment? Why it falls, why a tonic will not fix it, when blood is given, and why black stools need a hospital now.",
+  "desc_bn": "ক্যান্সারের চিকিৎসার মধ্যে হিমোগ্লোবিন কমেছে, ক্লান্তি, হাঁফ? কেন কমে, টনিকে কেন হয় না, আর আলকাতরার মতো কালো পায়খানা হলে কেন এখনই হাসপাতালে যেতে হয়।",
+  "desc_en": "Low hemoglobin during cancer treatment? Why it falls, why a tonic will not fix it, when blood is given, and why black, tar-like stools need a hospital now.",
   "card_bn": "কেমোর মধ্যে হিমোগ্লোবিন কম? সারাদিন ক্লান্ত? পায়খানা আলকাতরার মতো কালো?",
   "card_en": "Hemoglobin low during chemotherapy? Tired all day? Stools black like tar?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"20\" cy=\"22\" r=\"8\" fill=\"#D8323F\"/><circle cx=\"20\" cy=\"22\" r=\"3.6\" fill=\"#F08A93\"/><circle cx=\"34\" cy=\"32\" r=\"6\" fill=\"#D8323F\" opacity=\".45\"/>"
