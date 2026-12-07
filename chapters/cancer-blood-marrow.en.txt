@@ -1,4 +1,4 @@
-> Breast, prostate, lung and some other cancers can spread into the bone marrow and take up the space where blood is made, so the counts fall. A bone marrow test shows whether this has happened. Go to a hospital now for a fever, bleeding that will not stop, or sudden breathlessness.
+> Breast, prostate, lung and some other cancers can spread into the bone marrow and take up the space where blood is made, so the counts fall. Your cancer doctor will say whether a bone marrow test is needed. Go to a hospital now for a fever, bleeding that will not stop, or sudden breathlessness.
 
 The report said "blood counts low", and the family heard "blood cancer".
 
@@ -32,7 +32,7 @@ With the skin numbed, a needle takes two samples from the hip bone: a little liq
 
 Some people with cancer in the marrow still have normal counts, which is one reason the doctor may ask for the test anyway.
 
-# It is the same cancer, not a new one
+# When the test finds the first cancer, it is the same cancer
 
 Breast cancer that has spread to the marrow is still breast cancer. Under the microscope its cells look like the breast cancer cells, not like marrow cells. It is treated as breast cancer that has spread, not as a cancer of the blood.
 
@@ -89,7 +89,7 @@ A scan shows the bones. The marrow test shows whether the cancer cells are in th
 
 ## Can cancer in the marrow be treated?
 
-Often treatment can slow or control it, and care for symptoms can be given at any stage. Ask your cancer team what is possible for yours.
+Treatment often aims to slow or control it, and care for symptoms can be given at any stage. Ask your cancer team what is possible for yours.
 
 # Sources
 

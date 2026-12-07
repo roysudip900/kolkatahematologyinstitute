@@ -2772,14 +2772,14 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['drop', 'স্তন ক্যান্সারের পরে কাউন্ট কম মানে নতুন রক্তের ক্যান্সার', 'সত্যি?', 'ম্যারোতে ছড়ানো স্তন ক্যান্সার স্তন ক্যান্সারই থাকে। কারণ কী, বোন ম্যারো পরীক্ষায় বোঝা যায়।'],
+          c: [['drop', 'স্তন ক্যান্সারের পরে কাউন্ট কম মানে নতুন রক্তের ক্যান্সার', 'সত্যি?', 'ক্যান্সারের পরে কাউন্ট কমার কয়েকটা কারণ থাকতে পারে। কোনটা, ডাক্তারবাবু খুঁজে বের করেন, প্রায়ই বোন ম্যারো পরীক্ষা করে।'],
             ['scan', 'স্ক্যানে হাড় দেখা হয়ে গেছে, ম্যারো পরীক্ষার আর দরকার নেই', 'সত্যি?', 'স্ক্যান দেখায় হাড়। ক্যান্সার ম্যারোর ভেতরে আছে কিনা, দেখায় ম্যারো পরীক্ষা।'],
-            ['hand', 'ম্যারোতে ক্যান্সার মানে আর কিছু করার নেই', 'সত্যি?', 'প্রায়ই চিকিৎসায় ক্যান্সার নিয়ন্ত্রণে রাখা যায়, আর কষ্ট কমানোর যত্ন যেকোনো পর্যায়ে দেওয়া যায়। ক্যান্সারের টিমকে জিজ্ঞেস করুন।']],
+            ['hand', 'ম্যারোতে ক্যান্সার মানে আর কিছু করার নেই', 'সত্যি?', 'চিকিৎসার লক্ষ্য প্রায়ই ক্যান্সার নিয়ন্ত্রণে রাখা, আর কষ্ট কমানোর যত্ন যেকোনো পর্যায়ে দেওয়া যায়। ক্যান্সারের টিমকে জিজ্ঞেস করুন।']],
           cap: 'জ্বর, না থামা রক্তপাত, হঠাৎ শ্বাসকষ্ট বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['drop', 'Low counts after breast cancer mean a new blood cancer', 'True?', 'Breast cancer that has spread to the marrow is still breast cancer. A bone marrow test shows the cause.'],
+          c: [['drop', 'Low counts after breast cancer mean a new blood cancer', 'True?', 'Low counts after cancer have several causes. The doctor finds which one, often with a bone marrow test.'],
             ['scan', 'The scan has looked at the bones, so the marrow test adds nothing', 'True?', 'A scan shows the bones. The marrow test shows whether the cancer is inside the marrow.'],
-            ['hand', 'Cancer in the marrow means nothing more can be done', 'True?', 'Treatment can often control it, and care for symptoms can be given at any stage. Ask the cancer team.']],
+            ['hand', 'Cancer in the marrow means nothing more can be done', 'True?', 'Treatment often aims to control it, and care for symptoms can be given at any stage. Ask the cancer team.']],
           cap: 'A fever, bleeding that will not stop, sudden breathlessness or chest pain needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
