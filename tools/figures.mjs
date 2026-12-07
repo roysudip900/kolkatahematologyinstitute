@@ -465,6 +465,37 @@ const FIG = {
         body),
     };
   },
+  // Cancer and anaemia: red cells leave the bone marrow along a vessel into the blood. Three things lower them:
+  // the marrow makes them more slowly, too little food to build them, and some are lost by bleeding. No numbers.
+  'cb-anaemia-why'(l) {
+    const t = l === 'bn'
+      ? { m: 'বোন ম্যারো', b: 'রক্ত', s1: 'ধীরে তৈরি', s2: 'চিকিৎসা, ম্যারোতে', s3: 'ক্যান্সার, অসুখ', f: 'কম খাওয়া', d: 'রক্ত পড়ে কমে',
+          cap: 'বোন ম্যারো লোহিত কণিকা বানিয়ে রক্তে পাঠায়। চিকিৎসা, ম্যারোতে ক্যান্সার বা অসুখ নিজে তৈরি ধীর করে, কম খেলে কাঁচামাল কমে, আর রক্ত পড়লে কণিকা বেরিয়ে যায়। কারণ খুঁজবেন ডাক্তার।' }
+      : { m: 'Bone marrow', b: 'Blood', s1: 'Made slowly', s2: 'treatment, cancer', s3: 'in marrow, illness', f: 'Too little food', d: 'Lost by bleeding',
+          cap: 'The bone marrow makes red cells and sends them into the blood. Treatment, cancer in the marrow or the illness itself can slow it, too little food leaves less to build with, and bleeding loses cells. The doctor finds which.' };
+    let body = `<rect x="14" y="40" width="100" height="86" rx="14" fill="${C.mint}" stroke="${C.mintLine}" stroke-width="1.5"/>`;
+    [[44, 66], [82, 72], [60, 100]].forEach(([x, y]) => { body += `<g transform="translate(${x},${y})">${cell(10, false)}</g>`; });
+    body += `<rect x="112" y="75" width="116" height="18" rx="9" fill="${C.vessel}"/>`;
+    [0, 1, 2].forEach((i) => {
+      body += `<g transform="translate(118,84)"><g class="ca-mv" style="transform:translateX(${i * 36}px);animation-delay:-${i * 2}s">${cell(7, false)}</g></g>`;
+    });
+    body += `<rect x="226" y="40" width="120" height="100" rx="16" fill="#fff" stroke="${C.teal2}" stroke-width="2"/>`;
+    [[252, 70], [292, 62], [320, 92], [266, 110], [306, 120]].forEach(([x, y]) => { body += `<g transform="translate(${x},${y})">${cell(10, false)}</g>`; });
+    body += `<g transform="translate(286,150)"><path class="ca-drip" d="M0-8c-4 6-6 9-6 12a6 6 0 0 0 12 0c0-3-2-6-6-12z" fill="${C.red}"/></g>`;
+    body += `<g transform="translate(170,118)"><ellipse rx="22" ry="7" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><ellipse rx="12" ry="3.5" fill="${C.mint}"/></g>`;
+    body += T(64, 28, t.m, { size: 13.5, w: 700, fill: C.teal }) + T(286, 28, t.b, { size: 13.5, w: 700, fill: C.teal });
+    body += T(64, 148, t.s1, { size: 13, w: 700, fill: C.red }) + T(64, 166, t.s2, { size: 12.5, fill: C.muted }) + T(64, 183, t.s3, { size: 12.5, fill: C.muted });
+    body += T(170, 148, t.f, { size: 13, w: 700, fill: C.red });
+    body += T(286, 196, t.d, { size: 13, w: 700, fill: C.red });
+    return {
+      cap: t.cap,
+      svg: svg('ca', 360, 210, t.cap,
+        '.ca-mv{animation:camv 6s linear infinite}@keyframes camv{0%{transform:translateX(0);opacity:0}8%{opacity:1}90%{opacity:1}100%{transform:translateX(104px);opacity:0}}' +
+        '.ca-drip{animation:cadrip 3s ease-in infinite}@keyframes cadrip{0%{transform:translateY(0);opacity:1}100%{transform:translateY(22px);opacity:0}}' +
+        '@media (prefers-reduced-motion:reduce){.ca-mv,.ca-drip{animation:none}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -2560,6 +2591,29 @@ const TRY = {
             ['therm', 'A fever tablet first, the doctor later', 'True?', 'A fever during treatment needs your cancer team or a hospital at once. The tablet can hide an infection.'],
             ['leg', 'A leg swollen after a long wait will settle with oil', 'True?', 'Pain, swelling and warmth in one leg can be a clot. Go to a hospital now.']],
           cap: 'Fever, a swollen leg, sudden breathlessness or bleeding that will not stop needs a hospital at once.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'cb-anaemia-cards'(l) {
+    const ic = {
+      bottle: `<rect x="14" y="12" width="12" height="22" rx="3" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><rect x="16" y="5" width="8" height="7" rx="1.5" fill="${C.amber}"/>`,
+      pill: `<rect x="8" y="14" width="24" height="12" rx="6" fill="${C.roseBg}" stroke="${C.red}" stroke-width="2"/><path d="M20 14v12" stroke="${C.red}" stroke-width="2"/>`,
+      drop: `<path d="M20 6c-6 9-10 15-10 20a10 10 0 0 0 20 0c0-5-4-11-10-20z" fill="${C.red}" opacity=".8"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['bottle', 'দোকানের টনিকেই হিমোগ্লোবিন বেড়ে যাবে', 'সত্যি?', 'টনিক বলে না হিমোগ্লোবিন কেন কমল। ক্যান্সারের ডাক্তারকে জানান, নিজে থেকে টনিক বা আয়রন শুরু করবেন না।'],
+            ['pill', 'আলকাতরার মতো কালো পায়খানা? ও তো আয়রনের জন্য', 'সত্যি?', 'আয়রনে পায়খানা কালচে হয়, কিন্তু আলকাতরার মতো কালো হলে রক্ত পড়তে পারে। এখনই হাসপাতালে যান।'],
+            ['drop', 'এক বোতল রক্ত নিলেই সব ঠিক', 'সত্যি?', 'রক্ত জরুরি অবস্থা সামলায়, কারণের চিকিৎসা করে না। কারণটা খুঁজে তার চিকিৎসা করতেই হবে।']],
+          cap: 'আলকাতরার মতো কালো বা রক্তমাখা পায়খানা, রক্তবমি বা অজ্ঞান হয়ে গেলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['bottle', 'A tonic from the shop will bring the hemoglobin up', 'True?', 'A tonic does not tell anyone why it fell. Tell your cancer doctor, and do not start a tonic or iron on your own.'],
+            ['pill', 'Black, tar-like stools? That is only the iron', 'True?', 'Iron makes stools darker, but black and tar-like can be bleeding. Go to a hospital now.'],
+            ['drop', 'A bottle of blood will set it right', 'True?', 'Blood tides over an emergency. It does not treat the cause, and the cause still has to be found and treated.']],
+          cap: 'Black tar-like or bloody stools, vomiting blood, or fainting needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
