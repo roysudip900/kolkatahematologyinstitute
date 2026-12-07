@@ -559,6 +559,41 @@ const FIG = {
         body),
     };
   },
+  // Cancer in the marrow: cancer cells travel in the blood from where the cancer started into the bone marrow, where
+  // they slowly fill the space and fewer blood cells leave for the blood. No numbers. Says only what the chapter says.
+  'cb-marrow-why'(l) {
+    const t = l === 'bn'
+      ? { o1: 'স্তন, প্রস্টেট,', o2: 'ফুসফুস', m: 'বোন ম্যারো', b: 'রক্তে কম কণিকা',
+          cap: 'ক্যান্সারের কোষ রক্তের সঙ্গে এসে বোন ম্যারোতে বসে, রক্ত তৈরির জায়গা দখল করে, তাই রক্তে কম কণিকা যায়। এমন হয়েছে কিনা, বোন ম্যারো পরীক্ষায় বোঝা যায়।' }
+      : { o1: 'Breast, prostate,', o2: 'lung', m: 'Bone marrow', b: 'Fewer cells into the blood',
+          cap: 'Cancer cells travel in the blood, settle in the bone marrow and take up the space where blood is made, so fewer cells reach the blood. A bone marrow test shows whether this has happened.' };
+    const ca = `<circle r="9" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2.4"/><circle r="3" fill="${C.amber}"/>`;
+    let body = `<rect x="6" y="44" width="112" height="56" rx="12" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="1.5"/>`;
+    body += T(62, 68, t.o1, { size: 12, w: 700, fill: C.teal }) + T(62, 86, t.o2, { size: 12, w: 700, fill: C.teal });
+    body += `<rect x="116" y="65" width="58" height="14" rx="7" fill="${C.vessel}"/>`;
+    [0, 1].forEach((i) => { body += `<g transform="translate(124,72)"><g class="cbmw-mv" style="animation-delay:-${i * 2}s">${ca.replace('r="9"', 'r="6"').replace('r="3"', 'r="2"')}</g></g>`; });
+    body += `<rect x="172" y="34" width="176" height="112" rx="16" fill="${C.mint}" stroke="${C.mintLine}" stroke-width="1.5"/>`;
+    body += T(260, 24, t.m, { size: 13.5, w: 700, fill: C.teal });
+    const P = [[198, 60], [234, 60], [270, 60], [306, 60], [198, 96], [234, 96], [270, 96], [306, 96], [216, 128], [252, 128], [288, 128]];
+    const K = [1, 5, 6, 10, 3, 8];
+    P.forEach(([x, y], i) => {
+      const k = K.indexOf(i);
+      body += `<g transform="translate(${x},${y})">${cell(9, false)}</g>`;
+      if (k >= 0) body += `<g transform="translate(${x},${y})"><g class="cbmw-in" style="animation-delay:${k * 1.2}s">${ca}</g></g>`;
+    });
+    body += `<path d="M260 150v14" stroke="${C.red}" stroke-width="2" stroke-dasharray="3 3"/>`;
+    body += `<g transform="translate(260,150)"><g class="cbmw-out">${cell(6, false)}</g></g>`;
+    body += T(260, 190, t.b, { size: 13, w: 700, fill: C.red });
+    return {
+      cap: t.cap,
+      svg: svg('cbmw', 360, 200, t.cap,
+        '.cbmw-mv{animation:cbmwmv 4s linear infinite}@keyframes cbmwmv{0%{transform:translateX(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translateX(46px);opacity:0}}' +
+        '.cbmw-in{opacity:0;animation:cbmwin 10s ease-in-out infinite}@keyframes cbmwin{0%,8%{opacity:0}20%,85%{opacity:1}100%{opacity:0}}' +
+        '.cbmw-out{animation:cbmwout 2.5s ease-in infinite}@keyframes cbmwout{0%{transform:translateY(0);opacity:1}100%{transform:translateY(22px);opacity:0}}' +
+        '@media (prefers-reduced-motion:reduce){.cbmw-mv,.cbmw-out{animation:none}.cbmw-in{animation:none;opacity:1}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -2723,6 +2758,29 @@ const TRY = {
             ['leaf', 'Papaya leaf juice is fine to take without asking the team', 'True?', 'Ask the cancer team before any juice, tonic or herbal remedy. The counts usually come back in the rest between cycles.'],
             ['pill', 'A sore mouth? Just buy a painkiller from the shop', 'True?', 'With low platelets, many painkillers from the shop make bleeding more likely. Ask the team which one is safe.']],
           cap: 'A fever during treatment, bleeding that will not stop, vomiting blood or black stools needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'cb-marrow-cards'(l) {
+    const ic = {
+      drop: `<path d="M20 6c-6 9-10 15-10 20a10 10 0 0 0 20 0c0-5-4-11-10-20z" fill="${C.red}" opacity=".8"/>`,
+      scan: `<rect x="6" y="8" width="28" height="22" rx="3" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 26V12M20 26V12M26 26V12" stroke="${C.mintLine}" stroke-width="3"/><path d="M14 34h12" stroke="${C.teal2}" stroke-width="2"/>`,
+      hand: `<circle cx="20" cy="20" r="13" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M13 20l5 5 9-10" fill="none" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['drop', 'স্তন ক্যান্সারের পরে কাউন্ট কম মানে নতুন রক্তের ক্যান্সার', 'সত্যি?', 'ক্যান্সারের পরে কাউন্ট কমার কয়েকটা কারণ থাকতে পারে। কোনটা, ডাক্তারবাবু খুঁজে বের করেন, প্রায়ই বোন ম্যারো পরীক্ষা করে।'],
+            ['scan', 'স্ক্যানে হাড় দেখা হয়ে গেছে, ম্যারো পরীক্ষার আর দরকার নেই', 'সত্যি?', 'স্ক্যান দেখায় হাড়। ক্যান্সার ম্যারোর ভেতরে আছে কিনা, দেখায় ম্যারো পরীক্ষা।'],
+            ['hand', 'ম্যারোতে ক্যান্সার মানে আর কিছু করার নেই', 'সত্যি?', 'চিকিৎসার লক্ষ্য প্রায়ই ক্যান্সার নিয়ন্ত্রণে রাখা, আর কষ্ট কমানোর যত্ন যেকোনো পর্যায়ে দেওয়া যায়। ক্যান্সারের টিমকে জিজ্ঞেস করুন।']],
+          cap: 'জ্বর, না থামা রক্তপাত, হঠাৎ শ্বাসকষ্ট বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['drop', 'Low counts after breast cancer mean a new blood cancer', 'True?', 'Low counts after cancer have several causes. The doctor finds which one, often with a bone marrow test.'],
+            ['scan', 'The scan has looked at the bones, so the marrow test adds nothing', 'True?', 'A scan shows the bones. The marrow test shows whether the cancer is inside the marrow.'],
+            ['hand', 'Cancer in the marrow means nothing more can be done', 'True?', 'Treatment often aims to control it, and care for symptoms can be given at any stage. Ask the cancer team.']],
+          cap: 'A fever, bleeding that will not stop, sudden breathlessness or chest pain needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +

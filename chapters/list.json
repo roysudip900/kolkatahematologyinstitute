@@ -364,6 +364,18 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><rect x=\"14\" y=\"16\" width=\"24\" height=\"22\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M14 22h24\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"21\" cy=\"30\" r=\"2.5\" fill=\"#D8323F\"/><circle cx=\"31\" cy=\"30\" r=\"2.5\" fill=\"#D8323F\"/>"
  },
  {
+  "id": "cancer-blood-marrow",
+  "parent": "cancer-blood",
+  "coauthor": "mridha",
+  "bn": "অন্য ক্যান্সারে রক্তের সমস্যা: বোন ম্যারোতে ক্যান্সার",
+  "en": "Blood problems with other cancers: cancer in the bone marrow",
+  "desc_bn": "স্তন, প্রস্টেট বা ফুসফুসের ক্যান্সারের পরে কাউন্ট কম? ক্যান্সার ম্যারোতে পৌঁছলে কী হয়, ম্যারো পরীক্ষা কী দেখায়, আর কখন এখনই হাসপাতাল।",
+  "desc_en": "Low counts after breast, prostate or lung cancer? What happens when cancer reaches the marrow, what the marrow test shows, and when to go to a hospital now.",
+  "card_bn": "ক্যান্সারের পরে কাউন্ট কম? এটা কি নতুন রক্তের ক্যান্সার?",
+  "card_en": "Low counts after cancer? Is it a new blood cancer?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><rect x=\"12\" y=\"15\" width=\"28\" height=\"22\" rx=\"6\" fill=\"#E6F3EE\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"21\" cy=\"26\" r=\"4\" fill=\"#D8323F\"/><circle cx=\"31\" cy=\"26\" r=\"4\" fill=\"#FFF1DC\" stroke=\"#E39A2D\" stroke-width=\"2\"/>"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",
