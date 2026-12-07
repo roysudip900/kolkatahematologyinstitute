@@ -434,6 +434,37 @@ const FIG = {
         body),
     };
   },
+  // Blood problems with other cancers: four tiles, one per way a cancer or its treatment can touch the blood
+  // (fewer red cells, fewer white cells, fewer platelets, clots). Each tile lights in turn. No numbers.
+  'cancer-blood-four'(l) {
+    const t = l === 'bn'
+      ? { k: [['লোহিত কণিকা কম', 'ক্লান্তি, হাঁফ'], ['শ্বেত কণিকা কম', 'ইনফেকশন, জ্বর'], ['প্লেটলেট কম', 'কালশিটে, রক্ত পড়া'], ['রক্ত জমাট', 'পা ফোলা, হাঁফ']],
+          cap: 'অন্য কোথাও শুরু হওয়া ক্যান্সার, আর তার চিকিৎসা, চারভাবে রক্তে প্রভাব ফেলতে পারে: লোহিত কণিকা, শ্বেত কণিকা বা প্লেটলেট কমে যাওয়া, আর রক্ত জমাট বাঁধা। নতুন কোনো লক্ষণ হলে ক্যান্সারের ডাক্তারকে জানান।' }
+      : { k: [['Fewer red cells', 'tired, breathless'], ['Fewer white cells', 'infection, fever'], ['Fewer platelets', 'bruising, bleeding'], ['Clots', 'swollen leg, breathless']],
+          cap: 'A cancer that started elsewhere, and its treatment, can touch the blood in four ways: fewer red cells, fewer white cells, fewer platelets, and clots. Tell your cancer doctor about any new sign.' };
+    const icon = [
+      `${cell(14, false)}`,
+      `<circle r="14" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><circle cx="-4" cy="-2" r="4" fill="${C.teal2}"/><circle cx="5" cy="4" r="3.5" fill="${C.teal2}"/>`,
+      `<circle cx="-9" cy="-4" r="4" fill="${C.amber}"/><circle cx="6" cy="-8" r="3" fill="${C.amber}"/><circle cx="4" cy="7" r="4.5" fill="${C.amber}"/><circle cx="-6" cy="9" r="2.5" fill="${C.amber}"/>`,
+      `<path d="M-6-16h8v18c0 4 2 6 7 8v4H-6c-2 0-3-2-3-4V-8c0-5 1-8 3-8z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="-2" cy="2" r="4" fill="${C.red}"/>`,
+    ];
+    const P = [[20, 14], [190, 14], [20, 126], [190, 126]];
+    let body = '';
+    P.forEach(([x, y], i) => {
+      body += `<rect x="${x}" y="${y}" width="150" height="102" rx="16" fill="${C.mint}" stroke="${C.mintLine}" stroke-width="1.5"/>`;
+      body += `<rect class="cb-hi" style="animation-delay:${i * 2}s" x="${x}" y="${y}" width="150" height="102" rx="16" fill="${C.roseBg}" stroke="${C.red}" stroke-width="2.5"/>`;
+      body += `<g transform="translate(${x + 75},${y + 30})">${icon[i]}</g>`;
+      body += T(x + 75, y + 68, t.k[i][0], { size: 13.5, w: 700, fill: C.teal });
+      body += T(x + 75, y + 87, t.k[i][1], { size: 12.5, fill: C.muted });
+    });
+    return {
+      cap: t.cap,
+      svg: svg('cb', 360, 242, t.cap,
+        '.cb-hi{opacity:0;animation:cbhi 8s ease-in-out infinite}@keyframes cbhi{0%{opacity:0}6%,22%{opacity:1}30%,100%{opacity:0}}' +
+        '@media (prefers-reduced-motion:reduce){.cb-hi{opacity:0}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -2506,6 +2537,29 @@ const TRY = {
             ['pill', 'Feeling well means the blood thinner can stop', 'True?', 'Only stop on your doctor\'s advice. Stopping early can let a clot form again.'],
             ['drop', 'Blood thinners make the blood watery', 'True?', 'They slow down clotting, which is why bleeding is the main side effect.']],
           cap: 'Ask your doctor or pharmacist before taking any other medicine.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'cancer-blood-cards'(l) {
+    const ic = {
+      tired: `<rect x="7" y="13" width="24" height="14" rx="3" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><rect x="31" y="17" width="3" height="6" rx="1" fill="${C.teal2}"/><rect x="10" y="16" width="6" height="8" rx="1.5" fill="${C.red}"/>`,
+      therm: `<rect x="17" y="5" width="6" height="22" rx="3" fill="#fff" stroke="${C.red}" stroke-width="2"/><circle cx="20" cy="30" r="6" fill="${C.red}"/><rect x="19" y="12" width="2" height="16" fill="${C.red}"/>`,
+      leg: `<path d="M15 3h9v20c0 4 2 7 6 9v4H15c-2 0-3-2-3-4V12c0-5 1-9 3-9z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="19" cy="20" r="3.5" fill="${C.red}"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['tired', 'কেমোর সময় ক্লান্তি তো হবেই, বলার দরকার নেই', 'সত্যি?', 'ডাক্তারবাবুকে বলুন। অ্যানিমিয়া হতে পারে, আর তার চিকিৎসা আছে।'],
+            ['therm', 'আগে জ্বরের ট্যাবলেট, পরে ডাক্তার', 'সত্যি?', 'চিকিৎসার মধ্যে জ্বর হলে তখনই ক্যান্সারের টিম বা হাসপাতালে যোগাযোগ করুন। ট্যাবলেটে ইনফেকশন চাপা পড়তে পারে।'],
+            ['leg', 'লম্বা অপেক্ষার পর পা ফোলা তেল মালিশে সেরে যাবে', 'সত্যি?', 'এক পায়ে ব্যথা, ফোলা আর গরম ভাব জমাট বাঁধা হতে পারে। সেদিনই হাসপাতালে যান।']],
+          cap: 'জ্বর, পা ফোলা, হঠাৎ শ্বাসকষ্ট বা না থামা রক্ত পড়া হলে তখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['tired', 'Tiredness during chemo is normal, no need to mention it', 'True?', 'Tell your doctor. It can be anaemia, and there are treatments that may help.'],
+            ['therm', 'A fever tablet first, the doctor later', 'True?', 'A fever during treatment needs your cancer team or a hospital at once. The tablet can hide an infection.'],
+            ['leg', 'A leg swollen after a long wait will settle with oil', 'True?', 'Pain, swelling and warmth in one leg can be a clot. Go to a hospital that day.']],
+          cap: 'Fever, a swollen leg, sudden breathlessness or bleeding that will not stop needs a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
