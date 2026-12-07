@@ -594,6 +594,39 @@ const FIG = {
         body),
     };
   },
+  // Before birth: top, a D negative mother's antibodies cross the placenta and the baby's red cells fade; bottom, two
+  // carrier parents and the baby. No numbers. Says only what the chapter says.
+  'bb-why'(l) {
+    const t = l === 'bn'
+      ? { m: 'মা: ডি নেগেটিভ', p: 'গর্ভফুল', b: 'শিশু: ডি পজিটিভ', a: 'অ্যান্টিবডি', c: 'বাবা: বাহক', d: 'মা: বাহক', k: 'শিশু',
+          cap: 'মায়ের অ্যান্টিবডি গর্ভফুল পেরিয়ে শিশুর লোহিত কণিকা ভেঙে দিতে পারে। মা-বাবা দুজনেই বাহক হলে শিশু থ্যালাসেমিয়া বা সিকল সেল নিয়ে জন্মাতে পারে। গর্ভাবস্থার রক্ত পরীক্ষা আর স্ক্যানে এটা ধরা পড়তে পারে।' }
+      : { m: 'Mother: D negative', p: 'Placenta', b: 'Baby: D positive', a: 'antibodies', c: 'Father: carrier', d: 'Mother: carrier', k: 'Baby',
+          cap: "The mother's antibodies can cross the placenta and break down the baby's red cells. When both parents are carriers, the baby can be born with thalassemia or sickle cell. Blood tests and scans in pregnancy can find these." };
+    const Y = `<path d="M0 6V0M0 0l-5-6M0 0l5-6" stroke="${C.o2}" stroke-width="2.4" stroke-linecap="round" fill="none"/>`;
+    let body = `<rect x="10" y="30" width="120" height="74" rx="14" fill="${C.mint}" stroke="${C.mintLine}" stroke-width="1.5"/>`;
+    body += `<rect x="150" y="26" width="16" height="82" rx="8" fill="${C.roseBg}" stroke="${C.rose}" stroke-width="1.5"/>`;
+    body += `<rect x="186" y="30" width="164" height="74" rx="14" fill="#fff" stroke="${C.teal2}" stroke-width="2"/>`;
+    body += T(70, 22, t.m, { size: 12.5, w: 700, fill: C.teal }) + T(158, 124, t.p, { size: 11.5, w: 700, fill: C.muted }) + T(268, 22, t.b, { size: 12.5, w: 700, fill: C.teal });
+    [0, 1, 2].forEach((i) => { body += `<g transform="translate(40,${50 + i * 14})"><g class="bbw-mv" style="animation-delay:-${i * 1.3}s">${Y}</g></g>`; });
+    body += T(70, 98, t.a, { size: 12, fill: C.o2, w: 700 });
+    [[220, 56], [262, 74], [304, 56], [320, 88], [236, 90]].forEach(([x, y], i) => {
+      body += `<g transform="translate(${x},${y})"><g class="bbw-rc" style="animation-delay:${i * 0.8}s">${cell(9, false)}</g></g>`;
+    });
+    const half = (x, y) => `<g transform="translate(${x},${y})"><circle r="13" fill="#fff" stroke="${C.red}" stroke-width="2"/><path d="M0-13a13 13 0 0 1 0 26z" fill="${C.red}"/></g>`;
+    body += half(60, 158) + half(160, 158);
+    body += `<path d="M78 158h62M110 158v14l60 0" stroke="${C.mintLine}" stroke-width="2" fill="none"/>`;
+    body += `<g transform="translate(262,166)"><circle r="16" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><text x="0" y="5" text-anchor="middle" font-size="13" font-weight="700" fill="${C.amber}">?</text></g>`;
+    body += `<path d="M178 158l64 8" stroke="${C.amber}" stroke-width="2" stroke-dasharray="4 4"/>`;
+    body += T(60, 192, t.c, { size: 12, w: 700, fill: C.teal }) + T(160, 192, t.d, { size: 12, w: 700, fill: C.teal }) + T(262, 200, t.k, { size: 12.5, w: 700, fill: C.teal });
+    return {
+      cap: t.cap,
+      svg: svg('bbw', 360, 210, t.cap,
+        '.bbw-mv{animation:bbwmv 4s linear infinite}@keyframes bbwmv{0%{transform:translateX(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translateX(150px);opacity:0}}' +
+        '.bbw-rc{animation:bbwrc 4s ease-in-out infinite}@keyframes bbwrc{0%,40%{opacity:1}70%,90%{opacity:.2}100%{opacity:1}}' +
+        '@media (prefers-reduced-motion:reduce){.bbw-mv,.bbw-rc{animation:none}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -2781,6 +2814,29 @@ const TRY = {
             ['scan', 'The scan has looked at the bones, so the marrow test adds nothing', 'True?', 'A scan shows the bones. The marrow test shows whether the cancer is inside the marrow.'],
             ['hand', 'Cancer in the marrow means nothing more can be done', 'True?', 'Treatment often aims to control it, and care for symptoms can be given at any stage. Ask the cancer team.']],
           cap: 'A fever, bleeding that will not stop, sudden breathlessness or chest pain needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'bb-cards'(l) {
+    const ic = {
+      star: `<circle cx="20" cy="20" r="13" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><path d="M14 20h12M20 14v12" stroke="${C.amber}" stroke-width="2"/>`,
+      drop: `<path d="M20 6c-6 9-10 15-10 20a10 10 0 0 0 20 0c0-5-4-11-10-20z" fill="${C.red}" opacity=".8"/><path d="M15 26h10" stroke="#fff" stroke-width="2.4"/>`,
+      tube: `<rect x="16" y="5" width="8" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><rect x="17" y="20" width="6" height="12" rx="3" fill="${C.red}"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['star', 'ব্লাড গ্রুপ কপালের লিখন, কিছু করার নেই', 'সত্যি?', 'অ্যান্টি-ডি ইঞ্জেকশন অ্যান্টিবডি আটকাতে সাহায্য করে, স্ক্যানে নজর রাখা যায়, আর দরকারে গর্ভেই শিশুকে রক্ত দেওয়া যায়।'],
+            ['drop', 'মায়ের ব্লাড গ্রুপ নেগেটিভ মানেই বাচ্চার অসুখ হবে', 'সত্যি?', 'ঝুঁকি তখনই, যখন বাচ্চা ডি পজিটিভ আর মায়ের শরীরে অ্যান্টিবডি তৈরি হয়েছে। ডাক্তারবাবুকে জিজ্ঞেস করুন।'],
+            ['tube', 'গর্ভে বাচ্চার পরীক্ষা মানে ছেলে না মেয়ে দেখা', 'সত্যি?', 'এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।']],
+          cap: 'বাচ্চা কম নড়লে, নড়াচড়া টের না পেলে, বা নড়ার ধরন বদলালে, মাঝরাত হলেও এখনই মেটারনিটি ইউনিটে ফোন করুন।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['star', 'Blood groups are fate, nothing can be done', 'True?', 'The anti-D injection helps prevent antibodies, scans watch the baby, and if needed the baby can be given blood in the womb.'],
+            ['drop', "A negative blood group means the baby will be ill", 'True?', 'There is a risk only if the baby is D positive and the mother has made antibodies. Ask your doctor.'],
+            ['tube', 'A test of the baby in the womb is to find out boy or girl', 'True?', 'This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.']],
+          cap: 'If the baby moves less, you cannot feel it moving, or the pattern changes, call your maternity unit now, even in the middle of the night.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
