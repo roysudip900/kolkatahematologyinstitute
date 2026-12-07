@@ -507,25 +507,25 @@ const FIG = {
     let body = `<rect x="14" y="38" width="332" height="50" rx="25" fill="${C.vessel}"/>`;
     body += T(22, 26, t.v, { a: 'start', size: 13.5, w: 700, fill: C.teal2 }) + T(262, 26, t.c, { size: 13, w: 700, fill: C.red });
     [0, 1, 2, 3].forEach((i) => {
-      body += `<g transform="translate(30,${63 + ((i % 2) ? 8 : -8)})"><g class="cc-mv" style="transform:translateX(${i * 48}px);animation-delay:-${i * 1.5}s">${cell(9, false)}</g></g>`;
+      body += `<g transform="translate(30,${63 + ((i % 2) ? 8 : -8)})"><g class="cbcl-mv" style="transform:translateX(${i * 48}px);animation-delay:-${i * 1.5}s">${cell(9, false)}</g></g>`;
     });
-    body += `<g transform="translate(262,63)"><g class="cc-clot">` +
+    body += `<g transform="translate(262,63)"><g class="cbcl-clot">` +
       `<path d="M-26-12l52 24M-26 12l52-24M-30 0h60" stroke="${C.amber}" stroke-width="2.4" stroke-linecap="round"/>` +
       [[-12, -6], [4, -10], [14, 4], [-4, 8], [-18, 6]].map(([x, y]) => `<g transform="translate(${x},${y})">${cell(8, false)}</g>`).join('') +
       `</g></g>`;
     const P = [[14, 106], [190, 106], [14, 152], [190, 152]];
     P.forEach(([x, y], i) => {
       body += `<rect x="${x}" y="${y}" width="156" height="38" rx="12" fill="${C.mint}" stroke="${C.mintLine}" stroke-width="1.5"/>`;
-      body += `<rect class="cc-hi" style="animation-delay:${i * 2}s" x="${x}" y="${y}" width="156" height="38" rx="12" fill="${C.roseBg}" stroke="${C.red}" stroke-width="2"/>`;
+      body += `<rect class="cbcl-hi" style="animation-delay:${i * 2}s" x="${x}" y="${y}" width="156" height="38" rx="12" fill="${C.roseBg}" stroke="${C.red}" stroke-width="2"/>`;
       body += T(x + 78, y + 24, t.k[i], { size: 13.5, w: 700, fill: C.teal });
     });
     return {
       cap: t.cap,
-      svg: svg('cc', 360, 202, t.cap,
-        '.cc-mv{animation:ccmv 6s linear infinite}@keyframes ccmv{0%{transform:translateX(0);opacity:0}8%{opacity:1}85%{opacity:1}100%{transform:translateX(190px);opacity:0}}' +
-        '.cc-clot{transform-origin:0 0;animation:ccclot 8s ease-in-out infinite}@keyframes ccclot{0%{transform:scale(.45)}60%,100%{transform:scale(1)}}' +
-        '.cc-hi{opacity:0;animation:cchi 8s ease-in-out infinite}@keyframes cchi{0%{opacity:0}6%,22%{opacity:1}30%,100%{opacity:0}}' +
-        '@media (prefers-reduced-motion:reduce){.cc-mv,.cc-clot{animation:none}.cc-hi{animation:none;opacity:0}}',
+      svg: svg('cbcl', 360, 202, t.cap,
+        '.cbcl-mv{animation:cbclmv 6s linear infinite}@keyframes cbclmv{0%{transform:translateX(0);opacity:0}8%{opacity:1}85%{opacity:1}100%{transform:translateX(190px);opacity:0}}' +
+        '.cbcl-clot{transform-origin:0 0;animation:cbclclot 8s ease-in-out infinite}@keyframes cbclclot{0%{transform:scale(.45)}60%,100%{transform:scale(1)}}' +
+        '.cbcl-hi{opacity:0;animation:cbclhi 8s ease-in-out infinite}@keyframes cbclhi{0%{opacity:0}6%,22%{opacity:1}30%,100%{opacity:0}}' +
+        '@media (prefers-reduced-motion:reduce){.cbcl-mv,.cbcl-clot{animation:none}.cbcl-hi{animation:none;opacity:0}}',
         body),
     };
   },
