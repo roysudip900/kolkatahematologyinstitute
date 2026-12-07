@@ -599,9 +599,9 @@ const FIG = {
   'bb-why'(l) {
     const t = l === 'bn'
       ? { m: 'মা: ডি নেগেটিভ', p: 'গর্ভফুল', b: 'শিশু: ডি পজিটিভ', a: 'অ্যান্টিবডি', c: 'বাবা: বাহক', d: 'মা: বাহক', k: 'শিশু',
-          cap: 'মায়ের অ্যান্টিবডি গর্ভফুল পেরিয়ে শিশুর লোহিত কণিকা ভেঙে দিতে পারে। মা-বাবা দুজনেই বাহক হলে শিশু থ্যালাসেমিয়া বা সিকল সেল নিয়ে জন্মাতে পারে। গর্ভাবস্থার রক্ত পরীক্ষা আর স্ক্যানে এটা ধরা পড়তে পারে।' }
+          cap: 'মায়ের অ্যান্টিবডি গর্ভফুল পেরিয়ে শিশুর লোহিত কণিকা ভেঙে দিতে পারে। মা-বাবা দুজনেই বাহক হলে শিশু থ্যালাসেমিয়া বা সিকল সেল নিয়ে জন্মাতে পারে। গর্ভাবস্থার রক্ত পরীক্ষা আর স্ক্যানে বোঝা যায় কোন বাচ্চার ওপর বেশি নজর দরকার।' }
       : { m: 'Mother: D negative', p: 'Placenta', b: 'Baby: D positive', a: 'antibodies', c: 'Father: carrier', d: 'Mother: carrier', k: 'Baby',
-          cap: "The mother's antibodies can cross the placenta and break down the baby's red cells. When both parents are carriers, the baby can be born with thalassemia or sickle cell. Blood tests and scans in pregnancy can find these." };
+          cap: "The mother's antibodies can cross the placenta and break down the baby's red cells. When both parents are carriers, the baby can be born with thalassemia or sickle cell. Blood tests and scans in pregnancy show which babies need a closer watch." };
     const Y = `<path d="M0 6V0M0 0l-5-6M0 0l5-6" stroke="${C.o2}" stroke-width="2.4" stroke-linecap="round" fill="none"/>`;
     let body = `<rect x="10" y="30" width="120" height="74" rx="14" fill="${C.mint}" stroke="${C.mintLine}" stroke-width="1.5"/>`;
     body += `<rect x="150" y="26" width="16" height="82" rx="8" fill="${C.roseBg}" stroke="${C.rose}" stroke-width="1.5"/>`;
@@ -2831,12 +2831,12 @@ const TRY = {
           c: [['star', 'ব্লাড গ্রুপ কপালের লিখন, কিছু করার নেই', 'সত্যি?', 'অ্যান্টি-ডি ইঞ্জেকশন অ্যান্টিবডি আটকাতে সাহায্য করে, স্ক্যানে নজর রাখা যায়, আর দরকারে গর্ভেই শিশুকে রক্ত দেওয়া যায়।'],
             ['drop', 'মায়ের ব্লাড গ্রুপ নেগেটিভ মানেই বাচ্চার অসুখ হবে', 'সত্যি?', 'ঝুঁকি তখনই, যখন বাচ্চা ডি পজিটিভ আর মায়ের শরীরে অ্যান্টিবডি তৈরি হয়েছে। ডাক্তারবাবুকে জিজ্ঞেস করুন।'],
             ['tube', 'গর্ভে বাচ্চার পরীক্ষা মানে ছেলে না মেয়ে দেখা', 'সত্যি?', 'এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।']],
-          cap: 'বাচ্চা কম নড়লে, নড়াচড়া টের না পেলে, বা নড়ার ধরন বদলালে, মাঝরাত হলেও এখনই মেটারনিটি ইউনিটে ফোন করুন।' }
+          cap: 'বাচ্চা কম নড়লে, নড়াচড়া টের না পেলে, বা নড়ার ধরন বদলালে, মাঝরাত হলেও এখনই যে হাসপাতালে দেখাচ্ছেন সেখানে ফোন করুন।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['star', 'Blood groups are fate, nothing can be done', 'True?', 'The anti-D injection helps prevent antibodies, scans watch the baby, and if needed the baby can be given blood in the womb.'],
             ['drop', "A negative blood group means the baby will be ill", 'True?', 'There is a risk only if the baby is D positive and the mother has made antibodies. Ask your doctor.'],
             ['tube', 'A test of the baby in the womb is to find out boy or girl', 'True?', 'This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.']],
-          cap: 'If the baby moves less, you cannot feel it moving, or the pattern changes, call your maternity unit now, even in the middle of the night.' };
+          cap: 'If the baby moves less, you cannot feel it moving, or the pattern changes, call the hospital where you are booked now, even in the middle of the night.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
