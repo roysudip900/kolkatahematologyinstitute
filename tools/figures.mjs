@@ -461,7 +461,7 @@ const FIG = {
       cap: t.cap,
       svg: svg('cb', 360, 242, t.cap,
         '.cb-hi{opacity:0;animation:cbhi 8s ease-in-out infinite}@keyframes cbhi{0%{opacity:0}6%,22%{opacity:1}30%,100%{opacity:0}}' +
-        '@media (prefers-reduced-motion:reduce){.cb-hi{opacity:0}}',
+        '@media (prefers-reduced-motion:reduce){.cb-hi{animation:none;opacity:0}}',
         body),
     };
   },
@@ -2551,14 +2551,14 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['tired', 'কেমোর সময় ক্লান্তি তো হবেই, বলার দরকার নেই', 'সত্যি?', 'ডাক্তারবাবুকে বলুন। অ্যানিমিয়া হতে পারে, আর তার চিকিৎসা আছে।'],
+          c: [['tired', 'কেমোর সময় ক্লান্তি তো হবেই, বলার দরকার নেই', 'সত্যি?', 'ডাক্তারবাবুকে বলুন। অ্যানিমিয়া হতে পারে, আর এমন চিকিৎসা আছে যাতে উপকার হতে পারে।'],
             ['therm', 'আগে জ্বরের ট্যাবলেট, পরে ডাক্তার', 'সত্যি?', 'চিকিৎসার মধ্যে জ্বর হলে তখনই ক্যান্সারের টিম বা হাসপাতালে যোগাযোগ করুন। ট্যাবলেটে ইনফেকশন চাপা পড়তে পারে।'],
-            ['leg', 'লম্বা অপেক্ষার পর পা ফোলা তেল মালিশে সেরে যাবে', 'সত্যি?', 'এক পায়ে ব্যথা, ফোলা আর গরম ভাব জমাট বাঁধা হতে পারে। সেদিনই হাসপাতালে যান।']],
+            ['leg', 'লম্বা অপেক্ষার পর পা ফোলা তেল মালিশে সেরে যাবে', 'সত্যি?', 'এক পায়ে ব্যথা, ফোলা আর গরম ভাব জমাট বাঁধা হতে পারে। এখনই হাসপাতালে যান।']],
           cap: 'জ্বর, পা ফোলা, হঠাৎ শ্বাসকষ্ট বা না থামা রক্ত পড়া হলে তখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['tired', 'Tiredness during chemo is normal, no need to mention it', 'True?', 'Tell your doctor. It can be anaemia, and there are treatments that may help.'],
             ['therm', 'A fever tablet first, the doctor later', 'True?', 'A fever during treatment needs your cancer team or a hospital at once. The tablet can hide an infection.'],
-            ['leg', 'A leg swollen after a long wait will settle with oil', 'True?', 'Pain, swelling and warmth in one leg can be a clot. Go to a hospital that day.']],
+            ['leg', 'A leg swollen after a long wait will settle with oil', 'True?', 'Pain, swelling and warmth in one leg can be a clot. Go to a hospital now.']],
           cap: 'Fever, a swollen leg, sudden breathlessness or bleeding that will not stop needs a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
