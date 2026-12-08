@@ -60,6 +60,7 @@ const GROUPS = [
   ['bleed', 'রক্তপাত ও রক্ত জমাট বাঁধা', 'Bleeding and clotting'],
   ['white', 'শ্বেতকণিকা ও রক্তের ক্যান্সার', 'White cells and blood cancers'],
   ['cancer', 'অন্য ক্যান্সারে রক্তের সমস্যা', 'Blood problems with other cancers'],
+  ['fetal', 'জন্মের আগে শিশুর রক্তের সমস্যা', 'Blood problems in the baby before birth'],
   ['tests', 'রক্তের পরীক্ষা', 'Blood tests'],
   ['treat', 'চিকিৎসা', 'Treatments'],
   ['other', 'গর্ভাবস্থা', 'Pregnancy'],
