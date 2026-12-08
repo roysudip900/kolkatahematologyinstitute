@@ -2879,14 +2879,14 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['needle', 'সুচ সোজা বাচ্চার গায়ে লাগে', 'সত্যি?', 'পুরো সময়টা স্ক্যান দেখে সুচ চালানো হয়, অ্যামনিওসেন্টেসিসে বাচ্চার থেকে দূরে রাখা হয়। গর্ভপাতের অল্প ঝুঁকি আছে, ডাক্তারবাবু আগে বুঝিয়ে বলবেন।'],
-            ['tube', 'গর্ভে বাচ্চার পরীক্ষা মানে ছেলে না মেয়ে দেখা', 'সত্যি?', 'এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।'],
+            ['tube', 'এই পরীক্ষা কি ছেলে না মেয়ে দেখার জন্য?', 'সত্যি?', 'এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।'],
             ['clock', 'স্বামী বাইরে থাকলে কিছুই করার নেই', 'সত্যি?', 'বাবার পরীক্ষা করানো না গেলেও বাচ্চার পরীক্ষার কথা বলা যায়। এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।']],
-          cap: 'সিভিএস বা অ্যামনিওসেন্টেসিসের পরে ব্যথা না কমলে, জ্বর এলে, রক্ত বা যোনিপথ দিয়ে জল বেরোলে, বা থেমে থেমে পেট মোচড়ালে এখনই হাসপাতালে যান।' }
+          cap: 'সিভিএস বা অ্যামনিওসেন্টেসিসের পরে ব্যথা না কমলে, জ্বর এলে, যোনিপথ দিয়ে বেশি রক্ত বা জল বেরোলে, বা থেমে থেমে পেট মোচড়ালে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['needle', 'The needle goes straight into the baby', 'True?', 'The scan guides the needle the whole time, and in amniocentesis it is kept away from the baby. There is a small risk of miscarriage, which the doctor explains first.'],
-            ['tube', 'A test of the baby in the womb is to find out boy or girl', 'True?', 'This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.'],
+            ['tube', 'Is this test to find out boy or girl?', 'True?', 'This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.'],
             ['clock', 'If the husband is away, nothing can be done', 'True?', 'If the father cannot be tested, a test of the baby can still be offered. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.']],
-          cap: 'After CVS or amniocentesis, go to a hospital now for pain that does not settle, fever, bleeding or fluid from the vagina, or cramping pains that come and go.' };
+          cap: 'After CVS or amniocentesis, go to a hospital now for pain that does not settle, fever, heavy bleeding or fluid from the vagina, or cramping pains that come and go.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +

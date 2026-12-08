@@ -1,8 +1,8 @@
-> When both parents carry thalassemia or sickle cell, a test in pregnancy can show whether the baby has the condition. It is done with a thin needle, from the placenta (CVS) or the fluid around the baby (amniocentesis). This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl. Both carry a small risk of miscarriage, which the team explains first, and the choice is yours. After the test, go to a hospital now if you have pain that does not settle, fever, bleeding, or fluid from the vagina.
+> When both parents carry thalassemia or sickle cell, a test in pregnancy can show whether the baby has the condition. A thin needle takes a sample from the placenta (CVS) or the fluid around the baby (amniocentesis). This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl. Both carry a small risk of miscarriage, which your pregnancy doctor explains first.
 
-The second report said the husband is a carrier too.
+The report said: thalassemia carrier.
 
-In Bardhaman, a couple already have a son with thalassemia major. He needs regular blood transfusions. Now she is pregnant again, early on, and the doctor has told them a test can show whether this baby has thalassemia. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl. Her mother has heard that a needle near the baby is dangerous, and that it is better not to know.
+In Bardhaman, a couple already have a son with thalassemia major. He needs regular blood transfusions. Now she is pregnant again, early on, and the doctor has told them a test can show whether this baby has thalassemia major. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl. Her mother has heard that a needle near the baby is dangerous, and that it is better not to know.
 
 In Siliguri, a woman has learnt at her first pregnancy check that she carries thalassemia. Her husband works in another state and has not had his blood test yet. She does not know what happens next.
 
@@ -20,7 +20,7 @@ The screening blood test is best done before 10 weeks of pregnancy, so that ther
 
 # The two tests of the baby
 
-Both are done in hospital by a doctor who specialises in pregnancy care, with an ultrasound scan to guide the needle. Each takes about 10 minutes.
+In both, an ultrasound scan guides the needle the whole time. Each takes about 10 minutes.
 
 - Chorionic villus sampling (CVS) takes a few cells from the placenta. It is usually done between 11 and 14 weeks of pregnancy. Most often the needle goes through the tummy, sometimes a thin tube through the cervix. It feels uncomfortable more than painful, and there can be period-like cramps for a few hours. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
 - Amniocentesis takes a little of the fluid around the baby. It is usually done between 15 and 20 weeks, and can be done later. The needle goes through the tummy into the womb, and it is always kept away from the baby. A tummy ache for a day or two afterwards is normal. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
@@ -35,7 +35,7 @@ If you have HIV, hepatitis B or hepatitis C, tell the doctor before the test. Am
 
 # The result, and what comes after
 
-The result usually takes from a few days to about 2 weeks. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl. If it shows the baby has the condition, the doctor explains what it means for the baby and what your choices are. Whatever you decide, the team supports you. Take someone with you to that talk, and take your time.
+The result for a blood condition usually takes up to about 2 weeks. Ask how long yours will take. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl. If it shows the baby has the condition, the doctor explains what it means for the baby. The test tells you whether the baby has the condition. It does not advise you what to do. Take someone with you to that talk.
 
 [figure: bbt-cards]
 
@@ -49,17 +49,17 @@ In Siliguri, the woman tells the doctor her husband is away. The doctor explains
 
 After CVS or amniocentesis, you have:
 
-- pain in the tummy that does not settle, all the time or coming and going
+- pain in the tummy that is severe or does not settle
 - fluid coming from the vagina
-- bleeding from the vagina
+- heavy bleeding from the vagina (light spotting for a few hours after CVS can be normal)
 - a fever, or you feel hot, cold or shivery
 - cramping pains that come and go
 
-At any time in pregnancy, if the baby moves less than usual, or you cannot feel it moving, call the hospital where you are booked at once, even in the middle of the night.
+At any time in pregnancy, if the baby moves less than usual, you cannot feel it moving, or the pattern of movements has changed, call the hospital where you are booked at once, even in the middle of the night.
 
 # Take these questions to your doctor
 
-Your obstetrician explains the tests, and a hematologist the blood reports and what the condition means for the baby. These questions help.
+Your obstetrician explains the tests. Your doctor, or a hematologist if you are referred, explains the blood reports and what the condition means for the baby. These questions help.
 
 - Are we both carriers? Which kind of thalassemia or sickle cell do we carry?
 - My husband cannot come. How can he be tested?
@@ -67,13 +67,15 @@ Your obstetrician explains the tests, and a hematologist the blood reports and w
 - What is the risk of miscarriage, and where will the test be done?
 - Which signs after the test mean I should call you, and which mean hospital now?
 
+This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
+
 # Common questions
 
 ## Will the needle hurt the baby?
 
 The needle is guided by the scan the whole time. In amniocentesis it is kept away from the baby. The real risk is a small chance of miscarriage, which the doctor explains before you decide. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
 
-## I am already past 15 weeks. Is it too late?
+## I am already past 14 weeks. Is it too late?
 
 Not always. Amniocentesis is usually done between 15 and 20 weeks, and can be done later. Ask your doctor soon. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
 
