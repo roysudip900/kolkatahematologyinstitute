@@ -387,6 +387,18 @@
   "group": "fetal"
  },
  {
+  "id": "before-birth-testing",
+  "parent": "before-birth",
+  "coauthor": "mridha",
+  "bn": "জন্মের আগে শিশুর রক্তের সমস্যা: গর্ভে শিশুর পরীক্ষা",
+  "en": "Blood problems in the baby before birth: testing the baby",
+  "desc_bn": "মা-বাবা দুজনেই থ্যালাসেমিয়া বা সিকল সেলের বাহক? সিভিএস আর অ্যামনিওসেন্টেসিস কী, কখন হয়, ঝুঁকি কতটা, আর পরীক্ষার পরে কখন এখনই হাসপাতাল।",
+  "desc_en": "Both parents thalassemia or sickle cell carriers? What CVS and amniocentesis are, when they are done, their risks, and when to go to a hospital now after the test.",
+  "card_bn": "দুজনেই বাহক? গর্ভে বাচ্চার পরীক্ষা কেমন?",
+  "card_en": "Both carriers? What is the test of the baby like?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"26\" cy=\"28\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"27\" r=\"4.5\" fill=\"#E6F3EE\" stroke=\"#126158\" stroke-width=\"1.5\"/><path d=\"M38 10l-9 11\" stroke=\"#E39A2D\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",

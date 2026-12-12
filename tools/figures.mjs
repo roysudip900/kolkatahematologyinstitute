@@ -627,6 +627,33 @@ const FIG = {
         body),
     };
   },
+  // Before birth, testing: four steps top to bottom (mother's blood test, father's blood test, both carriers,
+  // a test of the baby offered); a dot walks down the steps. The last box carries the boy-or-girl line. No numbers.
+  'bbt-path'(l) {
+    const t = l === 'bn'
+      ? { s: ['মায়ের রক্ত পরীক্ষা: বাহক?', 'বাবার রক্ত পরীক্ষা', 'দুজনেই বাহক, বা বাবার পরীক্ষা হয়নি', 'বাচ্চার পরীক্ষা: সিভিএস বা অ্যামনিওসেন্টেসিস'],
+          n: 'শুধু রক্তের অসুখটাই দেখা হয়। ছেলে না মেয়ে, বলা হয় না।',
+          cap: 'আগে মায়ের রক্ত পরীক্ষা, মা বাহক হলে বাবার। দুজনেই বাহক হলে, বা বাবার পরীক্ষা করানো না গেলে, বাচ্চার পরীক্ষার কথা বলা হতে পারে। এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।' }
+      : { s: ["Mother's blood test: a carrier?", "Father's blood test", 'Both carriers, or father not tested', 'Test of the baby: CVS or amniocentesis'],
+          n: 'Only the blood condition. Not boy or girl.',
+          cap: "First the mother's blood test, then the father's if she is a carrier. If both are carriers, or the father cannot be tested, a test of the baby can be offered. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl." };
+    let body = `<path d="M30 30V178" stroke="${C.mintLine}" stroke-width="2" stroke-dasharray="4 5"/>`;
+    t.s.forEach((x, i) => {
+      const y = 12 + i * 48, last = i === 3;
+      body += `<rect x="48" y="${y}" width="302" height="36" rx="10" fill="${last ? C.amberBg : C.mint}" stroke="${last ? C.amber : C.mintLine}" stroke-width="1.5"/>`;
+      body += `<circle cx="30" cy="${y + 18}" r="7" fill="#fff" stroke="${C.teal2}" stroke-width="2"/>`;
+      body += T(199, y + 23, x, { size: 12.5, w: 700, fill: last ? C.amber : C.teal });
+    });
+    body += `<g class="bbtp-dot"><circle cx="30" cy="30" r="5" fill="${C.red}"/></g>`;
+    body += T(199, 222, t.n, { size: 12, w: 700, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('bbtp', 360, 236, t.cap,
+        '.bbtp-dot{animation:bbtpd 6s ease-in-out infinite}@keyframes bbtpd{0%,10%{transform:translateY(0)}25%,35%{transform:translateY(48px)}50%,60%{transform:translateY(96px)}75%,100%{transform:translateY(144px)}}' +
+        '@media (prefers-reduced-motion:reduce){.bbtp-dot{animation:none;transform:translateY(144px)}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -2837,6 +2864,29 @@ const TRY = {
             ['drop', "A negative blood group means the baby will be ill", 'True?', 'There is a risk only if the baby is D positive and the mother has made antibodies. Ask your doctor.'],
             ['tube', 'A test of the baby in the womb is to find out boy or girl', 'True?', 'This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.']],
           cap: 'If the baby moves less, you cannot feel it moving, or the pattern changes, call the hospital where you are booked now, even in the middle of the night.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'bbt-cards'(l) {
+    const ic = {
+      needle: `<path d="M8 32l16-16M22 10l8 8M26 6l8 8" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="28" r="3" fill="${C.o2}"/>`,
+      tube: `<rect x="16" y="5" width="8" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><rect x="17" y="20" width="6" height="12" rx="3" fill="${C.red}"/>`,
+      clock: `<circle cx="20" cy="20" r="13" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><path d="M20 12v8l6 4" stroke="${C.amber}" stroke-width="2" stroke-linecap="round" fill="none"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['needle', 'সুচ সোজা বাচ্চার গায়ে লাগে', 'সত্যি?', 'পুরো সময়টা স্ক্যান দেখে সুচ চালানো হয়, অ্যামনিওসেন্টেসিসে বাচ্চার থেকে দূরে রাখা হয়। গর্ভপাতের অল্প ঝুঁকি আছে, ডাক্তারবাবু আগে বুঝিয়ে বলবেন।'],
+            ['tube', 'এই পরীক্ষা কি ছেলে না মেয়ে দেখার জন্য?', 'সত্যি?', 'এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।'],
+            ['clock', 'স্বামী বাইরে থাকলে কিছুই করার নেই', 'সত্যি?', 'বাবার পরীক্ষা করানো না গেলেও বাচ্চার পরীক্ষার কথা বলা যায়। এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।']],
+          cap: 'সিভিএস বা অ্যামনিওসেন্টেসিসের পরে ব্যথা না কমলে, জ্বর এলে, যোনিপথ দিয়ে বেশি রক্ত বা জল বেরোলে, বা থেমে থেমে পেট মোচড়ালে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['needle', 'The needle goes straight into the baby', 'True?', 'The scan guides the needle the whole time, and in amniocentesis it is kept away from the baby. There is a small risk of miscarriage, which the doctor explains first.'],
+            ['tube', 'Is this test to find out boy or girl?', 'True?', 'This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.'],
+            ['clock', 'If the husband is away, nothing can be done', 'True?', 'If the father cannot be tested, a test of the baby can still be offered. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.']],
+          cap: 'After CVS or amniocentesis, go to a hospital now for pain that does not settle, fever, heavy bleeding or fluid from the vagina, or cramping pains that come and go.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
