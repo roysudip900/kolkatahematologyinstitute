@@ -1,4 +1,4 @@
-> Genetic counselling is a talk, before and after any genetic test, about what the test can tell you and what it means for your family. Ask your doctor who can see you, and bring your reports and what you know about your relatives' illnesses.
+> Genetic counselling is a talk, usually before and after a genetic test, about what the test can tell you and what it means for your family. Ask your doctor who can see you, and bring your reports and what you know about your relatives' illnesses.
 
 A week after the diagnosis, the family was still asking whose fault it was.
 
@@ -35,7 +35,7 @@ Thalassemia major and sickle cell disease come only when the gene comes from bot
 
 Haemophilia usually passes down in the genes too. Men who inherit the gene have the condition. Women who carry it can have symptoms as well, less often and milder.
 
-Cancer itself cannot be passed from parent to child. In some families a gene change that raises the risk of cancer is passed on, and having it does not mean you will definitely get cancer. Most cancers are not caused by a gene change you inherit. The change inside the cancer cells themselves, such as the one found in most CML, is not passed on to children.
+Cancer itself cannot be passed from parent to child. In some families a gene change that raises the risk of cancer is passed on, and having it does not mean you will definitely get cancer. Most cancers are not caused by a gene change you inherit. The change inside the cancer cells themselves, such as the one found in most chronic myeloid leukaemia (CML), is not passed on to children.
 
 [figure: gc-cards]
 
@@ -55,7 +55,7 @@ In Bardhaman, the woman takes her brother's reports. The counsellor goes through
 
 Someone in your family already has one of these conditions, and:
 
-- a person with sickle cell disease has severe pain, trouble breathing, or keeps being sick
+- a person with sickle cell disease has severe pain, trouble breathing, or is being sick
 - a person with sickle cell disease has a high temperature
 - a person with haemophilia has a head injury or any serious injury
 - a person with haemophilia has blood in the stool, black stool, or is vomiting blood
@@ -82,7 +82,7 @@ The counsellor explains the chances, the tests and what a result could mean. You
 
 ## Is genetic counselling the same as a genetic test?
 
-No. Counselling is the talk before and after. The test is usually a sample of blood or saliva, and it is done only after you have talked and agreed.
+No. Counselling is the talk, usually before and after. The test is usually a sample of blood or saliva, and it is done only after you have talked and agreed.
 
 ## My brother has cancer. Will I get it too?
 
