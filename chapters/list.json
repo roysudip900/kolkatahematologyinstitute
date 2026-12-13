@@ -432,6 +432,15 @@
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDEDEE\"/><circle cx=\"20\" cy=\"26\" r=\"10\" fill=\"none\" stroke=\"#D8323F\" stroke-width=\"2.5\"/><circle cx=\"32\" cy=\"26\" r=\"10\" fill=\"none\" stroke=\"#126158\" stroke-width=\"2.5\"/>"
  },
  {
+   "id": "genetic-counselling-diagnosis",
+   "parent": "genetic-counselling",
+   "bn": "জেনেটিক কাউন্সেলিং: অসুখ ধরা পড়ার পরে",
+   "en": "Genetic counselling: after a diagnosis",
+   "desc_bn": "পরিবারে একজনের থ্যালাসেমিয়া, হিমোফিলিয়া বা সিকল সেল ধরা পড়লে ভাই, বোন, মা, মাসিদের কার টেস্ট দরকার, কখন, আর আত্মীয়দের কীভাবে বলবেন।",
+   "desc_en": "When thalassemia, haemophilia or sickle cell is diagnosed in one person, which brothers, sisters and relatives may need a test, when, and how to tell the family.",
+   "card_bn": "বাচ্চার অসুখ ধরা পড়েছে? ভাইবোন আর আত্মীয়দের কি টেস্ট করাতে হবে?",
+   "card_en": "A child just diagnosed? Do brothers, sisters and relatives need a test?",
+   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"26\" cy=\"15\" r=\"6\" fill=\"#D8323F\"/><path d=\"M26 21v6M14 27h24M14 27v6M26 27v6M38 27v6\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\"/><circle cx=\"14\" cy=\"38\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"38\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"38\" r=\"5\" fill=\"#126158\"/>"
    "id": "genetic-counselling-pregnancy",
    "parent": "genetic-counselling",
    "bn": "জেনেটিক কাউন্সেলিং: পরের বাচ্চার আগে",

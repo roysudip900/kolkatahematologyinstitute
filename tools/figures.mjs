@@ -706,6 +706,26 @@ const FIG = {
         body),
     };
   },
+  // Genetic counselling, after a diagnosis: the diagnosed person's report comes first, and dashed lines run from it to the relatives
+  // the doctor may think about. Says only what the chapter says. No numbers.
+  'gcd-family'(l) {
+    const t = l === 'bn'
+      ? { rep: 'যাঁর অসুখ ধরা পড়েছে, তাঁর রিপোর্ট', r: ['ভাই, বোন', 'বাবা, মা', 'মাসি, মামা'],
+          cap: 'আগে যাঁর অসুখ ধরা পড়েছে তাঁর রিপোর্ট। সেটা দেখে ডাক্তারবাবু বলেন কোন আত্মীয়ের টেস্টের কথা বলা হতে পারে, আর কোন টেস্ট। প্রত্যেকে নিজের সিদ্ধান্ত নেন।' }
+      : { rep: "The diagnosed person's report", r: ['Brother, sister', 'Mother, father', 'Aunt, uncle'],
+          cap: "The diagnosed person's report comes first. It tells the doctor which relatives may be offered a test, and which test. Each person decides for themselves." };
+    const who = (x, y) =>
+      `<g transform="translate(${x},${y}) scale(.8)"><circle cy="-14" r="11" fill="${C.teal}"/><path d="M-19 16c0-15 8-21 19-21s19 6 19 21z" fill="${C.teal}"/></g>`;
+    let body = `<rect x="70" y="12" width="220" height="44" rx="10" fill="#fff" stroke="${C.red}" stroke-width="2"/>` +
+      T(180, 40, t.rep, { size: 12.5, w: 700, fill: C.red });
+    [60, 180, 300].forEach((x, i) => {
+      body += `<path class="gcdf-l" style="animation-delay:${i * 0.5}s" d="M180 56V80H${x}V108" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>`;
+      body += who(x, 128) + T(x, 168, t.r[i], { size: 12.5, w: 700, fill: C.teal });
+    });
+    return {
+      cap: t.cap,
+      svg: svg('gcdf', 360, 184, t.cap,
+        '.gcdf-l{animation:gcdfd 3s linear infinite}@keyframes gcdfd{to{stroke-dashoffset:-24}}',
   'gcp-chance'(l) {
     const t = l === 'bn'
       ? { p: 'দুজনেই বাহক', o: ['সুস্থ', 'বাহক', 'বাহক', 'থ্যালাসেমিয়া মেজর'], again: 'প্রতিবার গর্ভধারণ আলাদা',
@@ -3017,6 +3037,7 @@ const TRY = {
         `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
     return { cap: t.cap, cls: 'flipset', html };
   },
+  'gcd-cards'(l) {
   'gcp-cards'(l) {
     const ic = {
       boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
@@ -3025,6 +3046,15 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['boy', 'ভাই তো সুস্থ, ওর কিছু জানার দরকার নেই', 'সত্যি?', 'ও বাহক হতে পারে, আর রক্ত পরীক্ষাতেই ধরা পড়ে। বিয়ের আগে ও গর্ভধারণের আগে এটা সবচেয়ে বেশি দরকার।'],
+            ['kin', 'হিমোফিলিয়া শুধু ছেলেদের, মেয়েদের জানার দরকার নেই', 'সত্যি?', 'যে মহিলারা জিনটা বহন করেন, তাঁদেরও লক্ষণ হতে পারে, তবে কম আর হালকা।'],
+            ['form', 'পরিবারের সবাইকে টেস্ট করাতেই হবে', 'সত্যি?', 'না। প্রত্যেকে নিজের সিদ্ধান্ত নেন। কার উপকার হতে পারে, ডাক্তারবাবু বুঝিয়ে বলেন।']],
+          cap: 'হিমোফিলিয়ায় মাথায় বা গুরুতর চোট লাগলে, সিকল সেলে খুব ব্যথা, শ্বাসকষ্ট বা বেশি জ্বর হলে, বা থ্যালাসেমিয়া মেজরে খুব হাঁফ ধরলে বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['boy', 'A healthy brother has nothing to learn', 'True?', 'He may be a carrier, and a blood test shows it. It matters most before marriage and before a pregnancy.'],
+            ['kin', 'Haemophilia is for boys, so girls need not know', 'True?', 'Women who carry the gene can have symptoms too, but less often, and milder.'],
+            ['form', 'The whole family must be tested', 'True?', 'No. Each person decides for themselves. The doctor explains who might benefit.']],
+          cap: 'Go to a hospital now if someone with haemophilia has a head or serious injury, someone with sickle cell disease has severe pain, trouble breathing or a high temperature, or someone with thalassemia major is very short of breath or has chest pain.' };
           c: [['boy', 'একটা বাচ্চার অসুখ হয়েছে, পরেরটা নিশ্চয়ই ভালো হবে', 'সত্যি?', 'প্রথম বাচ্চা পরের বারের সম্ভাবনা বদলায় না। প্রতিবার গর্ভধারণ নতুন করে শুরু হয়।'],
             ['kin', 'সন্তানসম্ভবা হলে তখন জিজ্ঞেস করলেই চলবে', 'সত্যি?', 'গর্ভধারণের আগে ডাক্তারকে বললে সময় থাকে। সন্তানসম্ভবা হয়ে থাকলে যত তাড়াতাড়ি বলুন, কারণ বাহক টেস্ট সবচেয়ে ভালো দশ সপ্তাহের আগে।'],
             ['form', 'শুধু মায়ের টেস্ট করলেই হয়', 'সত্যি?', 'বাচ্চার থ্যালাসেমিয়া মেজর হতে জিনটা দুজনের কাছ থেকেই আসতে হয়, তাই বাবার রিপোর্টও লাগে।']],
