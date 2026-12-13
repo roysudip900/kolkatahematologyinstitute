@@ -726,6 +726,9 @@ const FIG = {
       cap: t.cap,
       svg: svg('gcdf', 360, 184, t.cap,
         '.gcdf-l{animation:gcdfd 3s linear infinite}@keyframes gcdfd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   'gcp-chance'(l) {
     const t = l === 'bn'
       ? { p: 'দুজনেই বাহক', o: ['সুস্থ', 'বাহক', 'বাহক', 'থ্যালাসেমিয়া মেজর'], again: 'প্রতিবার গর্ভধারণ আলাদা',
@@ -3038,7 +3041,6 @@ const TRY = {
     return { cap: t.cap, cls: 'flipset', html };
   },
   'gcd-cards'(l) {
-  'gcp-cards'(l) {
     const ic = {
       boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
       kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
@@ -3055,6 +3057,20 @@ const TRY = {
             ['kin', 'Haemophilia is for boys, so girls need not know', 'True?', 'Women who carry the gene can have symptoms too, but less often, and milder.'],
             ['form', 'The whole family must be tested', 'True?', 'No. Each person decides for themselves. The doctor explains who might benefit.']],
           cap: 'Go to a hospital now if someone with haemophilia has a head or serious injury, someone with sickle cell disease has severe pain, trouble breathing or a high temperature, or someone with thalassemia major is very short of breath or has chest pain.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'gcp-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['boy', 'একটা বাচ্চার অসুখ হয়েছে, পরেরটা নিশ্চয়ই ভালো হবে', 'সত্যি?', 'প্রথম বাচ্চা পরের বারের সম্ভাবনা বদলায় না। প্রতিবার গর্ভধারণ নতুন করে শুরু হয়।'],
             ['kin', 'সন্তানসম্ভবা হলে তখন জিজ্ঞেস করলেই চলবে', 'সত্যি?', 'গর্ভধারণের আগে ডাক্তারকে বললে সময় থাকে। সন্তানসম্ভবা হয়ে থাকলে যত তাড়াতাড়ি বলুন, কারণ বাহক টেস্ট সবচেয়ে ভালো দশ সপ্তাহের আগে।'],
             ['form', 'শুধু মায়ের টেস্ট করলেই হয়', 'সত্যি?', 'বাচ্চার থ্যালাসেমিয়া মেজর হতে জিনটা দুজনের কাছ থেকেই আসতে হয়, তাই বাবার রিপোর্টও লাগে।']],
