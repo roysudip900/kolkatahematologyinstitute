@@ -421,6 +421,17 @@
    "group": "counselling"
  },
  {
+   "id": "genetic-counselling-marriage",
+   "parent": "genetic-counselling",
+   "bn": "জেনেটিক কাউন্সেলিং: বিয়ের আগে",
+   "en": "Genetic counselling: before marriage",
+   "desc_bn": "বিয়ের আগে থ্যালাসেমিয়া, সিকল সেল বা হিমোগ্লোবিন ই-র বাহক পরীক্ষা কখন, দুজনের রিপোর্ট একসঙ্গে পড়লে কী জানা যায়, আর দুজনেই বাহক হলে কী হয়।",
+   "desc_en": "When to have a carrier test before marriage, what two reports read together can show for thalassemia, sickle cell and HbE, and what it means if both partners carry.",
+   "card_bn": "কোষ্ঠী মিলেছে, রক্তের রিপোর্ট মিলিয়েছেন? বিয়ের আগে বাহক পরীক্ষা কেন?",
+   "card_en": "Horoscopes matched, but have you matched blood reports? Why test before marriage?",
+   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDEDEE\"/><circle cx=\"20\" cy=\"26\" r=\"10\" fill=\"none\" stroke=\"#D8323F\" stroke-width=\"2.5\"/><circle cx=\"32\" cy=\"26\" r=\"10\" fill=\"none\" stroke=\"#126158\" stroke-width=\"2.5\"/>"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",

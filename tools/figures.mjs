@@ -681,6 +681,31 @@ const FIG = {
         body),
     };
   },
+  // Genetic counselling, before marriage: two reports slide together and are read side by side. Says only what the chapter says.
+  'gcm-pair'(l) {
+    const t = l === 'bn'
+      ? { a: 'তাঁর রিপোর্ট', b: 'ওঁর রিপোর্ট', mid: 'একসঙ্গে পড়া হয়',
+          cap: 'দুজনেই নিজের নিজের রিপোর্ট নিয়ে যান, আর ডাক্তারবাবু বা কাউন্সেলর দুটো পাশাপাশি রেখে পড়েন। একটা রিপোর্ট দিয়ে বলা যায় না, দুজনের সন্তান কী পেতে পারে।' }
+      : { a: 'Her report', b: 'His report', mid: 'read together',
+          cap: 'Each partner brings their own report, and the doctor or counsellor reads the two side by side. One report alone cannot say what the couple\'s children may inherit.' };
+    const card = (x, label, cls) =>
+      `<g class="${cls}"><rect x="${x}" y="22" width="92" height="104" rx="10" fill="#fff" stroke="${C.teal2}" stroke-width="2"/>` +
+      `<path d="M${x + 14} 48h64M${x + 14} 64h64M${x + 14} 80h40" stroke="${C.mintLine}" stroke-width="3" stroke-linecap="round"/>` +
+      T(x + 46, 114, label, { size: 12.5, w: 700, fill: C.teal }) + `</g>`;
+    const body = card(40, t.a, 'gcmp-l') + card(228, t.b, 'gcmp-r') +
+      `<g class="gcmp-t"><circle cx="180" cy="72" r="18" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M171 72l7 7 12-14" fill="none" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>` +
+      T(180, 158, t.mid, { size: 13.5, w: 700, fill: C.teal2 });
+    return {
+      cap: t.cap,
+      svg: svg('gcmp', 360, 172, t.cap,
+        '.gcmp-l{animation:gcmpl 6s ease-in-out infinite}.gcmp-r{animation:gcmpr 6s ease-in-out infinite}.gcmp-t{animation:gcmpt 6s ease-in-out infinite}' +
+        '@keyframes gcmpl{0%,15%{transform:translateX(0)}45%,85%{transform:translateX(48px)}100%{transform:translateX(0)}}' +
+        '@keyframes gcmpr{0%,15%{transform:translateX(0)}45%,85%{transform:translateX(-48px)}100%{transform:translateX(0)}}' +
+        '@keyframes gcmpt{0%,40%{opacity:0}55%,85%{opacity:1}100%{opacity:0}}' +
+        '@media (prefers-reduced-motion:reduce){.gcmp-t{opacity:1}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -2937,6 +2962,29 @@ const TRY = {
             ['form', 'Going to counselling means you must take the test', 'True?', 'You talk first, and sign a consent form before any test. If you decide not to be tested, you still get care and support.'],
             ['kin', 'Thalassemia comes only from the mother', 'True?', 'Thalassemia major comes only when the gene comes from both parents.']],
           cap: 'Go to a hospital now if someone with sickle cell disease has severe pain, trouble breathing or a high temperature, or someone with haemophilia has a head injury or a serious injury.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'gcm-cards'(l) {
+    const ic = {
+      heart: `<path d="M20 33C8 24 8 12 15 11c3 0 5 2 5 4 0-2 2-4 5-4 7 1 7 13-5 22z" fill="${C.red}" opacity=".85"/>`,
+      ring: `<circle cx="14" cy="20" r="8" fill="none" stroke="${C.red}" stroke-width="2.4"/><circle cx="26" cy="20" r="8" fill="none" stroke="${C.red}" stroke-width="2.4"/>`,
+      drop: `<path d="M20 6c-6 9-10 15-10 20a10 10 0 0 0 20 0c0-5-4-11-10-20z" fill="${C.red}" opacity=".8"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['heart', 'দুজনেই সুস্থ, তাই পরীক্ষার দরকার নেই', 'সত্যি?', 'বাহকেরা সাধারণত সুস্থ থাকেন, তাই শরীর কেমন লাগছে তা দিয়ে বোঝা যায় না। রক্ত পরীক্ষাতেই জানা যায়।'],
+            ['ring', 'দুজনেই বাহক হলে বিয়ে করা যায় না', 'সত্যি?', 'বিয়ে আটকায় না। প্রতিটা গর্ভধারণে সম্ভাবনা কতটা, কাউন্সেলর বুঝিয়ে বলেন, আর দুজনে যা ঠিক করেন, ডাক্তারবাবুরা তার পাশে থাকেন।'],
+            ['drop', 'দিদির থ্যালাসেমিয়া আছে, তাই আমারও আছে', 'সত্যি?', 'রক্ত পরীক্ষাতেই জানা যায় আপনি বাহক কিনা। সেই রিপোর্ট নিয়ে কাউন্সেলরের সঙ্গে কথা বলুন।']],
+          cap: 'সিকল সেল ডিজিজে খুব ব্যথা, শ্বাসকষ্ট বা বেশি জ্বর হলে, বা থ্যালাসেমিয়া মেজরে খুব হাঁফ ধরলে, বুক ধড়ফড় করলে বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['heart', 'We are both healthy, so no test is needed', 'True?', 'Carriers are usually well, so how you feel tells you nothing. A blood test is how you find out.'],
+            ['ring', 'Two carriers cannot marry', 'True?', 'It does not stop a marriage. The counsellor explains the chance for each pregnancy, and the team supports whatever you decide.'],
+            ['drop', 'My sister has thalassemia, so I have it too', 'True?', 'Only a blood test shows whether you are a carrier. Take that report to the counsellor.']],
+          cap: 'Go to a hospital now if someone with sickle cell disease has severe pain, trouble breathing or a high temperature, or someone with thalassemia major is very short of breath, has a pounding heartbeat or chest pain.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
