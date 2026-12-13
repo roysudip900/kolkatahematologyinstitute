@@ -3473,13 +3473,13 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['boy', 'ক্যান্সারের রোগীকে আলাদা থালা-গ্লাসে খেতে দিতে হয়', 'সত্যি?', 'ক্যান্সার ছোঁয়াচে রোগ নয়। ছুঁলে, জড়িয়ে ধরলে বা একসঙ্গে খেলে তা ছড়ায় না। চিকিৎসার জন্য আলাদা কিছু থাকলে টিমকে জিজ্ঞেস করুন।'],
-            ['form', 'বন্ধুরা দূরে সরেছে, মানে আমারই কোনো দোষ', 'সত্যি?', 'অনেকে ভয়ে বা কী বলবেন না জেনে দূরে সরেন। ক্যান্সার হওয়া আপনার দোষ নয়।'],
+          c: [['boy', 'ক্যান্সারের রোগীকে আলাদা থালা-গ্লাসে খেতে দিতে হয়', 'সত্যি?', 'সাধারণভাবে ক্যান্সার ছোঁয়াচে রোগ নয়, তাই সাধারণ কাছাকাছি থাকায় তা ছড়ায় না। চিকিৎসার জন্য আলাদা কিছু, যেমন অতিথি নিয়ে, থাকলে টিমকে জিজ্ঞেস করুন।'],
+            ['form', 'বন্ধুরা দূরে সরেছে, মানে আমারই কোনো দোষ', 'সত্যি?', 'অনেকে ভালো চান, কিন্তু কী বলবেন জানেন না। ক্যান্সার হওয়া আপনার দোষ নয়।'],
             ['kin', 'কষ্টটা একা সামলাতে হবে', 'সত্যি?', 'কাছের বন্ধু, পরিবার, কাউন্সেলর বা সাপোর্ট গ্রুপের সঙ্গে কথা বলা যায়। চাইলে টেলি-মানসেও: 14416।']],
           cap: 'জ্বর, থামছে না এমন রক্ত, বিশ্রামেও শ্বাসকষ্ট, বুকে ব্যথা বা অজ্ঞান হয়ে গেলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['boy', 'A person with cancer needs a separate plate and cup', 'True?', 'Cancer is not a contagious disease. Touching, hugging or sharing food does not spread it. Ask the team about anything particular to the treatment.'],
-            ['form', 'My friends stayed away, so it must be my fault', 'True?', 'Many people pull away out of fear or not knowing what to say. Having cancer is not your fault.'],
+          c: [['boy', 'A person with cancer needs a separate plate and cup', 'True?', 'In general, cancer is not a contagious disease, so everyday closeness does not spread it. Ask the team about anything particular to the treatment, such as visitors.'],
+            ['form', 'My friends stayed away, so it must be my fault', 'True?', 'Many people mean well but do not know what to say. Having cancer is not your fault.'],
             ['kin', 'I have to carry this alone', 'True?', 'You can talk to a close friend, family, a counsellor or a support group. Tele-MANAS on 14416 can also listen.']],
           cap: 'A fever, bleeding that will not stop, breathlessness at rest, chest pain or fainting needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
