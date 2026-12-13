@@ -65,7 +65,6 @@ const GROUPS = [
   // Dr. Roy, 2026-12-13: living with a long-term blood condition is its own group, after Genetic counselling.
   ['living', 'রক্তের অসুখ নিয়ে বেঁচে থাকা', 'Living with a blood condition'],
   // Dr. Roy, 2026-12-13: counselling for blood cancers (CML, CLL, acute leukaemia, after a transplant) is its own group.
-  ['livingc', 'ব্লাড ক্যানসার নিয়ে বেঁচে থাকা', 'Living with blood cancer'],
   // Dr. Roy, 2026-12-13: "The web page is cluttered": other cancers, pregnancy and before birth share one heading.
   ['other', 'অন্যান্য সমস্যার সাথে সম্পর্কিত', 'Other conditions'],
 ];
@@ -333,9 +332,9 @@ function nextPart(c, l) {
 function relatedCards(c, l) {
   return (c.related || []).filter((id) => info[id] && info[id].has[l]).map((id) => {
     const r = byId[id];
-    const living = /^living/.test(r.group || '');
+    const living = /^living/.test((r.parent ? byId[r.parent] : r).group || '');
     const k = living ? (l === 'bn' ? 'এই অসুখ নিয়ে বেঁচে থাকা' : 'Living with it') : (l === 'bn' ? 'অসুখটা সম্পর্কে' : 'About the condition');
-    return `<a class="nextpart" href="${url(id, l)}"><span><span class="k">${k}</span><span class="t">${esc(r.parent ? partTitle(r, l) : r[l])}</span></span><span class="go">${RIGHT}</span></a>`;
+    return `<a class="nextpart" href="${url(id, l)}"><span><span class="k">${k}</span><span class="t">${esc(r[l])}</span></span><span class="go">${RIGHT}</span></a>`;
   }).join('');
 }
 // The old flat address of a part (/thalassemia-inheritance/) sends readers on to the new one.
@@ -615,8 +614,9 @@ if(!calm&&'IntersectionObserver' in window){
 `;
     const out = l === 'en' ? `en/${PATHS[c.id]}/index.html` : `${PATHS[c.id]}/index.html`;
     // A part that used to live at a flat address keeps a redirect there, so old links still work.
+    // "flat": true in chapters/list.json makes the redirect even when the old page is not in the repository (live pages are built by the Action).
     const old = l === 'en' ? `en/${c.id}/index.html` : `${c.id}/index.html`;
-    if (PATHS[c.id] !== c.id && existsSync(join(ROOT, old))) writeFileSync(join(ROOT, old), redirectPage(url(c.id, l)));
+    if (PATHS[c.id] !== c.id && (c.flat || existsSync(join(ROOT, old)))) { mkdirSync(join(ROOT, dirname(old)), { recursive: true }); writeFileSync(join(ROOT, old), redirectPage(url(c.id, l))); }
     mkdirSync(join(ROOT, dirname(out)), { recursive: true });
     writeFileSync(join(ROOT, out), page.replace(/^\s*\n/gm, ''));
     if (live) pages.push({ loc: canonical, lastmod: date, alts: LANGS.filter((x) => has[x]).map((x) => [x, SITE + url(c.id, x)]) });
