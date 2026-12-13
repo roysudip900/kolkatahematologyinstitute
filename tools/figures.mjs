@@ -3161,12 +3161,12 @@ const TRY = {
           c: [['boy', 'মন খারাপ মানে আমি দুর্বল', 'সত্যি?', 'দীর্ঘদিনের অসুখ নিয়ে থাকা কঠিন, আর সাহায্য খোঁজা অসুখের যত্নের অংশ, দুর্বলতা নয়।'],
             ['form', 'ক্লান্তি মানেই রক্তের অসুখ', 'সত্যি?', 'ক্লান্তি রক্তের অসুখ থেকেও আসতে পারে, মন খারাপ থেকেও। ডাক্তারই বলতে পারেন, তাই ইদানীং কেমন লাগছে সেটাও বলুন।'],
             ['kin', 'কয়েক সপ্তাহ ধরে মন খারাপ থাকলে অপেক্ষা করাই ভালো', 'সত্যি?', 'অনেকে অনেকদিন অপেক্ষা করেন। অপেক্ষা না করাই ভালো, ডাক্তারকে বলুন।']],
-          cap: 'কেউ জীবন শেষ করতে চাইছেন বললে, বা নিজের ক্ষতি করেছেন, বা করতে যাচ্ছেন বললে এখনই হাসপাতালে যান।' }
+          cap: 'সিকল সেল ডিজিজে খুব ব্যথা, শ্বাসকষ্ট বা বেশি জ্বর হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'Feeling low means I am weak', 'True?', 'A long-term condition is hard to live with, and asking for support is part of looking after it, not a weakness.'],
             ['form', 'Tiredness is always the blood condition', 'True?', 'Tiredness can come from the condition or from low mood. Only a doctor can tell, so say how you have been feeling too.'],
             ['kin', 'If I feel low for weeks, I should wait and see', 'True?', 'Many people wait a long time. It is best not to wait: tell your doctor.']],
-          cap: 'If someone says they want to end their life, or has harmed themselves or may be about to, go to a hospital now.' };
+          cap: 'In sickle cell disease, severe pain, trouble breathing or a high temperature needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
