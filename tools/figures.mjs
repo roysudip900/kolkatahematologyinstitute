@@ -862,6 +862,28 @@ const FIG = {
         body),
     };
   },
+  'lat-path'(l) {
+    const t = l === 'bn'
+      ? { s: ['হাসপাতাল', 'বাড়ি', 'চেকআপ', 'সুস্থতা'], loop: 'শুরুতে সাধারণত সপ্তাহে একবার চেকআপ',
+          cap: 'ট্রান্সপ্লান্টের পর কয়েক সপ্তাহ হাসপাতালে, তারপর বাড়িতে নিয়মিত চেকআপ, শুরুতে সাধারণত সপ্তাহে একবার। পুরোপুরি সুস্থ হতে এক বছর পর্যন্ত লাগতে পারে। কী দরকার, ট্রান্সপ্লান্ট টিম বুঝিয়ে বলবে।' }
+      : { s: ['Hospital', 'Home', 'Check-ups', 'Recovery'], loop: 'Check-ups, usually weekly at first',
+          cap: 'After a transplant, several weeks in hospital come first, then home with regular check-ups, usually weekly at first. Full recovery can take up to a year. Your transplant team explains what you need.' };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="latp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="latp-l" d="M220 76C220 112 132 112 132 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(176, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('latp', 360, 140, t.cap,
+        '.latp-n{animation:latpa 5s ease-in-out infinite}@keyframes latpa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.latp-l{animation:latpd 3s linear infinite}@keyframes latpd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3301,6 +3323,29 @@ const TRY = {
           c: [['boy', 'If I get a fever, I can wait until morning', 'True?', 'A fever during treatment means going to the hospital now. Do not wait for the morning.'],
             ['form', 'Treatment can wait a few days', 'True?', 'Treatment for acute leukaemia usually needs to start quickly. The team decides when.'],
             ['kin', 'The family does not need help', 'True?', 'Families get tired too. You can ask the team for help for yourself. Tele-MANAS on 14416 can also listen.']],
+          cap: 'A fever, bleeding that does not stop, breathlessness or chest pain needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'lat-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['boy', 'বাড়ি ফিরলে আর সংক্রমণের ভয় নেই', 'সত্যি?', 'ট্রান্সপ্লান্টের পর সংক্রমণের ঝুঁকি বেশি থাকে। জ্বর হলে এখনই হাসপাতালে যান বা টিমকে ফোন করুন।'],
+            ['form', 'চামড়া শুকনো বা চোখ কিরকির করলে পরের ভিজিটে বললেই হবে', 'সত্যি?', 'দাতার কোষের ট্রান্সপ্লান্টের পর নতুন উপসর্গ হলে তাড়াতাড়ি টিমকে জানান। পরের চেকআপের জন্য অপেক্ষা করবেন না।'],
+            ['kin', 'পরিবারের কিছু করার নেই', 'সত্যি?', 'ট্রান্সপ্লান্ট পরিবারের কাছ থেকে অনেক কিছু চায়। রোগীর কী সাহায্য লাগবে, টিমকে জিজ্ঞেস করুন। চাইলে টেলি-মানসেও কথা বলা যায়: 14416।']],
+          cap: 'জ্বর, থামছে না এমন রক্ত, হাঁপ ধরা বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['boy', 'Once I am home, there is no more risk of infection', 'True?', 'The risk of infection is higher after a transplant. With a fever, go to the hospital now or call the team.'],
+            ['form', 'Dry skin or gritty eyes can wait for the next visit', 'True?', 'After a donor transplant, tell the team about new symptoms early. Do not wait for the next check-up.'],
+            ['kin', 'There is nothing the family can do', 'True?', 'A transplant asks a lot of a family. Ask the team what help the patient will need. Tele-MANAS on 14416 can also listen.']],
           cap: 'A fever, bleeding that does not stop, breathlessness or chest pain needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
