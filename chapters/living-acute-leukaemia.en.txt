@@ -1,4 +1,4 @@
-> Acute leukaemia is a fast-growing blood cancer, and its treatment usually starts quickly and is often given in hospital over weeks to months. It is often treatable. Living through it is hard for the whole family, so tell your hematologist how you are coping as well as how your blood count is.
+> Acute leukaemia is a fast-growing blood cancer, and its treatment usually starts quickly and is usually given in hospital. Many people can be treated. Living through it is hard for the whole family, so tell your hematologist how you are coping as well as how your blood count is.
 
 The ward was quiet at night, and what he missed most was his own bed at home.
 
@@ -10,17 +10,17 @@ One is in the hospital and counting the days. The other is home and counting wha
 
 # What acute leukaemia treatment looks like
 
-Acute leukaemia has two main kinds, acute myeloid leukaemia (AML) and acute lymphoblastic leukaemia (ALL). Both come on quickly, over a few weeks, and both are often treatable. Treatment usually needs to start quickly.
+Acute leukaemia has two main kinds, acute myeloid leukaemia (AML) and acute lymphoblastic leukaemia (ALL). Both usually come on over a few weeks. Many people can be treated, and the team wants to begin soon after the diagnosis.
 
 The treatment depends on the type, the age and the general health. It usually includes chemotherapy, and for ALL also steroids. It may include targeted medicines, or, for some people, a stem cell or bone marrow transplant. In AML, the treatment that aims to cure is called intensive treatment, and it is usually given in hospital. Treatment that aims to control the leukaemia, with fewer side effects, is usually given at home. Your specialist team explains which is right for you and why.
 
-You will also be offered supportive treatments to prevent and manage problems, such as antibiotics for infections and blood transfusions. You will have regular check-ups during and after treatment. If something worries you, talk to your specialists, and do not wait for your next check-up.
+You will also be offered supportive treatments to prevent and manage problems, such as antibiotics for infections and blood transfusions. Check-ups continue during and after treatment. If something worries you, talk to your specialists, and do not wait for your next check-up.
 
 [figure: lal-path]
 
 # The long weeks in hospital and at home
 
-Hearing the word cancer is scary, and long weeks in a ward can be lonely. People often worry about pain, how they will look, who will look after the family, how to pay the bills and whether they can go on working. Feelings can change by the day or even the hour. Some fears come from rumours or wrong information. Many people feel calmer once they know the facts.
+Hearing the word cancer is hard, and long weeks in a ward can be lonely. People often worry about pain, how they will look, who will look after the family, how to pay the bills and whether they can go on working. Feelings can change by the day or even the hour. Some fears come from rumours or wrong information. Many people feel calmer once they know the facts.
 
 The Kolkata man does not have to pretend he is fine. Many people feel sad too, and mourn the life they had before the report. Sadness can ease, but if it stays and gets in the way of daily life, it may be depression. Feeling sad or hopeless for more than two weeks is a reason to tell your doctor. Some of the same signs can come from the cancer or its treatment, so the doctor needs to sort out which.
 
@@ -28,7 +28,7 @@ You do not have to wait for an appointment to talk to someone. Tele-MANAS, the g
 
 # Infections, and the first sign to act on
 
-Leukaemia cells crowd out healthy white blood cells, and treatment lowers them further, so infections are harder to fight. A fever is the first sign to act on. Keep your doctor's phone number and the hospital's name where the whole family can see them, and know who will take you there at night.
+Leukaemia cells crowd out healthy white blood cells, so infections are harder to fight. A fever is the first sign to act on. Keep your doctor's phone number and the hospital's name where the whole family can see them, and know who will take you there at night.
 
 [figure: lal-cards]
 
@@ -71,11 +71,11 @@ Your doctor, or a hematologist if you are referred, can answer these.
 
 ## Is acute leukaemia treatable?
 
-It is often treatable, and treatment usually needs to start quickly. Your team explains what the treatment aims to do for you.
+Many people can be treated, and the team wants to begin soon. Your team explains what the treatment aims to do for you.
 
 ## Why is treatment in hospital?
 
-Intensive treatment, which aims to cure, is usually given in hospital, so the team can look after you and treat problems at once.
+Intensive treatment, which aims to cure, is usually given in hospital. Your team explains where each part of your treatment will be.
 
 ## What is remission?
 
