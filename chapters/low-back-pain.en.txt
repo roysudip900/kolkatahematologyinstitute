@@ -10,7 +10,7 @@ The driver wants to know how soon he can lift again. The woman's son wants to kn
 
 # Why most back pain settles
 
-Back pain, mostly low back pain, is very common. It usually improves within a few weeks. The most common cause is a strain, such as a pulled muscle. Sometimes a slipped disc, a trapped nerve (sciatica) or ankylosing spondylitis is behind it. Very rarely, back pain is the first sign of a serious problem such as a broken bone, an infection or a cancer.
+Back pain, mostly low back pain, is very common. It usually improves within a few weeks. The most common cause is a strain, such as a pulled muscle. Sometimes a slipped disc, a trapped nerve (sciatica) or ankylosing spondylitis is behind it. Very rarely, back pain can be a sign of a serious problem such as a broken bone, an infection or a cancer.
 
 That is why a doctor asks not only where it hurts, but also how long it has lasted, when it is worse, and how you have been otherwise.
 
@@ -18,9 +18,9 @@ That is why a doctor asks not only where it hurts, but also how long it has last
 
 # What helps while it settles
 
-Staying active helps, and long bed rest does not. Walking, swimming and gentle stretches are all suggested. A warm pack wrapped in a cloth can ease a stiff, spasming muscle, and a cold pack can ease swelling.
+Staying active usually helps, and long bed rest does not. Walking, swimming and gentle stretches are all suggested. A warm pack wrapped in a cloth can ease a stiff, spasming muscle, and a cold pack can ease swelling.
 
-Painkillers from the chemist are not safe for everyone. Ask a pharmacist or your doctor which one suits you. Tell them how long you have been taking them. If the stretches make the pain worse, stop the stretches and see a doctor.
+Painkillers from the chemist are not safe for everyone. Ask a pharmacist or your doctor which one suits you. Tell them how long you have been taking them. If the stretches make the pain worse, stop the stretches and see a doctor. If you have night pain, weight loss or any warning sign below, see a doctor first.
 
 # When a backache needs a doctor
 
@@ -36,15 +36,15 @@ See a doctor if the back pain:
 
 # Why night pain and weight loss matter
 
-The woman in Burdwan has three of these signs. Night pain that rest does not ease, tiredness and weight loss can have many causes, and most are not serious. One of the causes doctors think of, particularly in people past middle age, is a blood cancer of the plasma cells called multiple myeloma. It weakens the bones, especially in the back and ribs.
+The woman in Burdwan has night pain, tiredness and weight loss. Night pain that rest does not ease, tiredness and weight loss can have many causes. One of the causes doctors think of, particularly in people past middle age, is a blood cancer of the plasma cells called multiple myeloma. It weakens the bones, especially in the back and ribs.
 
-Most people with back pain do not have it. But if your signs fit, the doctor can look with a simple blood and urine test and an X-ray, and the two pages that follow this one explain what plasma cells do to the bone and why tiredness and swollen feet can be part of the picture.
+Most people with back pain do not have it. But if your signs fit, the doctor decides which tests are needed, which can include blood and urine tests and an X-ray. The two pages that follow this one explain what plasma cells do to the bone and why tiredness and swollen feet can be part of the picture.
 
 [figure: lbp-cards]
 
 # How the stories go on
 
-The driver stretches every morning for a week, keeps walking, and goes back to full work in a few weeks. If the pain had not gone in a few weeks, he would have seen a doctor.
+The driver keeps walking and is back at full work. If the pain had not gone in a few weeks, he would have seen a doctor.
 
 The woman's son takes her to the doctor, who asks about the night pain, the tiredness and the weight, examines her back, and sends her for blood and urine tests and an X-ray. The result is not known yet. She tells the doctor which painkillers she has been taking.
 
@@ -56,7 +56,9 @@ You have back pain and:
 - numbness around your genitals or anus
 - you cannot pass urine, or cannot control your urine or stool
 - you have chest pain
-- the pain started after a serious fall or accident, or it is severe and began suddenly, or you have a fever, shivering and feel generally unwell
+- the pain started after a serious fall or accident
+- the pain is severe and began suddenly, or is getting worse quickly
+- you have a fever, shivering and feel generally unwell
 
 Do not drive yourself. Ask someone to take you.
 
@@ -65,7 +67,7 @@ Do not drive yourself. Ask someone to take you.
 Your doctor, or a hematologist if you are referred, can answer these.
 
 - What do you think is causing my back pain?
-- Do I need a blood test, a urine test or an X-ray?
+- Which tests, if any, do I need?
 - Which painkillers are safe for me, and for how long?
 - What should I watch for in the next few weeks?
 - When should I come back if it has not improved?
