@@ -779,9 +779,9 @@ const FIG = {
   'lbd-weights'(l) {
     const t = l === 'bn'
       ? { a: 'ভার', b: 'সাহায্য',
-          cap: 'হাসপাতাল, ব্যথা, ক্লান্তি আর লোকের প্রশ্ন একদিকে ভার চাপায়। পরিবার, বন্ধু, ডাক্তার আর একই অবস্থার মানুষ অন্যদিকে। সাহায্য যোগ হলে ভার সামলানো সহজ হয়।' }
+          cap: 'হাসপাতাল, ব্যথা, ক্লান্তি আর লোকের প্রশ্ন একদিকে ভার চাপায়। পরিবার, বন্ধু, ডাক্তার আর একই অবস্থার মানুষ অন্যদিকে। সাহায্য থাকলে ভার সামলানো সহজ হতে পারে।' }
       : { a: 'The weight', b: 'Support',
-          cap: 'Hospital visits, pain, tiredness and other people\'s questions weigh on one side. Family, friends, the doctor and people in the same situation sit on the other. Support makes the weight easier to carry.' };
+          cap: 'Hospital visits, pain, tiredness and other people\'s questions weigh on one side. Family, friends, the doctor and people in the same situation sit on the other. Support can make the weight easier to carry.' };
     const blocks = (x, col, n, op) => Array.from({ length: n }, (_, i) =>
       `<rect x="${x + (i % 2) * 26}" y="${-18 - Math.floor(i / 2) * 20}" width="22" height="16" rx="4" fill="${col}" opacity="${op - i * 0.08}"/>`).join('');
     const body =
