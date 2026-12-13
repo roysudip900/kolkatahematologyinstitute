@@ -454,6 +454,17 @@
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"18\" cy=\"15\" r=\"5\" fill=\"#126158\"/><circle cx=\"34\" cy=\"15\" r=\"5\" fill=\"#126158\"/><path d=\"M26 22v6M12 28h28M12 28v5M22 28v5M32 28v5M40 28v5\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\"/><circle cx=\"12\" cy=\"38\" r=\"4.5\" fill=\"#126158\"/><circle cx=\"22\" cy=\"38\" r=\"4.5\" fill=\"#126158\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"#126158\"/><circle cx=\"40\" cy=\"38\" r=\"4.5\" fill=\"#D8323F\"/>"
  },
  {
+   "id": "genetic-counselling-cancer",
+   "parent": "genetic-counselling",
+   "bn": "জেনেটিক কাউন্সেলিং: ব্লাড ক্যানসার আর পরিবার",
+   "en": "Genetic counselling: blood cancer and the family",
+   "desc_bn": "ব্লাড ক্যানসার কি বংশে চলে, পরিবারের কার টেস্ট লাগতে পারে, আর ট্রান্সপ্লান্টের জন্য ভাই-বোনের রক্ত পরীক্ষা কেন।",
+   "desc_en": "Does blood cancer run in families, who in the family may need a test, and why a brother or sister may be asked for a transplant match test.",
+   "card_bn": "ব্লাড ক্যানসার কি বংশে চলে? ভাই-বোনের কি টেস্ট করাতে হবে?",
+   "card_en": "Does blood cancer run in families? Brother or sister asked for a test?",
+   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"15\" cy=\"20\" r=\"6\" fill=\"#D8323F\"/><circle cx=\"28\" cy=\"14\" r=\"4.5\" fill=\"#D8323F\" opacity=\".6\"/><path d=\"M30 24l8 8M38 24l-8 8\" stroke=\"#126158\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"37\" r=\"5\" fill=\"#126158\"/><circle cx=\"30\" cy=\"37\" r=\"5\" fill=\"#126158\"/>"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",

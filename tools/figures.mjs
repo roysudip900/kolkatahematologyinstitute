@@ -755,6 +755,27 @@ const FIG = {
         body),
     };
   },
+  'gcc-split'(l) {
+    const t = l === 'bn'
+      ? { a: 'ক্যানসারের কোষের টেস্ট', a2: 'রক্ত বা বোন ম্যারোর কোষ', b: 'বংশের ঝুঁকির টেস্ট', b2: 'রক্ত বা লালার নমুনা', neq: 'এক নয়',
+          cap: 'ক্যানসারের কোষের টেস্ট দেখে কোষের বদল। বংশের ঝুঁকির টেস্ট দেখে সেই মানুষ জন্মের সময় কী পেয়েছেন। দ্বিতীয়টা কাউন্সেলর আগে বুঝিয়ে বলেন।' }
+      : { a: 'Test on cancer cells', a2: 'blood or marrow cells', b: 'Test for inherited risk', b2: 'blood or saliva', neq: 'not the same',
+          cap: 'A test on the cancer cells looks at changes in those cells. A test for inherited risk looks at what that person was born with. A counsellor explains the second one first.' };
+    const panel = (x, head, sub, col, bg, cls, ic) =>
+      `<rect class="${cls}" x="${x}" y="22" width="150" height="112" rx="12" fill="${bg}" stroke="${col}" stroke-width="2"/>` + ic +
+      T(x + 75, 100, head, { size: 12.5, w: 700, fill: col }) + T(x + 75, 120, sub, { size: 12.5, fill: C.muted });
+    const cells = [0, 1, 2].map(i => `<circle cx="${50 + i * 24}" cy="52" r="9" fill="${C.red}" opacity="${i === 1 ? 0.55 : 0.9}"/>`).join('');
+    const person = `<g transform="translate(275,56) scale(.8)"><circle cy="-14" r="11" fill="${C.teal}"/><path d="M-19 16c0-15 8-21 19-21s19 6 19 21z" fill="${C.teal}"/></g>`;
+    const body = panel(10, t.a, t.a2, C.red, C.roseBg, 'gccs-a', cells) +
+      panel(200, t.b, t.b2, C.teal2, C.mint, 'gccs-b', person) +
+      T(180, 80, '≠', { size: 22, w: 700, fill: C.muted }) + T(180, 152, t.neq, { size: 12.5, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('gccs', 360, 164, t.cap,
+        '.gccs-a{animation:gccsp 6s ease-in-out infinite}.gccs-b{animation:gccsp 6s ease-in-out 3s infinite}@keyframes gccsp{0%,40%{stroke-width:4}50%,100%{stroke-width:2}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3080,6 +3101,29 @@ const TRY = {
             ['kin', 'We can ask once I am pregnant', 'True?', 'Telling the doctor before a pregnancy leaves time. If you are already pregnant, tell them as soon as you can, because the carrier test is best before ten weeks.'],
             ['form', 'Testing the mother is enough', 'True?', 'A baby has thalassemia major when the gene comes from both parents, so the father\'s report matters too.']],
           cap: 'If the baby moves less than usual, even in the middle of the night, call or go to the hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'gcc-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['kin', 'ব্লাড ক্যানসার ছোঁয়াচে, পরিবারের বাকিদেরও হবে', 'সত্যি?', 'ক্যানসার ছোঁয়াচে নয়, আর ক্যানসার নিজে বাবা-মায়ের থেকে সন্তানে যায় না।'],
+            ['form', 'রোগীর টেস্টে যা বেরোল, সেটা আমারও আছে', 'সত্যি?', 'ক্যানসারের কোষের টেস্ট কোষের বদল দেখে। আপনি জন্মের সময় কী পেয়েছেন, তা বোঝায় না।'],
+            ['boy', 'মিল দেখার টেস্ট করলে ডোনার হতেই হবে', 'সত্যি?', 'ওই টেস্টে শুধু মিল দেখা হয়। ডোনার হতে গেলে কী করতে হয়, কাউকে বলার আগে ট্রান্সপ্লান্ট টিম বুঝিয়ে বলে।']],
+          cap: 'ক্যানসারের চিকিৎসার সময় জ্বর, থামছে না এমন রক্ত, বা হঠাৎ শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['kin', 'Blood cancer is catching, so the family will get it', 'True?', 'Cancer is not catching, and cancer itself is not passed from parent to child.'],
+            ['form', 'What shows on the patient\'s test is in me too', 'True?', 'A test on the cancer cells looks at changes in those cells. It does not show what you were born with.'],
+            ['boy', 'If I have the match test, I must donate', 'True?', 'That test only checks the match. The transplant team explains what donating involves before anyone is asked to give.']],
+          cap: 'During cancer treatment, a fever, bleeding that does not stop, or sudden breathlessness needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
