@@ -3115,12 +3115,12 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['kin', 'ব্লাড ক্যানসার ছোঁয়াচে, পরিবারের বাকিদেরও হবে', 'সত্যি?', 'ক্যানসার ছোঁয়াচে নয়, আর ক্যানসার নিজে বাবা-মায়ের থেকে সন্তানে যায় না।'],
+          c: [['kin', 'বাবার ব্লাড ক্যানসার হলে সন্তানেরও হবেই', 'সত্যি?', 'ক্যানসার নিজে বাবা-মায়ের থেকে সন্তানে যায় না। কোনো কোনো পরিবারে ঝুঁকি বাড়ানো বদল থাকে, তাই একাধিক আত্মীয়ের একই ক্যানসার হলে ডাক্তারবাবুকে বলুন।'],
             ['form', 'রোগীর টেস্টে যা বেরোল, সেটা আমারও আছে', 'সত্যি?', 'ক্যানসারের কোষের টেস্ট কোষের বদল দেখে। আপনি জন্মের সময় কী পেয়েছেন, তা বোঝায় না।'],
             ['boy', 'মিল দেখার টেস্ট করলে ডোনার হতেই হবে', 'সত্যি?', 'ওই টেস্টে শুধু মিল দেখা হয়। ডোনার হতে গেলে কী করতে হয়, কাউকে বলার আগে ট্রান্সপ্লান্ট টিম বুঝিয়ে বলে।']],
           cap: 'ক্যানসারের চিকিৎসার সময় জ্বর, থামছে না এমন রক্ত, বা হঠাৎ শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['kin', 'Blood cancer is catching, so the family will get it', 'True?', 'Cancer is not catching, and cancer itself is not passed from parent to child.'],
+          c: [['kin', 'If a parent has blood cancer, the children will too', 'True?', 'Cancer itself is not passed from parent to child. Some families carry a change that raises the risk, so tell the doctor if several relatives had the same cancer.'],
             ['form', 'What shows on the patient\'s test is in me too', 'True?', 'A test on the cancer cells looks at changes in those cells. It does not show what you were born with.'],
             ['boy', 'If I have the match test, I must donate', 'True?', 'That test only checks the match. The transplant team explains what donating involves before anyone is asked to give.']],
           cap: 'During cancer treatment, a fever, bleeding that does not stop, or sudden breathlessness needs a hospital now.' };

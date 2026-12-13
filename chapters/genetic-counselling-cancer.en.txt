@@ -1,4 +1,4 @@
-> A blood cancer is not catching, and most cancers are not caused by a gene change passed down in a family. Sometimes a family history leads the doctor to suggest a genetic counsellor, and a brother or sister may be asked for a blood test to check a stem cell match. Ask your doctor which applies to you.
+> Cancer itself is not passed from parent to child, and cancers in general are mostly not caused by a gene change passed down in a family. Sometimes a family history leads the doctor to suggest a genetic counsellor, and a brother or sister may be asked for a blood test to check a stem cell match. Ask your doctor which applies to you.
 
 The family had only just heard the word leukaemia when the daughter asked the question nobody wanted to answer.
 
@@ -12,11 +12,11 @@ One family fears it has passed something on. The other has been asked for someth
 
 Cancer itself is not passed from parents to children. Changes in the cancer cells are not passed down either. A different thing can be: some families carry a gene change that raises the chance of cancer. That is why cancer sometimes seems to run in a family. Having such a change does not mean a person will get cancer.
 
-Most cancers are not caused by a gene change that is inherited. A blood cancer is not something his daughter will "catch". Whether it runs in a particular family is a question for the doctor.
+Cancers in general are mostly not caused by a gene change that is inherited. Whether it runs in a particular family is a question for the doctor.
 
 # The test on the cancer cells is not the same test
 
-The tests done on the patient's blood or marrow look at the cancer cells. In chronic myeloid leukaemia, for example, the cells carry a change that arose in the cancer cells. A report like that says nothing about what the patient inherited, and it does not mean the daughter carries anything. A test for inherited risk is a different test, done on a blood sample or saliva, and a counsellor explains it first.
+The tests done on the patient's blood or marrow look at the cancer cells. In chronic myeloid leukaemia, for example, the cells carry a change that arose in the cancer cells. A report like that does not show what the patient was born with, and it does not show what the daughter was born with either. A test for inherited risk is a different test, done on a blood sample or saliva, and a counsellor explains it first.
 
 [figure: gcc-split]
 
@@ -24,7 +24,7 @@ The tests done on the patient's blood or marrow look at the cancer cells. In chr
 
 The doctor may ask about the family when a cancer appeared at a young age, when one person had several cancers, or when several close relatives, such as parents, brothers, sisters or children, had the same type. Counselling and testing usually start with the person who has had cancer, not with a healthy relative. The counsellor goes through what a result could mean for the rest of the family before any test is done, and written consent comes first.
 
-The man's younger brother does not need a test because the man has leukaemia. He needs a doctor for the tiredness that has gone on for weeks, and should not wait for a counsellor.
+The doctor says whether the man's younger brother needs a test. His tiredness has gone on for weeks and needs a doctor. It should not wait for a counsellor.
 
 # A brother or sister as a donor
 
@@ -36,7 +36,7 @@ So a sibling may be asked for a blood test, as in Siliguri. That test only check
 
 # How the stories go on
 
-In Asansol, the family tells the daughter what the doctor said: it is not catching, and most cancers do not run in families. The doctor asks about the family history, and the brother's tiredness is looked at that week. The wedding plans carry on, and the daughter decides for herself whether she wants to ask the counsellor anything.
+In Asansol, the family tells the daughter what the doctor said: cancer itself is not passed on, and cancers in general mostly do not run in families. The doctor asks about the family history, and the brother's tiredness is looked at that week. The wedding plans carry on, and the daughter decides for herself whether she wants to ask the counsellor anything.
 
 In Siliguri, the sister tells the transplant team how she feels. They explain the test and what comes after it, and the decision stays hers. The brother's test goes ahead.
 
@@ -65,7 +65,7 @@ Your doctor, or a hematologist if you are referred, can say whether any of this 
 
 ## Is leukaemia hereditary?
 
-Cancer itself is not passed on from parent to child, and most cancers are not caused by an inherited gene change. Some families do carry a change that raises the risk, so ask the doctor if more than one relative has had the same cancer.
+Cancer itself is not passed on from parent to child, and cancers in general are mostly not caused by an inherited gene change. Some families do carry a change that raises the risk, so ask the doctor if more than one relative has had the same cancer.
 
 ## Should my children be tested if I have a blood cancer?
 
