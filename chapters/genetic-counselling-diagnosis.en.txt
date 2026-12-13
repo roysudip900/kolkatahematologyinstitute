@@ -14,7 +14,7 @@ When a condition is caused by a gene, other relatives may carry the same gene. A
 
 # Thalassemia and sickle cell: brothers and sisters
 
-If someone in your family has thalassemia, you may be a carrier. The same is true for sickle cell disease. Carriers are usually well, so how a child looks and plays tells you nothing. A blood test shows who carries the gene.
+If someone in your family has thalassemia, you may be a carrier. Sickle cell disease works the same way. Carriers are usually well, though a thalassemia carrier can have mild anaemia, so how a child looks and plays tells you nothing. A blood test shows who carries the gene.
 
 The nine-year-old has no reason to be worried now. A carrier does not become ill with thalassemia. What matters comes later: before he marries, or before a pregnancy, he can have a carrier test, so he and his partner know. His parents can ask the doctor when to arrange it.
 
@@ -52,7 +52,7 @@ Someone in the family already has one of these conditions, and:
 - a person with sickle cell disease has severe pain, trouble breathing, a high temperature, or is being sick
 - a person with thalassemia major is very short of breath, has a pounding or irregular heartbeat, or has chest pain
 
-The family test can wait for an appointment. These cannot.
+Family tests can wait for an appointment. These signs cannot wait.
 
 # Take these questions to your doctor
 
@@ -72,7 +72,7 @@ He may be a carrier, and a blood test shows it. A carrier is usually well. The t
 
 ## Can a woman carry haemophilia and have no symptoms?
 
-Yes. Women who carry the gene can have symptoms too, but less often, and milder. A genetic test can show whether she carries it.
+It is possible. Women who carry the gene can have symptoms too, but less often, and milder. A genetic test can show whether she carries it.
 
 ## Does everyone in the family have to be tested?
 
@@ -80,9 +80,9 @@ No. Each person decides for themselves. The doctor or counsellor explains who mi
 
 # Sources
 
-- NHS: Genetic and genomic testing | https://www.nhs.uk/conditions/genetic-and-genomic-testing/
-- NHS: Haemophilia | https://www.nhs.uk/conditions/haemophilia/causes/
+- NHS: Genetic and genomic testing | https://www.nhs.uk/tests-and-treatments/genetic-and-genomic-testing/
+- NHS: Haemophilia | https://www.nhs.uk/conditions/haemophilia/
 - NHS: Thalassaemia carriers | https://www.nhs.uk/conditions/thalassaemia/carriers/
 - National Heart, Lung, and Blood Institute: Thalassemia causes and risk factors | https://www.nhlbi.nih.gov/health/thalassemia/causes
-- NHS: Sickle cell disease | https://www.nhs.uk/conditions/sickle-cell-disease/causes/
+- NHS: Sickle cell disease | https://www.nhs.uk/conditions/sickle-cell-disease/
 - National Cancer Institute: Genetic Testing for Inherited Cancer Risk | https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet
