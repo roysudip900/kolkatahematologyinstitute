@@ -818,6 +818,28 @@ const FIG = {
         body),
     };
   },
+  'lcll-path'(l) {
+    const t = l === 'bn'
+      ? { s: ['নজর রাখা', 'চিকিৎসা', 'রেমিশন', 'চেকআপ'], loop: 'দরকার হলে আবার চিকিৎসা',
+          cap: 'সিএলএলে প্রথমে নিয়মিত চেকআপে নজর রাখা হয়। দরকার হলে চিকিৎসা শুরু হয়, তারপর রেমিশন, যা কয়েক বছর চলতে পারে। ফিরে এলে আবার চিকিৎসা লাগতে পারে। কখন কী লাগবে, ডাক্তার ঠিক করেন।' }
+      : { s: ['Watch', 'Treat', 'Remission', 'Check-up'], loop: 'Treatment again if it is needed',
+          cap: 'With CLL, the first step is often watching with regular check-ups. Treatment starts when it is needed, then comes remission, which can last for years. If CLL comes back, treatment may be needed again. Your doctor decides what is needed and when.' };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="lcllp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="lcllp-l" d="M308 76C308 112 132 112 132 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(220, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('lcllp', 360, 140, t.cap,
+        '.lcllp-n{animation:lcllpa 5s ease-in-out infinite}@keyframes lcllpa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.lcllp-l{animation:lcllpd 3s linear infinite}@keyframes lcllpd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3212,6 +3234,29 @@ const TRY = {
             ['form', 'No symptoms means the report is wrong', 'True?', 'CML usually develops slowly and may cause no symptoms early on, so a routine blood test can find it.'],
             ['kin', 'If I feel low, I need not tell anyone', 'True?', 'If low mood lasts more than two weeks, tell your doctor. You can also talk to Tele-MANAS on 14416.']],
           cap: 'During treatment, a fever, bleeding that does not stop or sudden breathlessness needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'lcll-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['boy', 'চিকিৎসা শুরু হয়নি মানে কেউ কিছু করছে না', 'সত্যি?', 'নজর রাখার সময় নিয়মিত চেকআপ আর রক্ত পরীক্ষাই চিকিৎসা। উপসর্গ, স্টেজ বা শরীর দেখে ডাক্তার ঠিক করেন কখন চিকিৎসা লাগবে।'],
+            ['form', 'চিকিৎসার পর সিএলএল চিরতরে চলে যায়', 'সত্যি?', 'চিকিৎসায় সিএলএল নিয়ন্ত্রণে থাকে, রেমিশন কয়েক বছর চলতে পারে। কিন্তু ফিরে আসতে পারে, আর আবার চিকিৎসা লাগতে পারে।'],
+            ['kin', 'সংক্রমণ নিয়ে চিন্তার কিছু নেই', 'সত্যি?', 'সিএলএলে সংক্রমণ ঠেকানো কঠিন হতে পারে। জ্বর বা গরম, ঠান্ডা আর কাঁপুনি লাগলে এখনই হাসপাতালে যান।']],
+          cap: 'জ্বর, থামছে না এমন রক্ত, হাঁপ ধরা বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['boy', 'No treatment yet means nobody is doing anything', 'True?', 'While you are watched, regular check-ups and blood tests are the care. Your doctor decides when treatment is needed, from your symptoms, stage and health.'],
+            ['form', 'After treatment, CLL is gone for good', 'True?', 'Treatment can control CLL, and remission can last for years. But it can come back, and you may need treatment again.'],
+            ['kin', 'Infections are nothing to worry about', 'True?', 'With CLL, infections can be harder to fight. A fever, or feeling hot, cold and shivery, needs a hospital now.']],
+          cap: 'A fever, bleeding that does not stop, breathlessness or chest pain needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
