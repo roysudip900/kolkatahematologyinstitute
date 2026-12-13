@@ -482,8 +482,8 @@
    "en": "Living with CML",
    "desc_bn": "ক্রনিক মায়লয়েড লিউকেমিয়া ধরা পড়লে ভয়, মন খারাপ, কাজ, খরচ আর পরিবারকে বলা নিয়ে কী করবেন, আর কোথায় সাহায্য পাবেন।",
    "desc_en": "After a CML diagnosis: fear, low mood, work, cost and telling the family, and where to find support.",
-   "card_bn": "সিএমএল ধরা পড়েছে? শরীর ভালো, তবু ভয় লাগছে?",
-   "card_en": "CML found on a test? Feeling well, but afraid?",
+   "card_bn": "সিএমএল ধরা পড়েছে? শরীর ভালো, তবু চিন্তা হচ্ছে?",
+   "card_en": "CML found on a test? Feeling well, but unsure what comes next?",
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
  },
  {
@@ -493,8 +493,8 @@
    "en": "Living with CLL",
    "desc_bn": "সিএলএল ধরা পড়লে অপেক্ষা, ভয়, সংক্রমণ, কাজ, খরচ আর পরিবারকে বলা নিয়ে কী করবেন, আর কোথায় সাহায্য পাবেন।",
    "desc_en": "After a CLL diagnosis: waiting and fear, infections, work, cost and telling the family, and where to find support.",
-   "card_bn": "সিএলএল ধরা পড়েছে? চিকিৎসা নেই, শুধু অপেক্ষা?",
-   "card_en": "CLL found, and told to wait? Afraid of what comes next?",
+   "card_bn": "সিএলএল ধরা পড়েছে, আর বলা হয়েছে অপেক্ষা করতে?",
+   "card_en": "CLL found, and told to wait? Wondering what comes next?",
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
  },
  {

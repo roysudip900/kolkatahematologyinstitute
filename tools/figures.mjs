@@ -3250,12 +3250,12 @@ const TRY = {
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['boy', 'চিকিৎসা শুরু হয়নি মানে কেউ কিছু করছে না', 'সত্যি?', 'নজর রাখার সময় নিয়মিত চেকআপ আর রক্ত পরীক্ষাই চিকিৎসা। উপসর্গ, স্টেজ বা শরীর দেখে ডাক্তার ঠিক করেন কখন চিকিৎসা লাগবে।'],
             ['form', 'চিকিৎসার পর সিএলএল চিরতরে চলে যায়', 'সত্যি?', 'চিকিৎসায় সিএলএল নিয়ন্ত্রণে থাকে, রেমিশন কয়েক বছর চলতে পারে। কিন্তু ফিরে আসতে পারে, আর আবার চিকিৎসা লাগতে পারে।'],
-            ['kin', 'সংক্রমণ তো সামান্য ব্যাপার', 'সত্যি?', 'সিএলএলে সংক্রমণ ঠেকানো কঠিন হতে পারে। জ্বর বা গরম, ঠান্ডা আর কাঁপুনি লাগলে এখনই হাসপাতালে যান।']],
+            ['kin', 'সংক্রমণ নিয়ে চিন্তার কিছু নেই', 'সত্যি?', 'সিএলএলে সংক্রমণ ঠেকানো কঠিন হতে পারে। জ্বর বা গরম, ঠান্ডা আর কাঁপুনি লাগলে এখনই হাসপাতালে যান।']],
           cap: 'জ্বর, থামছে না এমন রক্ত, হাঁপ ধরা বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'No treatment yet means nobody is doing anything', 'True?', 'While you are watched, regular check-ups and blood tests are the care. Your doctor decides when treatment is needed, from your symptoms, stage and health.'],
             ['form', 'After treatment, CLL is gone for good', 'True?', 'Treatment can control CLL, and remission can last for years. But it can come back, and you may need treatment again.'],
-            ['kin', 'An infection is only a small thing', 'True?', 'With CLL, infections can be harder to fight. A fever, or feeling hot, cold and shivery, needs a hospital now.']],
+            ['kin', 'Infections are nothing to worry about', 'True?', 'With CLL, infections can be harder to fight. A fever, or feeling hot, cold and shivery, needs a hospital now.']],
           cap: 'A fever, bleeding that does not stop, breathlessness or chest pain needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +

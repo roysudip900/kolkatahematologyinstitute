@@ -1,4 +1,4 @@
-> Chronic lymphocytic leukaemia (CLL) is a slow-growing blood cancer. It cannot be cured, but it can be controlled, often for years, and many people are only watched with regular check-ups at first. Living with it means waiting, and it is normal to feel afraid, sad or tired. Tell your hematologist how you are coping as well as how your blood count is.
+> Chronic lymphocytic leukaemia (CLL) is a slow-growing blood cancer that cannot be cured but can be controlled, often for years, and many people are only watched with regular check-ups at first. Living with it means waiting, so tell your hematologist how you are coping as well as how your blood count is.
 
 She felt well, and that was the hardest part: the report said cancer, and nobody was doing anything.
 
@@ -12,9 +12,9 @@ One is told to wait, and the waiting is hard. The other has been unwell, and is 
 
 CLL affects the lymphocytes, a kind of white blood cell. Many people have no symptoms, and it is often found on a routine blood test. Others have swollen glands in the neck or under the arms, tiredness, weight loss, night sweats, or infections again and again. CLL is rare under the age of forty.
 
-It is not possible to cure CLL, but treatment can control it. You may not need treatment straight away. You are seen regularly by a doctor or nurse, and when treatment starts depends on your symptoms, the stage of the cancer and your general health. Watching closely without treatment, until signs or symptoms appear or change, is called watchful waiting. It is a plan, not neglect.
+CLL cannot be cured, but treatment can keep it under control. You may not need treatment straight away. You are seen regularly by a doctor or nurse, and when treatment starts depends on your symptoms, the stage of the cancer and your general health. Keeping a close eye on you without treatment, until something changes, is called watchful waiting. It is a plan, not neglect.
 
-When treatment is needed, the main treatments are targeted medicines. Chemotherapy is sometimes used, but less often. When the symptoms are under control, this is called remission, and it can last for years. CLL can come back, which is called relapse. It may come back slowly, and you may need treatment again, sometimes several times.
+When treatment is needed, the treatment is often a targeted medicine. Chemotherapy is sometimes used, but less often. Your doctor decides which is right for you. When the symptoms are under control, this is called remission, and it can last for years. CLL can come back, which is called relapse. It may come back slowly, and you may need treatment again, sometimes several times.
 
 [figure: lcll-path]
 
@@ -22,7 +22,7 @@ When treatment is needed, the main treatments are targeted medicines. Chemothera
 
 Hearing the word cancer is scary, and waiting with no treatment can feel worse. People often worry about pain, how they will look, who will look after the family, how to pay the bills and whether they can go on working. Feelings can change by the day or even the hour. Some fears come from rumours or wrong information. Many people feel calmer once they know the facts.
 
-It can be hard to live with CLL and know it may come back. It can help to get support from family, friends or a support group if you become anxious between appointments. The Howrah woman does not have to pretend she is fine. Sadness can ease, but if it stays and gets in the way of daily life, it may be depression. Feeling sad or hopeless for more than two weeks is a reason to tell your doctor. Some of the same signs can come from the cancer or its treatment, so the doctor needs to sort out which.
+It can be hard to live with CLL and know it may come back. If worry builds up between appointments, talking to family, friends or a support group can help. The Howrah woman does not have to pretend she is fine. Sadness can ease, but if it stays and gets in the way of daily life, it may be depression. Feeling sad or hopeless for more than two weeks is a reason to tell your doctor. Some of the same signs can come from the cancer or its treatment, so the doctor needs to sort out which.
 
 You do not have to wait for an appointment to talk to someone. Tele-MANAS, the government's toll-free mental health helpline, can be reached on 14416 or 1-800-891-4416, with support in many languages. The service says its app offers free, confidential support by text and audio, 24x7.
 
@@ -75,11 +75,11 @@ You may not need treatment straight away. Regular check-ups and blood tests are 
 
 ## Is CLL curable?
 
-It is not possible to cure CLL, but treatment can control it, and you can live with CLL for years.
+CLL cannot be cured, but treatment can keep it under control, and many people live with it for years.
 
 ## Can it come back after treatment?
 
-It can. Remission can last for years, but you may need treatment again. Your doctor does more tests to work out which treatment will work best then.
+It can. Remission can last for years, but you may need treatment again. Your doctor may do more tests to help choose the treatment.
 
 # Sources
 
