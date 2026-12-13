@@ -277,6 +277,7 @@ const chapters = JSON.parse(read('chapters/list.json'));
 const byId = Object.fromEntries(chapters.map((c) => [c.id, c]));
 for (const c of chapters) {
   if (c.parent && !byId[c.parent]) throw new Error(`${c.id}: parent "${c.parent}" is not in chapters/list.json`);
+  for (const r of c.related || []) if (!byId[r]) throw new Error(`${c.id}: related "${r}" is not in chapters/list.json`);
   PATHS[c.id] = c.parent ? `${c.parent}/${c.slug || c.id.replace(new RegExp(`^${c.parent}-`), '')}` : c.id;
 }
 const kids = (id) => chapters.filter((x) => x.parent === id);
@@ -327,6 +328,16 @@ function nextPart(c, l) {
   if (!nx) return '';
   return `<a class="nextpart" href="${url(nx.id, l)}"><span><span class="k">${l === 'bn' ? `${esc(short(root, l))}: এরপর পড়ুন` : `Next in ${esc(short(root, l))}`}</span><span class="t">${esc(partTitle(nx, l))}</span></span><span class="go">${RIGHT}</span></a>`;
 }
+// "related" in chapters/list.json (Dr. Roy, 2026-12-13): a chapter can point to other chapters, for example a disease
+// chapter to its "Living with ..." page and back. Shown as the same kind of card as "next in chapter", after it.
+function relatedCards(c, l) {
+  return (c.related || []).filter((id) => info[id] && info[id].has[l]).map((id) => {
+    const r = byId[id];
+    const living = /^living/.test(r.group || '');
+    const k = living ? (l === 'bn' ? 'এই অসুখ নিয়ে বেঁচে থাকা' : 'Living with it') : (l === 'bn' ? 'অসুখটা সম্পর্কে' : 'About the condition');
+    return `<a class="nextpart" href="${url(id, l)}"><span><span class="k">${k}</span><span class="t">${esc(r.parent ? partTitle(r, l) : r[l])}</span></span><span class="go">${RIGHT}</span></a>`;
+  }).join('');
+}
 // The old flat address of a part (/thalassemia-inheritance/) sends readers on to the new one.
 function redirectPage(to) {
   return `<!DOCTYPE html>
@@ -372,7 +383,7 @@ for (const c of chapters) {
         ? `<b>${l === 'bn' ? `লিখেছেন ${coau(co, l)} ও ${au('bn')}` : `By ${coau(co, l)} and ${au('en')}`}</b>${co[l]}: ${co.cred[l]}<br>${AUTHOR[l]}: ${CRED[l]}<br>`
         : `<b>${l === 'bn' ? `লিখেছেন ${au('bn')}` : `By ${au('en')}`}</b>${CRED[l]}<br>`) + `${l === 'bn' ? `শেষ আপডেট ${niceDate(date, 'bn')}` : `Last updated ${niceDate(date, 'en')}`}</div></div>` +
         partsNav(c, l) +
-        `<article>${b.html}</article>` + nextPart(c, l) +
+        `<article>${b.html}</article>` + nextPart(c, l) + relatedCards(c, l) +
         `<aside class="endcard">${AVATAR}<div><div class="k">${l === 'bn' ? 'লেখক' : (co ? 'Authors' : 'Author')}</div>` +
         (co ? `<div class="who">${coau(co, l)}</div><div class="cred">${co.cred[l]}</div>` : '') +
         `<div class="who">${au(l)}</div><div class="cred">${CRED[l]}</div></div></aside>` +

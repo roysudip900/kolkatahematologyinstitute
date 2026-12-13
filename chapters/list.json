@@ -233,6 +233,7 @@
  },
  {
   "id": "blood-cancers-cml",
+  "related": ["living-cml"],
   "parent": "blood-cancers",
   "bn": "রক্তের ক্যান্সার: সিএমএল",
   "en": "Blood cancers: CML",
@@ -277,6 +278,7 @@
  },
  {
   "id": "blood-cancers-cll",
+  "related": ["living-cll"],
   "parent": "blood-cancers",
   "bn": "রক্তের ক্যান্সার: সিএলএল",
   "en": "Blood cancers: CLL",
@@ -477,6 +479,7 @@
  },
  {
    "id": "living-cml",
+  "related": ["blood-cancers-cml"],
    "group": "livingc",
    "bn": "সিএমএল নিয়ে বেঁচে থাকা",
    "en": "Living with CML",
@@ -488,6 +491,7 @@
  },
  {
    "id": "living-cll",
+  "related": ["blood-cancers-cll"],
    "group": "livingc",
    "bn": "সিএলএল নিয়ে বেঁচে থাকা",
    "en": "Living with CLL",
