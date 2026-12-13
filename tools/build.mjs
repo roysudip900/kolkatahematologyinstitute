@@ -63,7 +63,7 @@ const GROUPS = [
   ['treat', 'চিকিৎসা', 'Treatments'],
   ['counselling', 'জেনেটিক কাউন্সেলিং', 'Genetic counselling'],
   // Dr. Roy, 2026-12-13: living with a long-term blood condition is its own group, after Genetic counselling.
-  ['living', 'রক্তের অসুখ নিয়ে বেঁচে থাকা', 'Living with a blood condition'],
+  ['living', 'রক্তের অসুখের সঙ্গে পথচলা', 'Walking with a blood condition'],
   // Dr. Roy, 2026-12-13: counselling for blood cancers (CML, CLL, acute leukaemia, after a transplant) is its own group.
   // Dr. Roy, 2026-12-13: "The web page is cluttered": other cancers, pregnancy and before birth share one heading.
   ['other', 'অন্যান্য সমস্যার সাথে সম্পর্কিত', 'Other conditions'],
@@ -333,7 +333,7 @@ function relatedCards(c, l) {
   return (c.related || []).filter((id) => info[id] && info[id].has[l]).map((id) => {
     const r = byId[id];
     const living = /^living/.test((r.parent ? byId[r.parent] : r).group || '');
-    const k = living ? (l === 'bn' ? 'এই অসুখ নিয়ে বেঁচে থাকা' : 'Living with it') : (l === 'bn' ? 'অসুখটা সম্পর্কে' : 'About the condition');
+    const k = living ? (l === 'bn' ? 'এই অসুখের সঙ্গে পথচলা' : 'Living with it') : (l === 'bn' ? 'অসুখটা সম্পর্কে' : 'About the condition');
     return `<a class="nextpart" href="${url(id, l)}"><span><span class="k">${k}</span><span class="t">${esc(r[l])}</span></span><span class="go">${RIGHT}</span></a>`;
   }).join('');
 }
