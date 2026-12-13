@@ -801,7 +801,7 @@ const FIG = {
       ? { s: ['রিপোর্ট', 'পরিকল্পনা', 'ওষুধ', 'চেকআপ'], loop: 'নিয়মিত রক্ত পরীক্ষা আর চেকআপ',
           cap: 'রিপোর্টের পর টিম ফেজ আর পরিকল্পনা বুঝিয়ে বলে, ওষুধ শুরু হলে নিয়মিত চেকআপ আর রক্ত পরীক্ষা চলে। সেই ফল দেখে চিকিৎসা চালানো, বদলানো না বন্ধ করা, টিম ঠিক করে। নিজে থেকে ওষুধ বন্ধ বা বদল করবেন না।' }
       : { s: ['Report', 'Plan', 'Medicine', 'Check-up'], loop: 'Regular blood tests and check-ups',
-          cap: 'After the report, the team explains the phase and the plan. Once a medicine starts, regular check-ups and blood tests follow. The team decides from the results whether to continue, change or stop. Never stop or change a medicine on your own.' };
+          cap: 'After the report, the team explains the phase and the plan. Once a medicine starts, regular check-ups and blood tests follow. Your doctor uses the results to decide what comes next. Never stop or change a medicine on your own.' };
     const xs = [44, 132, 220, 308];
     let body = '';
     xs.forEach((x, i) => {
@@ -3208,7 +3208,7 @@ const TRY = {
             ['kin', 'মন খারাপ হলে কাউকে বলার দরকার নেই', 'সত্যি?', 'দুই সপ্তাহের বেশি মন খারাপ থাকলে ডাক্তারকে বলুন। চাইলে টেলি-মানসেও কথা বলা যায়: 14416।']],
           cap: 'চিকিৎসার সময় জ্বর, থামছে না এমন রক্ত বা হঠাৎ শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['boy', 'If I feel well, I can stop the medicine', 'True?', 'The team decides from your test results whether to continue, change or stop. Never stop or change it on your own.'],
+          c: [['boy', 'If I feel well, I can stop the medicine', 'True?', 'Only your doctor decides, from your test results, if anything should change. Never stop or change it on your own.'],
             ['form', 'No symptoms means the report is wrong', 'True?', 'CML usually develops slowly and may cause no symptoms early on, so a routine blood test can find it.'],
             ['kin', 'If I feel low, I need not tell anyone', 'True?', 'If low mood lasts more than two weeks, tell your doctor. You can also talk to Tele-MANAS on 14416.']],
           cap: 'During treatment, a fever, bleeding that does not stop or sudden breathlessness needs a hospital now.' };
