@@ -3518,12 +3518,12 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['boy', 'নবজাতকের গায়ে লাল ফুটকি মানে সামান্য র‍্যাশ', 'সত্যি?', 'নবজাতকের গায়ে ছোট লাল ফুটকি বা কালশিটে প্লেটলেট কমার লক্ষণ হতে পারে। সঙ্গে সঙ্গে ডাক্তারকে জানান।'],
+          c: [['boy', 'নবজাতকের গায়ে লাল ফুটকি মানে সামান্য র‍্যাশ', 'সত্যি?', 'নবজাতকের গায়ে ছোট লাল ফুটকি প্লেটলেট কমার লক্ষণ হতে পারে। সঙ্গে সঙ্গে ডাক্তারকে জানান।'],
             ['form', 'গর্ভাবস্থায় প্লেটলেট কম মানেই এফএনএআইটি', 'সত্যি?', 'গর্ভাবস্থায় প্লেটলেট একটু কমে যাওয়া সাধারণ, আর সাধারণত সমস্যা হয় না। কোনটা হয়েছে, ডাক্তার খুঁজে বের করেন।'],
             ['kin', 'প্রথম বাচ্চার প্লেটলেট কম ছিল, পরেরবার কিছু করার নেই', 'সত্যি?', 'বিশেষজ্ঞ টিম পরের গর্ভাবস্থার যত্নের পরিকল্পনা করতে পারে। আগের বাচ্চার কথা ডাক্তারকে আগেই বলুন।']],
           cap: 'বাচ্চা কম নড়লে, বা নবজাতকের রক্ত পড়লে, ঝিমুনি আর দুধ না খেলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['boy', 'Red spots on a newborn are just a rash', 'True?', 'Tiny red spots or bruises on a newborn can be a sign of low platelets. Tell the doctor straight away.'],
+          c: [['boy', 'Red spots on a newborn are just a rash', 'True?', 'Tiny red spots on a newborn can be a sign of low platelets. Tell the doctor straight away.'],
             ['form', 'Low platelets in pregnancy always mean FNAIT', 'True?', 'Slightly low platelets are common in pregnancy and usually cause no problems. The doctor finds out which it is.'],
             ['kin', 'My first baby had low platelets, so nothing can be done next time', 'True?', 'A specialist team can plan the care for the next pregnancy. Tell your doctor about the earlier baby early.']],
           cap: 'A baby moving less, or a newborn who is bleeding, sleepy and not feeding, needs a hospital now.' };
