@@ -224,6 +224,7 @@
  },
  {
   "id": "blood-cancers",
+  "related": ["living-cancer-others"],
   "bn": "রক্তের ক্যান্সার",
   "en": "Blood cancers",
   "desc_bn": "লিউকেমিয়া, লিম্ফোমা আর মায়েলোমা কী, কোন লক্ষণে রক্ত পরীক্ষা করানো উচিত, কখন সেদিনই হাসপাতাল, আর চিকিৎসা কী করতে পারে: অনেকের চিকিৎসা হয়, কিছু সারে।",
@@ -505,6 +506,19 @@
   "desc_en": "Living with ITP: keeping watch and the worry of waiting, which activities are safe, care with painkillers, and who to talk to.",
   "card_bn": "আইটিপি নিয়ে প্রতিটা কালশিটেতে চিন্তা? বাচ্চাকে খেলতে দেবেন কি না ভাবছেন?",
   "card_en": "Worried about every bruise with ITP? Not sure if your child can play?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
+},
+ {
+  "id": "living-cancer-others",
+  "related": ["blood-cancers"],
+  "parent": "living-with-blood-disease",
+  "slug": "cancer-and-others",
+  "bn": "রক্তের অসুখের সঙ্গে পথচলা: ক্যান্সার আর আশপাশের মানুষ",
+  "en": "Living with blood conditions: cancer and the people around you",
+  "desc_bn": "ক্যান্সার ছোঁয়াচে রোগ নয়। রোগ ধরা পড়ার পর মানুষ দূরে সরে গেলে, একা লাগলে বা নিজেকে দোষী মনে হলে কী করবেন, কাকে বলবেন।",
+  "desc_en": "Cancer is not a contagious disease. What to do when people pull away after a diagnosis, when you feel alone or guilty, and who to talk to.",
+  "card_bn": "ক্যান্সার ধরা পড়ার পর আত্মীয়-প্রতিবেশী দূরে সরে গেছেন? এটা কি ছোঁয়াচে?",
+  "card_en": "People keeping their distance since the diagnosis? Is cancer catching?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
 },
  {

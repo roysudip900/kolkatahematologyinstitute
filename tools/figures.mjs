@@ -928,6 +928,28 @@ const FIG = {
         body),
     };
   },
+  'lco-path'(l) {
+    const t = l === 'bn'
+      ? { s: ['তথ্য', 'বলুন', 'দেখা', 'সাহায্য'], loop: 'একা লাগলে টিমকে বলুন',
+          cap: 'ক্যান্সার ছোঁয়াচে নয়, এটা সহজ করে বলুন, কাছের মানুষদের আসতে বলুন, আর দরকারে সাহায্য নিন। একা লাগলে চুপ না থেকে ক্যান্সার টিমকে বলুন।' }
+      : { s: ['The fact', 'Say it', 'Reach out', 'Support'], loop: 'Feeling alone? Tell the team',
+          cap: 'Cancer is not catching. Say so plainly, ask people close to you to visit, and take support when you need it. If you feel alone, tell the cancer team rather than staying quiet.' };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="lcop-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="lcop-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('lcop', 360, 140, t.cap,
+        '.lcop-n{animation:lcopa 5s ease-in-out infinite}@keyframes lcopa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.lcop-l{animation:lcopd 3s linear infinite}@keyframes lcopd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3437,6 +3459,29 @@ const TRY = {
             ['form', 'Any painkiller from the shop is fine', 'True?', 'Some painkillers can make bleeding worse. Ask your doctor before taking any.'],
             ['kin', 'Worrying about every report means I am weak', 'True?', 'Worry is common in a long illness. Telling the doctor can bring support. Tele-MANAS on 14416 can also listen.']],
           cap: 'Bleeding that will not stop, blood in vomit or stool, or a sudden severe headache after a knock needs a hospital the same day.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'lco-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['boy', 'ক্যান্সারের রোগীকে আলাদা থালা-গ্লাসে খেতে দিতে হয়', 'সত্যি?', 'ক্যান্সার ছোঁয়াচে রোগ নয়। ছুঁলে, জড়িয়ে ধরলে বা একসঙ্গে খেলে তা ছড়ায় না। চিকিৎসার জন্য আলাদা কিছু থাকলে টিমকে জিজ্ঞেস করুন।'],
+            ['form', 'বন্ধুরা দূরে সরেছে, মানে আমারই কোনো দোষ', 'সত্যি?', 'অনেকে ভয়ে বা কী বলবেন না জেনে দূরে সরেন। ক্যান্সার হওয়া আপনার দোষ নয়।'],
+            ['kin', 'কষ্টটা একা সামলাতে হবে', 'সত্যি?', 'কাছের বন্ধু, পরিবার, কাউন্সেলর বা সাপোর্ট গ্রুপের সঙ্গে কথা বলা যায়। চাইলে টেলি-মানসেও: 14416।']],
+          cap: 'জ্বর, থামছে না এমন রক্ত, বিশ্রামেও শ্বাসকষ্ট, বুকে ব্যথা বা অজ্ঞান হয়ে গেলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['boy', 'A person with cancer needs a separate plate and cup', 'True?', 'Cancer is not a contagious disease. Touching, hugging or sharing food does not spread it. Ask the team about anything particular to the treatment.'],
+            ['form', 'My friends stayed away, so it must be my fault', 'True?', 'Many people pull away out of fear or not knowing what to say. Having cancer is not your fault.'],
+            ['kin', 'I have to carry this alone', 'True?', 'You can talk to a close friend, family, a counsellor or a support group. Tele-MANAS on 14416 can also listen.']],
+          cap: 'A fever, bleeding that will not stop, breathlessness at rest, chest pain or fainting needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
