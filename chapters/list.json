@@ -476,6 +476,17 @@
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M10 30h32\" stroke=\"#126158\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M22 30l4-6 4 6z\" fill=\"#126158\"/><rect x=\"12\" y=\"18\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#D8323F\"/><rect x=\"31\" y=\"18\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#126158\"/>"
  },
  {
+   "id": "living-cml",
+   "group": "livingc",
+   "bn": "সিএমএল নিয়ে বেঁচে থাকা",
+   "en": "Living with CML",
+   "desc_bn": "ক্রনিক মায়লয়েড লিউকেমিয়া ধরা পড়লে ভয়, মন খারাপ, কাজ, খরচ আর পরিবারকে বলা নিয়ে কী করবেন, আর কোথায় সাহায্য পাবেন।",
+   "desc_en": "After a CML diagnosis: fear, low mood, work, cost and telling the family, and where to find support.",
+   "card_bn": "সিএমএল ধরা পড়েছে? শরীর ভালো, তবু ভয় লাগছে?",
+   "card_en": "CML found on a test? Feeling well, but afraid?",
+   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",
