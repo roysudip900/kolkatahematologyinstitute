@@ -1,18 +1,18 @@
-> A ferritin result marked "normal" on a lab report does not always mean your iron stores are fine. In September 2026 the American Society of Hematology raised the ferritin cut-offs used to diagnose low iron, so a result near the old line can now count as low. Your doctor reads the number together with your symptoms and your history.
+> A ferritin result marked "normal" on a report does not always mean your iron stores are fine, because new guidelines have raised the cut-offs used to diagnose low iron. Your doctor reads the number together with your symptoms and history.
 
 The report said "normal", and she was still tired all day.
 
-A woman of thirty-one in Kolkata has been tired for most of a year. Her periods are heavy. She gets out of breath on the stairs, her hair is falling, and she looks pale. Her ferritin result was inside the lab's range, so she was told her iron is normal.
+It often begins like this. A woman in her thirties has been tired for most of a year. Her periods are heavy. She gets out of breath on the stairs, her hair is falling, and she looks pale. Her ferritin result was inside the lab's range, so she was told her iron is normal.
 
 Her neighbour has a similar number, and her doctor has told her that her iron stores are low. They wonder whether one of the two reports is wrong.
 
 # What ferritin is
 
-Iron is stored in a protein called ferritin, and iron is needed to make hemoglobin. A ferritin test is a blood test that shows how much iron the body has put away. When the stores run low, the body is short of iron. This is iron deficiency, and it can come before anaemia. Symptoms can include a lack of energy, shortness of breath, a racing heart, headache and pale skin.
+Iron is stored in a protein called ferritin, and iron is needed to make hemoglobin. Doctors diagnose iron deficiency with blood tests that measure ferritin. When the stores run low, the body is short of iron. This is iron deficiency, and it can come before anaemia. Symptoms can include tiredness, breathlessness, a fast heartbeat, headache and paleness.
 
 # Why a "normal" report can still mean low iron
 
-A lab report prints a range and marks anything inside it as normal. The line that doctors use to say "this is low iron" is a different thing. ASH describes inconsistent thresholds in the past. In September 2026 the American Society of Hematology (ASH) published new guidelines on this. They say the recommended ferritin cut-offs are now higher, in every group. They say that some people who were earlier told they did not have iron deficiency may in fact have iron stores low enough to count, especially people whose ferritin was close to the old line.
+A lab report prints a range and marks anything inside it as normal. The line that doctors use to say "this is low iron" can differ from it. ASH says that cut-offs and testing were not consistent before. In September 2026 the American Society of Hematology (ASH) published new guidelines on this. They say the recommended ferritin cut-offs are now higher, in every group. Some people who were told earlier that they were not iron deficient may in fact meet the new criteria, particularly if their ferritin was close to the old line.
 
 ASH also says the line is not the same for everyone. It is set higher for people at higher risk, such as those with heavy periods, and for pregnant women who have anaemia. For adults with inflammation, such as cancer, bowel disease or an infection, ASH uses a higher line again, or a second iron test. So the same ferritin number can mean different things for different people.
 
@@ -39,7 +39,7 @@ Two doctors can read the same ferritin differently. This is a new guideline from
 
 # How the stories go on
 
-The woman in Kolkata takes her last three reports to a doctor and tells her about the periods. The doctor reads the ferritin together with her symptoms and decides what to do next. The neighbour learns that the line is not the same for everyone, which is why the two of them heard different answers.
+The woman in Kolkata takes her last three reports to a doctor and tells her about the periods. The doctor reads the ferritin together with her symptoms and decides what to do next. The neighbour learns that the line is not the same for everyone, and that another doctor or lab may read it differently.
 
 # Go to a hospital now if
 
@@ -60,7 +60,7 @@ The woman in Kolkata takes her last three reports to a doctor and tells her abou
 
 ## My ferritin is normal, so can I not be low on iron?
 
-You can. A report marks "normal" against the lab's range, and the line doctors use to call iron low can be higher than that range. Your doctor reads the result with your symptoms.
+You can. A report marks "normal" against the lab's range, and the line doctors use to call iron low can differ from that range. Your doctor reads the result with your symptoms.
 
 ## Should I start iron tablets on my own?
 
@@ -68,7 +68,7 @@ No. Iron tablets are for your doctor to advise, after finding out why the iron r
 
 ## Why did my neighbour's report give a different answer?
 
-The line is not the same for everyone. It can be higher for heavy periods, for pregnancy with anaemia, and for people with inflammation.
+The line is not the same for everyone. ASH sets it higher for heavy periods, for pregnancy with anaemia, and for people with inflammation.
 
 ## Is the new guideline already in use in India?
 

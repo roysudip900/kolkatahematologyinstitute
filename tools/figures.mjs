@@ -997,7 +997,7 @@ const FIG = {
   'ferritin-path'(l) {
     const t = l === 'bn'
       ? { s: ["ফেরিটিন", "ল্যাবের সীমা", "আপনার লক্ষণ", "ডাক্তার"], loop: "একসঙ্গে পড়ুন",
-          cap: "ফেরিটিন দেখায় আয়রনের ভাণ্ডার। রিপোর্টের সীমা আর ডাক্তারের ধরা সীমা আলাদা হতে পারে। তাই ডাক্তার সংখ্যাটা লক্ষণের সঙ্গে মিলিয়ে পড়েন।" }
+          cap: "ফেরিটিন দেখায় জমানো আয়রন। রিপোর্টের সীমা আর ডাক্তারের ধরা সীমা আলাদা হতে পারে। তাই ডাক্তার সংখ্যাটা লক্ষণের সঙ্গে মিলিয়ে পড়েন।" }
       : { s: ["Ferritin", "Lab range", "Your signs", "Doctor"], loop: "Read together",
           cap: "Ferritin shows the iron stores. The lab range and the line doctors use can differ, so the doctor reads the number with your symptoms." };
     const xs = [44, 132, 220, 308];
@@ -3608,10 +3608,10 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [["form", "রিপোর্টে নরমাল মানে আয়রন ঠিক আছে", "সত্যি?", "নরমাল লেখা হয় ল্যাবের সীমা ধরে। ডাক্তারের ধরা সীমা বেশি হতে পারে, তাই লক্ষণ মিলিয়ে পড়া হয়।"], ["kin", "দুজনের একই সংখ্যা মানে একই উত্তর", "সত্যি?", "সীমাটা সবার জন্য এক নয়। মাসিকে বেশি রক্তপাত বা অ্যানিমিয়াসহ গর্ভাবস্থায় তা বেশি হতে পারে।"], ["boy", "সংখ্যা দেখে নিজেই আয়রন শুরু করব", "সত্যি?", "আয়রন ট্যাবলেট ডাক্তার ঠিক করেন, কারণ খুঁজে দেখার পর। নিজে শুরু বা বন্ধ করবেন না।"]],
+          c: [["form", "রিপোর্টে নরমাল মানে আয়রন ঠিক আছে", "সত্যি?", "নরমাল লেখা হয় ল্যাবের সীমা ধরে। ডাক্তারের ধরা সীমা আলাদা হতে পারে, তাই লক্ষণ মিলিয়ে পড়া হয়।"], ["kin", "দুজনের একই সংখ্যা মানে একই উত্তর", "সত্যি?", "সীমাটা সবার জন্য এক নয়। মাসিকে বেশি রক্তপাত বা অ্যানিমিয়াসহ গর্ভাবস্থায় তা বেশি হতে পারে।"], ["boy", "সংখ্যা দেখে নিজেই আয়রন শুরু করব", "সত্যি?", "আয়রন ট্যাবলেট ডাক্তার ঠিক করেন, কারণ খুঁজে দেখার পর। নিজে শুরু বা বন্ধ করবেন না।"]],
           cap: "বুকে ব্যথা, বিশ্রামেও হাঁপানি বা অজ্ঞান হয়ে গেলে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [["form", "Normal on the report means my iron is fine", "True?", "Normal is marked against the lab's range. The line doctors use can be higher, so the result is read with your symptoms."], ["kin", "Same number, same answer for everyone", "True?", "The line is not the same for everyone. It can be higher with heavy periods or pregnancy with anaemia."], ["boy", "I will start iron myself from the number", "True?", "Iron tablets are for your doctor to decide, after finding the reason. Do not start or stop them yourself."]],
+          c: [["form", "Normal on the report means my iron is fine", "True?", "Normal is marked against the lab's range. The line doctors use can differ, so the result is read with your symptoms."], ["kin", "Same number, same answer for everyone", "True?", "The line is not the same for everyone. ASH sets it higher with heavy periods or pregnancy with anaemia."], ["boy", "I will start iron myself from the number", "True?", "Iron tablets are for your doctor to decide, after finding the reason. Do not start or stop them yourself."]],
           cap: "Chest pain, breathlessness at rest or fainting needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
