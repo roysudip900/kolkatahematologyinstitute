@@ -482,6 +482,32 @@
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M10 30h32\" stroke=\"#126158\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M22 30l4-6 4 6z\" fill=\"#126158\"/><rect x=\"12\" y=\"18\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#D8323F\"/><rect x=\"31\" y=\"18\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#126158\"/>"
  },
  {
+  "id": "living-thalassemia",
+  "related": ["thalassemia"],
+  "parent": "living-with-blood-disease",
+  "slug": "thalassemia",
+  "bn": "রক্তের অসুখের সঙ্গে পথচলা: থ্যালাসেমিয়া",
+  "en": "Living with blood conditions: thalassemia",
+  "desc_bn": "থ্যালাসেমিয়ায় সারা জীবনের রক্ত নেওয়া আর ওষুধের নিয়মে ক্লান্তি, নিয়ম বাদ দেওয়ার ইচ্ছে, বড়দের টিমে যাওয়া আর কার সঙ্গে কথা বলবেন।",
+  "desc_en": "Thalassemia and the lifelong routine of transfusions and medicine: feeling worn down, the wish to skip, moving to the adult team, and who to talk to.",
+  "card_bn": "থ্যালাসেমিয়ার নিয়মে ক্লান্ত? বড়দের টিমে যাওয়ার সময় হচ্ছে?",
+  "card_en": "Tired of the thalassemia routine? Moving to the adult team soon?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
+},
+ {
+  "id": "living-itp",
+  "related": ["low-platelets-itp"],
+  "parent": "living-with-blood-disease",
+  "slug": "itp",
+  "bn": "রক্তের অসুখের সঙ্গে পথচলা: আইটিপি",
+  "en": "Living with blood conditions: ITP",
+  "desc_bn": "আইটিপির সঙ্গে নজর রাখা আর অপেক্ষার দুশ্চিন্তা, কোন খেলা নিরাপদ, ব্যথার ওষুধ নিয়ে সাবধানতা আর কার সঙ্গে কথা বলবেন।",
+  "desc_en": "Living with ITP: keeping watch and the worry of waiting, which activities are safe, care with painkillers, and who to talk to.",
+  "card_bn": "আইটিপি নিয়ে প্রতিটা কালশিটেতে চিন্তা? বাচ্চাকে খেলতে দেবেন কি না ভাবছেন?",
+  "card_en": "Worried about every bruise with ITP? Not sure if your child can play?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
+},
+ {
    "id": "living-cml",
   "flat": true,
   "related": ["blood-cancers-cml"],
@@ -536,32 +562,6 @@
    "card_en": "Home after a transplant? What to report, and what to be careful about?",
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
  },
- {
-  "id": "living-thalassemia",
-  "related": ["thalassemia"],
-  "parent": "living-with-blood-disease",
-  "slug": "thalassemia",
-  "bn": "রক্তের অসুখের সঙ্গে পথচলা: থ্যালাসেমিয়া",
-  "en": "Living with blood conditions: thalassemia",
-  "desc_bn": "থ্যালাসেমিয়ায় সারা জীবনের রক্ত নেওয়া আর ওষুধের নিয়মে ক্লান্তি, নিয়ম বাদ দেওয়ার ইচ্ছে, বড়দের টিমে যাওয়া আর কার সঙ্গে কথা বলবেন।",
-  "desc_en": "Thalassemia and the lifelong routine of transfusions and medicine: feeling worn down, the wish to skip, moving to the adult team, and who to talk to.",
-  "card_bn": "থ্যালাসেমিয়ার নিয়মে ক্লান্ত? বড়দের টিমে যাওয়ার সময় হচ্ছে?",
-  "card_en": "Tired of the thalassemia routine? Moving to the adult team soon?",
-  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
-},
- {
-  "id": "living-itp",
-  "related": ["low-platelets-itp"],
-  "parent": "living-with-blood-disease",
-  "slug": "itp",
-  "bn": "রক্তের অসুখের সঙ্গে পথচলা: আইটিপি",
-  "en": "Living with blood conditions: ITP",
-  "desc_bn": "আইটিপির সঙ্গে নজর রাখা আর অপেক্ষার দুশ্চিন্তা, কোন খেলা নিরাপদ, ব্যথার ওষুধ নিয়ে সাবধানতা আর কার সঙ্গে কথা বলবেন।",
-  "desc_en": "Living with ITP: keeping watch and the worry of waiting, which activities are safe, care with painkillers, and who to talk to.",
-  "card_bn": "আইটিপি নিয়ে প্রতিটা কালশিটেতে চিন্তা? বাচ্চাকে খেলতে দেবেন কি না ভাবছেন?",
-  "card_en": "Worried about every bruise with ITP? Not sure if your child can play?",
-  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
-},
  {
   "id": "marrow",
   "coauthor": "mridha",
