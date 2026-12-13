@@ -59,9 +59,9 @@ const GROUPS = [
   ['red', 'লোহিতকণিকা ও রক্তাল্পতা', 'Red cells and anaemia'],
   ['bleed', 'রক্তপাত ও রক্ত জমাট বাঁধা', 'Bleeding and clotting'],
   ['white', 'শ্বেতকণিকা ও রক্তের ক্যান্সার', 'White cells and blood cancers'],
-  ['counselling', 'জেনেটিক কাউন্সেলিং', 'Genetic counselling'],
   ['tests', 'রক্তের পরীক্ষা', 'Blood tests'],
   ['treat', 'চিকিৎসা', 'Treatments'],
+  ['counselling', 'জেনেটিক কাউন্সেলিং', 'Genetic counselling'],
   // Dr. Roy, 2026-12-13: "The web page is cluttered": other cancers, pregnancy and before birth share one heading.
   ['other', 'অন্যান্য সমস্যার সাথে সম্পর্কিত', 'Other conditions'],
 ];
