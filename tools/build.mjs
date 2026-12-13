@@ -311,7 +311,7 @@ function partsNav(c, l) {
   const ks = kids(root.id).filter((x) => info[x.id].has[l]);
   if (!ks.length) return '';
   const rows = [root, ...ks].map((x, i) => {
-    const label = i === 0 ? (l === 'bn' ? 'গোড়ার কথা' : 'The basics') : partTitle(x, l);
+    const label = i === 0 ? (root.first && root.first[l]) || (l === 'bn' ? 'গোড়ার কথা' : 'The basics') : partTitle(x, l);
     const n = `<span class="n">${l === 'bn' ? bnNum(i + 1) : i + 1}</span>`;
     if (x.id === c.id) return `<li aria-current="page"><span class="row">${n}<span>${esc(label)}</span></span></li>`;
     return `<li><a class="row" href="${url(x.id, l)}">${n}<span>${esc(label)}</span></a></li>`;
