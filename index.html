@@ -164,6 +164,10 @@ html[data-lang="bn"] .gh{line-height:1.45}
 .card[lang="bn"] h3{line-height:1.4}
 .card .hook{position:relative;font-family:var(--serif);font-style:italic;font-size:1.13rem;line-height:1.5;color:var(--ink-2)}
 .card[lang="bn"] .hook{font-style:normal;line-height:1.75;font-size:1.08rem}
+.card{min-width:0}
+.card .tparts{position:relative;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);padding:2px 22px 2px 0}
+.card .tparts::-webkit-scrollbar{display:none}
+.card .tparts span{flex:none;white-space:nowrap;padding:4px 12px;border-radius:999px;background:var(--mint);border:1px solid var(--mint-line);color:var(--teal);font-size:.85rem;font-weight:600;line-height:1.4}
 .card .meta{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:4px;color:var(--muted);font-size:.9rem;font-weight:500}
 .card .go{width:44px;height:44px;border-radius:50%;background:var(--teal);color:var(--on-deep);display:grid;place-items:center;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .card:hover .go{transform:translateX(5px)}
