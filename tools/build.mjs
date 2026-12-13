@@ -642,8 +642,10 @@ for (const c of chapters) {
     const parts = 1 + kids(c.id).filter((x) => info[x.id].has[l]).length;
     const meta = parts > 1 ? (l === 'bn' ? `${bnNum(parts)}টি পর্ব` : `${parts} parts`)
       : has[l] ? readTime(text[l], l) : readTime(text[other], other);
+    // Tiles with parts name them, on one line that scrolls sideways (Dr. Roy, 2026-12-14). Same labels as "In this chapter".
+    const chips = parts > 1 ? `<span class="tparts">${[(c.first && c.first[l]) || (l === 'bn' ? 'গোড়ার কথা' : 'The basics'), ...kids(c.id).filter((x) => info[x.id].has[l]).map((x) => partTitle(x, l))].map((n) => `<span>${esc(n)}</span>`).join('')}</span>` : '';
     cards += `<a class="card" lang="${l}" href="${url(c.id, l)}">${ic(c.art, 'deco')}<span class="top">${ic(c.art)}<h3>${esc(c[l])}</h3></span>` +
-      `<span class="hook">${hook}</span><span class="meta"><span>${meta}</span><span class="go">${RIGHT}</span></span></a>\n`;
+      `<span class="hook">${hook}</span>${chips}<span class="meta"><span>${meta}</span><span class="go">${RIGHT}</span></span></a>\n`;
   }
 }
 if (cards) grid += `<section class="group" id="g-${g}"><h2 class="gh"><span lang="bn">${gbn}</span><span lang="en">${gen}</span></h2>\n<div class="grid">\n${cards}</div></section>\n`;
