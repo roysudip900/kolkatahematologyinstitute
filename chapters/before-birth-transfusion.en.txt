@@ -10,7 +10,7 @@ One woman is facing a treatment she has never heard of. The other wants to keep 
 
 # What goes wrong inside the womb
 
-A mother whose blood group is D negative (often called Rh negative) can make antibodies against a baby whose blood is D positive. She may have met D positive blood in an earlier pregnancy or a transfusion. The antibodies cross the placenta and break down the baby's red cells faster than the baby can make new ones. The baby becomes anaemic, and anaemia means less oxygen reaching its body.
+A mother whose blood group is D negative (often called Rh negative) can make antibodies against a baby whose blood is D positive. She may have met D positive blood in an earlier pregnancy or a transfusion. The antibodies pass through the placenta and break down the baby's red cells faster than the baby can make new ones. The baby becomes anaemic, and anaemia means less oxygen reaching its body.
 
 Anti-D is the best known. Anti-c and anti-K are two others that can cause severe anaemia in the baby. Not every baby is badly affected. The antibody level and the scans show which ones need a closer watch.
 
@@ -26,9 +26,9 @@ The scan is the main tool. It is done on the tummy, without a needle. It looks a
 
 If the scan reading stays high, the team may offer a blood transfusion for the baby through the umbilical cord. It is done at a specialist centre, by doctors trained in treating babies before birth. The team takes a small sample of the baby's blood to check the anaemia, and if blood is needed it is given in the same sitting. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
 
-The blood is prepared specially for the baby, and the blood bank needs at least a working day's notice, except in an emergency. Some babies need it more than once. Most doctors do not give it after about 34 weeks, and the team advises when the baby should be born. A baby at risk is usually delivered by 37 to 38 weeks, or earlier if the team advises.
+The blood is prepared specially for the baby, and the blood bank needs at least a working day's notice, except in an emergency. The blood treats the baby's anaemia for now. The antibodies are still there, so the team keeps watching. Some babies need it more than once. Most doctors do not give it after about 34 weeks, and the team advises when the baby should be born. A baby at risk is usually delivered by 37 to 38 weeks, or earlier if the team advises.
 
-Any procedure has risks, and they are higher if blood must be given very early in pregnancy. The team explains them to you first, and you can ask what applies to you.
+Any procedure has risks, and they are higher if blood must be given very early in pregnancy. The team explains them to you first, and you can ask what applies to you. Where you live, ask which centre does this.
 
 # After the baby is born
 
@@ -38,7 +38,7 @@ The guideline of the British Society for Haematology quotes a study of children 
 
 # Preventing it
 
-A D negative mother can be given an anti-D injection, which stops her body making antibodies. It is usually offered when the baby is D positive. Doctors give it at about 28 weeks, after the birth of a D positive baby, and after events that can mix the baby's blood with hers, such as bleeding in pregnancy, a blow to the tummy, or a miscarriage. It works only for the pregnancy it is given in, so each pregnancy needs it again. It does not help once the antibodies have formed. Your doctor decides when you need it.
+A D negative mother can be given an anti-D injection, which helps stop her body making antibodies. It is usually offered when the baby is D positive. Doctors give it at about 28 weeks, after the birth of a D positive baby, and after events that can mix the baby's blood with hers, such as bleeding in pregnancy, a blow to the tummy, or a miscarriage. It covers only the pregnancy it is given in, so each pregnancy needs it again. It does not help once the antibodies have formed. Whether you need it, for example after an early miscarriage, is for your doctor to say.
 
 If you have antibodies, a card that says so helps if you ever need a blood transfusion, because the right blood must be chosen. Before another pregnancy, a visit to a fetal medicine specialist helps you plan.
 
@@ -79,7 +79,7 @@ Ask your doctor, ideally before the next pregnancy. A fetal medicine specialist 
 
 ## Is blood in the womb safe?
 
-It is a specialist procedure with risks as well as benefits, and the team explains both before you decide. Ask your team what applies to you.
+It is a specialist procedure with risks as well as benefits, and the team explains both before you agree. Ask your team what applies to you.
 
 # Sources
 

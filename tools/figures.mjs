@@ -3563,14 +3563,14 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['form', 'ব্লাড গ্রুপ নেগেটিভ মানেই বাচ্চার অসুখ হবে', 'সত্যি?', 'সব সময় নয়। ঝুঁকি থাকে যদি বাচ্চা ডি পজিটিভ হয় আর অ্যান্টিবডি তৈরি হয়ে থাকে। ইনজেকশন অ্যান্টিবডি তৈরি হওয়া আটকাতে সাহায্য করে।'],
+          c: [['form', 'ব্লাড গ্রুপ নেগেটিভ মানেই বাচ্চার অসুখ হবে', 'সত্যি?', 'সব সময় নয়। ঝুঁকি মূলত তখনই, যখন বাচ্চা ডি পজিটিভ হয় আর অ্যান্টিবডি তৈরি হয়ে থাকে। ইনজেকশন অ্যান্টিবডি তৈরি হওয়া আটকাতে সাহায্য করে।'],
             ['boy', 'জন্মের আগে বাচ্চার জন্য কিছুই করার নেই', 'সত্যি?', 'বিশেষজ্ঞ কেন্দ্রে নাড়ির মধ্য দিয়ে বাচ্চাকে রক্ত দেওয়া যায়, বা টিম আগে জন্ম করানোর পরামর্শ দিতে পারে।'],
-            ['kin', 'অ্যান্টিবডি হয়ে গেলেও ইনজেকশনে ঠিক হয়ে যায়', 'সত্যি?', 'অ্যান্টিবডি একবার তৈরি হয়ে গেলে ইনজেকশন আর কাজ করে না। এটা তৈরি হওয়া আটকাতে দেওয়া হয়, যে গর্ভাবস্থায় দেওয়া হয় তার জন্য।']],
+            ['kin', 'অ্যান্টিবডি হয়ে গেলেও ইনজেকশনে ঠিক হয়ে যায়', 'সত্যি?', 'অ্যান্টিবডি একবার তৈরি হয়ে গেলে ইনজেকশন আর কাজ করে না। এটা তৈরি হওয়া আটকাতে দেওয়া হয়, যে গর্ভাবস্থায় দেওয়া হয় তার জন্য। কবে লাগবে, ডাক্তারকে জিজ্ঞেস করুন।']],
           cap: 'বাচ্চা কম নড়লে, বা গর্ভাবস্থায় যোনি থেকে রক্ত পড়লে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['form', 'A negative blood group means the baby will be ill', 'True?', 'Not always. There is a risk only if the baby is D positive and antibodies have formed. The injection helps stop antibodies forming.'],
+          c: [['form', 'A negative blood group means the baby will be ill', 'True?', 'Not always. The risk is mainly if the baby is D positive and antibodies have formed. The injection helps stop antibodies forming.'],
             ['boy', 'Nothing can be done for the baby before birth', 'True?', 'A specialist centre can give blood through the umbilical cord, or the team may advise an earlier birth.'],
-            ['kin', 'The injection fixes antibodies that have already formed', 'True?', 'Once antibodies have formed, the injection does not help. It is given to stop them forming, in the pregnancy it is given for.']],
+            ['kin', 'The injection fixes antibodies that have already formed', 'True?', 'Once antibodies have formed, the injection does not help. It is given to stop them forming, in the pregnancy it is given for. Ask your doctor when you need it.']],
           cap: 'A baby moving less, or bleeding from the vagina in pregnancy, needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
