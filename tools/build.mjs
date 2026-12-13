@@ -64,6 +64,8 @@ const GROUPS = [
   ['counselling', 'জেনেটিক কাউন্সেলিং', 'Genetic counselling'],
   // Dr. Roy, 2026-12-13: living with a long-term blood condition is its own group, after Genetic counselling.
   ['living', 'রক্তের অসুখ নিয়ে বেঁচে থাকা', 'Living with a blood condition'],
+  // Dr. Roy, 2026-12-13: counselling for blood cancers (CML, CLL, acute leukaemia, after a transplant) is its own group.
+  ['livingc', 'ব্লাড ক্যানসার নিয়ে বেঁচে থাকা', 'Living with blood cancer'],
   // Dr. Roy, 2026-12-13: "The web page is cluttered": other cancers, pregnancy and before birth share one heading.
   ['other', 'অন্যান্য সমস্যার সাথে সম্পর্কিত', 'Other conditions'],
 ];
