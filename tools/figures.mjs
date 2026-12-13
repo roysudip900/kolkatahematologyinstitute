@@ -3072,13 +3072,13 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['boy', 'একটা বাচ্চার অসুখ হয়েছে, পরেরটা নিশ্চয়ই ভালো হবে', 'সত্যি?', 'প্রথম বাচ্চা পরের বারের সম্ভাবনা বদলায় না। প্রতিবার গর্ভধারণ নতুন করে শুরু হয়।'],
-            ['kin', 'সন্তানসম্ভবা হলে তখন জিজ্ঞেস করলেই চলবে', 'সত্যি?', 'গর্ভধারণের আগে ডাক্তারকে বললে সময় থাকে। সন্তানসম্ভবা হয়ে থাকলে যত তাড়াতাড়ি বলুন, কারণ বাহক টেস্ট সবচেয়ে ভালো দশ সপ্তাহের আগে।'],
+            ['kin', 'সন্তানসম্ভবা হলে তখন জিজ্ঞেস করলেই চলবে', 'সত্যি?', 'গর্ভধারণের আগে ডাক্তারকে বললে সময় থাকে। সন্তানসম্ভবা হয়ে থাকলে যত তাড়াতাড়ি বলুন, কারণ বাহক টেস্ট দশ সপ্তাহের আগে করানোই ভালো।'],
             ['form', 'শুধু মায়ের টেস্ট করলেই হয়', 'সত্যি?', 'বাচ্চার থ্যালাসেমিয়া মেজর হতে জিনটা দুজনের কাছ থেকেই আসতে হয়, তাই বাবার রিপোর্টও লাগে।']],
           cap: 'বাচ্চা আগের চেয়ে কম নড়লে, মাঝরাতেও, এখনই হাসপাতালে ফোন করুন বা যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'One child has it, so the next will surely be well', 'True?', 'The first child does not change the chance for the next. Each pregnancy starts again.'],
             ['kin', 'We can ask once I am pregnant', 'True?', 'Telling the doctor before a pregnancy leaves time. If you are already pregnant, tell them as soon as you can, because the carrier test is best before ten weeks.'],
-            ['form', 'Testing the mother is enough', 'True?', 'A baby has thalassemia major only when the gene comes from both parents, so the father\'s report matters too.']],
+            ['form', 'Testing the mother is enough', 'True?', 'A baby has thalassemia major when the gene comes from both parents, so the father\'s report matters too.']],
           cap: 'If the baby moves less than usual, even in the middle of the night, call or go to the hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
