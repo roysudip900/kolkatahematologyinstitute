@@ -776,6 +776,26 @@ const FIG = {
         body),
     };
   },
+  'lbd-weights'(l) {
+    const t = l === 'bn'
+      ? { a: 'ভার', b: 'সাহায্য',
+          cap: 'হাসপাতাল, ব্যথা, ক্লান্তি আর লোকের প্রশ্ন একদিকে ভার চাপায়। পরিবার, বন্ধু, ডাক্তার আর একই অবস্থার মানুষ অন্যদিকে। সাহায্য যোগ হলে ভার সামলানো সহজ হয়।' }
+      : { a: 'The weight', b: 'Support',
+          cap: 'Hospital visits, pain, tiredness and other people\'s questions weigh on one side. Family, friends, the doctor and people in the same situation sit on the other. Support makes the weight easier to carry.' };
+    const blocks = (x, col, n, op) => Array.from({ length: n }, (_, i) =>
+      `<rect x="${x + (i % 2) * 26}" y="${-18 - Math.floor(i / 2) * 20}" width="22" height="16" rx="4" fill="${col}" opacity="${op - i * 0.08}"/>`).join('');
+    const body =
+      `<path d="M168 148h24l-12-34z" fill="${C.teal2}"/>` +
+      `<g class="lbdw-beam" style="transform-origin:180px 114px"><rect x="40" y="110" width="280" height="6" rx="3" fill="${C.teal}"/>` +
+      `<g transform="translate(60,108)">${blocks(0, C.red, 4, 0.95)}</g><g transform="translate(250,108)">${blocks(0, C.teal2, 4, 0.9)}</g></g>` +
+      T(70, 140, t.a, { size: 12.5, w: 700, fill: C.red }) + T(290, 140, t.b, { size: 12.5, w: 700, fill: C.teal2 });
+    return {
+      cap: t.cap,
+      svg: svg('lbdw', 360, 160, t.cap,
+        '.lbdw-beam{animation:lbdwt 6s ease-in-out infinite}@keyframes lbdwt{0%{transform:rotate(-8deg)}60%,100%{transform:rotate(0deg)}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3124,6 +3144,29 @@ const TRY = {
             ['form', 'What shows on the patient\'s test is in me too', 'True?', 'A test on the cancer cells looks at changes in those cells. It does not show what you were born with.'],
             ['boy', 'If I have the match test, I must donate', 'True?', 'That test only checks the match. The transplant team explains what donating involves before anyone is asked to give.']],
           cap: 'During cancer treatment, a fever, bleeding that does not stop, or sudden breathlessness needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'lbd-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['boy', 'মন খারাপ মানে আমি দুর্বল', 'সত্যি?', 'দীর্ঘদিনের অসুখ নিয়ে থাকা কঠিন, আর সাহায্য খোঁজা অসুখের যত্নের অংশ, দুর্বলতা নয়।'],
+            ['form', 'ক্লান্তি মানেই রক্তের অসুখ', 'সত্যি?', 'ক্লান্তি রক্তের অসুখ থেকেও আসতে পারে, মন খারাপ থেকেও। ডাক্তারই বলতে পারেন, তাই ইদানীং কেমন লাগছে সেটাও বলুন।'],
+            ['kin', 'কয়েক সপ্তাহ ধরে মন খারাপ থাকলে অপেক্ষা করাই ভালো', 'সত্যি?', 'অনেকে অনেকদিন অপেক্ষা করেন। অপেক্ষা না করাই ভালো, ডাক্তারকে বলুন।']],
+          cap: 'কেউ জীবন শেষ করতে চাইছেন বললে, বা নিজের ক্ষতি করেছেন, বা করতে যাচ্ছেন বললে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['boy', 'Feeling low means I am weak', 'True?', 'A long-term condition is hard to live with, and asking for support is part of looking after it, not a weakness.'],
+            ['form', 'Tiredness is always the blood condition', 'True?', 'Tiredness can come from the condition or from low mood. Only a doctor can tell, so say how you have been feeling too.'],
+            ['kin', 'If I feel low for weeks, I should wait and see', 'True?', 'Many people wait a long time. It is best not to wait: tell your doctor.']],
+          cap: 'If someone says they want to end their life, or has harmed themselves or may be about to, go to a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +

@@ -465,6 +465,17 @@
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"15\" cy=\"20\" r=\"6\" fill=\"#D8323F\"/><circle cx=\"28\" cy=\"14\" r=\"4.5\" fill=\"#D8323F\" opacity=\".6\"/><path d=\"M30 24l8 8M38 24l-8 8\" stroke=\"#126158\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"18\" cy=\"37\" r=\"5\" fill=\"#126158\"/><circle cx=\"30\" cy=\"37\" r=\"5\" fill=\"#126158\"/>"
  },
  {
+   "id": "living-with-blood-disease",
+   "group": "living",
+   "bn": "রক্তের অসুখ নিয়ে বেঁচে থাকা: মনের যত্ন",
+   "en": "Living with a blood condition: looking after the mind",
+   "desc_bn": "থ্যালাসেমিয়া, সিকল সেল বা হিমোফিলিয়া নিয়ে থাকতে গিয়ে মন খারাপ বা দুশ্চিন্তা হলে কী করবেন, কার সঙ্গে কথা বলবেন, আর কখন ডাক্তার দেখাবেন।",
+   "desc_en": "When thalassemia, sickle cell or haemophilia weighs on the mind: low mood, worry, who to talk to, and when to see a doctor.",
+   "card_bn": "অসুখ নিয়ে মন খারাপ? সারাক্ষণ ক্লান্ত, ঘুম হয় না?",
+   "card_en": "Low because of your condition? Tired all the time, not sleeping?",
+   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M10 30h32\" stroke=\"#126158\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M22 30l4-6 4 6z\" fill=\"#126158\"/><rect x=\"12\" y=\"18\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#D8323F\"/><rect x=\"31\" y=\"18\" width=\"9\" height=\"8\" rx=\"2\" fill=\"#126158\"/>"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",
