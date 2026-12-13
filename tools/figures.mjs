@@ -950,6 +950,28 @@ const FIG = {
         body),
     };
   },
+  'fnp-path'(l) {
+    const t = l === 'bn'
+      ? { s: ['আগের বাচ্চা', 'পরীক্ষা', 'পরিকল্পনা', 'জন্মের পর'], loop: 'আগে থেকে ডাক্তারকে বলুন',
+          cap: 'আগের বাচ্চার প্লেটলেট কম থাকলে ডাক্তারকে বলুন। মা-বাবার রক্ত পরীক্ষা হয়, বিশেষজ্ঞ টিম পরের গর্ভাবস্থার পরিকল্পনা করে, আর জন্মের পর বাচ্চার প্লেটলেট দেখা হয়।' }
+      : { s: ['Past baby', 'Blood tests', 'Plan', 'After birth'], loop: 'Tell your doctor early',
+          cap: 'If an earlier baby had low platelets, tell your doctor. The parents have blood tests, a specialist team plans the next pregnancy, and the baby\'s platelets are checked after birth.' };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="fnpp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="fnpp-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('fnpp', 360, 140, t.cap,
+        '.fnpp-n{animation:fnppa 5s ease-in-out infinite}@keyframes fnppa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.fnpp-l{animation:fnppd 3s linear infinite}@keyframes fnppd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3482,6 +3504,29 @@ const TRY = {
             ['form', 'My friends stayed away, so it must be my fault', 'True?', 'Many people mean well but do not know what to say. Having cancer is not your fault.'],
             ['kin', 'I have to carry this alone', 'True?', 'You can talk to a close friend, family, a counsellor or a support group. Tele-MANAS on 14416 can also listen.']],
           cap: 'A fever, bleeding that will not stop, breathlessness at rest, chest pain or fainting needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'fnp-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['boy', 'নবজাতকের গায়ে লাল ফুটকি মানে সামান্য র‍্যাশ', 'সত্যি?', 'নবজাতকের গায়ে ছোট লাল ফুটকি বা কালশিটে প্লেটলেট কমার লক্ষণ হতে পারে। সঙ্গে সঙ্গে ডাক্তারকে জানান।'],
+            ['form', 'গর্ভাবস্থায় প্লেটলেট কম মানেই এফএনএআইটি', 'সত্যি?', 'গর্ভাবস্থায় প্লেটলেট একটু কমে যাওয়া সাধারণ, আর সাধারণত সমস্যা হয় না। কোনটা হয়েছে, ডাক্তার খুঁজে বের করেন।'],
+            ['kin', 'প্রথম বাচ্চার প্লেটলেট কম ছিল, পরেরবার কিছু করার নেই', 'সত্যি?', 'বিশেষজ্ঞ টিম পরের গর্ভাবস্থার যত্নের পরিকল্পনা করতে পারে। আগের বাচ্চার কথা ডাক্তারকে আগেই বলুন।']],
+          cap: 'বাচ্চা কম নড়লে, বা নবজাতকের রক্ত পড়লে, ঝিমুনি আর দুধ না খেলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['boy', 'Red spots on a newborn are just a rash', 'True?', 'Tiny red spots or bruises on a newborn can be a sign of low platelets. Tell the doctor straight away.'],
+            ['form', 'Low platelets in pregnancy always mean FNAIT', 'True?', 'Slightly low platelets are common in pregnancy and usually cause no problems. The doctor finds out which it is.'],
+            ['kin', 'My first baby had low platelets, so nothing can be done next time', 'True?', 'A specialist team can plan the care for the next pregnancy. Tell your doctor about the earlier baby early.']],
+          cap: 'A baby moving less, or a newborn who is bleeding, sleepy and not feeding, needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
