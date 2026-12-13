@@ -498,6 +498,17 @@
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
  },
  {
+   "id": "living-acute-leukaemia",
+   "group": "livingc",
+   "bn": "অ্যাকিউট লিউকেমিয়া নিয়ে বেঁচে থাকা",
+   "en": "Living with acute leukaemia",
+   "desc_bn": "অ্যাকিউট লিউকেমিয়ার চিকিৎসার সময় হাসপাতাল, সংক্রমণ, খরচ, পড়াশোনা আর পরিবারের পাশে থাকা নিয়ে কী করবেন, আর কোথায় সাহায্য পাবেন।",
+   "desc_en": "During acute leukaemia treatment: hospital stays, infections, cost, school and work, support for the family, and where to find help.",
+   "card_bn": "অ্যাকিউট লিউকেমিয়ার চিকিৎসা চলছে? হাসপাতাল আর বাড়ির মাঝে ক্লান্ত?",
+   "card_en": "In treatment for acute leukaemia? Tired of hospital and wondering how home will cope?",
+   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",
