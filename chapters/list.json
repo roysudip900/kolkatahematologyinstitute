@@ -432,6 +432,17 @@
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDEDEE\"/><circle cx=\"20\" cy=\"26\" r=\"10\" fill=\"none\" stroke=\"#D8323F\" stroke-width=\"2.5\"/><circle cx=\"32\" cy=\"26\" r=\"10\" fill=\"none\" stroke=\"#126158\" stroke-width=\"2.5\"/>"
  },
  {
+   "id": "genetic-counselling-pregnancy",
+   "parent": "genetic-counselling",
+   "bn": "জেনেটিক কাউন্সেলিং: পরের বাচ্চার আগে",
+   "en": "Genetic counselling: planning another baby",
+   "desc_bn": "প্রথম বাচ্চার থ্যালাসেমিয়া, সিকল সেল বা হিমোফিলিয়া থাকলে পরের বাচ্চার সম্ভাবনা কত, গর্ভধারণের আগে কী করবেন, আর ইতিমধ্যে সন্তানসম্ভবা হলে কী করবেন।",
+   "desc_en": "When a first child has thalassemia, sickle cell or haemophilia: the chance for the next baby, what to do before a pregnancy, and what to do if you are already pregnant.",
+   "card_bn": "প্রথম বাচ্চার অসুখ আছে? পরের বাচ্চার আগে কী জানা দরকার?",
+   "card_en": "First child has it? What to know before the next baby.",
+   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"18\" cy=\"15\" r=\"5\" fill=\"#126158\"/><circle cx=\"34\" cy=\"15\" r=\"5\" fill=\"#126158\"/><path d=\"M26 22v6M12 28h28M12 28v5M22 28v5M32 28v5M40 28v5\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\"/><circle cx=\"12\" cy=\"38\" r=\"4.5\" fill=\"#126158\"/><circle cx=\"22\" cy=\"38\" r=\"4.5\" fill=\"#126158\"/><circle cx=\"32\" cy=\"38\" r=\"4.5\" fill=\"#126158\"/><circle cx=\"40\" cy=\"38\" r=\"4.5\" fill=\"#D8323F\"/>"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",

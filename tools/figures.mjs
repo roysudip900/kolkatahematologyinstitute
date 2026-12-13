@@ -706,6 +706,32 @@ const FIG = {
         body),
     };
   },
+  'gcp-chance'(l) {
+    const t = l === 'bn'
+      ? { p: 'দুজনেই বাহক', o: ['সুস্থ', 'বাহক', 'বাহক', 'থ্যালাসেমিয়া মেজর'], again: 'প্রতিবার গর্ভধারণ আলাদা',
+          cap: 'দুজনেই সাধারণ বিটা থ্যালাসেমিয়ার বাহক হলে, প্রতিবার গর্ভধারণে ৪-এর মধ্যে ১ সম্ভাবনা থ্যালাসেমিয়া মেজরের। আগের বাচ্চা এটা বদলায় না। অন্য ধরনের ক্ষেত্রে কাউন্সেলর আপনার পরিবারের সম্ভাবনা বলবেন।' }
+      : { p: 'Both parents are carriers', o: ['Well', 'Carrier', 'Carrier', 'Thalassemia major'], again: 'Every pregnancy starts again',
+          cap: 'When both parents carry the usual beta thalassemia gene, each pregnancy has a 1 in 4 chance of thalassemia major. An earlier child does not change it. For other types the counsellor gives your family its chance.' };
+    const who = (x, y) =>
+      `<g transform="translate(${x},${y}) scale(.7)"><circle cy="-14" r="11" fill="${C.teal}"/><path d="M-19 16c0-15 8-21 19-21s19 6 19 21z" fill="${C.teal}"/></g>`;
+    let body = who(150, 36) + who(210, 36) + T(180, 14, t.p, { size: 12.5, w: 700, fill: C.teal2 });
+    const xs = [45, 135, 225, 315];
+    xs.forEach((cx, i) => {
+      const bad = i === 3;
+      body += `<path d="M180 52V70H${cx}V86" fill="none" stroke="${C.muted}" stroke-width="1.5"/>` +
+        `<rect class="gcpc-b" style="animation-delay:${i * 1.5}s" x="${cx - 40}" y="86" width="80" height="48" rx="10" fill="${bad ? C.roseBg : C.mint}" stroke="${bad ? C.red : C.teal2}" stroke-width="2"/>`;
+      const w = t.o[i].split(' ');
+      if (w.length > 1) body += T(cx, 107, w[0], { size: 12.5, w: 700, fill: bad ? C.red : C.teal2 }) + T(cx, 124, w[1], { size: 12.5, w: 700, fill: bad ? C.red : C.teal2 });
+      else body += T(cx, 115, t.o[i], { size: 12.5, w: 700, fill: bad ? C.red : C.teal2 });
+    });
+    body += T(180, 160, t.again, { size: 12.5, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('gcpc', 360, 172, t.cap,
+        '.gcpc-b{animation:gcpcp 6s ease-in-out infinite}@keyframes gcpcp{0%,22%{stroke-width:4.5}30%,100%{stroke-width:2}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -2985,6 +3011,29 @@ const TRY = {
             ['ring', 'Two carriers cannot marry', 'True?', 'It does not stop a marriage. The counsellor explains the chance for each pregnancy, and the team supports whatever you decide.'],
             ['drop', 'My sister has thalassemia, so I have it too', 'True?', 'Only a blood test shows whether you are a carrier. Take that report to the counsellor.']],
           cap: 'Go to a hospital now if someone with sickle cell disease has severe pain, trouble breathing or a high temperature, or someone with thalassemia major is very short of breath, has a pounding heartbeat or chest pain.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'gcp-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['boy', 'একটা বাচ্চার অসুখ হয়েছে, পরেরটা নিশ্চয়ই ভালো হবে', 'সত্যি?', 'প্রথম বাচ্চা পরের বারের সম্ভাবনা বদলায় না। প্রতিবার গর্ভধারণ নতুন করে শুরু হয়।'],
+            ['kin', 'সন্তানসম্ভবা হলে তখন জিজ্ঞেস করলেই চলবে', 'সত্যি?', 'গর্ভধারণের আগে ডাক্তারকে বললে সময় থাকে। সন্তানসম্ভবা হয়ে থাকলে যত তাড়াতাড়ি বলুন, কারণ বাহক টেস্ট সবচেয়ে ভালো দশ সপ্তাহের আগে।'],
+            ['form', 'শুধু মায়ের টেস্ট করলেই হয়', 'সত্যি?', 'বাচ্চার থ্যালাসেমিয়া মেজর হতে জিনটা দুজনের কাছ থেকেই আসতে হয়, তাই বাবার রিপোর্টও লাগে।']],
+          cap: 'বাচ্চা আগের চেয়ে কম নড়লে, মাঝরাতেও, এখনই হাসপাতালে ফোন করুন বা যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['boy', 'One child has it, so the next will surely be well', 'True?', 'The first child does not change the chance for the next. Each pregnancy starts again.'],
+            ['kin', 'We can ask once I am pregnant', 'True?', 'Telling the doctor before a pregnancy leaves time. If you are already pregnant, tell them as soon as you can, because the carrier test is best before ten weeks.'],
+            ['form', 'Testing the mother is enough', 'True?', 'A baby has thalassemia major only when the gene comes from both parents, so the father\'s report matters too.']],
+          cap: 'If the baby moves less than usual, even in the middle of the night, call or go to the hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
