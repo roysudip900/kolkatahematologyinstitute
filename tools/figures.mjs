@@ -2977,12 +2977,12 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['heart', 'দুজনেই সুস্থ, তাই পরীক্ষার দরকার নেই', 'সত্যি?', 'বাহকেরা সাধারণত সুস্থ থাকেন, তাই শরীর কেমন লাগছে তা দিয়ে বোঝা যায় না। রক্ত পরীক্ষাতেই জানা যায়।'],
-            ['ring', 'দুজনেই বাহক হলে বিয়ে করা যায় না', 'সত্যি?', 'বিয়ে আটকায় না। প্রতিটা গর্ভধারণে সম্ভাবনা কতটা, কাউন্সেলর বুঝিয়ে বলেন, আর সিদ্ধান্ত নেন দুজনে মিলে।'],
+            ['ring', 'দুজনেই বাহক হলে বিয়ে করা যায় না', 'সত্যি?', 'বিয়ে আটকায় না। প্রতিটা গর্ভধারণে সম্ভাবনা কতটা, কাউন্সেলর বুঝিয়ে বলেন, আর দুজনে যা ঠিক করেন, ডাক্তারবাবুরা তার পাশে থাকেন।'],
             ['drop', 'দিদির থ্যালাসেমিয়া আছে, তাই আমারও আছে', 'সত্যি?', 'রক্ত পরীক্ষাতেই জানা যায় আপনি বাহক কিনা। সেই রিপোর্ট নিয়ে কাউন্সেলরের সঙ্গে কথা বলুন।']],
           cap: 'সিকল সেল ডিজিজে খুব ব্যথা, শ্বাসকষ্ট বা বেশি জ্বর হলে, বা থ্যালাসেমিয়া মেজরে খুব হাঁফ ধরলে, বুক ধড়ফড় করলে বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['heart', 'We are both healthy, so no test is needed', 'True?', 'Carriers are usually well, so how you feel tells you nothing. A blood test is how you find out.'],
-            ['ring', 'Two carriers cannot marry', 'True?', 'It does not stop a marriage. The counsellor explains the chance for each pregnancy, and you decide together.'],
+            ['ring', 'Two carriers cannot marry', 'True?', 'It does not stop a marriage. The counsellor explains the chance for each pregnancy, and the team supports whatever you decide.'],
             ['drop', 'My sister has thalassemia, so I have it too', 'True?', 'Only a blood test shows whether you are a carrier. Take that report to the counsellor.']],
           cap: 'Go to a hospital now if someone with sickle cell disease has severe pain, trouble breathing or a high temperature, or someone with thalassemia major is very short of breath, has a pounding heartbeat or chest pain.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
