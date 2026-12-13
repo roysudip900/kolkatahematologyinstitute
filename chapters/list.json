@@ -256,6 +256,7 @@
  },
  {
   "id": "blood-cancers-leukaemia",
+  "related": ["living-acute-leukaemia"],
   "parent": "blood-cancers",
   "bn": "রক্তের ক্যান্সার: অ্যাকিউট লিউকেমিয়া",
   "en": "Blood cancers: acute leukaemia",
@@ -503,6 +504,7 @@
  },
  {
    "id": "living-acute-leukaemia",
+  "related": ["blood-cancers-leukaemia"],
    "group": "livingc",
    "bn": "অ্যাকিউট লিউকেমিয়া নিয়ে বেঁচে থাকা",
    "en": "Living with acute leukaemia",
