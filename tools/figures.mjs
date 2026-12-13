@@ -654,6 +654,33 @@ const FIG = {
         body),
     };
   },
+  // Genetic counselling: a small family tree. One person has the condition (red); soft rings come on, one after the other,
+  // around the relatives who may be offered a test. Says only what the chapter says. No numbers.
+  'gc-tree'(l) {
+    const t = l === 'bn'
+      ? { a: ['এঁর অসুখ ধরা পড়েছে'], b: ['টেস্টের কথা', 'বলা হতে পারে'],
+          cap: 'পরিবারের একজনের জিনের অসুখ ধরা পড়লে আত্মীয়দের জন্যও তার মানে থাকতে পারে। কাউন্সেলর বোঝান পরিবারে কার টেস্টের কথা বলা হবে, আর কখন। কাউকে জোর করা হয় না।' }
+      : { a: ['Has the condition'], b: ['May be offered', 'a test'],
+          cap: 'A gene condition found in one person can matter to relatives too. The counsellor helps the family see who may be offered a test, and when. Nobody is made to take one.' };
+    const who = (x, y, fill) =>
+      `<g transform="translate(${x},${y}) scale(.85)"><circle cy="-14" r="11" fill="${fill}"/><path d="M-19 16c0-15 8-21 19-21s19 6 19 21z" fill="${fill}"/></g>`;
+    let body = `<path d="M128 44H232M180 44V80M70 80H290M70 80V98M180 80V98M290 80V98" fill="none" stroke="${C.mintLine}" stroke-width="2.5"/>`;
+    body += who(110, 44, C.teal) + who(250, 44, C.teal);
+    [70, 290].forEach((x, i) => {
+      body += `<circle class="gct-r" style="animation-delay:${i * 1.6}s" cx="${x}" cy="124" r="27" fill="none" stroke="${C.amber}" stroke-width="3.5"/>`;
+      body += who(x, 132, C.teal);
+      t.b.forEach((ln, j) => { body += T(x, 176 + j * 17, ln, { size: 12.5, w: 700, fill: C.amber }); });
+    });
+    body += who(180, 132, C.red);
+    t.a.forEach((ln, j) => { body += T(180, 176 + j * 17, ln, { size: 12.5, w: 700, fill: C.red }); });
+    return {
+      cap: t.cap,
+      svg: svg('gct', 360, 200, t.cap,
+        '.gct-r{opacity:0;animation:gctr 5s ease-in-out infinite}@keyframes gctr{0%,10%{opacity:0}30%,65%{opacity:1}90%,100%{opacity:0}}' +
+        '@media (prefers-reduced-motion:reduce){.gct-r{opacity:1}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -2887,6 +2914,29 @@ const TRY = {
             ['tube', 'Is this test to find out boy or girl?', 'True?', 'This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.'],
             ['clock', 'If the husband is away, nothing can be done', 'True?', 'If the father cannot be tested, a test of the baby can still be offered. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.']],
           cap: 'After CVS or amniocentesis, go to a hospital now for pain that does not settle, fever, heavy bleeding or fluid from the vagina, or cramping pains that come and go.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'gc-cards'(l) {
+    const ic = {
+      ring: `<circle cx="14" cy="20" r="8" fill="none" stroke="${C.red}" stroke-width="2.4"/><circle cx="26" cy="20" r="8" fill="none" stroke="${C.red}" stroke-width="2.4"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['ring', 'কাউন্সেলর বলে দেবেন কাকে বিয়ে করব', 'সত্যি?', 'কাউন্সেলর সম্ভাবনা আর টেস্টের মানে বুঝিয়ে বলেন। সিদ্ধান্ত নেন আপনি আর আপনার পরিবার।'],
+            ['form', 'কাউন্সেলিংয়ে গেলেই টেস্ট করাতেই হবে', 'সত্যি?', 'আগে আলোচনা হয়, কনসেন্ট ফর্মে সই করতে হয় টেস্টের আগে। টেস্ট না করালেও চিকিৎসা আর সহায়তা চলতে থাকে।'],
+            ['kin', 'থ্যালাসেমিয়া শুধু মায়ের দিক থেকে আসে', 'সত্যি?', 'থ্যালাসেমিয়া মেজর তখনই হয় যখন জিনটা বাবা আর মা দুজনের কাছ থেকে আসে।']],
+          cap: 'সিকল সেল ডিজিজে খুব ব্যথা, শ্বাসকষ্ট বা বেশি জ্বর হলে, বা হিমোফিলিয়ায় মাথায় বা অন্য কোথাও গুরুতর চোট লাগলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['ring', 'The counsellor tells you whom to marry', 'True?', 'The counsellor explains the chances and what a test can show. You and your family decide.'],
+            ['form', 'Going to counselling means you must take the test', 'True?', 'You talk first, and sign a consent form before any test. If you decide not to be tested, you still get care and support.'],
+            ['kin', 'Thalassemia comes only from the mother', 'True?', 'Thalassemia major comes only when the gene comes from both parents.']],
+          cap: 'Go to a hospital now if someone with sickle cell disease has severe pain, trouble breathing or a high temperature, or someone with haemophilia has a head injury or a serious injury.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +

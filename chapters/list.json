@@ -399,6 +399,17 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"26\" cy=\"28\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"27\" r=\"4.5\" fill=\"#E6F3EE\" stroke=\"#126158\" stroke-width=\"1.5\"/><path d=\"M38 10l-9 11\" stroke=\"#E39A2D\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>"
  },
  {
+   "id": "genetic-counselling",
+   "bn": "জেনেটিক কাউন্সেলিং",
+   "en": "Genetic counselling",
+   "desc_bn": "জেনেটিক কাউন্সেলর কী করেন, কার যাওয়া উচিত, সঙ্গে কী নিয়ে যাবেন, আর রক্তের অসুখ ও ক্যান্সারে জেনেটিক টেস্ট পরিবারকে কী বলে দিতে পারে।",
+   "desc_en": "What a genetic counsellor does, who should go, what to bring, and what a genetic test can and cannot tell a family about blood diseases and blood cancers.",
+   "card_bn": "পরিবারে রক্তের অসুখ ধরা পড়েছে? আর কার পরীক্ষা করানো উচিত, ভাবছেন?",
+   "card_en": "A blood disease in the family? Wondering who else should be tested?",
+   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"18\" cy=\"20\" r=\"6\" fill=\"#126158\"/><circle cx=\"34\" cy=\"20\" r=\"6\" fill=\"#126158\"/><path d=\"M8 38c0-8 5-12 10-12s10 4 10 12M24 38c0-8 5-12 10-12s10 4 10 12\" fill=\"none\" stroke=\"#126158\" stroke-width=\"2.5\"/><circle cx=\"26\" cy=\"34\" r=\"5\" fill=\"#D8323F\"/>",
+   "group": "counselling"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",
