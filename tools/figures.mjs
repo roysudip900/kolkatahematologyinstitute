@@ -3430,12 +3430,12 @@ const TRY = {
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['boy', 'আইটিপি হলে বাচ্চার সব খেলা বন্ধ', 'সত্যি?', 'কোন খেলা নিরাপদ, ডাক্তারকে জিজ্ঞেস করুন। গায়ে গায়ে লাগা খেলা এড়ানোই ভালো। নিজে ঠিক করে সব বন্ধ করবেন না।'],
             ['form', 'দোকানের যেকোনো ব্যথার ওষুধ চলবে', 'সত্যি?', 'কিছু ব্যথার ওষুধ রক্তপাত বাড়াতে পারে। কোনোটা খাওয়ার আগে ডাক্তারকে জিজ্ঞেস করুন।'],
-            ['kin', 'প্রতিটা রিপোর্ট নিয়ে চিন্তা করা মানে দুর্বলতা', 'সত্যি?', 'দীর্ঘ অসুখে দুশ্চিন্তা হওয়া স্বাভাবিক। ডাক্তারকে বললে সাহায্য মেলে। চাইলে টেলি-মানসেও কথা বলা যায়: 14416।']],
+            ['kin', 'প্রতিটা রিপোর্ট নিয়ে চিন্তা করা মানে দুর্বলতা', 'সত্যি?', 'দীর্ঘ অসুখে দুশ্চিন্তা হওয়া স্বাভাবিক। ডাক্তারকে বললে সাহায্য মিলতে পারে। চাইলে টেলি-মানসেও কথা বলা যায়: 14416।']],
           cap: 'রক্ত পড়া না থামলে, বমি বা পায়খানায় রক্ত হলে, বা আঘাতের পর হঠাৎ খুব মাথাব্যথা হলে সেদিনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'With ITP a child must stop all play', 'True?', 'Ask the doctor which activities are safe. Contact sports are best avoided. Do not decide on your own to stop all play.'],
             ['form', 'Any painkiller from the shop is fine', 'True?', 'Some painkillers can make bleeding worse. Ask your doctor before taking any.'],
-            ['kin', 'Worrying about every report means I am weak', 'True?', 'Worry is common in a long illness. Telling the doctor brings support. Tele-MANAS on 14416 can also listen.']],
+            ['kin', 'Worrying about every report means I am weak', 'True?', 'Worry is common in a long illness. Telling the doctor can bring support. Tele-MANAS on 14416 can also listen.']],
           cap: 'Bleeding that will not stop, blood in vomit or stool, or a sudden severe headache after a knock needs a hospital the same day.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
