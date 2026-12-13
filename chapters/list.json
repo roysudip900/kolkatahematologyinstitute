@@ -513,6 +513,19 @@
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
  },
  {
+   "id": "living-after-transplant",
+   "related": ["transplant"],
+   "parent": "living-with-blood-disease",
+   "slug": "after-transplant",
+   "bn": "রক্তের অসুখ নিয়ে বেঁচে থাকা: ট্রান্সপ্লান্টের পর",
+   "en": "Living with a blood condition: after a transplant",
+   "desc_bn": "স্টেম সেল বা বোন ম্যারো ট্রান্সপ্লান্টের পরের মাসগুলোয় ক্লান্তি, সংক্রমণ, জিভিএইচডি, কাজ, খরচ আর পরিবারের পাশে থাকা নিয়ে কী করবেন।",
+   "desc_en": "The months after a stem cell or bone marrow transplant: tiredness, infection care, graft versus host disease, work, cost and support for the family.",
+   "card_bn": "ট্রান্সপ্লান্টের পর বাড়ি ফিরেছেন? কী জানাবেন আর কী নিয়ে সাবধান থাকবেন?",
+   "card_en": "Home after a transplant? What to report, and what to be careful about?",
+   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
+ },
+ {
   "id": "marrow",
   "coauthor": "mridha",
   "bn": "বোন ম্যারো পরীক্ষা",
@@ -559,6 +572,7 @@
  },
  {
   "id": "transplant",
+  "related": ["living-after-transplant"],
   "bn": "বোন ম্যারো ট্রান্সপ্লান্ট",
   "en": "Bone marrow transplant",
   "desc_bn": "ট্রান্সপ্লান্ট কী আর কাদের জন্য, দাতা খোঁজা আর মিল দেখা, ধাপে ধাপে কী হয়, পরের মাসগুলোয় পরিবারের কী করতে হয়, আর ঝুঁকি।",
