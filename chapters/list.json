@@ -404,6 +404,17 @@
   "group": "other"
  },
  {
+  "id": "before-birth-transfusion",
+  "parent": "before-birth",
+  "bn": "জন্মের আগে শিশুর রক্তের সমস্যা: পেটের বাচ্চাকে রক্ত দেওয়া",
+  "en": "Blood problems in the baby before birth: transfusion in the womb",
+  "desc_bn": "মায়ের অ্যান্টিবডি বাচ্চার রক্তাল্পতা ঘটালে: স্ক্যানে কীভাবে ধরা পড়ে, নাড়ির মধ্য দিয়ে রক্ত দেওয়া মানে কী, কীভাবে সমস্যাটা আটকানো যায়, আর কখন এখনই হাসপাতালে যাবেন।",
+  "desc_en": "When a mother's antibodies make the baby anaemic: how scans find it, what blood through the umbilical cord means, how the problem can be prevented, and when to go to a hospital now.",
+  "card_bn": "অ্যান্টিবডি পজিটিভ? বাচ্চার কি পেটেই রক্ত লাগবে?",
+  "card_en": "Antibody positive? Will the baby need blood in the womb?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"26\" cy=\"28\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M26 19c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z\" fill=\"#D8323F\"/>"
+ },
+ {
   "id": "before-birth-testing",
   "parent": "before-birth",
   "coauthor": "mridha",

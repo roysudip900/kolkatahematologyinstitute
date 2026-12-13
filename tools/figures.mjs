@@ -972,6 +972,28 @@ const FIG = {
         body),
     };
   },
+  'ftw-path'(l) {
+    const t = l === 'bn'
+      ? { s: ['অ্যান্টিবডি', 'স্ক্যান', 'রক্ত দেওয়া', 'জন্মের পর'], loop: 'স্ক্যান দেখে ঠিক হয়',
+          cap: 'মায়ের রক্তে অ্যান্টিবডি পাওয়া গেলে স্ক্যানে বাচ্চার রক্তাল্পতা দেখা হয়। দরকার হলে বিশেষজ্ঞ কেন্দ্রে নাড়ির মধ্য দিয়ে বাচ্চাকে রক্ত দেওয়া হয়, আর জন্মের পরও নজর রাখা হয়।' }
+      : { s: ['Antibodies', 'Scans', 'Transfusion', 'After birth'], loop: 'Scans guide the plan',
+          cap: 'If the mother has antibodies, scans check the baby for anaemia. If needed, a specialist centre gives blood through the umbilical cord, and the baby is watched after birth.' };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="ftwp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="ftwp-l" d="M220 76C220 112 132 112 132 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(176, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('ftwp', 360, 140, t.cap,
+        '.ftwp-n{animation:ftwpa 5s ease-in-out infinite}@keyframes ftwpa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.ftwp-l{animation:ftwpd 3s linear infinite}@keyframes ftwpd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3527,6 +3549,29 @@ const TRY = {
             ['form', 'Low platelets in pregnancy always mean FNAIT', 'True?', 'Slightly low platelets are common in pregnancy and usually cause no problems. The doctor finds out which it is.'],
             ['kin', 'My first baby had low platelets, so nothing can be done next time', 'True?', 'A specialist team can plan the care for the next pregnancy. Tell your doctor about the earlier baby early.']],
           cap: 'A baby moving less, or a newborn who is bleeding, sleepy and not feeding, needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'ftw-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['form', 'ব্লাড গ্রুপ নেগেটিভ মানেই বাচ্চার অসুখ হবে', 'সত্যি?', 'সব সময় নয়। ঝুঁকি থাকে যদি বাচ্চা ডি পজিটিভ হয় আর অ্যান্টিবডি তৈরি হয়ে থাকে। ইনজেকশন অ্যান্টিবডি তৈরি হওয়া আটকাতে সাহায্য করে।'],
+            ['boy', 'জন্মের আগে বাচ্চার জন্য কিছুই করার নেই', 'সত্যি?', 'বিশেষজ্ঞ কেন্দ্রে নাড়ির মধ্য দিয়ে বাচ্চাকে রক্ত দেওয়া যায়, বা টিম আগে জন্ম করানোর পরামর্শ দিতে পারে।'],
+            ['kin', 'অ্যান্টিবডি হয়ে গেলেও ইনজেকশনে ঠিক হয়ে যায়', 'সত্যি?', 'অ্যান্টিবডি একবার তৈরি হয়ে গেলে ইনজেকশন আর কাজ করে না। এটা তৈরি হওয়া আটকাতে দেওয়া হয়, যে গর্ভাবস্থায় দেওয়া হয় তার জন্য।']],
+          cap: 'বাচ্চা কম নড়লে, বা গর্ভাবস্থায় যোনি থেকে রক্ত পড়লে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['form', 'A negative blood group means the baby will be ill', 'True?', 'Not always. There is a risk only if the baby is D positive and antibodies have formed. The injection helps stop antibodies forming.'],
+            ['boy', 'Nothing can be done for the baby before birth', 'True?', 'A specialist centre can give blood through the umbilical cord, or the team may advise an earlier birth.'],
+            ['kin', 'The injection fixes antibodies that have already formed', 'True?', 'Once antibodies have formed, the injection does not help. It is given to stop them forming, in the pregnancy it is given for.']],
+          cap: 'A baby moving less, or bleeding from the vagina in pregnancy, needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
