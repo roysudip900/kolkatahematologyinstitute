@@ -3896,10 +3896,10 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [["boy", "ফোলা গ্রন্থি মানেই ক্যানসার", "সত্যি?", "সংক্রমণেই গ্রন্থি সবচেয়ে বেশি ফোলে, আর সাধারণত এক থেকে দুই সপ্তাহে কমে। ক্যানসার বিরল কারণ।"], ["form", "ব্যথাহীন ডেলা ফেলে রাখা যায়", "সত্যি?", "ব্যথাহীন ডেলা লিম্ফোমার সবচেয়ে সাধারণ লক্ষণ। এক সপ্তাহে না কমলে ডাক্তার দেখান।"], ["kin", "অ্যান্টিবায়োটিকে সব ফোলা গ্রন্থি সারে", "সত্যি?", "ভাইরাসের সংক্রমণে অ্যান্টিবায়োটিক কাজ করে না। কারণ খুঁজে ডাক্তার চিকিৎসা ঠিক করেন।"]],
+          c: [["boy", "প্রতিটা ফোলা গ্রন্থি যক্ষ্মা", "সত্যি?", "যক্ষ্মা একটা কারণ। সংক্রমণ, লিম্ফোমা আর অন্য অসুখও একই রকম দেখাতে পারে, আর বায়োপসি দেখাতে পারে কোনটা।"], ["form", "ব্যথাহীন ডেলা ফেলে রাখা যায়", "সত্যি?", "ব্যথাহীন ডেলা লিম্ফোমার সবচেয়ে সাধারণ লক্ষণ। এক সপ্তাহে না কমলে ডাক্তার দেখান।"], ["kin", "অ্যান্টিবায়োটিকে সব ফোলা গ্রন্থি সারে", "সত্যি?", "ভাইরাসের সংক্রমণে অ্যান্টিবায়োটিক কাজ করে না। কারণ খুঁজে ডাক্তার চিকিৎসা ঠিক করেন।"]],
           cap: "গ্রন্থি ফোলার সঙ্গে গিলতে বা শ্বাস নিতে খুব কষ্ট হলে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [["boy", "Every swollen gland is cancer", "True?", "Infections are the most common cause, and the gland usually goes down within one to two weeks. Cancer is a rare cause."], ["form", "A painless lump can be left alone", "True?", "A painless lump is the most common sign of lymphoma. See a doctor if it has not gone down within a week."], ["kin", "Antibiotics cure every swollen gland", "True?", "Antibiotics do not work on viral infections. The doctor finds the cause and decides the treatment."]],
+          c: [["boy", "Every swollen gland is TB", "True?", "TB is one cause. Infections, lymphoma and other conditions can look the same, and a biopsy can show which."], ["form", "A painless lump can be left alone", "True?", "A painless lump is the most common sign of lymphoma. See a doctor if it has not gone down within a week."], ["kin", "Antibiotics cure every swollen gland", "True?", "Antibiotics do not work on viral infections. The doctor finds the cause and decides the treatment."]],
           cap: "Swollen glands with great difficulty swallowing or breathing need a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
