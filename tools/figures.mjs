@@ -994,6 +994,28 @@ const FIG = {
         body),
     };
   },
+  'pgtm-path'(l) {
+    const t = l === 'bn'
+      ? { s: ["ডিম্বাণু", "ভ্রূণ", "কোষ পরীক্ষা", "বসানো"], loop: "ডাক্তার বুঝিয়ে বলেন",
+          cap: "ল্যাবরেটরিতে ভ্রূণ তৈরি হয়, কয়েকটা কোষ পরীক্ষা হয়, অসুখ নেই এমন ভ্রূণ বসানো হয়। এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।" }
+      : { s: ["Eggs", "Embryos", "Cells tested", "Placed"], loop: "Doctor explains",
+          cap: "Embryos are made in a laboratory, a few cells are tested, and an embryo without the condition is placed. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl." };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="pgtp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="pgtp-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('pgtp', 360, 140, t.cap,
+        '.pgtp-n{animation:pgtpa 5s ease-in-out infinite}@keyframes pgtpa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.pgtp-l{animation:pgtpd 3s linear infinite}@keyframes pgtpd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3572,6 +3594,25 @@ const TRY = {
             ['boy', 'Nothing can be done for the baby before birth', 'True?', 'A specialist centre can give blood through the umbilical cord, or the team may advise an earlier birth.'],
             ['kin', 'The injection fixes antibodies that have already formed', 'True?', 'Once antibodies have formed, the injection does not help. It is given to stop them forming, in the pregnancy it is given for. Ask your doctor when you need it.']],
           cap: 'A baby moving less, or bleeding from the vagina in pregnancy, needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'pgtm-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["form", "পিজিটি-এম আর গর্ভাবস্থার পরীক্ষা একই", "সত্যি?", "না। পিজিটি-এম গর্ভধারণের আগে ল্যাবরেটরিতে ভ্রূণ দেখে। অন্যটা গর্ভাবস্থায় বাচ্চাকে দেখে।"], ["kin", "এতে সবসময় বাচ্চা হয়", "সত্যি?", "না। আইভিএফ-এ বাচ্চা হওয়ার সম্ভাবনা অনেক কিছুর ওপর নির্ভর করে। ডাক্তার বুঝিয়ে বলেন।"], ["boy", "এটা সব জায়গায় পাওয়া যায়", "সত্যি?", "না। এটা সব জায়গায় পাওয়া যায় না, আর আইন মেনে চলতে হয়। নিজের ডাক্তারকে জিজ্ঞেস করুন।"]],
+          cap: "আইভিএফ চলার সময় তীব্র পেটব্যথা, শ্বাসকষ্ট বা রক্তপাত হলে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["form", "PGT-M is the same as the test in pregnancy", "True?", "No. PGT-M looks at embryos in a laboratory before pregnancy. The other looks at the baby in pregnancy."], ["kin", "It always leads to a baby", "True?", "No. The chance of a baby with IVF depends on many things. The doctor explains."], ["boy", "It is available everywhere", "True?", "No. It is not available everywhere, and it has to follow the law. Ask your own doctor."]],
+          cap: "Severe tummy pain, trouble breathing or bleeding during IVF needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +

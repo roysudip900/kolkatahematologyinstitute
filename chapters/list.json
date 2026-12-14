@@ -427,6 +427,20 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"26\" cy=\"28\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"27\" r=\"4.5\" fill=\"#E6F3EE\" stroke=\"#126158\" stroke-width=\"1.5\"/><path d=\"M38 10l-9 11\" stroke=\"#E39A2D\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>"
  },
  {
+  "id": "before-birth-pgtm",
+  "parent": "before-birth",
+  "related": [
+  "before-birth-testing"
+  ],
+  "bn": "জন্মের আগে শিশুর রক্তের সমস্যা: গর্ভধারণের আগে ভ্রূণের পরীক্ষা",
+  "en": "Blood problems in the baby before birth: testing embryos before pregnancy",
+  "desc_bn": "দুজনেই থ্যালাসেমিয়ার বাহক? আইভিএফ-এর সঙ্গে ভ্রূণের পরীক্ষা (পিজিটি-এম) কী, ধাপগুলো কী, কী কী বলা যায় না, আর কখন এখনই হাসপাতালে যাবেন।",
+  "desc_en": "Both parents thalassemia carriers? What PGT-M (testing embryos with IVF) is, the steps, what it cannot promise, and when to go to a hospital now.",
+  "card_bn": "দুজনেই থ্যালাসেমিয়ার বাহক? গর্ভধারণের আগে কী করা যায়?",
+  "card_en": "Both carriers of thalassemia? What can be done before pregnancy?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"26\" cy=\"26\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"24\" r=\"3\" fill=\"#D8323F\"/><circle cx=\"30\" cy=\"28\" r=\"3\" fill=\"#F2A7AE\"/>"
+ },
+ {
   "id": "before-birth-platelets",
   "parent": "before-birth",
   "bn": "জন্মের আগে শিশুর রক্তের সমস্যা: শিশুর প্লেটলেট কম",
