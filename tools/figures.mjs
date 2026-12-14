@@ -1061,6 +1061,28 @@ const FIG = {
         body),
     };
   },
+  'ferritin-path'(l) {
+    const t = l === 'bn'
+      ? { s: ["ফেরিটিন", "ল্যাবের সীমা", "আপনার লক্ষণ", "ডাক্তার"], loop: "একসঙ্গে পড়ুন",
+          cap: "ফেরিটিন দেখায় জমানো আয়রন। রিপোর্টের সীমা আর ডাক্তারের ধরা সীমা আলাদা হতে পারে। তাই ডাক্তার সংখ্যাটা লক্ষণের সঙ্গে মিলিয়ে পড়েন।" }
+      : { s: ["Ferritin", "Lab range", "Your signs", "Doctor"], loop: "Read together",
+          cap: "Ferritin shows the iron stores. The lab range and the line doctors use can differ, so the doctor reads the number with your symptoms." };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="ferp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="ferp-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('ferp', 360, 140, t.cap,
+        '.ferp-n{animation:ferpa 5s ease-in-out infinite}@keyframes ferpa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.ferp-l{animation:ferpd 3s linear infinite}@keyframes ferpd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3696,6 +3718,25 @@ const TRY = {
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [["form", "Night back pain is just an old mattress", "True?", "Pain that wakes you at night, especially with tiredness, needs a doctor. It has many causes."], ["boy", "It takes a big blow to break a bone", "True?", "A weakened bone can break after a sneeze, a cough or a light fall."], ["kin", "Myeloma is only a bone disease", "True?", "It is a blood cancer of the plasma cells in the marrow. Besides the bones, it can affect the blood counts and the kidneys."]],
           cap: "Suddenly losing feeling in the arms or legs, or not being able to control urine or stool, needs a hospital now." };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'ferritin-cards'(l) {
+    const ic = {
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["form", "রিপোর্টে নরমাল মানে আয়রন ঠিক আছে", "সত্যি?", "নরমাল লেখা হয় ল্যাবের সীমা ধরে। ডাক্তারের ধরা সীমা আলাদা হতে পারে, তাই লক্ষণ মিলিয়ে পড়া হয়।"], ["kin", "দুজনের একই সংখ্যা মানে একই উত্তর", "সত্যি?", "সীমাটা সবার জন্য এক নয়। মাসিকে বেশি রক্তপাত বা অ্যানিমিয়াসহ গর্ভাবস্থায় তা বেশি হতে পারে।"], ["boy", "সংখ্যা দেখে নিজেই আয়রন শুরু করব", "সত্যি?", "আয়রন ট্যাবলেট ডাক্তার ঠিক করেন, কারণ খুঁজে দেখার পর। নিজে শুরু বা বন্ধ করবেন না।"]],
+          cap: "বুকে ব্যথা, বিশ্রামেও হাঁপানি বা অজ্ঞান হয়ে গেলে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["form", "Normal on the report means my iron is fine", "True?", "Normal is marked against the lab's range. The line doctors use can differ, so the result is read with your symptoms."], ["kin", "Same number, same answer for everyone", "True?", "The line is not the same for everyone. ASH sets it higher with heavy periods or pregnancy with anaemia."], ["boy", "I will start iron myself from the number", "True?", "Iron tablets are for your doctor to decide, after finding the reason. Do not start or stop them yourself."]],
+          cap: "Chest pain, breathlessness at rest or fainting needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
