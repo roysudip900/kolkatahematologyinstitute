@@ -3855,10 +3855,10 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [["form", "মায়েলোমা ধরা পড়া মানে ডাক্তারের কাছে সব চেপে রাখা", "সত্যি?", "দলকে বলুন আপনি কেমন বোধ করছেন, শারীরিক আর মনের কথাও। তারা পার্শ্বপ্রতিক্রিয়া সামলাতে সাহায্য করে।"], ["boy", "ফিরে এলে আর কিছু করার থাকে না", "সত্যি?", "মায়েলোমা ফিরে আসতে পারে, আর তখন আবার চিকিৎসা হয়। চেক-আপ ওই বদল ধরতে সাহায্য করে।"], ["kin", "ভয় পেলে একা সামলাতে হয়", "সত্যি?", "ভয় স্বাভাবিক। দল, পরিবার আর টেলি-মানস (14416) সাহায্য করতে পারে।"]],
+          c: [["form", "মায়েলোমা ধরা পড়া মানে ডাক্তারের কাছে সব চেপে রাখা", "সত্যি?", "দলকে বলুন আপনি কেমন বোধ করছেন, শারীরিক আর মনের কথাও। তারা পার্শ্বপ্রতিক্রিয়া সামলাতে সাহায্য করে।"], ["boy", "ফিরে এলে আর কিছু করার থাকে না", "সত্যি?", "মায়েলোমা ফিরে আসতে পারে, আর সাধারণত আবার চিকিৎসা দেওয়া যায়। চেক-আপ ওই বদল ধরতে সাহায্য করে।"], ["kin", "ভয় পেলে একা সামলাতে হয়", "সত্যি?", "ভয় স্বাভাবিক। দল, পরিবার আর টেলি-মানস (14416) সাহায্য করতে পারে।"]],
           cap: "জ্বর আর কাঁপুনি, হঠাৎ গুলিয়ে যাওয়া, বা পায়ে সাড় চলে গেলে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [["form", "With myeloma you should hide how you feel from the team", "True?", "Tell the team how you feel, in body and in mind. They help you manage side effects."], ["boy", "If it comes back, nothing more can be done", "True?", "Myeloma can come back, and then it is treated again. Check-ups help catch a change."], ["kin", "Being afraid means you must cope alone", "True?", "Fear is normal. Your team, your family and Tele-MANAS (14416) can help."]],
+          c: [["form", "With myeloma you should hide how you feel from the team", "True?", "Tell the team how you feel, in body and in mind. They help you manage side effects."], ["boy", "If it comes back, nothing more can be done", "True?", "Myeloma can come back, and treatment can usually be offered again. Check-ups help catch a change."], ["kin", "Being afraid means you must cope alone", "True?", "Fear is normal. Your team, your family and Tele-MANAS (14416) can help."]],
           cap: "Fever with shivering, sudden confusion, or sudden loss of feeling in the legs needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
