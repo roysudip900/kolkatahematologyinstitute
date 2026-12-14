@@ -1149,6 +1149,28 @@ const FIG = {
         body),
     };
   },
+  'sgl-path'(l) {
+    const t = l === 'bn'
+      ? { s: ["সংক্রমণ", "গ্রন্থি ফোলে", "বিশ্রাম", "কমে যায়"], loop: "থেকে গেলে ডাক্তার",
+          cap: "সংক্রমণে গ্রন্থি ফোলে, আর সাধারণত এক থেকে দুই সপ্তাহে কমে যায়। না কমলে, বাড়লে বা শক্ত লাগলে ডাক্তার দেখান।" }
+      : { s: ["Infection", "Glands swell", "Rest", "Settles"], loop: "If it stays: see a doctor",
+          cap: "A gland swells near an infection and usually goes down within one to two weeks. If it does not, grows or feels hard, see a doctor." };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="sglp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="sglp-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('sglp', 360, 140, t.cap,
+        '.sglp-n{animation:sglpa 5s ease-in-out infinite}@keyframes sglpa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.sglp-l{animation:sglpd 3s linear infinite}@keyframes sglpd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3860,6 +3882,25 @@ const TRY = {
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [["form", "With myeloma you should hide how you feel from the team", "True?", "Tell the team how you feel, in body and in mind. They help you manage side effects."], ["boy", "If it comes back, nothing more can be done", "True?", "Myeloma can come back, and treatment can usually be offered again. Check-ups help catch a change."], ["kin", "Being afraid means you must cope alone", "True?", "Fear is normal. Your team, your family and Tele-MANAS (14416) can help."]],
           cap: "Fever with shivering, sudden confusion, or sudden loss of feeling in the legs needs a hospital now." };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'sgl-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["boy", "ফোলা গ্রন্থি মানেই ক্যানসার", "সত্যি?", "সংক্রমণেই গ্রন্থি সবচেয়ে বেশি ফোলে, আর সাধারণত এক থেকে দুই সপ্তাহে কমে। ক্যানসার বিরল কারণ।"], ["form", "ব্যথাহীন ডেলা ফেলে রাখা যায়", "সত্যি?", "ব্যথাহীন ডেলা লিম্ফোমার সবচেয়ে সাধারণ লক্ষণ। এক সপ্তাহে না কমলে ডাক্তার দেখান।"], ["kin", "অ্যান্টিবায়োটিকে সব ফোলা গ্রন্থি সারে", "সত্যি?", "ভাইরাসের সংক্রমণে অ্যান্টিবায়োটিক কাজ করে না। কারণ খুঁজে ডাক্তার চিকিৎসা ঠিক করেন।"]],
+          cap: "গ্রন্থি ফোলার সঙ্গে গিলতে বা শ্বাস নিতে খুব কষ্ট হলে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["boy", "Every swollen gland is cancer", "True?", "Infections are the most common cause, and the gland usually goes down within one to two weeks. Cancer is a rare cause."], ["form", "A painless lump can be left alone", "True?", "A painless lump is the most common sign of lymphoma. See a doctor if it has not gone down within a week."], ["kin", "Antibiotics cure every swollen gland", "True?", "Antibiotics do not work on viral infections. The doctor finds the cause and decides the treatment."]],
+          cap: "Swollen glands with great difficulty swallowing or breathing need a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
