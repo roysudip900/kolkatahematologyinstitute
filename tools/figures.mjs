@@ -994,6 +994,73 @@ const FIG = {
         body),
     };
   },
+  'lbp-path'(l) {
+    const t = l === 'bn'
+      ? { s: ["কোমরে ব্যথা", "চলাফেরা", "কয়েক সপ্তাহ", "ডাক্তার"], loop: "লক্ষণ থাকলে আগে যান",
+          cap: "বেশির ভাগ কোমরের ব্যথা চলাফেরা চালিয়ে গেলে কয়েক সপ্তাহে সেরে যায়। না সারলে, রাতে বেশি হলে, বা ওজন কমলে আরও আগে ডাক্তার দেখান।" }
+      : { s: ["Backache", "Stay active", "Few weeks", "Doctor"], loop: "Warning signs: go sooner",
+          cap: "Most low back pain settles within weeks if you stay active. If it does not, is worse at night, or comes with weight loss, see a doctor sooner." };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="lbpp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="lbpp-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('lbpp', 360, 140, t.cap,
+        '.lbpp-n{animation:lbppa 5s ease-in-out infinite}@keyframes lbppa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.lbpp-l{animation:lbppd 3s linear infinite}@keyframes lbppd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
+  'lba-path'(l) {
+    const t = l === 'bn'
+      ? { s: ["ম্যারো", "লোহিত কণিকা", "অ্যানিমিয়া", "পরীক্ষা"], loop: "আগে ডাক্তারকে বলুন",
+          cap: "প্লাজমা কোষ ম্যারোতে ভিড় করলে লোহিত কণিকা কম তৈরি হয়। তাতে অ্যানিমিয়া, ক্লান্তি আর হাঁপানি হয়। রক্ত পরীক্ষায় তা দেখা যায়।" }
+      : { s: ["Marrow", "Red cells", "Anaemia", "Tests"], loop: "Tell the doctor early",
+          cap: "When plasma cells crowd the marrow, fewer red cells are made. That causes anaemia, tiredness and breathlessness, and a blood test shows it." };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="lbap-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="lbap-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('lbap', 360, 140, t.cap,
+        '.lbap-n{animation:lbapa 5s ease-in-out infinite}@keyframes lbapa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.lbap-l{animation:lbapd 3s linear infinite}@keyframes lbapd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
+  'lbb-bone'(l) {
+    const t = l === 'bn'
+      ? { a: 'স্বাভাবিক ম্যারো', b: 'প্লাজমা কোষ বেশি', ok: 'হাড় মজবুত', no: 'হাড় দুর্বল, ভাঙতে পারে',
+          cap: 'বোন ম্যারোর প্লাজমা কোষ বেড়ে গেলে ভিড় করে, আর হাড়ের দেয়াল ক্ষয়ে দুর্বল হয়। দুর্বল হাড় সামান্য টানেও ভেঙে যেতে পারে।' }
+      : { a: 'Usual marrow', b: 'Too many plasma cells', ok: 'strong bone', no: 'weak bone, can break',
+          cap: 'When plasma cells in the bone marrow multiply, they crowd it and the wall of the bone wears thin. A weakened bone can break after a small strain.' };
+    const dot = (x, y, d) => `<circle class="lbb-d" style="animation-delay:${d}s" cx="${x}" cy="${y}" r="4.2" fill="#7A5AD1"/>`;
+    const few = [[84, 70], [102, 96], [86, 120]];
+    const many = [[258, 62], [276, 70], [262, 84], [282, 94], [258, 104], [274, 114], [262, 126], [284, 130], [270, 98], [254, 74], [288, 112], [266, 140]];
+    let body = `<rect x="52" y="34" width="76" height="130" rx="30" fill="${C.mint}" stroke="${C.teal2}" stroke-width="7"/>` +
+      `<rect x="222" y="34" width="76" height="130" rx="30" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2.5"/>`;
+    few.forEach(([x, y], i) => { body += dot(x, y, i * 0.8); });
+    many.forEach(([x, y], i) => { body += dot(x, y, i * 0.35); });
+    body += `<path class="lbb-c" d="M224 112l22-10 10 12 22-12 18 8" fill="none" stroke="${C.red}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="90" />` +
+      T(90, 188, t.a, { size: 12.5, w: 700, fill: C.teal2 }) + T(90, 206, t.ok, { size: 12, fill: C.muted }) +
+      T(260, 188, t.b, { size: 12.5, w: 700, fill: C.red }) + T(260, 206, t.no, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('lbb', 360, 216, t.cap,
+        '.lbb-d{animation:lbbp 3.2s ease-in-out infinite}@keyframes lbbp{0%,100%{opacity:.55}50%{opacity:1}}.lbb-c{animation:lbbc 4.5s ease-in-out infinite}@keyframes lbbc{0%,30%{stroke-dashoffset:90}60%,100%{stroke-dashoffset:0}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3572,6 +3639,63 @@ const TRY = {
             ['boy', 'Nothing can be done for the baby before birth', 'True?', 'A specialist centre can give blood through the umbilical cord, or the team may advise an earlier birth.'],
             ['kin', 'The injection fixes antibodies that have already formed', 'True?', 'Once antibodies have formed, the injection does not help. It is given to stop them forming, in the pregnancy it is given for. Ask your doctor when you need it.']],
           cap: 'A baby moving less, or bleeding from the vagina in pregnancy, needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'lbp-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["form", "কোমরে ব্যথা হলে বেশ কয়েকদিন বিছানায় শুয়ে থাকাই ভালো", "সত্যি?", "না। যতটা পারেন চলাফেরা করুন। অনেকক্ষণ বিছানায় থাকা কাজে দেয় না।"], ["boy", "বয়স হলে রাতের ব্যথা স্বাভাবিক", "সত্যি?", "বিশ্রামে না কমা রাতের ব্যথা ডাক্তারকে দেখানোর কারণ। এর অনেক কারণ থাকে, আর ডাক্তার খুঁজে বের করেন।"], ["kin", "দোকানের ব্যথার ওষুধ রোজ খেলে ক্ষতি নেই", "সত্যি?", "ওষুধ সবার জন্য নিরাপদ নয়। কোনটা ঠিক, ফার্মাসিস্ট বা ডাক্তারকে জিজ্ঞেস করুন।"]],
+          cap: "দুই পায়েই দুর্বলতা বা অসাড়তা, বা মল-মূত্র আটকাতে না পারলে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["form", "Best to stay in bed for days with back pain", "True?", "No. Stay as active as you can. Long bed rest does not help."], ["boy", "Night pain is normal as you get older", "True?", "Night pain that rest does not ease is a reason to see a doctor. It has many causes, and the doctor finds out which one."], ["kin", "A chemist painkiller every day does no harm", "True?", "Painkillers are not safe for everyone. Ask a pharmacist or your doctor which one suits you."]],
+          cap: "Weakness or numbness in both legs, or not being able to control urine or stool, needs a hospital now." };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'lba-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["form", "পা ফোলা মানে শুধু শরীরে জল, টনিকেই হবে", "সত্যি?", "পা ফোলার অনেক কারণ আছে, কিডনি আর হৃদয়ও তার মধ্যে। ডাক্তার পরীক্ষা করে কারণ খোঁজেন।"], ["boy", "বয়স হলে ক্লান্ত লাগাই স্বাভাবিক", "সত্যি?", "ঘুমিয়েও না কমা ক্লান্তি অ্যানিমিয়ার লক্ষণ হতে পারে। পরীক্ষা লাগবে কি না, ডাক্তারকে জিজ্ঞেস করুন।"], ["kin", "অ্যানিমিয়া মানেই আয়রনের অভাব", "সত্যি?", "আয়রন বা ভিটামিন বি১২-এর অভাব সাধারণ কারণ, কিন্তু একমাত্র নয়। কোনটা, ডাক্তার খুঁজে বের করেন।"]],
+          cap: "হঠাৎ হাঁপানি, বুকে ব্যথা, বিভ্রান্তি, বা পায়ে দুর্বলতা এলে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["form", "Swollen feet are only water, and a tonic will fix it", "True?", "Swollen feet have many causes, including the kidneys and the heart. The doctor tests to find out which."], ["boy", "Being tired is normal at my age", "True?", "Tiredness that sleep does not fix can be a sign of anaemia. Ask your doctor whether a test is needed."], ["kin", "Anaemia always means low iron", "True?", "A lack of iron or vitamin B12 is a common cause, but not the only one. The doctor finds out which."]],
+          cap: "Sudden breathlessness, chest pain, confusion, or weakness of the legs needs a hospital now." };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'lbb-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["form", "রাতের পিঠের ব্যথা মানে শুধু পুরনো তোশক", "সত্যি?", "রাতে ঘুম ভাঙানো ব্যথা, বিশেষ করে ক্লান্তির সঙ্গে, ডাক্তারকে দেখানো দরকার। এর অনেক কারণ থাকে।"], ["boy", "হাড় ভাঙতে বড় আঘাত লাগে", "সত্যি?", "দুর্বল হাড় হাঁচি, কাশি বা হালকা পড়ে যাওয়াতেও ভাঙতে পারে।"], ["kin", "মায়েলোমা শুধু হাড়ের অসুখ", "সত্যি?", "এটা ম্যারোর প্লাজমা কোষের রক্তের ক্যান্সার। হাড় ছাড়াও রক্তের কাউন্ট আর কিডনিতে প্রভাব পড়তে পারে।"]],
+          cap: "হঠাৎ হাত বা পায়ের সাড় চলে গেলে, বা মল-মূত্র আটকাতে না পারলে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["form", "Night back pain is just an old mattress", "True?", "Pain that wakes you at night, especially with tiredness, needs a doctor. It has many causes."], ["boy", "It takes a big blow to break a bone", "True?", "A weakened bone can break after a sneeze, a cough or a light fall."], ["kin", "Myeloma is only a bone disease", "True?", "It is a blood cancer of the plasma cells in the marrow. Besides the bones, it can affect the blood counts and the kidneys."]],
+          cap: "Suddenly losing feeling in the arms or legs, or not being able to control urine or stool, needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
