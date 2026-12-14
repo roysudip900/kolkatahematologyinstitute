@@ -994,6 +994,28 @@ const FIG = {
         body),
     };
   },
+  'mtx-path'(l) {
+    const t = l === 'bn'
+      ? { s: ["চিকিৎসা", "কোষ সংগ্রহ", "কেমো", "কোষ ফেরত"], loop: "দল রক্তের গণনা দেখে",
+          cap: "আগে চিকিৎসা, তারপর নিজের স্টেম সেল সংগ্রহ, উচ্চমাত্রার কেমো, আর শেষে সেই কোষ ফেরত। হাসপাতালে দল রক্তের গণনা লক্ষ্য রাখে।" }
+      : { s: ["Treatment", "Collect", "High dose", "Cells back"], loop: "Team watches counts",
+          cap: "First treatment, then your own stem cells are collected, then high-dose chemotherapy, then the cells are given back. The team watches your blood counts in hospital." };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="mtxp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="mtxp-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('mtxp', 360, 140, t.cap,
+        '.mtxp-n{animation:mtxpa 5s ease-in-out infinite}@keyframes mtxpa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.mtxp-l{animation:mtxpd 3s linear infinite}@keyframes mtxpd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3572,6 +3594,25 @@ const TRY = {
             ['boy', 'Nothing can be done for the baby before birth', 'True?', 'A specialist centre can give blood through the umbilical cord, or the team may advise an earlier birth.'],
             ['kin', 'The injection fixes antibodies that have already formed', 'True?', 'Once antibodies have formed, the injection does not help. It is given to stop them forming, in the pregnancy it is given for. Ask your doctor when you need it.']],
           cap: 'A baby moving less, or bleeding from the vagina in pregnancy, needs a hospital now.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'mtx-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["form", "ট্রান্সপ্লান্ট মানেই ডোনার লাগবে", "সত্যি?", "নিজের কোষের ট্রান্সপ্লান্টে ডোনার লাগে না। কোষ আপনার নিজের রক্ত থেকে নেওয়া হয়।"], ["kin", "ট্রান্সপ্লান্টে মায়েলোমা চিরতরে সেরে যায়", "সত্যি?", "লক্ষ্য বাকি মায়েলোমা কোষ মারা। মায়েলোমা ফিরবে না, এমন কথা দেওয়া যায় না।"], ["boy", "ট্রান্সপ্লান্ট সবার জন্য", "সত্যি?", "না। বয়স, সাধারণ স্বাস্থ্য আর রোগের সাড়া দেখে হেমাটোলজিস্ট ঠিক করেন। না হলে অন্য চিকিৎসা আছে।"]],
+          cap: "ট্রান্সপ্লান্টের পর জ্বর, বুকে ব্যথা, হঠাৎ হাঁপানি বা থামে না এমন রক্তপাত হলে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["form", "A transplant always needs a donor", "True?", "A transplant of your own cells needs no donor. The cells come from your own blood."], ["kin", "A transplant cures myeloma for good", "True?", "It aims to kill remaining myeloma cells. It cannot promise the myeloma will not return."], ["boy", "A transplant is for everyone", "True?", "No. Your hematologist decides from your age, general health and response. If not, other treatment is used."]],
+          cap: "After a transplant, fever, chest pain, sudden breathlessness or bleeding that does not stop needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
