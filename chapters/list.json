@@ -263,7 +263,7 @@
  {
   "id": "blood-cancers-myeloma",
   "parent": "blood-cancers",
-  "related": ["low-back-pain"],
+  "related": ["low-back-pain", "blood-cancers-myeloma-transplant"],
   "bn": "রক্তের ক্যান্সার: মাল্টিপল মায়েলোমা",
   "en": "Blood cancers: multiple myeloma",
   "desc_bn": "মাল্টিপল মায়েলোমা কী, কোমর আর হাড়ের ব্যথা, রক্তে বেশি ক্যালসিয়াম, কিডনির ক্ষতি আর রক্তকণিকা কমা, কোন লক্ষণে সেদিনই হাসপাতাল, আর চিকিৎসা কী করতে পারে।",
@@ -271,6 +271,22 @@
   "card_bn": "কোমরের ব্যথা বাড়ছেই? সামান্য চাপে হাড় ভাঙল? খুব জলতেষ্টা, মাঝে মাঝে সব গুলিয়ে যায়?",
   "card_en": "Back pain that keeps getting worse? A bone that broke too easily? Very thirsty, sometimes muddled?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><ellipse cx=\"15\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#D93A4A\"/><ellipse cx=\"22.5\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#E8616D\"/><ellipse cx=\"30\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#D93A4A\"/><ellipse cx=\"37.5\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#E8616D\"/>"
+ },
+ {
+  "id": "blood-cancers-myeloma-transplant",
+  "parent": "blood-cancers",
+  "slug": "myeloma-transplant",
+  "related": [
+  "blood-cancers-myeloma",
+  "transplant"
+  ],
+  "bn": "রক্তের ক্যানসার: মায়েলোমায় নিজের কোষের ট্রান্সপ্লান্ট",
+  "en": "Blood cancers: myeloma and a transplant of your own stem cells",
+  "desc_bn": "মায়েলোমায় নিজের স্টেম সেল দিয়ে ট্রান্সপ্লান্ট কী, ধাপগুলো কী, কারা পেতে পারেন, কী হয় আর কী হয় না, আর কখন এখনই হাসপাতালে যাবেন।",
+  "desc_en": "What a transplant of your own stem cells means in myeloma, the steps, who may have it, what it can and cannot do, and when to go to a hospital now.",
+  "card_bn": "মায়েলোমায় ট্রান্সপ্লান্টের কথা শুনেছেন? ডোনার কি লাগবে?",
+  "card_en": "Told a transplant could be part of myeloma treatment? Do you need a donor?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"26\" cy=\"26\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M20 26h12M26 20v12\" stroke=\"#D8323F\" stroke-width=\"3\" stroke-linecap=\"round\"/>"
  },
  {
   "id": "blood-cancers-leukaemia",
@@ -674,7 +690,7 @@
  },
  {
   "id": "transplant",
-  "related": ["living-after-transplant"],
+  "related": ["living-after-transplant", "blood-cancers-myeloma-transplant"],
   "bn": "বোন ম্যারো ট্রান্সপ্লান্ট",
   "en": "Bone marrow transplant",
   "desc_bn": "ট্রান্সপ্লান্ট কী আর কাদের জন্য, দাতা খোঁজা আর মিল দেখা, ধাপে ধাপে কী হয়, পরের মাসগুলোয় পরিবারের কী করতে হয়, আর ঝুঁকি।",
