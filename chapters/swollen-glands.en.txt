@@ -12,7 +12,7 @@ The girl's mother wants to know when to worry. The man's wife wants to know why 
 
 Glands, also called lymph nodes (লসিকা গ্রন্থি), are small bean-shaped lumps found all over the body. You can feel them most easily in the neck, under the chin, in the armpits and in the groin. They help the body fight infection, and they swell near an infection to do it.
 
-Swollen glands are often caused by common illnesses such as colds, tonsillitis, and ear or throat infections. Sometimes they come from a viral infection such as glandular fever. The NHS says they are rarely caused by anything more serious, such as cancer of the blood (leukaemia) or of the lymph system (lymphoma).
+Most often the cause is an everyday infection: a cold, tonsillitis, or an ear or throat infection. A viral illness such as glandular fever can do it too. The NHS describes cancer of the blood (leukaemia) or of the lymph system (lymphoma) as a rare cause.
 
 [figure: sgl-path]
 
@@ -25,12 +25,12 @@ The man in Hooghly is not. His lump does not hurt, it has stayed for weeks, and 
 # See a doctor if
 
 - a swollen gland is getting bigger, or has not gone down within a week
-- it feels hard, or does not move when you press it
-- you have night sweats, or a very high temperature (you feel hot, cold or shivery)
+- it feels hard, or stays fixed in place when you press it
+- you wake drenched in sweat, or have a very high temperature with shivering
 - you have no other sign of illness or infection
 - the swelling is just above or below your collar bone
 
-If the blood report does not show a cause, see a hematologist if you have these signs. A gland that has not gone down needs a doctor before it is left for months, because if the cause is lymphoma, it can spread to other parts of the body and become harder to treat.
+If the blood report does not show a cause, see a hematologist if you have these signs. A gland that has not gone down needs a doctor before it is left for months. The NHS says that if the cause is lymphoma, finding it early means treatment is more likely to be successful.
 
 [figure: sgl-cards]
 
@@ -52,7 +52,7 @@ The man in Hooghly goes to the doctor with his wife. The doctor feels the lump, 
 
 # Go to a hospital now if
 
-- you have swollen glands and find it very difficult to swallow, or have difficulty breathing
+- the swelling comes with great trouble swallowing or breathing
 - a face, neck or arms suddenly swell
 - you have chest pain, or you faint
 
@@ -65,7 +65,7 @@ Your doctor, or a hematologist if you are referred, can answer these.
 - Do I need a biopsy, and of which gland?
 - Is a blood test needed, and what will it show?
 - Which signs should make me come back sooner?
-- Is it time to see a hematologist?
+- Should I be referred to a hematologist?
 
 # Common questions
 
@@ -79,7 +79,7 @@ Rarely. Swollen glands are usually caused by infections. Lymphoma, a cancer of t
 
 ## Do antibiotics help swollen glands?
 
-Antibiotics do not work on viral infections, which are a common cause. The doctor decides the treatment after finding the cause.
+Antibiotics do not work on viral infections, which sometimes cause swollen glands. The doctor decides the treatment after finding the cause.
 
 # Sources
 
