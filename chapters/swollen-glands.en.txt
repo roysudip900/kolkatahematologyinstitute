@@ -1,4 +1,4 @@
-> Swollen glands (lymph nodes) in the neck, armpit or groin are most often a sign that the body is fighting an infection, and they usually go down within one to two weeks. See a doctor if a gland has not gone down within a week, keeps growing, feels hard, or comes with night sweats or a high fever, because lymphoma is one rare cause.
+> Swollen glands (lymph nodes) in the neck, armpit or groin are most often a sign that the body is fighting an infection, and they usually go down within one to two weeks. See a doctor if a gland has not gone down within a week, keeps growing, feels hard, or comes with night sweats or a high fever, because the cause needs to be found.
 
 The lump came after a cold, so everyone said it would go.
 
@@ -12,7 +12,7 @@ The girl's mother wants to know when to worry. The man's wife wants to know why 
 
 Glands, also called lymph nodes (লসিকা গ্রন্থি), are small bean-shaped lumps found all over the body. You can feel them most easily in the neck, under the chin, in the armpits and in the groin. They help the body fight infection, and they swell near an infection to do it.
 
-Most often the cause is an everyday infection: a cold, tonsillitis, or an ear or throat infection. A viral illness such as glandular fever can do it too. The NHS describes cancer of the blood (leukaemia) or of the lymph system (lymphoma) as a rare cause.
+Most often the cause is an everyday infection: a cold, tonsillitis, or an ear or throat infection. A viral illness such as glandular fever can do it too. Tuberculosis, and cancer of the blood (leukaemia) or of the lymph system (lymphoma), can also cause swollen glands.
 
 [figure: sgl-path]
 
@@ -21,6 +21,12 @@ Most often the cause is an everyday infection: a cold, tonsillitis, or an ear or
 A gland swollen by infection usually feels tender or painful and goes down by itself within one to two weeks. Rest, plenty of fluids and, for pain, a painkiller your doctor or pharmacist suggests, are what is usually needed. The girl in Howrah is the usual story.
 
 The man in Hooghly is not. His lump does not hurt, it has stayed for weeks, and it comes with night sweats. A painless lump in the neck, armpit or groin is the most common sign of lymphoma. This does not mean he has it. Many things can cause it, and only the doctor can sort out which.
+
+# Not every swollen gland is tuberculosis
+
+In our part of the world, tuberculosis (TB) is a well-known cause of swollen glands, and many people with a swollen gland are given anti-TB medicine. TB can spread to the glands, and the NHS lists swollen glands among its signs. But not every swollen gland is TB. Lymphoma and other conditions can look the same, and a biopsy of the gland is what shows which one it is.
+
+TB is treated with antibiotics, usually for at least six months, and the NHS says to take the course until it is finished, even after you feel better. If your doctor starts anti-TB medicine, take it as the doctor says, and do not start it on your own. If the gland does not go down, or comes back, tell your doctor, who may want to look for the cause again.
 
 # See a doctor if
 
@@ -53,7 +59,7 @@ The man in Hooghly goes to the doctor with his wife. The doctor feels the lump, 
 # Go to a hospital now if
 
 - the swelling comes with great trouble swallowing or breathing
-- a face, neck or arms suddenly swell
+- a face, neck or arms suddenly swell, or the veins in the neck or chest stand out
 - you have chest pain, or you faint
 
 # Take these questions to your doctor
@@ -75,7 +81,7 @@ Glands swollen by an infection usually go down within one to two weeks. A gland 
 
 ## Can swollen glands be cancer?
 
-Rarely. Swollen glands are usually caused by infections. Lymphoma, a cancer of the lymph system, is one rare cause, and a painless lump that stays is a reason to see a doctor.
+Sometimes. Swollen glands are usually caused by infections, but lymphoma, a cancer of the lymph system, can cause them too. A painless lump that stays is a reason to see a doctor.
 
 ## Do antibiotics help swollen glands?
 
@@ -87,3 +93,4 @@ Antibiotics do not work on viral infections, which sometimes cause swollen gland
 - NHS: Symptoms of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/symptoms/
 - NHS: Symptoms of Hodgkin lymphoma | https://www.nhs.uk/conditions/hodgkin-lymphoma/symptoms/
 - NHS: Tests and next steps for non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/tests-and-next-steps/
+- NHS: Tuberculosis (TB) | https://www.nhs.uk/conditions/tuberculosis-tb/
