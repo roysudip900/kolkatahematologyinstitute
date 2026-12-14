@@ -1,4 +1,4 @@
-> When both parents are carriers of thalassemia, one option described before pregnancy is IVF with testing of the embryos, called PGT-M. The embryos are made in a laboratory, a few cells are tested, and an embryo tested as not having the condition is chosen to be placed in the womb. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl. It is not available everywhere, and your own doctor explains whether it applies to you.
+> When both parents are carriers of thalassemia, one option described before pregnancy is IVF with testing of the embryos, called PGT-M. The embryos are made in a laboratory, and a few cells are tested for the condition. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl. It is not available everywhere, and your own doctor explains whether it applies to you.
 
 They had been told they were both carriers, and neither of them knew what to do next.
 
@@ -12,19 +12,15 @@ Both couples want to know what exists before pregnancy, and what it involves.
 
 When both parents carry thalassemia, each pregnancy has a chance of a baby with thalassemia major. Pregnancy has its own tests: the blood test, and then a test of the baby by CVS or amniocentesis.
 
-PGT-M is a different step and it comes earlier. The letters stand for preimplantation genetic testing for a single-gene condition. It used to be called PGD. NHS describes it like this: it is similar to IVF, but the embryos are tested to check they do not have thalassaemia before they are put into the womb. The Thalassaemia International Federation review says it aims to start a pregnancy with an embryo that does not have the condition. In every test on this page, the test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
+PGT-M is a different step and it comes earlier. The letters stand for preimplantation genetic testing for a single-gene condition. It used to be called PGD. NHS describes it like this: it is similar to IVF, but the embryos are tested to check they do not have thalassaemia before they are put into the womb. In every test on this page, the test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
 
 # How it works, step by step
 
 PGT-M uses IVF. IVF means eggs are fertilised with sperm in a laboratory, and an embryo is placed in the womb. According to NHS, a full IVF cycle takes around three to six weeks, and it includes medicines to bring on eggs, a short procedure to collect the eggs, and a thin tube to place the embryo.
 
-For PGT-M there is one extra step. A few cells are taken from an embryo, in the laboratory, and these cells are tested for the condition. The review by the Thalassaemia International Federation describes this as testing a few cells taken from the egg, the fertilised egg or the embryo. It aims to place only an embryo tested as not having thalassemia major in the womb.
+For PGT-M there is one extra step. A few cells are taken from an embryo, in the laboratory, and these cells are tested for the condition. The review by the Thalassaemia International Federation describes this as testing a few cells taken from the egg, the fertilised egg or the embryo.
 
 [figure: pgtm-path]
-
-# If you already have a child with thalassemia major
-
-The Thalassaemia International Federation review describes a further use of PGT-M, called PGD-HLA. Besides finding embryos without the condition, it also finds embryos that are HLA compatible with an existing child who needs a stem cell transplant. The process is cumbersome, and it asks more of a family than PGT-M alone. Your doctor can explain whether it is possible for you. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
 
 # What it asks of a family
 

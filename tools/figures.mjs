@@ -1107,10 +1107,10 @@ const FIG = {
   },
   'pgtm-path'(l) {
     const t = l === 'bn'
-      ? { s: ["ডিম্বাণু", "ভ্রূণ", "কোষ পরীক্ষা", "বসানো"], loop: "ডাক্তার বুঝিয়ে বলেন",
-          cap: "ল্যাবরেটরিতে ভ্রূণ তৈরি হয়, কয়েকটা কোষ পরীক্ষা হয়, অসুখ নেই এমন ভ্রূণ বসানো হয়। এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।" }
-      : { s: ["Eggs", "Embryos", "Cells tested", "Placed"], loop: "Doctor explains",
-          cap: "Embryos are made in a laboratory, a few cells are tested, and an embryo without the condition is placed. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl." };
+      ? { s: ["ডিম্বাণু", "ভ্রূণ", "কোষ পরীক্ষা", "ফল"], loop: "ডাক্তার বুঝিয়ে বলেন",
+          cap: "ল্যাবরেটরিতে ভ্রূণ তৈরি হয়, কয়েকটা কোষ পরীক্ষা হয়, আর ফল ডাক্তার বুঝিয়ে বলেন। এই পরীক্ষায় শুধু রক্তের অসুখটাই দেখা হয়। বাচ্চা ছেলে না মেয়ে, তা এতে বলা হয় না।" }
+      : { s: ["Eggs", "Embryos", "Cells tested", "Result"], loop: "Doctor explains",
+          cap: "Embryos are made in a laboratory, a few cells are tested for the condition, and your doctor explains the result. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl." };
     const xs = [44, 132, 220, 308];
     let body = '';
     xs.forEach((x, i) => {
