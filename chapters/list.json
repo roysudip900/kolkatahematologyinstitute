@@ -589,6 +589,22 @@
    "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/><path d=\"M14 36c8 6 16 6 24 0\" stroke=\"#126158\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/>"
  },
  {
+  "id": "living-myeloma",
+  "related": [
+   "low-back-pain",
+   "low-back-pain-treatment"
+  ],
+  "parent": "living-with-blood-disease",
+  "slug": "myeloma",
+  "bn": "রক্তের অসুখের সঙ্গে পথচলা: মায়েলোমা",
+  "en": "Living with blood conditions: myeloma",
+  "desc_bn": "মায়েলোমা ধরা পড়ার পর ভয় আর আশা, চিকিৎসার দল, কাজ আর খরচ, পরিবারকে বলা, আর কোথায় সাহায্য পাবেন।",
+  "desc_en": "After a myeloma diagnosis: fear and hope, the care team, work and cost, telling the family, and where to find support.",
+  "card_bn": "মায়েলোমা ধরা পড়েছে? সামনের দিনগুলো কেমন হবে ভাবছেন?",
+  "card_en": "Told you have myeloma? Wondering how your days will go?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/>"
+ },
+ {
    "id": "living-after-transplant",
    "related": ["transplant"],
    "parent": "living-with-blood-disease",

@@ -1127,6 +1127,28 @@ const FIG = {
         body),
     };
   },
+  'lmy-path'(l) {
+    const t = l === 'bn'
+      ? { s: ["দল", "চিকিৎসা", "চেক-আপ", "দিনযাপন"], loop: "ফিরলে আবার চিকিৎসা",
+          cap: "একটা দল আপনার জন্য পরিকল্পনা করে, চিকিৎসা চলে, চেক-আপে দেখা হয় কেমন আছেন, আর আপনি নিজের দিনগুলো নিয়ে এগোন। মায়েলোমা ফিরলে আবার চিকিৎসা হয়।" }
+      : { s: ["Team", "Treatment", "Check-ups", "Your days"], loop: "If it returns, treat again",
+          cap: "A team makes a plan for you, treatment goes on, check-ups show how you are doing, and you carry on with your days. If myeloma returns, treatment can start again." };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="lmyp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="lmyp-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('lmyp', 360, 140, t.cap,
+        '.lmyp-n{animation:lmypa 5s ease-in-out infinite}@keyframes lmypa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.lmyp-l{animation:lmypd 3s linear infinite}@keyframes lmypd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3819,6 +3841,25 @@ const TRY = {
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [["boy", "Sudden confusion is normal at an older age", "True?", "Sudden confusion can have many causes, and high calcium in the blood is one. See a doctor the same day."], ["form", "High calcium in the blood means strong bones", "True?", "In myeloma, bone wears away and its calcium can enter the blood. The bone becomes weaker."], ["kin", "Myeloma does not affect the kidneys", "True?", "Protein made by myeloma cells and high calcium can both damage the kidneys. Blood and urine tests show it."]],
           cap: "Sudden confusion, very little urine, or sudden weakness of the legs needs a hospital now." };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'lmy-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["form", "মায়েলোমা ধরা পড়া মানে ডাক্তারের কাছে সব চেপে রাখা", "সত্যি?", "দলকে বলুন আপনি কেমন বোধ করছেন, শারীরিক আর মনের কথাও। তারা পার্শ্বপ্রতিক্রিয়া সামলাতে সাহায্য করে।"], ["boy", "ফিরে এলে আর কিছু করার থাকে না", "সত্যি?", "মায়েলোমা ফিরে আসতে পারে, আর সাধারণত আবার চিকিৎসা দেওয়া যায়। চেক-আপ ওই বদল ধরতে সাহায্য করে।"], ["kin", "ভয় পেলে একা সামলাতে হয়", "সত্যি?", "ভয় স্বাভাবিক। দল, পরিবার আর টেলি-মানস (14416) সাহায্য করতে পারে।"]],
+          cap: "জ্বর আর কাঁপুনি, হঠাৎ গুলিয়ে যাওয়া, বা পায়ে সাড় চলে গেলে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["form", "With myeloma you should hide how you feel from the team", "True?", "Tell the team how you feel, in body and in mind. They help you manage side effects."], ["boy", "If it comes back, nothing more can be done", "True?", "Myeloma can come back, and treatment can usually be offered again. Check-ups help catch a change."], ["kin", "Being afraid means you must cope alone", "True?", "Fear is normal. Your team, your family and Tele-MANAS (14416) can help."]],
+          cap: "Fever with shivering, sudden confusion, or sudden loss of feeling in the legs needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
