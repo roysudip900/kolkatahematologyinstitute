@@ -3608,10 +3608,10 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [["form", "ট্রান্সপ্লান্ট মানেই ডোনার লাগবে", "সত্যি?", "নিজের কোষের ট্রান্সপ্লান্টে ডোনার লাগে না। কোষ আপনার নিজের রক্ত থেকে নেওয়া হয়।"], ["kin", "ট্রান্সপ্লান্টে মায়েলোমা চিরতরে সেরে যায়", "সত্যি?", "লক্ষ্য বাকি মায়েলোমা কোষ মারা। মায়েলোমা ফিরবে না, এমন কথা দেওয়া যায় না।"], ["boy", "ট্রান্সপ্লান্ট সবার জন্য", "সত্যি?", "না। বয়স, সাধারণ স্বাস্থ্য আর রোগের সাড়া দেখে হেমাটোলজিস্ট ঠিক করেন। না হলে অন্য চিকিৎসা আছে।"]],
+          c: [["form", "ট্রান্সপ্লান্ট মানেই ডোনার লাগবে", "সত্যি?", "নিজের কোষের ট্রান্সপ্লান্টে ডোনার লাগে না। কোষ আপনার নিজের রক্ত থেকে নেওয়া হয়।"], ["kin", "ট্রান্সপ্লান্ট হলে মায়েলোমা আর ফিরবে না", "সত্যি?", "লক্ষ্য বাকি মায়েলোমা কোষ মারা। মায়েলোমা ফিরবে না, এমন কথা দেওয়া যায় না।"], ["boy", "ট্রান্সপ্লান্ট সবার জন্য", "সত্যি?", "না। বয়স, সাধারণ স্বাস্থ্য আর অন্য বিষয় দেখে ডাক্তার ঠিক করেন। না হলে অন্য চিকিৎসা আছে।"]],
           cap: "ট্রান্সপ্লান্টের পর জ্বর, বুকে ব্যথা, হঠাৎ হাঁপানি বা থামে না এমন রক্তপাত হলে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [["form", "A transplant always needs a donor", "True?", "A transplant of your own cells needs no donor. The cells come from your own blood."], ["kin", "A transplant cures myeloma for good", "True?", "It aims to kill remaining myeloma cells. It cannot promise the myeloma will not return."], ["boy", "A transplant is for everyone", "True?", "No. Your hematologist decides from your age, general health and response. If not, other treatment is used."]],
+          c: [["form", "A transplant always needs a donor", "True?", "A transplant of your own cells needs no donor. The cells come from your own blood."], ["kin", "A transplant means the myeloma will not come back", "True?", "It aims to kill remaining myeloma cells. It cannot promise the myeloma will not return."], ["boy", "A transplant is for everyone", "True?", "No. Your doctor decides from your age, general health and other factors. If not, other treatment is used."]],
           cap: "After a transplant, fever, chest pain, sudden breathlessness or bleeding that does not stop needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
