@@ -22,6 +22,12 @@ A gland swollen by infection usually feels tender or painful and goes down by it
 
 The man in Hooghly is not. His lump does not hurt, it has stayed for weeks, and it comes with night sweats. A painless lump in the neck, armpit or groin is the most common sign of lymphoma. This does not mean he has it. Many things can cause it, and only the doctor can sort out which.
 
+# Fever, night sweats and weight loss
+
+Doctors have a name for three signs that can come with lymphoma: fever for no known reason, drenching night sweats, and weight loss for no known reason. Together they are called B symptoms. Drenching means the pillow or sheet is wet and you wake up cold. For the weight loss, the National Cancer Institute counts loss over the past six months, with no diet and no illness to explain it.
+
+Any one of these can have another cause, and they overlap with tuberculosis, which also brings fever, night sweats and weight loss. So they do not prove lymphoma. But with a swollen gland that stays, they may be suggestive of lymphoma, and they are a reason to see a doctor soon. Tell the doctor which you have noticed, and since when.
+
 # Not every swollen gland is tuberculosis
 
 In our part of the world, tuberculosis (TB) is a well-known cause of swollen glands, and many people with a swollen gland are given anti-TB medicine. TB can spread to the glands, and the NHS lists swollen glands among its signs. But not every swollen gland is TB. Lymphoma and other conditions can look the same, and a biopsy of the gland can show which one it is. Your doctor decides whether a biopsy is needed.
@@ -45,10 +51,6 @@ If the blood report does not show a cause, see a hematologist if you have these 
 The doctor asks about your symptoms and feels for lumps in the neck, armpit and groin. You may have a blood test. If lymphoma is a possibility, you are sent to a specialist for more tests. This does not definitely mean you have cancer.
 
 The main test is a biopsy. A sample of the affected gland (lymph node) is taken and checked for signs of cancer. It can be part or all of the node, or a sample taken with a thin needle, usually with an anaesthetic so you feel no pain. Results usually come within about two weeks, and a specialist explains them.
-
-# Where this chapter goes next
-
-The next pages in this chapter explain lymphoma, the cancer of the lymph glands, in more detail.
 
 # How the stories go on
 
@@ -94,3 +96,4 @@ Antibiotics do not work on viral infections, which sometimes cause swollen gland
 - NHS: Symptoms of Hodgkin lymphoma | https://www.nhs.uk/conditions/hodgkin-lymphoma/symptoms/
 - NHS: Tests and next steps for non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/tests-and-next-steps/
 - NHS: Tuberculosis (TB) | https://www.nhs.uk/conditions/tuberculosis-tb/
+- National Cancer Institute: Adult Non-Hodgkin Lymphoma Treatment, Patient Version | https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq
