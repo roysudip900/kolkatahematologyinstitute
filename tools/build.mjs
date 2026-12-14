@@ -617,6 +617,8 @@ if(!calm&&'IntersectionObserver' in window){
     // "flat": true in chapters/list.json makes the redirect even when the old page is not in the repository (live pages are built by the Action).
     const old = l === 'en' ? `en/${c.id}/index.html` : `${c.id}/index.html`;
     if (PATHS[c.id] !== c.id && (c.flat || existsSync(join(ROOT, old)))) { mkdirSync(join(ROOT, dirname(old)), { recursive: true }); writeFileSync(join(ROOT, old), redirectPage(url(c.id, l))); }
+    // "was": ["old/path"] in chapters/list.json writes a redirect at each retired address (and its /en/ twin) to this page.
+    for (const w of c.was || []) { const wo = l === 'en' ? `en/${w}/index.html` : `${w}/index.html`; mkdirSync(join(ROOT, dirname(wo)), { recursive: true }); writeFileSync(join(ROOT, wo), redirectPage(url(c.id, l))); }
     mkdirSync(join(ROOT, dirname(out)), { recursive: true });
     writeFileSync(join(ROOT, out), page.replace(/^\s*\n/gm, ''));
     if (live) pages.push({ loc: canonical, lastmod: date, alts: LANGS.filter((x) => has[x]).map((x) => [x, SITE + url(c.id, x)]) });

@@ -261,34 +261,6 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E4EEFF\"/><circle cx=\"19\" cy=\"19\" r=\"9\" fill=\"#B7CBF7\"/><circle cx=\"18\" cy=\"18\" r=\"4.5\" fill=\"#3B4FB8\"/><circle cx=\"35\" cy=\"24\" r=\"7\" fill=\"#B7CBF7\"/><circle cx=\"36\" cy=\"25\" r=\"3.5\" fill=\"#3B4FB8\"/><circle cx=\"24\" cy=\"37\" r=\"8\" fill=\"#B7CBF7\"/><circle cx=\"23\" cy=\"38\" r=\"4\" fill=\"#3B4FB8\"/>"
  },
  {
-  "id": "blood-cancers-myeloma",
-  "parent": "blood-cancers",
-  "related": ["low-back-pain", "blood-cancers-myeloma-transplant"],
-  "bn": "রক্তের ক্যান্সার: মাল্টিপল মায়েলোমা",
-  "en": "Blood cancers: multiple myeloma",
-  "desc_bn": "মাল্টিপল মায়েলোমা কী, কোমর আর হাড়ের ব্যথা, রক্তে বেশি ক্যালসিয়াম, কিডনির ক্ষতি আর রক্তকণিকা কমা, কোন লক্ষণে সেদিনই হাসপাতাল, আর চিকিৎসা কী করতে পারে।",
-  "desc_en": "What multiple myeloma is: back and bone pain, high calcium, kidney strain and low blood counts, which signs need a hospital the same day, and what treatment can do.",
-  "card_bn": "কোমরের ব্যথা বাড়ছেই? সামান্য চাপে হাড় ভাঙল? খুব জলতেষ্টা, মাঝে মাঝে সব গুলিয়ে যায়?",
-  "card_en": "Back pain that keeps getting worse? A bone that broke too easily? Very thirsty, sometimes muddled?",
-  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><ellipse cx=\"15\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#D93A4A\"/><ellipse cx=\"22.5\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#E8616D\"/><ellipse cx=\"30\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#D93A4A\"/><ellipse cx=\"37.5\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#E8616D\"/>"
- },
- {
-  "id": "blood-cancers-myeloma-transplant",
-  "parent": "blood-cancers",
-  "slug": "myeloma-transplant",
-  "related": [
-  "blood-cancers-myeloma",
-  "transplant"
-  ],
-  "bn": "রক্তের ক্যানসার: মায়েলোমায় নিজের কোষের ট্রান্সপ্লান্ট",
-  "en": "Blood cancers: myeloma and a transplant of your own stem cells",
-  "desc_bn": "মায়েলোমায় নিজের স্টেম সেল দিয়ে ট্রান্সপ্লান্ট কী, ধাপগুলো কী, কারা পেতে পারেন, কী হয় আর কী হয় না, আর কখন এখনই হাসপাতালে যাবেন।",
-  "desc_en": "What a transplant of your own stem cells means in myeloma, the steps, who may have it, what it can and cannot do, and when to go to a hospital now.",
-  "card_bn": "মায়েলোমায় ট্রান্সপ্লান্টের কথা শুনেছেন? ডোনার কি লাগবে?",
-  "card_en": "Told a transplant could be part of myeloma treatment? Do you need a donor?",
-  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"26\" cy=\"26\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M20 26h12M26 20v12\" stroke=\"#D8323F\" stroke-width=\"3\" stroke-linecap=\"round\"/>"
- },
- {
   "id": "blood-cancers-leukaemia",
   "related": ["living-acute-leukaemia"],
   "parent": "blood-cancers",
@@ -676,7 +648,7 @@
  },
  {
   "id": "transplant",
-  "related": ["living-after-transplant", "blood-cancers-myeloma-transplant"],
+  "related": ["living-after-transplant", "low-back-pain-transplant"],
   "bn": "বোন ম্যারো ট্রান্সপ্লান্ট",
   "en": "Bone marrow transplant",
   "desc_bn": "ট্রান্সপ্লান্ট কী আর কাদের জন্য, দাতা খোঁজা আর মিল দেখা, ধাপে ধাপে কী হয়, পরের মাসগুলোয় পরিবারের কী করতে হয়, আর ঝুঁকি।",
@@ -744,14 +716,12 @@
  },
  {
   "id": "low-back-pain",
+  "was": ["blood-cancers/myeloma"],
   "first": {
   "bn": "কখন ডাক্তার দেখাবেন",
   "en": "When to see a doctor"
   },
   "group": "white",
-  "related": [
-  "blood-cancers-myeloma"
-  ],
   "bn": "কোমরে ব্যথা ও মায়েলোমা",
   "en": "Back pain and myeloma",
   "desc_bn": "কোমরে ব্যথা বেশির ভাগ সময় কীভাবে সেরে যায়, কোন লক্ষণে ডাক্তার দেখাবেন, কখন এখনই হাসপাতাল, আর কোন ব্যথা প্লাজমা কোষের অসুখের কথা মনে করায়।",
@@ -763,9 +733,6 @@
  {
   "id": "low-back-pain-bones",
   "parent": "low-back-pain",
-  "related": [
-  "blood-cancers-myeloma"
-  ],
   "bn": "কোমরে ব্যথা ও মায়েলোমা: প্লাজমা কোষ যখন হাড় দুর্বল করে",
   "en": "Back pain and myeloma: when plasma cells weaken the bone",
   "desc_bn": "মায়েলোমায় প্লাজমা কোষ বেড়ে হাড়কে দুর্বল করে, কেন সামান্য টানে হাড় ভাঙতে পারে, কোন পরীক্ষা হয়, আর কখন এখনই হাসপাতাল।",
@@ -776,11 +743,8 @@
  },
  {
   "id": "low-back-pain-anaemia-swelling",
+  "related": ["anaemia"],
   "parent": "low-back-pain",
-  "related": [
-  "blood-cancers-myeloma",
-  "anaemia"
-  ],
   "bn": "কোমরে ব্যথা ও মায়েলোমা: ক্লান্তি আর পা ফোলা",
   "en": "Back pain and myeloma: tiredness and swollen feet",
   "desc_bn": "মায়েলোমায় অ্যানিমিয়া কেন হয়, সন্ধেয় পা কেন ফুলতে পারে, ডাক্তারকে কী কী বলবেন, আর কখন এখনই হাসপাতাল।",
@@ -788,6 +752,51 @@
   "card_bn": "ক্লান্তি, হাঁপানি আর সন্ধেয় পা ফোলা, সঙ্গে কোমরে ব্যথা?",
   "card_en": "Tired, breathless, ankles swollen by evening, and a back ache?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><path d=\"M14 20c0-4 4-6 8-6 5 0 8 3 8 8v8h8c3 0 5 2 5 5H14z\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"38\" r=\"3\" fill=\"#D8323F\"/>"
+ },
+ {
+  "id": "low-back-pain-calcium",
+  "parent": "low-back-pain",
+  "related": [
+   "low-back-pain-bones"
+  ],
+  "bn": "কোমরে ব্যথা ও মায়েলোমা: ক্যালসিয়াম, কিডনি আর সব গুলিয়ে যাওয়া",
+  "en": "Back pain and myeloma: high calcium, the kidneys and confusion",
+  "desc_bn": "মায়েলোমায় রক্তে ক্যালসিয়াম বাড়লে কী হয়, কিডনির কী হয়, কেন হঠাৎ সব গুলিয়ে যায়, আর কখন সেদিনই হাসপাতালে যাবেন।",
+  "desc_en": "What high calcium in the blood does in myeloma, what happens to the kidneys, why sudden confusion is not just age, and when to go to a hospital the same day.",
+  "card_bn": "খুব জলতেষ্টা, বমি, কোষ্ঠকাঠিন্য? হঠাৎ সব গুলিয়ে যাচ্ছে?",
+  "card_en": "Very thirsty, vomiting, constipated? Suddenly muddled?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><ellipse cx=\"15\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#D93A4A\"/><ellipse cx=\"22.5\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#E8616D\"/><ellipse cx=\"30\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#D93A4A\"/><ellipse cx=\"37.5\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#E8616D\"/>"
+ },
+ {
+  "id": "low-back-pain-treatment",
+  "parent": "low-back-pain",
+  "related": [
+   "low-back-pain-bones"
+  ],
+  "bn": "কোমরে ব্যথা ও মায়েলোমা: চিকিৎসা কী করতে পারে",
+  "en": "Back pain and myeloma: what treatment can do",
+  "desc_bn": "মায়েলোমার চিকিৎসা কী কী, চিকিৎসা শুরুর পর কী হয়, মায়েলোমা কি সারে, আর স্থায়ী ব্যথায় কেন ডাক্তার দেখানো দরকার।",
+  "desc_en": "The kinds of myeloma treatment, what happens after it starts, whether myeloma can be cured, and why lasting pain needs a doctor.",
+  "card_bn": "মায়েলোমা ধরা পড়েছে? চিকিৎসা কী করতে পারে?",
+  "card_en": "Told you have myeloma? What can treatment do?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><ellipse cx=\"15\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#D93A4A\"/><ellipse cx=\"22.5\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#E8616D\"/><ellipse cx=\"30\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#D93A4A\"/><ellipse cx=\"37.5\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#E8616D\"/>"
+ },
+ {
+  "id": "low-back-pain-transplant",
+  "parent": "low-back-pain",
+  "related": [
+   "transplant"
+  ],
+  "bn": "কোমরে ব্যথা ও মায়েলোমা: নিজের স্টেম সেলের ট্রান্সপ্লান্ট",
+  "en": "Back pain and myeloma: a transplant of your own stem cells",
+  "desc_bn": "মায়েলোমায় নিজের স্টেম সেল দিয়ে ট্রান্সপ্লান্ট কী, ধাপগুলো কী, কারা পেতে পারেন, কী হয় আর কী হয় না, আর কখন এখনই হাসপাতালে যাবেন।",
+  "desc_en": "What a transplant of your own stem cells means in myeloma, the steps, who may have it, what it can and cannot do, and when to go to a hospital now.",
+  "card_bn": "মায়েলোমায় ট্রান্সপ্লান্টের কথা শুনেছেন? ডোনার কি লাগবে?",
+  "card_en": "Told a transplant could be part of myeloma treatment? Do you need a donor?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"26\" cy=\"26\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M20 26h12M26 20v12\" stroke=\"#D8323F\" stroke-width=\"3\" stroke-linecap=\"round\"/>",
+  "was": [
+   "blood-cancers/myeloma-transplant"
+  ]
  },
  {
   "id": "anaemia-jaundice",
