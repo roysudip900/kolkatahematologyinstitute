@@ -10,17 +10,21 @@ Both couples want to know what exists before pregnancy, and what it involves.
 
 # What PGT-M is
 
-When both parents carry thalassemia, each pregnancy has a chance of a baby with thalassemia major. Pregnancy has its own tests: the blood test, and then a test of the baby by CVS or amniocentesis. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
+When both parents carry thalassemia, each pregnancy has a chance of a baby with thalassemia major. Pregnancy has its own tests: the blood test, and then a test of the baby by CVS or amniocentesis.
 
-PGT-M is a different step and it comes earlier. The letters stand for preimplantation genetic testing for a single-gene condition. It used to be called PGD. NHS describes it like this: it is similar to IVF, but the embryos are tested to check they do not have thalassaemia before they are put into the womb. The Thalassaemia International Federation review says it aims to start a pregnancy with an embryo that does not have the condition. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
+PGT-M is a different step and it comes earlier. The letters stand for preimplantation genetic testing for a single-gene condition. It used to be called PGD. NHS describes it like this: it is similar to IVF, but the embryos are tested to check they do not have thalassaemia before they are put into the womb. The Thalassaemia International Federation review says it aims to start a pregnancy with an embryo that does not have the condition. In every test on this page, the test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
 
 # How it works, step by step
 
 PGT-M uses IVF. IVF means eggs are fertilised with sperm in a laboratory, and an embryo is placed in the womb. According to NHS, a full IVF cycle takes around three to six weeks, and it includes medicines to bring on eggs, a short procedure to collect the eggs, and a thin tube to place the embryo.
 
-For PGT-M there is one extra step. A few cells are taken from an embryo, in the laboratory, and these cells are tested for the condition. The review by the Thalassaemia International Federation describes this as testing a few cells taken from the egg, the fertilised egg or the embryo. It aims to place only an embryo tested as not having thalassemia major in the womb. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
+For PGT-M there is one extra step. A few cells are taken from an embryo, in the laboratory, and these cells are tested for the condition. The review by the Thalassaemia International Federation describes this as testing a few cells taken from the egg, the fertilised egg or the embryo. It aims to place only an embryo tested as not having thalassemia major in the womb.
 
 [figure: pgtm-path]
+
+# If you already have a child with thalassemia major
+
+The Thalassaemia International Federation review describes a further use of PGT-M, called PGD-HLA. Besides finding embryos without the condition, it also finds embryos that are HLA compatible with an existing child who needs a stem cell transplant. The process is cumbersome, and it asks more of a family than PGT-M alone. Your doctor can explain whether it is possible for you. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl.
 
 # What it asks of a family
 
@@ -29,12 +33,13 @@ It is a big undertaking, and a doctor should describe it in full. Some things yo
 - Your doctor may ask for the parents' own test results first, because the laboratory may need to know the exact change in each parent's gene.
 - IVF takes several weeks, with medicines and a procedure, and it can be tiring and emotional. NHS says IVF can affect you emotionally and physically.
 - IVF has its own risks, such as the ovaries overreacting to the medicines, more than one baby, or a pregnancy outside the womb. Most people do not have problems.
+- No test is perfect, and an error can occur. Your doctor explains what that means for you.
 - It does not always lead to a pregnancy. NHS says the chance of a baby with IVF depends on many things.
 - It is not available everywhere. NHS notes that in the UK it is not widely available. Your own doctor tells you what exists for you, and in India it also has to follow Indian law, which the doctor can explain.
 
 # Other ways couples go forward
 
-NHS lists other options for carrier couples: adopting a child, or IVF with a donor egg or sperm. A test of the baby in pregnancy, as in the testing part, is another. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl. Your doctor can talk through each of them, and the team supports whatever the couple decide.
+NHS lists other options for carrier couples: adopting a child, or IVF with a donor egg or sperm. A test of the baby in pregnancy, as in the testing part, is another. Your doctor can talk through each of them, and the team supports whatever the couple decide.
 
 [figure: pgtm-cards]
 
