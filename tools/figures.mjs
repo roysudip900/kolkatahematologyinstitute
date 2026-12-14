@@ -1171,6 +1171,28 @@ const FIG = {
         body),
     };
   },
+  'hdg-path'(l) {
+    const t = l === 'bn'
+      ? { s: ["বায়োপসি", "স্ক্যান", "পরিকল্পনা", "চিকিৎসা"], loop: "ফিরলে আবার চিকিৎসা",
+          cap: "বায়োপসিতে ধরা পড়ে, স্ক্যানে দেখা যায় কোথায় আছে, দল পরিকল্পনা করে, তারপর চিকিৎসা। ফিরে এলে আবার চিকিৎসা হতে পারে।" }
+      : { s: ["Biopsy", "Scans", "Plan", "Treatment"], loop: "If it returns, treat again",
+          cap: "A biopsy confirms it, scans show where it is, the team makes a plan, then treatment. If it returns, treatment can be given again." };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="hdgp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="hdgp-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('hdgp', 360, 140, t.cap,
+        '.hdgp-n{animation:hdgpa 5s ease-in-out infinite}@keyframes hdgpa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.hdgp-l{animation:hdgpd 3s linear infinite}@keyframes hdgpd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3901,6 +3923,25 @@ const TRY = {
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [["boy", "Every swollen gland is TB", "True?", "TB is one cause. Infections, lymphoma and other conditions can look the same, and a biopsy can show which."], ["form", "A painless lump can be left alone", "True?", "A painless lump is the most common sign of lymphoma. See a doctor if it has not gone down within a week."], ["kin", "Antibiotics cure every swollen gland", "True?", "Antibiotics do not work on viral infections. The doctor finds the cause and decides the treatment."]],
           cap: "Swollen glands with great difficulty swallowing or breathing need a hospital now." };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'hdg-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["boy", "হজকিন লিম্ফোমার কোনো চিকিৎসা নেই", "সত্যি?", "NHS বলে, বেশির ভাগ মানুষের চিকিৎসায় তা পুরোপুরি সেরে যায়। ফিরে আসতে পারে, আর এলে আবার চিকিৎসা হয়।"], ["form", "ব্যথা না থাকলে ডেলাটা ক্ষতিকর নয়", "সত্যি?", "ব্যথাহীন ডেলাই হজকিন লিম্ফোমার সবচেয়ে সাধারণ লক্ষণ। বায়োপসিতেই নিশ্চিত হয়।"], ["kin", "চিকিৎসা মানেই আর সন্তান হবে না", "সত্যি?", "কিছু চিকিৎসা সন্তান নেওয়ার ক্ষমতায় প্রভাব ফেলতে পারে। চিকিৎসা শুরুর আগে দলকে বলুন।"]],
+          cap: "শ্বাস নিতে বা গিলতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা চিকিৎসার সময় কাঁপুনি দিয়ে জ্বর হলে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["boy", "Hodgkin lymphoma cannot be treated", "True?", "The NHS says that for most people treatment gets rid of it completely. It can come back, and then it is treated again."], ["form", "A lump that does not hurt is harmless", "True?", "A painless lump is the most common sign of Hodgkin lymphoma. A biopsy is what confirms it."], ["kin", "Treatment means no children later", "True?", "Some treatment can affect the ability to have children. Tell the team before treatment starts."]],
+          cap: "Trouble breathing or swallowing, sudden swelling of the face or neck, or a fever with shivering during treatment needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
