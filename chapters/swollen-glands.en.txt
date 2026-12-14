@@ -24,7 +24,7 @@ The man in Hooghly is not. His lump does not hurt, it has stayed for weeks, and 
 
 # Fever, night sweats and weight loss
 
-Doctors have a name for three signs that can come with lymphoma: fever for no known reason, drenching night sweats, and weight loss for no known reason. Together they are called B symptoms. Drenching means the pillow or sheet is wet and you wake up cold. For the weight loss, the National Cancer Institute counts loss over the past six months, with no diet and no illness to explain it.
+Doctors have a name for three signs that can come with lymphoma: fever for no known reason, drenching night sweats, and weight loss for no known reason. When all three happen together, they are called B symptoms. Drenching means the pillow or sheet is wet through. For Hodgkin lymphoma, the National Cancer Institute counts weight loss over the past six months, with no diet and no illness to explain it.
 
 Any one of these can have another cause, and they overlap with tuberculosis, which also brings fever, night sweats and weight loss. So they do not prove lymphoma. But with a swollen gland that stays, they may be suggestive of lymphoma, and they are a reason to see a doctor soon. Tell the doctor which you have noticed, and since when.
 
@@ -93,7 +93,7 @@ Antibiotics do not work on viral infections, which sometimes cause swollen gland
 
 - NHS: Swollen glands | https://www.nhs.uk/conditions/swollen-glands/
 - NHS: Symptoms of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/symptoms/
-- NHS: Symptoms of Hodgkin lymphoma | https://www.nhs.uk/conditions/hodgkin-lymphoma/symptoms/
+- National Cancer Institute: Adult Hodgkin Lymphoma Treatment, Patient Version | https://www.cancer.gov/types/lymphoma/patient/adult-hodgkin-treatment-pdq
 - NHS: Tests and next steps for non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/tests-and-next-steps/
 - NHS: Tuberculosis (TB) | https://www.nhs.uk/conditions/tuberculosis-tb/
 - National Cancer Institute: Adult Non-Hodgkin Lymphoma Treatment, Patient Version | https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq

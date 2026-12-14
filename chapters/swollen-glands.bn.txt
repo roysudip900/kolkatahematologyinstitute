@@ -24,7 +24,7 @@
 
 # জ্বর, রাতের ঘাম আর ওজন কমা
 
-ডাক্তাররা লিম্ফোমার সঙ্গে আসতে পারে এমন তিনটে লক্ষণকে আলাদা নামে ডাকেন: কোনো কারণ ছাড়া জ্বর, ভিজিয়ে দেওয়া রাতের ঘাম, আর কোনো কারণ ছাড়া ওজন কমা। তিনটে একসঙ্গে হলে তাকে বি সিম্পটম (B symptoms) বলে। ভিজিয়ে দেওয়া মানে বালিশ বা চাদর ভিজে যায় আর ঘুম ভেঙে ঠান্ডা লাগে। ওজন কমার ক্ষেত্রে ন্যাশনাল ক্যানসার ইনস্টিটিউট ধরে গত ছয় মাসে কমা, যার কারণ ডায়েট বা অসুখ নয়।
+ডাক্তাররা লিম্ফোমার সঙ্গে আসতে পারে এমন তিনটে লক্ষণকে আলাদা নামে ডাকেন: কোনো কারণ ছাড়া জ্বর, ভিজিয়ে দেওয়া রাতের ঘাম, আর কোনো কারণ ছাড়া ওজন কমা। তিনটে একসঙ্গে হলে তাকে বি সিম্পটম (B symptoms) বলে। ভিজিয়ে দেওয়া মানে বালিশ বা চাদর ভিজে যায়। হজকিন লিম্ফোমার ক্ষেত্রে ন্যাশনাল ক্যানসার ইনস্টিটিউট ধরে গত ছয় মাসে ওজন কমা, যার কারণ ডায়েট বা অসুখ নয়।
 
 এগুলোর যেকোনোটার অন্য কারণও থাকতে পারে, আর যক্ষ্মাতেও জ্বর, রাতের ঘাম আর ওজন কমা হয়, তাই এগুলো লিম্ফোমা প্রমাণ করে না। কিন্তু যে গ্রন্থি থেকে যায় তার সঙ্গে থাকলে এগুলো লিম্ফোমার ইঙ্গিত হতে পারে, আর তাড়াতাড়ি ডাক্তার দেখানোর কারণ। কোনগুলো টের পেয়েছেন, আর কবে থেকে, ডাক্তারকে বলুন।
 
@@ -93,7 +93,7 @@
 
 - NHS: Swollen glands | https://www.nhs.uk/conditions/swollen-glands/
 - NHS: Symptoms of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/symptoms/
-- NHS: Symptoms of Hodgkin lymphoma | https://www.nhs.uk/conditions/hodgkin-lymphoma/symptoms/
+- National Cancer Institute: Adult Hodgkin Lymphoma Treatment, Patient Version | https://www.cancer.gov/types/lymphoma/patient/adult-hodgkin-treatment-pdq
 - NHS: Tests and next steps for non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/tests-and-next-steps/
 - NHS: Tuberculosis (TB) | https://www.nhs.uk/conditions/tuberculosis-tb/
 - National Cancer Institute: Adult Non-Hodgkin Lymphoma Treatment, Patient Version | https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq
