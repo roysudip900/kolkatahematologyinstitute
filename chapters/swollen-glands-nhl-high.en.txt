@@ -1,4 +1,4 @@
-> Diffuse large B-cell lymphoma (DLBCL) is the most common non-Hodgkin lymphoma. It grows fast and is treated straight away, and treatment can often get rid of it completely, though sometimes more treatment is needed. A biopsy confirms it, and your doctor, or a hematologist if you are referred, plans the treatment.
+> Diffuse large B-cell lymphoma (DLBCL) is the most common non-Hodgkin lymphoma. It grows fast and is treated straight away, and the NHS says treatment can often get rid of it completely, though sometimes more treatment is needed. A biopsy confirms it, and your doctor, or a hematologist if you are referred, plans the treatment.
 
 The lump had been there for six weeks, and it was growing.
 
@@ -12,7 +12,7 @@ The woman wants to know what the biopsy will show. The wife wants to know whethe
 
 Non-Hodgkin lymphoma is cancer of the lymphocytes, the white blood cells that fight infection. Doctors talk about fast-growing (high grade, also called aggressive) and slow-growing (low grade) lymphomas, and the treatments are different. Diffuse large B-cell lymphoma is a fast-growing one. NCI says it is the most common type of non-Hodgkin lymphoma.
 
-It often starts in the glands (lymph nodes), and can also affect the spleen, liver, bone marrow or other organs. Fever, drenching night sweats and weight loss are signs too. These are called B symptoms. They can also come with tuberculosis and other illnesses, so only tests can tell.
+It often starts in the glands (lymph nodes), and can also affect the spleen, liver, bone marrow or other organs. Fever, drenching night sweats and weight loss are signs too. These are called B symptoms. They can also come with other illnesses, including tuberculosis, so only tests can tell.
 
 [figure: dlb-path]
 
@@ -37,16 +37,16 @@ The NHS says treatment can often get rid of it completely, but sometimes more tr
 If the lymphoma comes back, or does not respond, there are newer options. NCI lists several:
 
 - CAR T-cell therapy, where your own T cells are taken from your blood, changed in a laboratory to attack the cancer cells, and given back. The medicines include axicabtagene, lisocabtagene and tisagenlecleucel.
-- Bispecific antibodies, such as epcoritamab and glofitamab, which help the immune system find and kill the cancer cells.
-- Targeted antibody medicines, such as polatuzumab (given with bendamustine and rituximab), loncastuximab, and tafasitamab (given with lenalidomide).
+- Antibody medicines such as polatuzumab (given with bendamustine and rituximab) and tafasitamab (given with lenalidomide), which NCI lists for lymphoma that has come back.
+- NCI also names other antibody medicines used in non-Hodgkin lymphoma, such as epcoritamab, glofitamab and loncastuximab.
 
-A stem cell transplant may be offered if the cancer has come back after treatment or other treatments are not working. NCI lists transplants that use your own stem cells and transplants that use a donor's. Whether any of these suit you depends on your lymphoma and your health, and your hematologist will explain it.
+A stem cell transplant may be offered if the cancer has come back after treatment or other treatments are not working. NCI lists transplants that use your own stem cells and transplants that use a donor's. Whether any of these suit you depends on your lymphoma and your health. Your doctor, or a hematologist if you are referred, will explain it, and can tell you what is available where you live.
 
 Treatment has side effects, which your team will explain, and some treatment can affect your ability to have children. Speak to your team before treatment starts if you may want children one day.
 
 # How the stories go on
 
-The woman's biopsy shows diffuse large B-cell lymphoma. Scans show where it is, and treatment starts within days. She learns which signs mean the hospital, and her son keeps every report in one folder.
+The woman's biopsy shows diffuse large B-cell lymphoma. Scans show where it is, and treatment starts soon. She learns which signs mean the hospital, and her son keeps every report in one folder.
 
 The man's biopsy and scans show the same. His doctor explains the plan, the side effects and the follow-up. His wife writes down her questions before each visit.
 
@@ -73,7 +73,7 @@ Your doctor, or a hematologist if you are referred, can answer these.
 
 ## Can DLBCL be cured?
 
-The NHS says treatment can often get rid of fast-growing non-Hodgkin lymphoma completely, but sometimes you need further treatment.
+The NHS says treatment can often get rid of fast-growing non-Hodgkin lymphoma completely, but sometimes you need further treatment. It does not work for everyone. If it does not, your team will talk with you about other treatment.
 
 ## Why must treatment start so soon?
 
@@ -89,3 +89,4 @@ No. Both are cancers of the lymphocytes, but they are different illnesses, and y
 - NHS: Causes of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/causes/
 - National Cancer Institute: Adult Non-Hodgkin Lymphoma Treatment, Patient Version | https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq
 - National Cancer Institute: Drugs Approved for Non-Hodgkin Lymphoma | https://www.cancer.gov/about-cancer/treatment/drugs/non-hodgkin
+- National Cancer Institute: R-CHOP | https://www.cancer.gov/about-cancer/treatment/drugs/r-chop
