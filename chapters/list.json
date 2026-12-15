@@ -323,6 +323,21 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E4EEFF\"/><circle cx=\"19\" cy=\"19\" r=\"9\" fill=\"#B7CBF7\"/><circle cx=\"18\" cy=\"18\" r=\"4.5\" fill=\"#3B4FB8\"/><circle cx=\"35\" cy=\"26\" r=\"7\" fill=\"#B7CBF7\"/><circle cx=\"24\" cy=\"37\" r=\"8\" fill=\"#B7CBF7\"/>"
  },
  {
+  "id": "swollen-glands-nhl-high",
+  "parent": "swollen-glands",
+  "related": [
+   "swollen-glands-lymphoma",
+   "swollen-glands-hodgkin"
+  ],
+  "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: দ্রুত বাড়া নন-হজকিন লিম্ফোমা (DLBCL)",
+  "en": "Swollen glands and lymphoma: fast-growing non-Hodgkin lymphoma (DLBCL)",
+  "desc_bn": "DLBCL কী, কীভাবে ধরা পড়ে, কেমোথেরাপি, ফিরে এলে নতুন চিকিৎসা আর ট্রান্সপ্লান্ট, আর কখন এখনই হাসপাতাল।",
+  "desc_en": "What DLBCL is, how it is found, chemotherapy, newer treatment and transplant if it comes back, and when to go to a hospital now.",
+  "card_bn": "DLBCL ধরা পড়েছে? কেমোথেরাপি আর নতুন চিকিৎসা কী কী?",
+  "card_en": "Told you have DLBCL? What are chemotherapy and the newer treatments?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E4EEFF\"/><circle cx=\"19\" cy=\"19\" r=\"12\" fill=\"#B7CBF7\"/><circle cx=\"18\" cy=\"18\" r=\"6\" fill=\"#3B4FB8\"/><circle cx=\"36\" cy=\"30\" r=\"6\" fill=\"#B7CBF7\"/>"
+ },
+ {
   "id": "blood-cancers-cll",
   "related": ["living-cll"],
   "parent": "blood-cancers",
