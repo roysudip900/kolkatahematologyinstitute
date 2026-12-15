@@ -1220,7 +1220,7 @@ const FIG = {
       ? { s: ["বায়োপসি", "স্ক্যান", "পরিকল্পনা", "চেক-আপ"], loop: "দরকার হলে চিকিৎসা",
           cap: "বায়োপসিতে ধরা পড়ে, স্ক্যানে দেখা যায় কোথায় আছে, দল পরিকল্পনা করে, তারপর নিয়মিত চেক-আপ। পরীক্ষায় দরকার দেখা দিলে চিকিৎসা শুরু হয়।" }
       : { s: ["Biopsy", "Scans", "Plan", "Check-up"], loop: "Treatment when tests show need",
-          cap: "A biopsy confirms it, scans show where it is, the team makes a plan, then regular check-ups. Treatment starts when the tests show you need it." };
+          cap: "A biopsy usually confirms it, scans show where it is, the team makes a plan, then regular check-ups. Treatment starts when the tests show you need it." };
     const xs = [44, 132, 220, 308];
     let body = '';
     xs.forEach((x, i) => {
@@ -4019,10 +4019,10 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [["form", "ওয়াচ অ্যান্ড ওয়েট মানে ডাক্তার অবহেলা করছেন", "সত্যি?", "NHS বলে, নিয়মিত পরীক্ষা চলে, আর পরীক্ষায় দরকার দেখা দিলে চিকিৎসা শুরু হয়। এটা দলের পরিকল্পনা।"], ["boy", "ধীরে বাড়া লিম্ফোমা কখনো বদলায় না", "সত্যি?", "NCI বলে, কখনো ফলিকুলার লিম্ফোমা দ্রুত বাড়া ধরনে বদলে যেতে পারে। গ্রন্থি তাড়াতাড়ি বাড়লে ডাক্তারকে জানান।"], ["kin", "চিকিৎসায় এটা চিরতরে সেরে যায়", "সত্যি?", "NHS বলে, চিকিৎসায় তা পুরোপুরি সারে না, কিন্তু অনেক বছর নিয়ন্ত্রণে রাখা যায়।"]],
+          c: [["form", "ওয়াচ অ্যান্ড ওয়েট মানে ডাক্তার অবহেলা করছেন", "সত্যি?", "NHS বলে, নিয়মিত পরীক্ষা চলে, আর পরীক্ষায় দরকার দেখা দিলে চিকিৎসা শুরু হয়। এটা দলের পরিকল্পনা।"], ["boy", "ধীরে বাড়া লিম্ফোমা কখনো বদলায় না", "সত্যি?", "NCI বলে, কখনো ফলিকুলার লিম্ফোমা দ্রুত বাড়া ধরনে বদলে যেতে পারে। গ্রন্থি তাড়াতাড়ি বাড়লে এখনই হাসপাতালে যান।"], ["kin", "চিকিৎসায় এটা চিরতরে সেরে যায়", "সত্যি?", "NHS বলে, চিকিৎসায় তা পুরোপুরি সারে না, কিন্তু অনেক বছর নিয়ন্ত্রণে রাখা যায়।"]],
           cap: "কাঁপুনি দিয়ে জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা গ্রন্থি দ্রুত বাড়লে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [["form", "Watch and wait means the doctor is ignoring it", "True?", "The NHS says you have regular tests, and treatment starts when tests show you need it. It is the team's plan."], ["boy", "Slow-growing lymphoma never changes", "True?", "NCI says follicular lymphoma can sometimes become a faster-growing type. If a gland grows quickly, tell your doctor."], ["kin", "Treatment clears it for good", "True?", "The NHS says treatment does not get rid of it, but can keep it under control for many years."]],
+          c: [["form", "Watch and wait means the doctor is ignoring it", "True?", "The NHS says you have regular tests, and treatment starts when tests show you need it. It is the team's plan."], ["boy", "Slow-growing lymphoma never changes", "True?", "NCI says follicular lymphoma can sometimes become a faster-growing type. If a gland grows quickly, go to a hospital now."], ["kin", "Treatment clears it for good", "True?", "The NHS says treatment does not get rid of it, but can keep it under control for many years."]],
           cap: "A fever with shivering, trouble breathing, sudden swelling of the face or neck, or a gland that grows fast needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +

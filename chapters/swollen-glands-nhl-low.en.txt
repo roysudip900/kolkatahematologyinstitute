@@ -1,4 +1,4 @@
-> Low grade, or slow-growing, non-Hodgkin lymphoma, of which follicular lymphoma is the most common, grows slowly. The NHS says treatment does not get rid of it but can keep it under control for many years, and you may be able to delay treatment if you have no symptoms. A biopsy confirms it, and your doctor, or a hematologist if you are referred, plans the care.
+> Low grade, or slow-growing, non-Hodgkin lymphoma, of which follicular lymphoma is the most common, grows slowly. The NHS says treatment does not get rid of it but can hold it in check for many years, and treatment can sometimes wait while you have no symptoms. A biopsy usually confirms it, and your doctor, or a hematologist if you are referred, plans the care.
 
 The lump had been there for months, and it did not hurt.
 
@@ -10,7 +10,7 @@ The man asks if he must start treatment today. The woman asks what she should wa
 
 # What low grade lymphoma is
 
-Non-Hodgkin lymphoma is cancer of the lymphocytes, the white blood cells that fight infection. Doctors call a slow-growing one low grade, or indolent. NCI says follicular lymphoma is the most common type of indolent non-Hodgkin lymphoma. It is very slow growing, begins in B lymphocytes, affects the glands (lymph nodes), and may spread to the bone marrow or spleen. Most people are fifty or older when it is found.
+Non-Hodgkin lymphoma is cancer of the lymphocytes, the white blood cells that fight infection. Doctors call a slow-growing one low grade, or indolent. NCI says follicular lymphoma is the commonest slow-growing type. It is very slow growing, begins in B lymphocytes, affects the glands (lymph nodes), and can reach the bone marrow or spleen. Most people are fifty or older when it is found.
 
 There are other slow-growing types, such as marginal zone lymphoma, and the treatment depends on the type. Your doctor will tell you which one you have.
 
@@ -18,13 +18,13 @@ There are other slow-growing types, such as marginal zone lymphoma, and the trea
 
 # How it is found
 
-The usual sign is a painless swelling of a gland. The doctor feels the glands and orders blood tests. The main test is a biopsy, where a gland or a piece of it is taken out and a pathologist examines it. Scans such as a PET-CT show where else the lymphoma is, and finding how far it has spread is called staging.
+The usual sign is a painless swelling of a gland. The doctor feels the glands and orders blood tests. The main test is a biopsy, where a gland or a piece of it is taken out and a pathologist examines it. Scans such as PET or CT show where else the lymphoma is, and finding how far it has spread is called staging.
 
 NHS says it is not known what causes non-Hodgkin lymphoma. Being over fifty, some infections (such as Epstein-Barr virus and hepatitis C), a weakened immune system, some autoimmune conditions and a close relative with it can raise the chance. It is nobody's fault.
 
 # Watch and wait, and when treatment starts
 
-The NHS says that with slow-growing non-Hodgkin lymphoma you can sometimes delay treatment if you do not have symptoms. This is called watch and wait. You have regular check-ups and tests, and you are offered treatment when the tests show you need it. NCI says follicular lymphoma may even go away without treatment, and that you are watched closely for signs that it has come back.
+The NHS says that with slow-growing non-Hodgkin lymphoma treatment can sometimes wait while you have no symptoms. This is called watch and wait. You have regular check-ups and tests, and you are offered treatment when the tests show you need it. NCI says follicular lymphoma may even go away without treatment, and that you are watched closely for signs that it has come back.
 
 Watch and wait is not doing nothing. It is a plan your team makes, and it does not mean the lymphoma is being ignored. Your team will tell you if it applies to you.
 
@@ -32,16 +32,16 @@ Watch and wait is not doing nothing. It is a plan your team makes, and it does n
 
 # Treatment, newer medicines and transplant
 
-The NHS says treatment for slow-growing lymphoma does not get rid of it but can keep it under control for many years. Treatment depends on where it is, the type, whether it has spread, your symptoms and your general health.
+The NHS says treatment for slow-growing lymphoma does not get rid of it but can hold it in check for many years. Treatment depends on where it is, the type, whether it has spread, your symptoms and your general health.
 
 - Radiotherapy to the affected glands may be the first treatment for low grade lymphoma, says the NHS.
-- Rituximab, a monoclonal antibody (a protein made in a laboratory that attaches to the cancer cells), is given with or without chemotherapy. Obinutuzumab is another antibody medicine NCI names for follicular lymphoma.
-- Lenalidomide with rituximab, and tazemetostat, are other medicines NCI lists for follicular lymphoma, above all if it has come back.
+- Rituximab, a monoclonal antibody (a protein made as a medicine, which attaches to the cancer cells), is given with or without chemotherapy. Obinutuzumab is another antibody medicine NCI names for follicular lymphoma.
+- Lenalidomide with rituximab, and tazemetostat, are other medicines NCI lists for follicular lymphoma, for slow-growing lymphoma.
 - If it comes back, NCI also lists CAR T-cell therapy and a bispecific antibody called mosunetuzumab, and a stem cell transplant may be considered.
 
 Your doctor, or a hematologist if you are referred, decides the medicines and for how long, and can tell you what is available where you live. A transplant is a big treatment with serious risks, and your team will explain them.
 
-Sometimes follicular lymphoma becomes a faster-growing type, such as diffuse large B-cell lymphoma. If a gland grows quickly, tell your doctor soon. Some treatment can affect your ability to have children, so speak to your team before treatment starts if you may want children one day.
+Sometimes follicular lymphoma becomes a faster-growing type, such as diffuse large B-cell lymphoma. If a gland grows quickly, that is a reason to go to a hospital now. Some treatment can affect your ability to have children, so speak to your team before treatment starts if you may want children one day.
 
 # How the stories go on
 
@@ -71,11 +71,11 @@ Your doctor, or a hematologist if you are referred, can answer these.
 
 ## Is slow-growing lymphoma a cancer?
 
-Yes. It is a cancer of the lymphocytes that grows slowly. The NHS says treatment does not get rid of it but can keep it under control for many years.
+Yes. It is a cancer of the lymphocytes that grows slowly. The NHS says treatment does not get rid of it but can hold it in check for many years.
 
 ## Why not treat it straight away?
 
-If you have no symptoms, the NHS says treatment can sometimes be delayed, with regular tests instead. You are offered treatment when the tests show you need it.
+If you have no symptoms, the NHS says treatment can sometimes wait, with regular tests instead. You are offered treatment when the tests show you need it.
 
 ## Is it the same as DLBCL?
 
