@@ -1,0 +1,91 @@
+> Diffuse large B-cell lymphoma (DLBCL) is the most common non-Hodgkin lymphoma. It grows fast and is treated straight away, and treatment can often get rid of it completely, though sometimes more treatment is needed. A biopsy confirms it, and your doctor, or a hematologist if you are referred, plans the treatment.
+
+The lump had been there for six weeks, and it was growing.
+
+In Burdwan, a woman of fifty-eight has a swelling in her neck that has doubled in size in a month. She wakes at night with her nightdress soaked, and she has lost weight without trying. Her son wants her seen the same week.
+
+In Howrah, a man of forty-four has a swelling in his groin, and a stomach that feels full after a few bites. He has had fevers on and off. His wife wants to know why a lump can grow so quickly, and whether it can go away.
+
+The woman wants to know what the biopsy will show. The wife wants to know whether it is too late.
+
+# What high grade lymphoma is
+
+Non-Hodgkin lymphoma is cancer of the lymphocytes, the white blood cells that fight infection. Doctors talk about fast-growing (high grade, also called aggressive) and slow-growing (low grade) lymphomas, and the treatments are different. Diffuse large B-cell lymphoma is a fast-growing one. NCI says it is the most common type of non-Hodgkin lymphoma.
+
+It often starts in the glands (lymph nodes), and can also affect the spleen, liver, bone marrow or other organs. Fever, drenching night sweats and weight loss are signs too. These are called B symptoms. They can also come with tuberculosis and other illnesses, so only tests can tell.
+
+[figure: dlb-path]
+
+# How it is found
+
+The main test is a biopsy: a lymph node, or a piece of it, is taken out and a pathologist examines it. The doctor also feels the glands, and orders blood tests and scans such as a PET-CT to see where else the lymphoma is. Finding how far it has spread is called staging.
+
+NHS says it is not known what causes non-Hodgkin lymphoma. Being over fifty, some infections (such as Epstein-Barr virus and hepatitis C), a weakened immune system, some autoimmune conditions and a close relative with it can raise the chance. It is nobody's fault.
+
+# Chemotherapy and the first treatment
+
+The NHS says fast-growing non-Hodgkin lymphoma needs to be treated straight away. The treatment is planned by a team of specialists and depends on the type, where it is, whether it has spread, your symptoms and your general health.
+
+The usual first treatment is a combination. A medicine called rituximab, which is a monoclonal antibody (a protein made in a laboratory that attaches to the cancer cells), is given together with chemotherapy. One common combination is called R-CHOP. It is rituximab with the chemotherapy medicines cyclophosphamide, doxorubicin and vincristine, and a steroid, prednisone. Your doctor decides the medicines, the dose and how many rounds. Radiotherapy to the affected glands may be added after chemotherapy. Some people also have chemotherapy given into the fluid around the brain and spinal cord, to lessen the chance of the lymphoma reaching there. Your team will tell you if this applies.
+
+The NHS says treatment can often get rid of it completely, but sometimes more treatment is needed.
+
+[figure: dlb-cards]
+
+# If it comes back: newer treatment and transplant
+
+If the lymphoma comes back, or does not respond, there are newer options. NCI lists several:
+
+- CAR T-cell therapy, where your own T cells are taken from your blood, changed in a laboratory to attack the cancer cells, and given back. The medicines include axicabtagene, lisocabtagene and tisagenlecleucel.
+- Bispecific antibodies, such as epcoritamab and glofitamab, which help the immune system find and kill the cancer cells.
+- Targeted antibody medicines, such as polatuzumab (given with bendamustine and rituximab), loncastuximab, and tafasitamab (given with lenalidomide).
+
+A stem cell transplant may be offered if the cancer has come back after treatment or other treatments are not working. NCI lists transplants that use your own stem cells and transplants that use a donor's. Whether any of these suit you depends on your lymphoma and your health, and your hematologist will explain it.
+
+Treatment has side effects, which your team will explain, and some treatment can affect your ability to have children. Speak to your team before treatment starts if you may want children one day.
+
+# How the stories go on
+
+The woman's biopsy shows diffuse large B-cell lymphoma. Scans show where it is, and treatment starts within days. She learns which signs mean the hospital, and her son keeps every report in one folder.
+
+The man's biopsy and scans show the same. His doctor explains the plan, the side effects and the follow-up. His wife writes down her questions before each visit.
+
+# Go to a hospital now if
+
+- you have a high fever with shivering, above all during treatment
+- breathing or swallowing becomes difficult
+- your face, neck or arms suddenly swell, or the veins in the neck or chest stand out
+- you have chest pain, or you faint
+- you have severe headache, confusion or very sleepy behaviour, above all after CAR T-cell therapy
+
+# Take these questions to your doctor
+
+Your doctor, or a hematologist if you are referred, can answer these.
+
+- Which type is it, and what stage?
+- What will treatment aim for, and what are the side effects?
+- How many rounds will I need, and how long will it take?
+- What should we do if a fever comes during treatment?
+- If it comes back, which newer treatments or transplant could be considered?
+- What follow-up will I need after treatment ends?
+
+# Common questions
+
+## Can DLBCL be cured?
+
+The NHS says treatment can often get rid of fast-growing non-Hodgkin lymphoma completely, but sometimes you need further treatment.
+
+## Why must treatment start so soon?
+
+Because it grows fast. The NHS says fast-growing non-Hodgkin lymphoma needs to be treated straight away.
+
+## Is it the same as Hodgkin lymphoma?
+
+No. Both are cancers of the lymphocytes, but they are different illnesses, and your doctor will tell you which one you have.
+
+# Sources
+
+- NHS: Treatment for non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/treatment/
+- NHS: Causes of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/causes/
+- National Cancer Institute: Adult Non-Hodgkin Lymphoma Treatment, Patient Version | https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq
+- National Cancer Institute: Drugs Approved for Non-Hodgkin Lymphoma | https://www.cancer.gov/about-cancer/treatment/drugs/non-hodgkin
