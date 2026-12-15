@@ -338,6 +338,21 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E4EEFF\"/><circle cx=\"19\" cy=\"19\" r=\"12\" fill=\"#B7CBF7\"/><circle cx=\"18\" cy=\"18\" r=\"6\" fill=\"#3B4FB8\"/><circle cx=\"36\" cy=\"30\" r=\"6\" fill=\"#B7CBF7\"/>"
  },
  {
+  "id": "swollen-glands-nhl-low",
+  "parent": "swollen-glands",
+  "related": [
+   "swollen-glands-nhl-high",
+   "swollen-glands-lymphoma"
+  ],
+  "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: ধীরে বাড়া নন-হজকিন লিম্ফোমা",
+  "en": "Swollen glands and lymphoma: slow-growing non-Hodgkin lymphoma",
+  "desc_bn": "ধীরে বাড়া লিম্ফোমা (ফলিকুলার) কী, ওয়াচ অ্যান্ড ওয়েট, চিকিৎসা, নতুন ওষুধ আর ট্রান্সপ্লান্ট, আর কখন এখনই হাসপাতাল।",
+  "desc_en": "What slow-growing (follicular) lymphoma is, watch and wait, treatment, newer medicines and transplant, and when to go to a hospital now.",
+  "card_bn": "ধীরে বাড়া লিম্ফোমা ধরা পড়েছে? এখনই কি চিকিৎসা লাগবে?",
+  "card_en": "Told you have slow-growing lymphoma? Is treatment needed now?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E4EEFF\"/><circle cx=\"19\" cy=\"20\" r=\"8\" fill=\"#B7CBF7\"/><circle cx=\"18\" cy=\"19\" r=\"4\" fill=\"#3B4FB8\"/><circle cx=\"34\" cy=\"31\" r=\"7\" fill=\"#B7CBF7\"/>"
+ },
+ {
   "id": "blood-cancers-cll",
   "related": ["living-cll"],
   "parent": "blood-cancers",
