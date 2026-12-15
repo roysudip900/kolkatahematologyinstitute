@@ -26,7 +26,7 @@ NHS says it is not known what causes non-Hodgkin lymphoma. Being over fifty, som
 
 The NHS says fast-growing non-Hodgkin lymphoma needs to be treated straight away. The treatment is planned by a team of specialists and depends on the type, where it is, whether it has spread, your symptoms and your general health.
 
-The usual first treatment is a combination. A medicine called rituximab, which is a monoclonal antibody (a protein made in a laboratory that attaches to the cancer cells), is given together with chemotherapy. One common combination is called R-CHOP. It is rituximab with the chemotherapy medicines cyclophosphamide, doxorubicin and vincristine, and a steroid, prednisone. Your doctor decides the medicines, the dose and how many rounds. Radiotherapy to the affected glands may be added after chemotherapy. Some people also have chemotherapy given into the fluid around the brain and spinal cord, to lessen the chance of the lymphoma reaching there. Your team will tell you if this applies.
+The usual first treatment is a combination. A medicine called rituximab, which is a monoclonal antibody (a protein made as a medicine, which attaches to the cancer cells), is given together with chemotherapy. One common combination is called R-CHOP. It is rituximab with the chemotherapy medicines cyclophosphamide, doxorubicin and vincristine, and a steroid, prednisone. Your doctor decides the medicines, the dose and how many rounds. Radiotherapy to the affected glands may be added after chemotherapy. Some people also have chemotherapy given into the fluid around the brain and spinal cord, to lessen the chance of the lymphoma reaching there. Your team will tell you if this applies.
 
 The NHS says treatment can often get rid of it completely, but sometimes more treatment is needed.
 
@@ -36,7 +36,7 @@ The NHS says treatment can often get rid of it completely, but sometimes more tr
 
 If the lymphoma comes back, or does not respond, there are newer options. NCI lists several:
 
-- CAR T-cell therapy, where your own T cells are taken from your blood, changed in a laboratory to attack the cancer cells, and given back. The medicines include axicabtagene, lisocabtagene and tisagenlecleucel.
+- CAR T-cell therapy, where your own T cells are taken from your blood, changed so that they attack the cancer cells, and given back. The medicines include axicabtagene, lisocabtagene and tisagenlecleucel.
 - Antibody medicines such as polatuzumab (given with bendamustine and rituximab) and tafasitamab (given with lenalidomide), which NCI lists for lymphoma that has come back.
 - NCI also names other antibody medicines used in non-Hodgkin lymphoma, such as epcoritamab, glofitamab and loncastuximab.
 
