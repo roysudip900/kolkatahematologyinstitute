@@ -280,8 +280,7 @@
   },
   "group": "white",
   "related": [
-   "blood-cancers",
-   "living-lymphoma"
+   "blood-cancers"
   ],
   "was": [
    "blood-cancers/lymphoma",
@@ -298,9 +297,6 @@
  {
   "id": "swollen-glands-hodgkin",
   "parent": "swollen-glands",
-  "related": [
-   "living-lymphoma"
-  ],
   "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: হজকিন লিম্ফোমা",
   "en": "Swollen glands and lymphoma: Hodgkin lymphoma",
   "desc_bn": "হজকিন লিম্ফোমা কী, কার হয়, কীভাবে ধরা পড়ে, চিকিৎসা কী করতে পারে, সন্তান নেওয়ার প্রশ্ন, আর কখন এখনই হাসপাতাল।",
@@ -313,8 +309,7 @@
   "id": "swollen-glands-nhl-high",
   "parent": "swollen-glands",
   "related": [
-   "swollen-glands-hodgkin",
-   "living-lymphoma"
+   "swollen-glands-hodgkin"
   ],
   "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: হাই গ্রেড নন-হজকিন লিম্ফোমা (DLBCL)",
   "en": "Swollen glands and lymphoma: fast-growing non-Hodgkin lymphoma (DLBCL)",
@@ -328,8 +323,7 @@
   "id": "swollen-glands-nhl-low",
   "parent": "swollen-glands",
   "related": [
-   "swollen-glands-nhl-high",
-   "living-lymphoma"
+   "swollen-glands-nhl-high"
   ],
   "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: লো গ্রেড নন-হজকিন লিম্ফোমা",
   "en": "Swollen glands and lymphoma: slow-growing non-Hodgkin lymphoma",
@@ -338,6 +332,21 @@
   "card_bn": "লো গ্রেড লিম্ফোমা ধরা পড়েছে? এখনই কি চিকিৎসা লাগবে?",
   "card_en": "Told you have slow-growing lymphoma? Is treatment needed now?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E4EEFF\"/><circle cx=\"19\" cy=\"20\" r=\"8\" fill=\"#B7CBF7\"/><circle cx=\"18\" cy=\"19\" r=\"4\" fill=\"#3B4FB8\"/><circle cx=\"34\" cy=\"31\" r=\"7\" fill=\"#B7CBF7\"/>"
+ },
+ {
+  "id": "living-lymphoma",
+  "parent": "swollen-glands",
+  "slug": "living",
+  "was": [
+   "living-with-blood-disease/lymphoma"
+  ],
+  "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: লিম্ফোমার সঙ্গে পথচলা",
+  "en": "Swollen glands and lymphoma: living with lymphoma",
+  "desc_bn": "লিম্ফোমা ধরা পড়ার পর ভয় আর আশা, চেক-আপ আর দেরিতে আসা পার্শ্বপ্রতিক্রিয়া, চিকিৎসার দল, পরিবারকে বলা, আর কোথায় সাহায্য পাবেন।",
+  "desc_en": "After a lymphoma diagnosis: fear and hope, check-ups and late effects, the care team, telling the family, and where to find support.",
+  "card_bn": "লিম্ফোমা ধরা পড়েছে? চিকিৎসার পর বা অপেক্ষার সময় কীভাবে চলবেন?",
+  "card_en": "Told you have lymphoma? How to get through treatment, or the waiting?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/>"
  },
  {
   "id": "blood-cancers-cll",
@@ -658,22 +667,6 @@
   "desc_en": "After a myeloma diagnosis: fear and hope, the care team, work and cost, telling the family, and where to find support.",
   "card_bn": "মায়েলোমা ধরা পড়েছে? সামনের দিনগুলো কেমন হবে ভাবছেন?",
   "card_en": "Told you have myeloma? Wondering how your days will go?",
-  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/>"
- },
- {
-  "id": "living-lymphoma",
-  "related": [
-   "swollen-glands",
-   "swollen-glands-nhl-low"
-  ],
-  "parent": "living-with-blood-disease",
-  "slug": "lymphoma",
-  "bn": "রক্তের অসুখের সঙ্গে পথচলা: লিম্ফোমা",
-  "en": "Living with blood conditions: lymphoma",
-  "desc_bn": "লিম্ফোমা ধরা পড়ার পর ভয় আর আশা, চেক-আপ আর দেরিতে আসা পার্শ্বপ্রতিক্রিয়া, চিকিৎসার দল, পরিবারকে বলা, আর কোথায় সাহায্য পাবেন।",
-  "desc_en": "After a lymphoma diagnosis: fear and hope, check-ups and late effects, the care team, telling the family, and where to find support.",
-  "card_bn": "লিম্ফোমা ধরা পড়েছে? চিকিৎসার পর বা অপেক্ষার সময় কীভাবে চলবেন?",
-  "card_en": "Told you have lymphoma? How to get through treatment, or the waiting?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/>"
  },
  {
