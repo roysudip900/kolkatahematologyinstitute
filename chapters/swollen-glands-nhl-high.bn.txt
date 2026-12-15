@@ -12,7 +12,7 @@
 
 নন-হজকিন লিম্ফোমা লিম্ফোসাইটের ক্যানসার, যে শ্বেত রক্তকণিকা সংক্রমণের সঙ্গে লড়ে। ডাক্তাররা বলেন হাই গ্রেড (দ্রুত বাড়ে, বা অ্যাগ্রেসিভ) আর লো গ্রেড (ধীরে বাড়ে) লিম্ফোমা, আর দুটোর চিকিৎসা আলাদা। ডিফিউজ লার্জ বি-সেল লিম্ফোমা দ্রুত বাড়ে। NCI বলে, নন-হজকিন লিম্ফোমার মধ্যে এটাই সবচেয়ে সাধারণ।
 
-এটা প্রায়ই গ্রন্থিতে (লিম্ফ নোড) শুরু হয়, আর প্লীহা, লিভার, অস্থিমজ্জা বা অন্য অঙ্গেও হতে পারে। জ্বর, রাতে ঘামে বিছানা ভিজে যাওয়া আর ওজন কমাও লক্ষণ। এগুলোকে বি সিম্পটম বলে। অন্য অসুখেও, যক্ষ্মাতেও, এগুলো হতে পারে, তাই পরীক্ষাই বলতে পারে।
+এটা প্রায়ই গ্রন্থিতে (লিম্ফ নোড) শুরু হয়, আর প্লীহা, লিভার, অস্থিমজ্জা বা অন্য অঙ্গেও হতে পারে। জ্বর, রাতে ঘামে বিছানা ভিজে যাওয়া, ওজন কমা, চামড়ায় চুলকানি আর শ্বাস নিতে কষ্টও লক্ষণ। এগুলোকে বি সিম্পটম বলে। অন্য অসুখেও, যক্ষ্মাতেও, এগুলো হতে পারে, তাই পরীক্ষাই বলতে পারে।
 
 [figure: dlb-path]
 
@@ -90,3 +90,4 @@ NHS বলে, হাই গ্রেড নন-হজকিন লিম্ফ�
 - National Cancer Institute: Adult Non-Hodgkin Lymphoma Treatment, Patient Version | https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq
 - National Cancer Institute: Drugs Approved for Non-Hodgkin Lymphoma | https://www.cancer.gov/about-cancer/treatment/drugs/non-hodgkin
 - National Cancer Institute: R-CHOP | https://www.cancer.gov/about-cancer/treatment/drugs/r-chop
+- NHS: Symptoms of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/symptoms/

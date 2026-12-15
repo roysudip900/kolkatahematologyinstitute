@@ -282,6 +282,10 @@
   "related": [
    "blood-cancers"
   ],
+  "was": [
+   "blood-cancers/lymphoma",
+   "swollen-glands/lymphoma"
+  ],
   "bn": "গ্রন্থি ফোলা ও লিম্ফোমা",
   "en": "Swollen glands and lymphoma",
   "desc_bn": "গলা, বগল বা কুঁচকির গ্রন্থি ফুললে কখন নিজে সেরে যায়, কখন ডাক্তার দেখাবেন, কী পরীক্ষা হয়, আর কখন এখনই হাসপাতাল।",
@@ -291,29 +295,8 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E4EEFF\"/><circle cx=\"19\" cy=\"19\" r=\"9\" fill=\"#B7CBF7\"/><circle cx=\"18\" cy=\"18\" r=\"4.5\" fill=\"#3B4FB8\"/><circle cx=\"35\" cy=\"24\" r=\"7\" fill=\"#B7CBF7\"/><circle cx=\"36\" cy=\"25\" r=\"3.5\" fill=\"#3B4FB8\"/>"
  },
  {
-  "id": "swollen-glands-lymphoma",
-  "parent": "swollen-glands",
-  "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: লিম্ফোমা কী",
-  "en": "Swollen glands and lymphoma: what lymphoma is",
-  "desc_bn": "লিম্ফোমা কী, গলা, বগল বা কুঁচকিতে ব্যথাহীন ডেলা কখন ডাক্তারকে দেখাবেন, হজকিন আর নন-হজকিন, বায়োপসি, আর চিকিৎসা কী করতে পারে।",
-  "desc_en": "What lymphoma is, when a painless lump in the neck, armpit or groin needs a doctor, Hodgkin and non-Hodgkin types, the biopsy, and what treatment can do.",
-  "card_bn": "গলায় বা বগলে ব্যথাহীন ডেলা যা কমছে না? রাতে ঘামে ভিজে যান? চেষ্টা ছাড়াই ওজন কমছে?",
-  "card_en": "A painless lump in the neck or armpit that will not go? Night sweats? Losing weight without trying?",
-  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><ellipse cx=\"15\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#D93A4A\"/><ellipse cx=\"22.5\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#E8616D\"/><ellipse cx=\"30\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#D93A4A\"/><ellipse cx=\"37.5\" cy=\"26\" rx=\"3.6\" ry=\"12\" fill=\"#E8616D\"/>",
-  "related": [
-   "swollen-glands",
-   "blood-cancers"
-  ],
-  "was": [
-   "blood-cancers/lymphoma"
-  ]
- },
- {
   "id": "swollen-glands-hodgkin",
   "parent": "swollen-glands",
-  "related": [
-   "swollen-glands-lymphoma"
-  ],
   "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: হজকিন লিম্ফোমা",
   "en": "Swollen glands and lymphoma: Hodgkin lymphoma",
   "desc_bn": "হজকিন লিম্ফোমা কী, কার হয়, কীভাবে ধরা পড়ে, চিকিৎসা কী করতে পারে, সন্তান নেওয়ার প্রশ্ন, আর কখন এখনই হাসপাতাল।",
@@ -326,7 +309,6 @@
   "id": "swollen-glands-nhl-high",
   "parent": "swollen-glands",
   "related": [
-   "swollen-glands-lymphoma",
    "swollen-glands-hodgkin"
   ],
   "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: হাই গ্রেড নন-হজকিন লিম্ফোমা (DLBCL)",
@@ -341,8 +323,7 @@
   "id": "swollen-glands-nhl-low",
   "parent": "swollen-glands",
   "related": [
-   "swollen-glands-nhl-high",
-   "swollen-glands-lymphoma"
+   "swollen-glands-nhl-high"
   ],
   "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: লো গ্রেড নন-হজকিন লিম্ফোমা",
   "en": "Swollen glands and lymphoma: slow-growing non-Hodgkin lymphoma",
