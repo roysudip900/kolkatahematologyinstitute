@@ -331,9 +331,9 @@ const FIG = {
   'dengue-days'(l) {
     const t = l === 'bn'
       ? { a: 'জ্বর', goes: 'জ্বর ছাড়ল', b: 'কড়া নজর', c: 'সেরে ওঠা', d: 'ক্লান্তি', look: 'বিপদের লক্ষণ?',
-          cap: 'ডেঙ্গু সাধারণত শুরু হয় কয়েকদিনের খুব জ্বর দিয়ে। বিপদের সময় প্রায়ই আসে জ্বর ছাড়ার পরে, তাই তখনই সবচেয়ে কাছ থেকে নজর রাখতে হয়। তারপর বেশিরভাগ মানুষ এক-দু সপ্তাহে সেরে ওঠেন, যদিও কয়েক সপ্তাহ ক্লান্তি থাকতে পারে। ছবিতে কোনো আসল দিন নেই।' }
+          cap: 'ডেঙ্গু সাধারণত শুরু হয় কয়েকদিনের খুব জ্বর দিয়ে। বিপদের সময় প্রায়ই আসে জ্বর ছাড়ার পরে, তাই তখনই সবচেয়ে কাছ থেকে নজর রাখতে হয়। তারপর বেশিরভাগ মানুষ এক-দু সপ্তাহে সেরে ওঠেন, যদিও কয়েক সপ্তাহ, কখনো কয়েক মাস ক্লান্তি থাকতে পারে। ছবিতে কোনো আসল দিন নেই।' }
       : { a: 'Fever', goes: 'fever goes', b: 'Watch closely', c: 'Getting better', d: 'Tired', look: 'warning signs?',
-          cap: 'Dengue usually starts with a few days of high fever. The risky time often comes after the fever goes, so that is when to watch most closely. Most people then get better within one to two weeks, though tiredness can last a few weeks. The drawing has no real days.' };
+          cap: 'Dengue usually starts with a few days of high fever. The risky time often comes after the fever goes, so that is when to watch most closely. Most people then get better within one to two weeks, though tiredness can last for weeks, sometimes months. The drawing has no real days.' };
     const y = 98, h = 26;
     const body =
       `<rect x="20" y="${y}" width="90" height="${h}" rx="13" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/>` +
