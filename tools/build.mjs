@@ -779,6 +779,23 @@ const search = chapters.filter((c) => info[c.id].has.bn || info[c.id].has.en).ma
   return e;
 });
 writeFileSync(join(ROOT, 'search.json'), JSON.stringify(search) + '\n');
+// search-text.json (Dr. Roy, 2026-12-16: "Each word in search should enlist all topics where those words are
+// discussed"). For every word that appears in the body of a written page, in either language: the pages (by
+// their place in search.json) and how many times the page uses it. Sources, links and figure lines are left out.
+// normS must stay the same as norm() in index.html, because the home page compares typed words to these.
+const normS = (x) => (x || '').normalize('NFC').toLowerCase().replace(/ae/g, 'e').replace(/oe/g, 'e')
+  .replace(/ী/g, 'ি').replace(/ূ/g, 'ু').replace(/ণ/g, 'ন').replace(/[শষ]/g, 'স').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ');
+const words = {};
+chapters.filter((c) => info[c.id].has.bn || info[c.id].has.en).forEach((c, i) => {
+  const n = {};
+  for (const l of LANGS) {
+    if (!info[c.id].has[l]) continue;
+    const body = info[c.id].text[l].replace(/^\[figure:.*$/gm, '').replace(/\n# (?:Sources|তথ্যসূত্র)[\s\S]*$/, '');
+    for (const w of normS(body).split(' ')) if (w.length > 1) n[w] = (n[w] || 0) + 1;
+  }
+  for (const [w, k] of Object.entries(n)) (words[w] = words[w] || []).push(i, k);
+});
+writeFileSync(join(ROOT, 'search-text.json'), JSON.stringify(words) + '\n');
 writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 console.log(`built ${2 * chapters.filter((c) => info[c.id].has.bn || info[c.id].has.en).length} chapter pages, ${pages.length} in the sitemap (${today})`);
