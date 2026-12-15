@@ -12,7 +12,7 @@ The woman wants to know what the biopsy will show. The wife wants to know whethe
 
 Non-Hodgkin lymphoma is cancer of the lymphocytes, the white blood cells that fight infection. Doctors talk about fast-growing (high grade, also called aggressive) and slow-growing (low grade) lymphomas, and the treatments are different. Diffuse large B-cell lymphoma is a fast-growing one. NCI says it is the most common type of non-Hodgkin lymphoma.
 
-It often starts in the glands (lymph nodes), and can also affect the spleen, liver, bone marrow or other organs. Fever, drenching night sweats and weight loss are signs too. These are called B symptoms. They can also come with other illnesses, including tuberculosis, so only tests can tell.
+It often starts in the glands (lymph nodes), and can also affect the spleen, liver, bone marrow or other organs. Fever, drenching night sweats, weight loss, itchy skin and shortness of breath are signs too. These are called B symptoms. They can also come with other illnesses, including tuberculosis, so only tests can tell.
 
 [figure: dlb-path]
 
@@ -90,3 +90,4 @@ No. Both are cancers of the lymphocytes, but they are different illnesses, and y
 - National Cancer Institute: Adult Non-Hodgkin Lymphoma Treatment, Patient Version | https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq
 - National Cancer Institute: Drugs Approved for Non-Hodgkin Lymphoma | https://www.cancer.gov/about-cancer/treatment/drugs/non-hodgkin
 - National Cancer Institute: R-CHOP | https://www.cancer.gov/about-cancer/treatment/drugs/r-chop
+- NHS: Symptoms of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/symptoms/
