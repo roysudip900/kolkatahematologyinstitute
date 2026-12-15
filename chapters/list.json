@@ -280,7 +280,8 @@
   },
   "group": "white",
   "related": [
-   "blood-cancers"
+   "blood-cancers",
+   "living-lymphoma"
   ],
   "was": [
    "blood-cancers/lymphoma",
@@ -297,6 +298,9 @@
  {
   "id": "swollen-glands-hodgkin",
   "parent": "swollen-glands",
+  "related": [
+   "living-lymphoma"
+  ],
   "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: হজকিন লিম্ফোমা",
   "en": "Swollen glands and lymphoma: Hodgkin lymphoma",
   "desc_bn": "হজকিন লিম্ফোমা কী, কার হয়, কীভাবে ধরা পড়ে, চিকিৎসা কী করতে পারে, সন্তান নেওয়ার প্রশ্ন, আর কখন এখনই হাসপাতাল।",
@@ -309,7 +313,8 @@
   "id": "swollen-glands-nhl-high",
   "parent": "swollen-glands",
   "related": [
-   "swollen-glands-hodgkin"
+   "swollen-glands-hodgkin",
+   "living-lymphoma"
   ],
   "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: হাই গ্রেড নন-হজকিন লিম্ফোমা (DLBCL)",
   "en": "Swollen glands and lymphoma: fast-growing non-Hodgkin lymphoma (DLBCL)",
@@ -323,7 +328,8 @@
   "id": "swollen-glands-nhl-low",
   "parent": "swollen-glands",
   "related": [
-   "swollen-glands-nhl-high"
+   "swollen-glands-nhl-high",
+   "living-lymphoma"
   ],
   "bn": "গ্রন্থি ফোলা ও লিম্ফোমা: লো গ্রেড নন-হজকিন লিম্ফোমা",
   "en": "Swollen glands and lymphoma: slow-growing non-Hodgkin lymphoma",
