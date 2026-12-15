@@ -674,6 +674,22 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/>"
  },
  {
+  "id": "living-lymphoma",
+  "related": [
+   "swollen-glands",
+   "swollen-glands-nhl-low"
+  ],
+  "parent": "living-with-blood-disease",
+  "slug": "lymphoma",
+  "bn": "রক্তের অসুখের সঙ্গে পথচলা: লিম্ফোমা",
+  "en": "Living with blood conditions: lymphoma",
+  "desc_bn": "লিম্ফোমা ধরা পড়ার পর ভয় আর আশা, চেক-আপ আর দেরিতে আসা পার্শ্বপ্রতিক্রিয়া, চিকিৎসার দল, পরিবারকে বলা, আর কোথায় সাহায্য পাবেন।",
+  "desc_en": "After a lymphoma diagnosis: fear and hope, check-ups and late effects, the care team, telling the family, and where to find support.",
+  "card_bn": "লিম্ফোমা ধরা পড়েছে? চিকিৎসার পর বা অপেক্ষার সময় কীভাবে চলবেন?",
+  "card_en": "Told you have lymphoma? How to get through treatment, or the waiting?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><circle cx=\"14\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#126158\"/><circle cx=\"38\" cy=\"26\" r=\"5\" fill=\"#D8323F\"/>"
+ },
+ {
    "id": "living-after-transplant",
    "related": ["transplant"],
    "parent": "living-with-blood-disease",
