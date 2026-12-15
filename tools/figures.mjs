@@ -1267,10 +1267,10 @@ const FIG = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [["form", "ওয়াচ অ্যান্ড ওয়েট মানে কিছুই করা হচ্ছে না", "সত্যি?", "এটা দলের পরিকল্পনা। নিয়মিত পরীক্ষা চলে, আর দরকার দেখা দিলে চিকিৎসা শুরু হয়।"], ["boy", "চিকিৎসা শেষ হলে আর চেক-আপ লাগে না", "সত্যি?", "NCI বলে, লেট এফেক্ট দেখতে নিয়মিত ফলো-আপ জরুরি। তারিখগুলো রাখুন।"], ["kin", "মন খারাপ হলে একা সামলাতে হয়", "সত্যি?", "দল, পরিবার আর টেলি-মানস (14416) সাহায্য করতে পারে। কয়েক সপ্তাহ থাকলে ডাক্তারকে বলুন।"]],
+          c: [["form", "ওয়াচ অ্যান্ড ওয়েট মানে কিছুই করা হচ্ছে না", "সত্যি?", "এটা দলের পরিকল্পনা। নিয়মিত পরীক্ষা চলে, আর কখন চিকিৎসা শুরু হবে তা আপনার ডাক্তার ঠিক করেন।"], ["boy", "চিকিৎসা শেষ হলে আর চেক-আপ লাগে না", "সত্যি?", "NCI বলে, লেট এফেক্ট দেখতে নিয়মিত ফলো-আপ জরুরি। তারিখগুলো রাখুন।"], ["kin", "মন খারাপ হলে একা সামলাতে হয়", "সত্যি?", "দল, পরিবার আর টেলি-মানস (14416) সাহায্য করতে পারে। কয়েক সপ্তাহ থাকলে ডাক্তারকে বলুন।"]],
           cap: "কাঁপুনি দিয়ে জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা গ্রন্থি দ্রুত বাড়লে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [["form", "Watch and wait means nothing is being done", "True?", "It is the team's plan. You have regular tests, and treatment starts when the tests show you need it."], ["boy", "Once treatment ends, check-ups are not needed", "True?", "NCI says regular follow-up matters, to look for late effects. Keep your dates."], ["kin", "Feeling low means you must cope alone", "True?", "Your team, your family and Tele-MANAS (14416) can help. If it lasts for weeks, tell your doctor."]],
+          c: [["form", "Watch and wait means nothing is being done", "True?", "It is the team's plan. You have regular tests, and your doctor decides when treatment starts."], ["boy", "Once treatment ends, check-ups are not needed", "True?", "NCI says regular follow-up matters, to look for late effects. Keep your dates."], ["kin", "Feeling low means you must cope alone", "True?", "Your team, your family and Tele-MANAS (14416) can help. If it lasts for weeks, tell your doctor."]],
           cap: "A fever with shivering, trouble breathing, sudden swelling of the face or neck, or a gland that grows fast needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
