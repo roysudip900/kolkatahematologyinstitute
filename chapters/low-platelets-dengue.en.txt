@@ -14,31 +14,41 @@ Dengue is spread by mosquito bites. A few days after the bite comes a high fever
 
 Most people get better in one to two weeks. A smaller number develop severe dengue, and that is what everyone is trying to catch in time.
 
-The severe signs often come after the fever has gone away. So keep watching closely on the day the fever breaks and in the days after. A second dengue infection, in a later year, carries a higher risk of severe dengue.
+The severe signs often come after the fever has gone away. So keep watching closely on the day the fever breaks and in the days after.
 
-The platelet count is often at its lowest around the fourth to sixth day of fever, about when the risky days tend to come, and then climbs back over the following days.
+There are four types of dengue virus. An infection protects you for life against that type, but only for a short time against the other three. Severe dengue is most likely in a second infection with a different type, when antibodies left from the first can help the new virus get into cells.
 
-After recovery, tiredness can last several weeks, then it passes.
+The platelet count is often at its lowest around the fourth to sixth day of fever, about when the risky days tend to come.
+
+Children usually bounce back sooner. Adults often take longer, and tiredness can last for weeks, in some people for months.
 
 [figure: dengue-days]
 
-# The platelet number
+# What happens to the platelets
 
-In dengue the platelet count often falls, because the body makes fewer platelets and destroys more of them. A fast fall together with a rising haematocrit (PCV) is one of the warning signs doctors look for. That is why each blood test the doctor asks for matters.
+In dengue the platelet count falls in most people, for two reasons that work together. The virus and the body's own defence slow down the bone marrow, the factory that makes platelets, and more platelets than usual are used up or cleared from the blood.
 
-The doctor watches more than the count: the warning signs, how much the child drinks, and how they look. A child who is drinking well, passing urine and playing a little tells the doctor a great deal, often more than a single number on a report.
+A hospital in Shenzhen, China, followed the count day by day in 135 people with confirmed dengue. It began to fall around the third day of illness, was lowest around the sixth day, and was back in the usual range by about the ninth day. At its lowest the average was about 98,000, a little under a lakh. About one person in seven fell below 50,000, yet none went on to develop severe dengue. That was one hospital, with people watched closely and treated, so it does not mean a low count is always safe. The authors suggest the usual cut-offs for a "very low" count may overstate the risk of bleeding.
+
+# Why the number can mislead
+
+The danger in dengue is not mainly the platelet count. Around the time the fever goes, the walls of the smallest blood vessels can start to leak plasma, the watery part of the blood, into the belly and chest. This usually lasts a day or two, then the fluid goes back into the blood. If the leak is large, the blood pressure can fall. That is shock, and serious bleeding often follows shock that goes on for long.
+
+A review in Nature Reviews Disease Primers says the platelet count does not predict how severe the bleeding will be, and that the best way to prevent major bleeding is to prevent shock, or treat it quickly. That is why doctors watch a pair: platelets falling fast while the haematocrit (PCV, the share of the blood made of cells) rises, a sign that plasma is leaking. They also watch the warning signs, how much the child drinks, and how they look. A child who is drinking well, passing urine and playing a little tells the doctor a great deal, often more than a single number on a report.
 
 Many families think a low count means platelets must be given. Giving platelets just because the count is low has not been shown to prevent bleeding, and transfusions can cause harm of their own. Doctors give platelets when there is serious bleeding or a high risk of it. In a study of children admitted to hospital with dengue in Odisha, bleeding did not go with the platelet count, and platelets were given only to a few children with severe dengue. If you are worried about the count, ask the doctor what they are watching for, and why.
 
 # Caring for someone with dengue at home
 
-- Rest, and plenty to drink: water, oral rehydration solution, soup, coconut water, whatever the child will take.
+- Rest, and plenty to drink: water, oral rehydration solution, soup, coconut water, whatever the child will take. People who drank more in the day before seeing a doctor were less likely to need admission.
 - For fever and pain, use the medicine your doctor advises, usually paracetamol, in the amount the doctor tells you.
 - Do not give ibuprofen or aspirin. They can make bleeding more likely. If someone in the family takes aspirin or a blood thinner from their doctor, tell that doctor about the dengue rather than stopping it on your own.
-- There is no specific medicine for dengue itself. Papaya leaf juice, goat's milk and kiwi are often suggested to raise platelets. Ask the doctor before giving any of them, and never let them take the place of drinks and check-ups.
+- There is no specific medicine for dengue itself. Steroids and chloroquine have been tried in studies and did not help. Papaya leaf juice, goat's milk and kiwi are often suggested to raise platelets. Ask the doctor before giving any of them, and never let them take the place of drinks and check-ups.
 - Keep every blood test the doctor asks for, and the next visit.
 
-The mosquitoes that spread dengue bite during the day, so use a net for daytime sleep, and empty and clean water containers every week.
+Newborn babies, pregnant women, older people, and people with diabetes or other long-term illnesses may need hospital care even when the illness looks mild. The doctor decides.
+
+The mosquito that spreads dengue bites during the day and lays eggs in water kept around the house. One that bites a person with dengue fever can pass the virus on to the next person a week or more later, so keep the sick person under a net, or use repellent, even at home. Empty and clean water containers every week.
 
 [figure: dengue-myths]
 
@@ -54,7 +64,7 @@ She has no warning signs. Her count turns around on its own and climbs over the 
 - bleeding from the gums or nose, blood in vomit, stool or urine, or new bruises
 - fast breathing
 - the person is very tired, weak or restless
-- cold, pale skin, or great thirst
+- cold, pale skin, great thirst, or very little urine
 
 These can come during the fever or after it goes. If any appear, go at once.
 
@@ -80,11 +90,15 @@ The World Health Organization says there is no specific treatment for dengue. As
 
 No. A falling count is common in dengue. Doctors give platelets when there is serious bleeding or a high risk of it, not for the number alone.
 
+## How long do platelets take to recover in dengue?
+
+In the Shenzhen study the count was lowest around the sixth day of illness and back in the usual range by about the ninth day.
+
 # Sources
 
 - World Health Organization: Dengue and severe dengue | https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue
 - National Heart, Lung, and Blood Institute: Thrombocytopenia | https://www.nhlbi.nih.gov/health/thrombocytopenia
 - Whitehorn and others: Prophylactic platelets in dengue, PLoS Neglected Tropical Diseases (2012) | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3383756/
-- Khazali and others: Thrombocytopenia in dengue infection, Expert Reviews in Molecular Medicine (2024) | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11488332/
-- Ojha and others: Platelet activation and thrombocytopenia in dengue, Scientific Reports (2017) | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5282509/
+- Guzman and others: Dengue infection, Nature Reviews Disease Primers (2016) | https://www.ncbi.nlm.nih.gov/pubmed/27534439
+- Guo and others: Platelet dynamics and thrombocytopenia in dengue fever, a cohort study from Shenzhen, New Microbes and New Infections (2025) | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12409373/
 - Mishra and others: Dengue fever in children, southern Odisha, Scientifica (2016) | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4860230/
