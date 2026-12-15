@@ -1215,6 +1215,28 @@ const FIG = {
         body),
     };
   },
+  'fol-path'(l) {
+    const t = l === 'bn'
+      ? { s: ["বায়োপসি", "স্ক্যান", "পরিকল্পনা", "চেক-আপ"], loop: "দরকার হলে চিকিৎসা",
+          cap: "বায়োপসিতে ধরা পড়ে, স্ক্যানে দেখা যায় কোথায় আছে, দল পরিকল্পনা করে, তারপর নিয়মিত চেক-আপ। পরীক্ষায় দরকার দেখা দিলে চিকিৎসা শুরু হয়।" }
+      : { s: ["Biopsy", "Scans", "Plan", "Check-up"], loop: "Treatment when tests show need",
+          cap: "A biopsy usually confirms it, scans show where it is, the team makes a plan, then regular check-ups. Treatment starts when the tests show you need it." };
+    const xs = [44, 132, 220, 308];
+    let body = '';
+    xs.forEach((x, i) => {
+      body += `<rect class="folp-n" style="animation-delay:${i * 1.2}s" x="${x - 38}" y="30" width="76" height="40" rx="12" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` +
+        T(x, 55, t.s[i], { size: 11.5, w: 700, fill: C.teal2 });
+      if (i < 3) body += `<path d="M${x + 38} 50H${xs[i + 1] - 38}" stroke="${C.teal}" stroke-width="2"/>`;
+    });
+    body += `<path class="folp-l" d="M308 76C308 112 220 112 220 78" fill="none" stroke="${C.amber}" stroke-width="2.5" stroke-dasharray="6 6"/>` +
+      T(264, 124, t.loop, { size: 12, fill: C.muted });
+    return {
+      cap: t.cap,
+      svg: svg('folp', 360, 140, t.cap,
+        '.folp-n{animation:folpa 5s ease-in-out infinite}@keyframes folpa{0%,25%{stroke-width:4.5}35%,100%{stroke-width:2}}.folp-l{animation:folpd 3s linear infinite}@keyframes folpd{to{stroke-dashoffset:-24}}',
+        body),
+    };
+  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -3978,11 +4000,30 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [["form", "দ্রুত বাড়া লিম্ফোমায় কয়েক সপ্তাহ অপেক্ষা করা যায়", "সত্যি?", "NHS বলে, দ্রুত বাড়া নন-হজকিন লিম্ফোমায় সঙ্গে সঙ্গে চিকিৎসা লাগে।"], ["boy", "DLBCL-এর চিকিৎসা নেই", "সত্যি?", "NHS বলে, চিকিৎসায় প্রায়ই তা পুরোপুরি সেরে যায়, যদিও কখনো আরও চিকিৎসা লাগে।"], ["kin", "ফিরে এলে আর কিছু করার নেই", "সত্যি?", "NCI-তে CAR টি-সেল থেরাপি, বাইস্পেসিফিক অ্যান্টিবডি আর ট্রান্সপ্লান্টের নাম আছে। কোনটা আপনার জন্য, হেমাটোলজিস্ট বলবেন।"]],
-          cap: "কাঁপুনি দিয়ে জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা CAR টি-সেল থেরাপির পর মাথাব্যথা আর বিভ্রান্তি হলে এখনই হাসপাতালে যান।" }
+          c: [["form", "দ্রুত বাড়া লিম্ফোমায় কয়েক সপ্তাহ অপেক্ষা করা যায়", "সত্যি?", "NHS বলে, দ্রুত বাড়া নন-হজকিন লিম্ফোমায় সঙ্গে সঙ্গে চিকিৎসা লাগে।"], ["boy", "DLBCL-এর চিকিৎসা নেই", "সত্যি?", "NHS বলে, চিকিৎসায় প্রায়ই তা পুরোপুরি সেরে যায়, যদিও কখনো আরও চিকিৎসা লাগে।"], ["kin", "ফিরে এলে আর কিছু করার নেই", "সত্যি?", "NCI-তে CAR টি-সেল থেরাপি, অন্য অ্যান্টিবডি ওষুধ আর ট্রান্সপ্লান্টের নাম আছে। কোনটা আপনার জন্য, হেমাটোলজিস্ট বলবেন।"]],
+          cap: "কাঁপুনি দিয়ে জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা CAR টি-সেল থেরাপির পর মাথাব্যথা আর মাথা গুলিয়ে গেলে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [["form", "A fast-growing lymphoma can wait a few weeks", "True?", "The NHS says fast-growing non-Hodgkin lymphoma needs to be treated straight away."], ["boy", "DLBCL cannot be treated", "True?", "The NHS says treatment can often get rid of it completely, though sometimes more treatment is needed."], ["kin", "If it comes back, nothing more can be done", "True?", "NCI lists CAR T-cell therapy, bispecific antibodies and transplant. Your hematologist explains which may suit you."]],
+          c: [["form", "A fast-growing lymphoma can wait a few weeks", "True?", "The NHS says fast-growing non-Hodgkin lymphoma needs to be treated straight away."], ["boy", "DLBCL cannot be treated", "True?", "The NHS says treatment can often get rid of it completely, though sometimes more treatment is needed."], ["kin", "If it comes back, nothing more can be done", "True?", "NCI lists CAR T-cell therapy, other antibody medicines and transplant. Your hematologist explains which may suit you."]],
           cap: "A fever with shivering, trouble breathing, sudden swelling of the face or neck, or a bad headache and confusion after CAR T-cell therapy needs a hospital now." };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'fol-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["form", "ওয়াচ অ্যান্ড ওয়েট মানে ডাক্তার অবহেলা করছেন", "সত্যি?", "NHS বলে, নিয়মিত পরীক্ষা চলে, আর পরীক্ষায় দরকার দেখা দিলে চিকিৎসা শুরু হয়। এটা দলের পরিকল্পনা।"], ["boy", "ধীরে বাড়া লিম্ফোমা কখনো বদলায় না", "সত্যি?", "NCI বলে, কখনো ফলিকুলার লিম্ফোমা দ্রুত বাড়া ধরনে বদলে যেতে পারে। গ্রন্থি তাড়াতাড়ি বাড়লে এখনই হাসপাতালে যান।"], ["kin", "চিকিৎসায় এটা চিরতরে সেরে যায়", "সত্যি?", "NHS বলে, চিকিৎসায় তা পুরোপুরি সারে না, কিন্তু অনেক বছর নিয়ন্ত্রণে রাখা যায়।"]],
+          cap: "কাঁপুনি দিয়ে জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা গ্রন্থি দ্রুত বাড়লে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["form", "Watch and wait means the doctor is ignoring it", "True?", "The NHS says you have regular tests, and treatment starts when tests show you need it. It is the team's plan."], ["boy", "Slow-growing lymphoma never changes", "True?", "NCI says follicular lymphoma can sometimes become a faster-growing type. If a gland grows quickly, go to a hospital now."], ["kin", "Treatment clears it for good", "True?", "The NHS says treatment does not get rid of it, but can keep it under control for many years."]],
+          cap: "A fever with shivering, trouble breathing, sudden swelling of the face or neck, or a gland that grows fast needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
