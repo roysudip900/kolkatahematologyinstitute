@@ -30,7 +30,11 @@ The doctor asks about your symptoms and feels the glands. The main test is a bio
 
 # What treatment can do
 
-Treatment depends on the type, where the lymphoma is, whether it has spread, your symptoms and your general health. It is planned by a team of specialists. It may include chemotherapy, radiotherapy to the affected glands, and medicines that target the cancer cells. Targeted medicines and immunotherapy are used if the lymphoma comes back or does not respond, and a stem cell transplant may be offered if it has come back after treatment.
+Treatment depends on the type, where the lymphoma is, whether it has spread, your symptoms and your general health. It is planned by a team of specialists. It may include chemotherapy, radiotherapy to the affected glands, and medicines that target the cancer cells.
+
+For classical Hodgkin lymphoma, NCI also names these medicines. Brentuximab vedotin is a targeted antibody medicine. NCI lists it with chemotherapy for early stage disease with unfavourable features and for advanced disease, and, with or without nivolumab, if the lymphoma comes back. Nivolumab and pembrolizumab are immunotherapy medicines that help the body's immune cells attack the cancer. NCI lists nivolumab with chemotherapy for advanced disease, and nivolumab or pembrolizumab, with or without chemotherapy, if the lymphoma comes back. Your doctor, or a hematologist if you are referred, decides which medicines you need and for how long, and can tell you what is available where you live.
+
+If the lymphoma comes back, a stem cell transplant may be considered. NCI explains it like this: strong chemotherapy kills the cancer cells, and it also destroys the blood-forming cells. Stem cells taken earlier from you, or from a donor, are stored and then given back through a drip, and they grow into new blood cells. For some people it follows treatment with pembrolizumab or nivolumab. A transplant is a big treatment with serious risks, and it needs stem cells from you or a suitable donor. Your team will explain the risks before you decide.
 
 The NHS says that for most people treatment gets rid of the lymphoma completely. It can come back, and if it does, treatment may still be able to get rid of it. Some people with the nodular lymphocyte predominant type, if it is slow growing, may not need treatment straight away, and have regular tests instead. Your team will tell you if this applies to you.
 
