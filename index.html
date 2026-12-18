@@ -145,6 +145,7 @@ html[data-lang="bn"] .hero h1 .hl{padding-bottom:.2em}
 .sres .sc{display:block;margin-top:4px;font-size:.95rem;line-height:1.55;color:var(--ink-2)}
 .snone{margin-top:12px;color:var(--ink-2)}
 .scount{margin:14px 0 0;font-size:.95rem;font-weight:600;color:var(--teal)}
+.snote{margin:4px 0 0;font-size:.88rem;line-height:1.5;color:var(--ink-2)}
 .sres .sm a{padding:10px 16px;border-radius:14px}
 .sres .sm .st{font-size:1rem}
 .sres .sm .sp{display:inline;font-size:.8rem;margin-right:8px}
@@ -570,6 +571,7 @@ footer p{max-width:36em}
       <div class="sbox"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg><input id="q" type="search" autocomplete="off" enterkeyhint="search" data-ph-bn="যেমন: কালশিটে" data-ph-en="For example: bruises" placeholder="যেমন: কালশিটে"></div>
       <div class="sugs" id="sugs" role="group" aria-label="Common searches"><button type="button" class="sg" data-q-bn="ক্লান্তি" data-q-en="tired"><span lang="bn">সারাক্ষণ ক্লান্তি</span><span lang="en">Tired all the time</span></button><button type="button" class="sg" data-q-bn="ফ্যাকাশে" data-q-en="pale"><span lang="bn">ফ্যাকাশে ভাব</span><span lang="en">Looking pale</span></button><button type="button" class="sg" data-q-bn="কালশিটে" data-q-en="bruises"><span lang="bn">কালশিটে পড়া</span><span lang="en">Bruises</span></button><button type="button" class="sg" data-q-bn="মাড়ি দিয়ে রক্ত" data-q-en="bleeding gums"><span lang="bn">মাড়ি বা নাক দিয়ে রক্ত</span><span lang="en">Gum or nose bleeding</span></button><button type="button" class="sg" data-q-bn="ডেলা" data-q-en="neck"><span lang="bn">গলায় ডেলা</span><span lang="en">Lump in the neck</span></button><button type="button" class="sg" data-q-bn="মাসিকে বেশি রক্তপাত" data-q-en="heavy periods"><span lang="bn">মাসিকে বেশি রক্তপাত</span><span lang="en">Heavy periods</span></button></div>
       <p class="scount" id="scount" hidden></p>
+      <p class="snote" id="snote" hidden><span lang="bn">এগুলো আলোচনা থেকে নেওয়া কয়েকটি লাইন। পুরোটা পড়তে আলোচনাটি খুলুন। কারণ কী, তা শুধু আপনার ডাক্তার বলতে পারেন।</span><span lang="en">These are lines taken from the pages. Open a page to read it whole. Only your doctor can say the cause.</span></p>
       <ul class="sres" id="sres" aria-live="polite"></ul>
       <p class="snone" id="snone" hidden><span lang="bn">এই কথাটা কোনো পাতায় পাওয়া গেল না। অন্য কথা দিয়ে খুঁজুন, বা নিচের বিষয়গুলো দেখুন।</span><span lang="en">No page matches that. Try another word, or look through the topics below.</span></p>
     </div>
@@ -696,7 +698,7 @@ if(!asked){root.classList.add('ask');var lp=document.createElement('div');lp.cla
 
 /* Search (Dr. Roy, 2026-11-26): the site's own list of pages, search.json, is fetched from this site the first
    time the box is used, and searched here on the phone. Nothing typed is sent anywhere. */
-var q=document.getElementById('q'),res=document.getElementById('sres'),none=document.getElementById('snone'),cnt=document.getElementById('scount'),IDX=null,TXT=null,V=null,SK=null,CI=null,loading=false,timer=0;
+var q=document.getElementById('q'),res=document.getElementById('sres'),none=document.getElementById('snone'),cnt=document.getElementById('scount'),note=document.getElementById('snote'),IDX=null,TXT=null,V=null,SK=null,CI=null,loading=false,timer=0;
 function norm(x){return (x||'').normalize('NFC').toLowerCase().replace(/[\u200c\u200d]/g,'')
   .replace(/[০-৯]/g,function(d){return d.charCodeAt(0)-2534;}).replace(/ae/g,'e').replace(/oe/g,'e')
   .replace(/ী/g,'ি').replace(/ূ/g,'ু').replace(/ণ/g,'ন').replace(/[শষ]/g,'স').replace(/[^\p{L}\p{M}\p{N}]+/gu,' ');}
@@ -734,7 +736,7 @@ function snippet(line,set){var tk=line.split(/\s+/),hit=-1,i,k,p;
   if(e<tk.length)box.appendChild(document.createTextNode(' …'));
   return box;}
 function find(){
-  var raw=q.value.trim();res.textContent='';none.hidden=true;cnt.hidden=true;
+  var raw=q.value.trim();res.textContent='';none.hidden=true;cnt.hidden=true;note.hidden=true;
   if(!raw)return; if(!IDX){load();return;}
   /* Every typed word lists every page where it is written anywhere (Dr. Roy, 2026-12-18): the title, the card line,
      the "In short" box and all the text of the page, also similar words. Pages with all the typed words come first,
@@ -770,7 +772,7 @@ function find(){
     if(best!==null&&CI[h.n]&&CI[h.n][L]!==undefined)a.appendChild(snippet(TXT.p[CI[h.n][L]][2][best],set));
     else if(i<10)a.appendChild(el('span','sc',e.c[L]));
     li.appendChild(a);res.appendChild(li);});
-  if(hits.length){var N=hits.length;cnt.textContent=l==='bn'?N.toLocaleString('bn-IN')+'টি আলোচনায় পাওয়া গেল':'Found in '+N+(N===1?' page':' pages');cnt.hidden=false;}
+  if(hits.length){var N=hits.length;cnt.textContent=l==='bn'?N.toLocaleString('bn-IN')+'টি আলোচনায় পাওয়া গেল':'Found in '+N+(N===1?' page':' pages');cnt.hidden=false;note.hidden=false;}
   else none.hidden=false;}
 function toFind(){if(location.hash==='#find'&&q){q.focus({preventScroll:true});load();}}
 window.addEventListener('hashchange',toFind);window.addEventListener('load',function(){setTimeout(toFind,60);});
