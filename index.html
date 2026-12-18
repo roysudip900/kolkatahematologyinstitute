@@ -732,7 +732,7 @@ function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cl
 function snippet(line,set){var tk=line.split(/\s+/),hit=-1,i,k,p;
   function is(t){var n=norm(t).split(' ');for(var j=0;j<n.length;j++)if(n[j]&&set[n[j]])return true;return false;}
   for(i=0;i<tk.length;i++)if(is(tk[i])){hit=i;break;}
-  var s=Math.max(0,hit-8),e=Math.min(tk.length,s+28),box=el('span','sn');
+  var s=hit<=14?0:hit-8,e=Math.min(tk.length,s+28),box=el('span','sn');
   if(s>0)box.appendChild(document.createTextNode('… '));
   for(k=s;k<e;k++){if(is(tk[k]))box.appendChild(el('mark','',tk[k]));else box.appendChild(document.createTextNode(tk[k]));if(k<e-1)box.appendChild(document.createTextNode(' '));}
   if(e<tk.length)box.appendChild(document.createTextNode(' …'));
