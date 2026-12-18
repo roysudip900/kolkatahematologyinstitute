@@ -654,9 +654,6 @@ for (const c of chapters) {
 }
 if (cards) grid += `<section class="group" id="g-${g}"><h2 class="gh"><span lang="bn">${gbn}</span><span lang="en">${gen}</span></h2>\n<div class="grid">\n${cards}</div></section>\n`;
 }
-// Shortcuts to each group, under the search box.
-const shown = GROUPS.filter(([g]) => chapters.some((c) => !c.parent && c.group === g && (info[c.id].has.bn || info[c.id].has.en)));
-grid = `<nav class="jump" aria-label="Topics">${shown.map(([g, gbn, gen]) => `<a href="#g-${g}"><span lang="bn">${gbn}</span><span lang="en">${gen}</span></a>`).join('')}</nav>\n` + grid;
 const soon = ''; // Chapters with no words yet are not shown at all (Dr. Roy, 2026-11-18), so there is no "Coming soon" list.
 let home = index.replace(/(<!-- grid:start[^>]*-->\n)[\s\S]*?(<!-- grid:end -->)/, (m, a, b) => a + grid + b)
   .replace(/(<!-- soon:start[^>]*-->\n)[\s\S]*?(<!-- soon:end -->)/, (m, a, b) => a + soon + b)
