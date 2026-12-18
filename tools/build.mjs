@@ -357,6 +357,7 @@ function removeGenerated(rel) {
 }
 
 const pages = [];
+const ARTICLES = {}; // 'id|lang' -> the written article, for search-text.json
 for (const c of chapters) {
   const { text, has } = info[c.id];
   // Nothing written yet in either language: no page, no card, no link anywhere (Dr. Roy, 2026-11-18).
@@ -376,6 +377,7 @@ for (const c of chapters) {
     if (live) {
       LANG = l;
       const b = chapterBody(text[l]);
+      ARTICLES[`${c.id}|${l}`] = b.html;
       kick = root ? `${esc(short(root, l))} · ${readTime(text[l], l)}` : readTime(text[l], l);
       const co = c.coauthor && COAUTHORS[c.coauthor];
       body = `<div class="by">${AVATAR}<div>` + (co
@@ -778,24 +780,40 @@ const search = chapters.filter((c) => info[c.id].has.bn || info[c.id].has.en).ma
   }
   return e;
 });
-writeFileSync(join(ROOT, 'search.json'), JSON.stringify(search) + '\n');
-// search-text.json (Dr. Roy, 2026-12-16: "Each word in search should enlist all topics where those words are
-// discussed"). For every word that appears in the body of a written page, in either language: the pages (by
-// their place in search.json) and how many times the page uses it. Sources, links and figure lines are left out.
-// normS must stay the same as norm() in index.html, because the home page compares typed words to these.
-const normS = (x) => (x || '').normalize('NFC').toLowerCase().replace(/ae/g, 'e').replace(/oe/g, 'e')
-  .replace(/ী/g, 'ি').replace(/ূ/g, 'ু').replace(/ণ/g, 'ন').replace(/[শষ]/g, 'স').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ');
-const words = {};
-chapters.filter((c) => info[c.id].has.bn || info[c.id].has.en).forEach((c, i) => {
-  const n = {};
-  for (const l of LANGS) {
-    if (!info[c.id].has[l]) continue;
-    const body = info[c.id].text[l].replace(/^\[figure:.*$/gm, '').replace(/\n# (?:Sources|তথ্যসূত্র)[\s\S]*$/, '');
-    for (const w of normS(body).split(' ')) if (w.length > 1) n[w] = (n[w] || 0) + 1;
+// Everything written on the site is searchable (Dr. Roy, 2026-12-18: "If someone writes something which is written
+// anywhere in the entire website, that should be shown"). The text of each written page, in each language, as it
+// is shown to the reader: the writing, the "In short" box, flip cards, figure captions and labels, questions and
+// the titles in Sources (no links). The header, the footer and the back link repeat on every page and are left out.
+const HTML_ENT = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", hellip: '…', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“' };
+const unEnt = (h) => h.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => e[0] === '#' ? String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : +e.slice(1)) : (HTML_ENT[e.toLowerCase()] ?? m));
+function pageLines(html) {
+  const out = [], seen = new Set();
+  const t = html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ')
+    .replace(/<\/(?:p|li|h[1-6]|div|section|article|aside|blockquote|figcaption|summary|details|tr|ul|ol|dt|dd|button|text|tspan|title|desc|span)>|<br\s*\/?>/gi, (m) => /^<\/span>/i.test(m) ? ' ' : '\n')
+    .replace(/<(?:p|li|h[1-6]|div|button|text|tspan|figcaption|summary)\b[^>]*>/gi, '\n')
+    .replace(/<[^>]+>/g, '');
+  for (let x of unEnt(t).split('\n')) {
+    x = x.replace(/\s+/g, ' ').trim();
+    if (x.length < 3 || !/\p{L}/u.test(x)) continue;
+    // a long paragraph is cut at sentence ends, so a result can show the sentence that has the word
+    const parts = x.length > 360 ? x.split(/(?<=[.?!।])\s+/) : [x];
+    for (const y of parts) if (y.length >= 3 && !seen.has(y)) { seen.add(y); out.push(y); }
   }
-  for (const [w, k] of Object.entries(n)) (words[w] = words[w] || []).push(i, k);
+  return out;
+}
+// The home page: the hero and the About section, as one more entry, so the author and the line under the title can be found.
+const homeSpans = (frag, l) => [...frag.matchAll(new RegExp(`<span lang="${l}">([\\s\\S]*?)</span>`, 'g'))].map((m) => m[1].replace(/<br\s*\/?>/gi, ' ')).join('\n');
+const homeFrag = index.slice(index.indexOf('id="top"'), index.indexOf('<!-- The drawing')) + index.slice(index.indexOf('id="about"'), index.indexOf('<script>', index.indexOf('id="about"')));
+search.push({ u: { bn: '/#about', en: '/en/#about' }, t: { bn: 'পরিচিতি', en: 'About' }, c: { bn: 'রক্তের রোগ, সহজ ভাষায়। লেখক ও পরিচিতি।', en: 'Blood diseases, in plain words. About the authors.' }, s: { bn: '', en: '' } });
+const texts = [];
+chapters.filter((c) => info[c.id].has.bn || info[c.id].has.en).forEach((c, i) => {
+  for (const l of LANGS) { const h = ARTICLES[`${c.id}|${l}`]; if (h) texts.push([i, l, pageLines(h)]); }
 });
-writeFileSync(join(ROOT, 'search-text.json'), JSON.stringify(words) + '\n');
+for (const l of LANGS) texts.push([search.length - 1, l, pageLines(homeSpans(homeFrag, l))]);
+writeFileSync(join(ROOT, 'search.json'), JSON.stringify(search) + '\n');
+// search-text.json: {v: 2, p: [[page number in search.json, language, [line, ...]], ...]}. The home page builds its
+// word list from these lines in the browser (norm() there is the one that matters), and shows the line a word was found in.
+writeFileSync(join(ROOT, 'search-text.json'), JSON.stringify({ v: 2, p: texts }) + '\n');
 writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 console.log(`built ${2 * chapters.filter((c) => info[c.id].has.bn || info[c.id].has.en).length} chapter pages, ${pages.length} in the sitemap (${today})`);
