@@ -80,6 +80,17 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><path d=\"M17 28h18l-3 12H20z\" fill=\"#C9744A\"/><path d=\"M26 28c-1-6-4-9-9-10 1 6 4 9 9 10zM26 28c1-7 4-11 9-12-1 6-4 10-9 12z\" fill=\"#2E8B57\"/><circle cx=\"26\" cy=\"14\" r=\"3\" fill=\"#D93A4A\"/>"
  },
  {
+  "id": "anaemia-long-illness",
+  "parent": "anaemia",
+  "bn": "অ্যানিমিয়া: দীর্ঘদিনের অসুখের কারণে",
+  "en": "Anaemia: when a long illness is the reason",
+  "desc_bn": "কিডনির অসুখ, টিবি, বাত বা অন্য দীর্ঘ অসুখে হিমোগ্লোবিন কম কেন হয়, শুধু আয়রনে কেন সবটা নাও হতে পারে, আর কখন ডাক্তার দেখাবেন।",
+  "desc_en": "Low hemoglobin with kidney disease, TB, arthritis or another long illness: why iron may be only one part, and when to see a doctor.",
+  "card_bn": "সুগার, কিডনি, টিবি বা বাতের অসুখ, তার ওপর রিপোর্টে হিমোগ্লোবিন কম?",
+  "card_en": "Diabetes, kidney trouble, TB or arthritis, and now your report says low hemoglobin?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><path d=\"M17 28h18l-3 12H20z\" fill=\"#C9744A\"/><path d=\"M26 28c-1-6-4-9-9-10 1 6 4 9 9 10zM26 28c1-7 4-11 9-12-1 6-4 10-9 12z\" fill=\"#2E8B57\"/><circle cx=\"26\" cy=\"14\" r=\"3\" fill=\"#D93A4A\"/>"
+ },
+ {
   "id": "anaemia-aplastic",
   "parent": "anaemia",
   "bn": "অ্যানিমিয়া: অ্যাপ্লাস্টিক অ্যানিমিয়া",

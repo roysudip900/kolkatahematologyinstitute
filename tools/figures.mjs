@@ -1083,6 +1083,29 @@ const FIG = {
         body),
     };
   },
+  // Anaemia from a long illness: iron kept in the store while the marrow waits (NIDDK).
+  'locked-store'(l) {
+    const t = l === 'bn'
+      ? { a: 'ভাঁড়ার', b: 'বোন ম্যারো', gate: 'প্রদাহ', cap: 'দীর্ঘ অসুখের প্রদাহে আয়রন ভাঁড়ারে আটকে থাকতে পারে, আর বোন ম্যারো লোহিত কণিকা বানানোর মতো যথেষ্ট আয়রন পায় না।' }
+      : { a: 'Iron store', b: 'Bone marrow', gate: 'Inflammation', cap: 'In a long illness, inflammation can keep iron in the store, so the bone marrow does not get enough of it to make red cells.' };
+    let body = `<rect x="14" y="34" width="120" height="104" rx="18" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/>` +
+      `<rect x="226" y="34" width="120" height="104" rx="18" fill="${C.roseBg}" stroke="${C.rose}" stroke-width="2"/>` +
+      T(74, 160, t.a, { size: 13, w: 700 }) + T(286, 160, t.b, { size: 13, w: 700 });
+    [[40, 62], [68, 56], [96, 64], [48, 90], [78, 86], [108, 94], [38, 116], [66, 114], [94, 118]].forEach(([x, y], i) => {
+      body += `<circle class="lst-fe" style="animation-delay:-${i * 0.4}s" cx="${x}" cy="${y}" r="8" fill="${C.amber}"/>`;
+    });
+    body += `<path d="M134 86H226" stroke="${C.vessel}" stroke-width="16" stroke-linecap="round"/>` +
+      `<circle class="lst-go" cx="142" cy="86" r="6.5" fill="${C.amber}"/>` +
+      `<rect x="174" y="58" width="12" height="56" rx="6" fill="${C.teal}"/>` +
+      T(180, 46, t.gate, { size: 12.5, w: 700, fill: C.teal }) +
+      `<g transform="translate(268,80)">${cell(13, false)}</g><g transform="translate(306,104)">${cell(13, false)}</g>`;
+    return {
+      cap: t.cap,
+      svg: svg('lst', 360, 172, t.cap,
+        '.lst-fe{animation:lstf 4s ease-in-out infinite}@keyframes lstf{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}.lst-go{animation:lstg 3.2s ease-in-out infinite}@keyframes lstg{0%,100%{transform:translateX(0)}50%{transform:translateX(24px)}}',
+        body),
+    };
+  },
   'mtx-path'(l) {
     const t = l === 'bn'
       ? { s: ["চিকিৎসা", "কোষ সংগ্রহ", "কেমো", "কোষ ফেরত"], loop: "দল রক্তের গণনা দেখে",
@@ -3881,6 +3904,26 @@ const TRY = {
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [["form", "Normal on the report means my iron is fine", "True?", "Normal is marked against the lab's range. The line doctors use can differ, so the result is read with your symptoms."], ["kin", "Same number, same answer for everyone", "True?", "The line is not the same for everyone. ASH sets it higher with heavy periods or pregnancy with anaemia."], ["boy", "I will start iron myself from the number", "True?", "Iron tablets are for your doctor to decide, after finding the reason. Do not start or stop them yourself."]],
           cap: "Chest pain, breathlessness at rest or fainting needs a hospital now." };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  // Anaemia from a long illness: three cards a family says at home; each turns over to what the sources say.
+  'illness-cards'(l) {
+    const ic = {
+      plate: `<circle cx="20" cy="22" r="13" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><circle cx="20" cy="22" r="6" fill="${C.mint}"/>`,
+      iron: `<rect x="9" y="12" width="22" height="18" rx="5" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><path d="M14 21h12" stroke="${C.amber}" stroke-width="2.5" stroke-linecap="round"/>`,
+      med: `<rect x="11" y="10" width="18" height="24" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M20 17v10M15 22h10" stroke="${C.red}" stroke-width="2.5" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['plate', 'ভালো খাই, তাই অ্যানিমিয়া হতে পারে না', 'সত্যি?', 'দীর্ঘ অসুখে শরীর আয়রন কাজে লাগাতে না-ও পারে। তাই ভালো খেয়েও হিমোগ্লোবিন কমতে পারে।'], ['iron', 'বেশি আয়রন খেলেই ঠিক হয়ে যাবে', 'সত্যি?', 'অভাব থাকলে আয়রন লাগে। সঙ্গে অসুখটারও চিকিৎসা লাগে। আয়রনের কথা ডাক্তার ঠিক করেন।'], ['med', 'ওষুধে হিমোগ্লোবিন কমলে ওষুধ বন্ধ করব', 'সত্যি?', 'নিজে থেকে কোনো ওষুধ বন্ধ করবেন না। ডাক্তারকে জানান, তিনি ঠিক করবেন।']],
+          cap: 'বুকে ব্যথা, শ্বাসকষ্ট, অজ্ঞান হওয়া বা কালো পায়খানা হলে এখনই হাসপাতালে যান।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['plate', 'I eat well, so it cannot be anaemia', 'True?', 'A long illness can stop the body using its iron. Hemoglobin can fall even with good food.'], ['iron', 'More iron will surely fix it', 'True?', 'Iron helps if you are short of it. The illness needs treating too, and your doctor decides about iron.'], ['med', 'If a medicine lowers hemoglobin, I should stop it', 'True?', 'Never stop a medicine on your own. Tell your doctor, who decides what to do.']],
+          cap: 'Chest pain, hard breathing, fainting or black stools need a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
