@@ -1927,6 +1927,29 @@ const FIG = {
         body),
     };
   },
+  // High white cells: the marrow keeps a store; on an ordinary day a few white cells are in the blood, in an infection
+  // it sends out many more (Riley 2015). No numbers.
+  'wbc-send'(l) {
+    const t = l === 'bn'
+      ? { a: 'সাধারণ দিনে', b: 'সংক্রমণ হলে', m: 'বোন ম্যারো', cap: 'বোন ম্যারোতে শ্বেতকণিকা জমা থাকে। জীবাণু (কমলা) ঢুকলে সেখান থেকে রক্তে অনেক বেশি শ্বেতকণিকা আসে, তাই রিপোর্টে সংখ্যা বেশি দেখায়।' }
+      : { a: 'On an ordinary day', b: 'During an infection', m: 'Bone marrow', cap: 'The bone marrow keeps a store of white cells. When germs (orange) get in, it sends many more into the blood, so the count on the report goes up.' };
+    const wc = (r) => `<circle r="${r}" fill="#fff" stroke="${C.teal}" stroke-width="2.4"/><circle r="${r * 0.4}" fill="${C.teal2}"/>`;
+    const germ = (x, y) => `<g transform="translate(${x},${y})"><g class="wsd-g"><path d="M-8 0h16M0-8v16M-6-6l12 12M6-6l-12 12" stroke="${C.amber}" stroke-width="1.6"/><circle r="5" fill="${C.amber}"/></g></g>`;
+    const lane = (y, title, n, dur) => {
+      let g = T(14, y - 32, title, { a: 'start', size: 13, w: 700, fill: C.teal }) +
+        `<rect x="100" y="${y - 21}" width="246" height="42" rx="21" fill="${C.vessel}"/>`;
+      for (let i = 0; i < n; i++) g += `<g transform="translate(106,${y + (n > 2 ? (i % 2 ? 7 : -7) : 0)})"><g class="wsd-c" style="transform:translateX(${Math.round(20 + (200 / n) * i)}px);animation-duration:${dur}s;animation-delay:-${((dur / n) * i).toFixed(2)}s">${wc(9)}</g></g>`;
+      g += `<rect x="14" y="${y - 24}" width="96" height="48" rx="16" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/>` +
+        [[34, -8], [56, 8], [78, -8], [92, 9], [32, 11]].map(([x, dy]) => `<g transform="translate(${x},${y + dy})">${wc(6.5)}</g>`).join('');
+      return g + T(62, y + 40, t.m, { size: 12.5, fill: C.muted });
+    };
+    return {
+      cap: t.cap,
+      svg: svg('wsd', 360, 236, t.cap,
+        '.wsd-c{animation:wsdm linear infinite}@keyframes wsdm{0%{transform:translateX(0);opacity:0}8%,90%{opacity:1}100%{transform:translateX(226px);opacity:0}}.wsd-g{animation:wsdg 2.4s ease-in-out infinite}@keyframes wsdg{50%{transform:rotate(25deg)}}',
+        lane(62, t.a, 2, 9) + lane(172, t.b, 9, 9) + germ(326, 146) + germ(300, 206) + germ(210, 206)),
+    };
+  },
   // Low white cells: a row of guard circles (white cells) in front of a shield; germs (small spiky dots) drift in.
   // With many guards, the germs are stopped; with few, they get through. No numbers.
   'wbc-guard'(l) {
@@ -4223,6 +4246,39 @@ const TRY = {
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
         `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
     return { cap: t.cap, cls: 'flipset', html };
+  },
+  // High white cells: tap what goes with the high report; each says what to do and what to ask. Never says what the reader has.
+  'wbc-next'(l) {
+    const t = l === 'bn'
+      ? { h: 'রিপোর্টের সঙ্গে আর কী আছে?', sub: 'আপনার সঙ্গে যেটা মেলে, তাতে চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['কী করবেন', 'জিজ্ঞেস করুন'],
+          p: [['জ্বর বা কাশি চলছে', 'যিনি জ্বরের চিকিৎসা করছেন, তাঁকেই রিপোর্টটা দেখান। যে ওষুধ লিখেছেন, সেটা নিয়ম মেনে খান।', 'সেরে ওঠার পর কি আবার রক্ত পরীক্ষা করাব?'],
+            ['স্টেরয়েড চলছে', 'ডাক্তারবাবুকে জানান, দোকান থেকে নিজে কেনা হলেও। হঠাৎ বন্ধ করবেন না।', 'এই ওষুধে কি শ্বেতকণিকা বেড়েছে?'],
+            ['ধূমপান করি', 'রিপোর্ট দেখানোর সময় সেটাও বলুন। শুধু ধূমপানের জন্যই বেড়েছে, নিজে ধরে নেবেন না।', 'অন্য কারণ আছে কি না, দেখা দরকার?'],
+            ['দুবার বেশি এল', 'দুটো রিপোর্টই সঙ্গে নিয়ে ডাক্তার দেখান, শরীর ভালো থাকলেও।', 'এবার কি হেমাটোলজিস্ট দেখাব?'],
+            ['গ্রন্থি ফুলে আছে', 'ফোলা না কমলে তাড়াতাড়ি ডাক্তার দেখান। কোথায় ফুলেছে আর কতদিন, বলুন।', 'গ্রন্থিটা পরীক্ষা করানো দরকার?'],
+            ['কালশিটে পড়ছে', 'সঙ্গে খুব ক্লান্তি বা জ্বর থাকলে আজই ডাক্তার দেখান। রক্তপাত না থামলে এখনই হাসপাতালে যান।', 'প্লেটলেট আর হিমোগ্লোবিন ঠিক আছে?']],
+          cap: 'কারণ যা-ই মনে হোক, রিপোর্টটা ডাক্তারকে দেখান। খুব জ্বরের সঙ্গে কাঁপুনি বা মাথা গুলিয়ে গেলে, বা শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।' }
+      : { h: 'What else is there with the report?', sub: 'Tap the one that sounds like yours.', pick: 'Choose one above.', rows: ['What to do', 'Ask'],
+          p: [['Fever or cough now', 'Show the report to the doctor treating the fever, and take what was prescribed as written.', 'Should the blood be tested again after I recover?'],
+            ['Taking a steroid', 'Tell the doctor, even if you bought it yourself at a shop. Do not stop it suddenly.', 'Could this medicine have raised the count?'],
+            ['I smoke', 'Say so when you show the report. Do not decide by yourself that smoking is the only reason.', 'Do we need to look for another reason?'],
+            ['High two times', 'Take both reports to a doctor, even if you feel well.', 'Should I see a hematologist now?'],
+            ['A swollen gland', 'If it is not going down, see a doctor soon. Say where it is and how long it has been there.', 'Does this gland need a test?'],
+            ['New bruises', 'With great tiredness or a fever, see a doctor today. If bleeding does not stop, go to a hospital now.', 'Are my platelets and hemoglobin all right?']],
+          cap: 'Whatever you think the reason is, show the report to a doctor. For a high fever with hard shivering or confusion, or trouble breathing, go to a hospital now.' };
+    const icon = [
+      `<rect x="22" y="8" width="8" height="28" rx="4" fill="#fff" stroke="${C.red}" stroke-width="2"/><circle cx="26" cy="38" r="7" fill="${C.red}"/><rect x="24.5" y="22" width="3" height="14" fill="${C.red}"/>`,
+      `<rect x="12" y="16" width="28" height="20" rx="10" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><path d="M26 16v20" stroke="${C.amber}" stroke-width="2"/>`,
+      `<rect x="8" y="29" width="28" height="7" rx="2" fill="#fff" stroke="${C.muted}" stroke-width="2"/><rect x="32" y="29" width="6" height="7" fill="${C.amber}"/><path d="M40 25c-4-4 4-6 0-11" fill="none" stroke="${C.muted}" stroke-width="2" stroke-linecap="round"/>`,
+      `<rect x="10" y="10" width="20" height="28" rx="3" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><rect x="20" y="15" width="20" height="28" rx="3" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M30 37V22M25 27l5-5 5 5" fill="none" stroke="${C.red}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>`,
+      `<path d="M18 8v12c0 6-8 8-8 16v8M34 8v12c0 6 8 8 8 16v8" fill="none" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/><circle cx="33" cy="25" r="6" fill="${C.rose}" stroke="${C.red}" stroke-width="2"/>`,
+      `<path d="M14 8c-2 14-2 24 2 36h20c4-12 4-22 2-36" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><ellipse cx="23" cy="22" rx="5" ry="4" fill="#8E7BB5" opacity=".75"/><ellipse cx="31" cy="33" rx="4" ry="3" fill="#8E7BB5" opacity=".6"/>`,
+    ];
+    const tabs = t.p.map((x, i) => `<button type="button" class="tr-b" aria-pressed="false" data-i="${i}"><svg viewBox="0 0 52 52" aria-hidden="true">${icon[i]}</svg><span>${esc(x[0])}</span></button>`).join('');
+    const panels = t.p.map((x, i) => `<div class="tr-p" data-i="${i}" hidden><dl><dt>${esc(t.rows[0])}</dt><dd>${esc(x[1])}</dd><dt>${esc(t.rows[1])}</dt><dd>${esc(x[2])}</dd></dl></div>`).join('');
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="tr-tabs">${tabs}</div>` +
+      `<div class="tr-out" aria-live="polite"><p class="tr-pick">${esc(t.pick)}</p>${panels}</div>`;
+    return { cap: t.cap, cls: 'tr wg', html };
   },
   'wbc-cards'(l) {
     const ic = {
