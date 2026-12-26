@@ -3920,10 +3920,10 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['plate', 'ভালো খাই, তাই অ্যানিমিয়া হতে পারে না', 'সত্যি?', 'দীর্ঘ অসুখে শরীর আয়রন কাজে লাগাতে না-ও পারে। তাই ভালো খেয়েও হিমোগ্লোবিন কমতে পারে।'], ['iron', 'বেশি আয়রন খেলেই ঠিক হয়ে যাবে', 'সত্যি?', 'অভাব থাকলে আয়রন লাগে। সঙ্গে অসুখটারও চিকিৎসা লাগে। আয়রনের কথা ডাক্তার ঠিক করেন।'], ['med', 'ওষুধে হিমোগ্লোবিন কমলে ওষুধ বন্ধ করব', 'সত্যি?', 'নিজে থেকে কোনো ওষুধ বন্ধ করবেন না। ডাক্তারকে জানান, তিনি ঠিক করবেন।']],
-          cap: 'বুকে ব্যথা, শ্বাসকষ্ট, অজ্ঞান হওয়া বা কালো পায়খানা হলে এখনই হাসপাতালে যান।' }
+          cap: 'বুকে ব্যথা, শ্বাসকষ্ট, অজ্ঞান হওয়া বা আলকাতরার মতো কালো পায়খানা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['plate', 'I eat well, so it cannot be anaemia', 'True?', 'A long illness can stop the body using its iron. Hemoglobin can fall even with good food.'], ['iron', 'More iron will surely fix it', 'True?', 'Iron helps if you are short of it. The illness needs treating too, and your doctor decides about iron.'], ['med', 'If a medicine lowers hemoglobin, I should stop it', 'True?', 'Never stop a medicine on your own. Tell your doctor, who decides what to do.']],
-          cap: 'Chest pain, hard breathing, fainting or black stools need a hospital now.' };
+          cap: 'Chest pain, hard breathing, fainting, or black, tar-like stools need a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +

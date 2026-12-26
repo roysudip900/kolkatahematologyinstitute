@@ -23,7 +23,7 @@ Inflammation can also slow the bone marrow, the soft tissue inside bones where r
 - rheumatoid arthritis, lupus and other illnesses where the immune system attacks the body
 - long-lasting inflammation of the bowel
 - diabetes and heart failure
-- cancer, which has its own part on blood problems with other cancers
+- cancer, which has its own chapter, Blood problems with other cancers
 
 Having one of these does not prove it is the reason. The same person can also be short of iron, vitamin B12 or folate, or be losing blood somewhere. That has to be checked.
 
@@ -31,11 +31,13 @@ Having one of these does not prove it is the reason. The same person can also be
 
 Healthy kidneys make a hormone called erythropoietin, or EPO, that tells the bone marrow to make red cells. Damaged kidneys make less of it, so fewer red cells are made. Anaemia is less common in early kidney disease and often gets worse as the kidneys lose more of their work. People who have diabetes along with kidney disease tend to get it earlier.
 
-The man in Howrah has two things to tell his doctor: the diabetes and the painkillers. Long use of painkillers or herbal medicines is one of the reasons to check the kidneys. He should not stop anything on his own. He should take the strips and bottles with him.
+The man in Howrah has two things to tell his doctor: the diabetes and the painkillers. Long-standing diabetes, high blood pressure, and long use of painkillers or herbal medicines are all reasons to check the kidneys. He should take the strips and bottles to the doctor soon, ask whether the painkiller is safe for him, and not stop any medicine without asking.
+
+Regular use of some painkillers can also cause stomach ulcers. If your stools turn black and tar-like, go to a hospital.
 
 # Why it is easy to miss
 
-This anaemia usually builds slowly. Many people feel little, or put the tiredness down to the old illness. Others notice tiredness, breathlessness, a fast heartbeat, dizziness or a pale look. It is often mild or moderate. Severe anaemia can be life-threatening, and in kidney disease it raises the chance of heart problems.
+This anaemia usually builds slowly. Some people feel little or nothing, or put the tiredness down to the old illness. Others notice tiredness, breathlessness, a fast heartbeat, dizziness or a pale look. It is often mild or moderate. Severe anaemia can be life-threatening, and in kidney disease it can raise the chance of heart problems.
 
 # What the doctor checks
 
@@ -53,7 +55,7 @@ A blood transfusion may be used for severe anaemia. It is an emergency measure a
 
 Some medicines used for long infections and long illnesses can lower hemoglobin themselves. Tell your doctor about them. Keep taking your TB medicine or any other medicine unless your doctor changes it.
 
-If you have kidney disease, ask before you change your food. Some foods rich in iron also carry a lot of protein, salt or phosphorus, which you may need to limit.
+If you have kidney disease, ask before you change your food. Some foods rich in iron also carry a lot of protein, salt or phosphorus, which you may need to limit. Do not cut out dal, fish or other foods on your own. Your doctor or dietitian will tell you what to limit.
 
 # How the stories go on
 
@@ -92,7 +94,7 @@ A long illness can stop the body using the iron it has, or slow down the making 
 
 ## I feel fine. Does it still matter?
 
-It can. This anaemia often causes few signs at first. Show the report to the doctor who looks after your illness.
+It can. This anaemia may cause few or no signs at first. Show the report to the doctor who looks after your illness.
 
 # Sources
 
