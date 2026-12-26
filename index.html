@@ -715,9 +715,9 @@ function lev1(a,b){if(Math.abs(a.length-b.length)>1)return false;var i=0,j=0,e=0
   return e+(a.length-i)+(b.length-j)<=1;}
 /* The word list is made here from the lines of every page (search-text.json): word, then [line group, times, first line]. */
 function buildV(){V={};SK={};CI={};
-  TXT.p.forEach(function(c,ci){var seen={};(CI[c[0]]=CI[c[0]]||{})[c[1]]=ci;
+  TXT.p.forEach(function(c,ci){var seen={},nb=c[3]===undefined?c[2].length:c[3];(CI[c[0]]=CI[c[0]]||{})[c[1]]=ci;
     c[2].forEach(function(line,li){norm(line).split(' ').forEach(function(w){if(w.length<2)return;var e=seen[w];
-      if(e){e[1]++;if(e[2]<2&&li>=2)e[2]=li;}else{e=seen[w]=[ci,1,li];(V[w]=V[w]||[]).push(e);}});});});
+      if(e){e[1]++;if(e[2]<2&&li>=2&&li<nb)e[2]=li;}else{e=seen[w]=[ci,1,li<nb?li:0];(V[w]=V[w]||[]).push(e);}});});});
   for(var k in V)SK[k]=stem(k);}
 function load(){if(IDX||loading)return;loading=true;
   Promise.all([fetch('/search.json').then(function(r){return r.json();}),

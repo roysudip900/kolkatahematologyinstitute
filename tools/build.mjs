@@ -804,11 +804,15 @@ const homeFrag = index.slice(index.indexOf('id="top"'), index.indexOf('<!-- The 
 search.push({ u: { bn: '/#about', en: '/en/#about' }, t: { bn: 'পরিচিতি', en: 'About' }, c: { bn: 'রক্তের রোগ, সহজ ভাষায়। লেখক ও পরিচিতি।', en: 'Blood diseases, in plain words. About the authors.' }, s: { bn: '', en: '' } });
 const texts = [];
 chapters.filter((c) => info[c.id].has.bn || info[c.id].has.en).forEach((c, i) => {
-  for (const l of LANGS) { const h = ARTICLES[`${c.id}|${l}`]; if (h) texts.push([i, l, pageLines(h)]); }
+  for (const l of LANGS) { const h = ARTICLES[`${c.id}|${l}`]; if (h) {
+    // The Sources block comes last. Its titles stay searchable, but are never shown as the sentence of a result: the 4th number is how many lines come before it.
+    const k = h.indexOf('<section class="srcs"'), body = pageLines(k < 0 ? h : h.slice(0, k));
+    texts.push([i, l, k < 0 ? body : body.concat(pageLines(h.slice(k)).filter((x) => !body.includes(x))), body.length]);
+  } }
 });
 for (const l of LANGS) texts.push([search.length - 1, l, pageLines(homeSpans(homeFrag, l))]);
 writeFileSync(join(ROOT, 'search.json'), JSON.stringify(search) + '\n');
-// search-text.json: {v: 2, p: [[page number in search.json, language, [line, ...]], ...]}. The home page builds its
+// search-text.json: {v: 2, p: [[page number in search.json, language, [line, ...], number of lines before Sources (optional)], ...]}. The home page builds its
 // word list from these lines in the browser (norm() there is the one that matters), and shows the line a word was found in.
 writeFileSync(join(ROOT, 'search-text.json'), JSON.stringify({ v: 2, p: texts }) + '\n');
 writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
