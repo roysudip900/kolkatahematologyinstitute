@@ -29,9 +29,9 @@ Having one of these does not prove it is the reason. The same person can also be
 
 # The kidneys send a message
 
-Healthy kidneys make a hormone called erythropoietin, or EPO, that tells the bone marrow to make red cells. Damaged kidneys make less of it, so fewer red cells are made. Anaemia is less common in early kidney disease and often gets worse as the kidneys lose more of their work. People who have diabetes along with kidney disease tend to get it earlier.
+Healthy kidneys make a hormone called erythropoietin, or EPO, that tells the bone marrow to make red cells. Damaged kidneys make less of it, so fewer red cells are made. In the early stage of kidney disease, anaemia is not seen as often. It tends to worsen as the kidneys weaken. People who have diabetes along with kidney disease tend to get it earlier.
 
-The man in Howrah has two things to tell his doctor: the diabetes and the painkillers. Long-standing diabetes, high blood pressure, and long use of painkillers or herbal medicines are all reasons to check the kidneys. He should take the strips and bottles to the doctor soon, ask whether the painkiller is safe for him, and not stop any medicine without asking.
+The man in Howrah has two things to tell his doctor: the diabetes and the painkillers. Some painkillers can harm the kidneys. Long-standing diabetes, high blood pressure, and long use of painkillers or herbal medicines are all reasons to check the kidneys. He should take the strips and bottles to the doctor soon, ask whether the painkiller is safe for him, and not stop any medicine without asking.
 
 Regular use of some painkillers can also cause stomach ulcers. If your stools turn black and tar-like, go to a hospital.
 
@@ -53,7 +53,7 @@ Iron is given if you are short of it. Your doctor decides whether you need it an
 
 A blood transfusion may be used for severe anaemia. It is an emergency measure and does not treat the cause. In kidney disease doctors may try to avoid it, because it can make a later kidney transplant harder.
 
-Some medicines used for long infections and long illnesses can lower hemoglobin themselves. Tell your doctor about them. Keep taking your TB medicine or any other medicine unless your doctor changes it.
+Some medicines used for long infections and long illnesses can lower hemoglobin themselves. Tell your doctor about them. Keep taking your TB medicine, and other medicines prescribed for your illness, unless your doctor changes them.
 
 If you have kidney disease, ask before you change your food. Some foods rich in iron also carry a lot of protein, salt or phosphorus, which you may need to limit. Do not cut out dal, fish or other foods on your own. Your doctor or dietitian will tell you what to limit.
 
@@ -86,7 +86,7 @@ Bring every report and every medicine you take to your doctor, or to a hematolog
 
 ## Can iron alone fix it?
 
-Iron helps when you are short of it. When a long illness is behind the low hemoglobin, that illness needs treating too. Your doctor decides about iron after checking.
+Iron can help when you are short of it. When a long illness is behind the low hemoglobin, that illness needs treating too. Your doctor decides about iron after checking.
 
 ## I eat well. Why is my hemoglobin still low?
 
