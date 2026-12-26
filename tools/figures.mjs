@@ -4252,20 +4252,20 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'রিপোর্টের সঙ্গে আর কী আছে?', sub: 'আপনার সঙ্গে যেটা মেলে, তাতে চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['কী করবেন', 'জিজ্ঞেস করুন'],
           p: [['জ্বর বা কাশি চলছে', 'যিনি জ্বরের চিকিৎসা করছেন, তাঁকেই রিপোর্টটা দেখান। যে ওষুধ লিখেছেন, সেটা নিয়ম মেনে খান।', 'সেরে ওঠার পর কি আবার রক্ত পরীক্ষা করাব?'],
-            ['স্টেরয়েড চলছে', 'ডাক্তারবাবুকে জানান, দোকান থেকে নিজে কেনা হলেও। হঠাৎ বন্ধ করবেন না।', 'এই ওষুধে কি শ্বেতকণিকা বেড়েছে?'],
+            ['স্টেরয়েড চলছে', 'ডাক্তারবাবুকে জানান, দোকান থেকে নিজে কেনা হলেও। না জিজ্ঞেস করে বন্ধ করবেন না।', 'এই ওষুধে কি শ্বেতকণিকা বেড়েছে?'],
             ['ধূমপান করি', 'রিপোর্ট দেখানোর সময় সেটাও বলুন। শুধু ধূমপানের জন্যই বেড়েছে, নিজে ধরে নেবেন না।', 'অন্য কারণ আছে কি না, দেখা দরকার?'],
             ['দুবার বেশি এল', 'দুটো রিপোর্টই সঙ্গে নিয়ে ডাক্তার দেখান, শরীর ভালো থাকলেও।', 'এবার কি হেমাটোলজিস্ট দেখাব?'],
             ['গ্রন্থি ফুলে আছে', 'ফোলা না কমলে তাড়াতাড়ি ডাক্তার দেখান। কোথায় ফুলেছে আর কতদিন, বলুন।', 'গ্রন্থিটা পরীক্ষা করানো দরকার?'],
-            ['কালশিটে পড়ছে', 'সঙ্গে খুব ক্লান্তি বা জ্বর থাকলে আজই ডাক্তার দেখান। রক্তপাত না থামলে এখনই হাসপাতালে যান।', 'প্লেটলেট আর হিমোগ্লোবিন ঠিক আছে?']],
-          cap: 'কারণ যা-ই মনে হোক, রিপোর্টটা ডাক্তারকে দেখান। খুব জ্বরের সঙ্গে কাঁপুনি বা মাথা গুলিয়ে গেলে, বা শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।' }
+            ['কালশিটে পড়ছে', 'তাড়াতাড়ি ডাক্তার দেখান, সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে সেদিনই। রক্ত পড়া না থামলে এখনই হাসপাতালে যান।', 'প্লেটলেট আর হিমোগ্লোবিন ঠিক আছে?']],
+          cap: 'কারণ যা-ই মনে হোক, রিপোর্টটা ডাক্তারকে দেখান। খুব জ্বরের সঙ্গে প্রচণ্ড কাঁপুনি, হঠাৎ মাথা গুলিয়ে যাওয়া বা শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।' }
       : { h: 'What else is there with the report?', sub: 'Tap the one that sounds like yours.', pick: 'Choose one above.', rows: ['What to do', 'Ask'],
           p: [['Fever or cough now', 'Show the report to the doctor treating the fever, and take what was prescribed as written.', 'Should the blood be tested again after I recover?'],
-            ['Taking a steroid', 'Tell the doctor, even if you bought it yourself at a shop. Do not stop it suddenly.', 'Could this medicine have raised the count?'],
+            ['Taking a steroid', 'Tell the doctor, even if you bought it yourself at a shop. Do not stop it without asking.', 'Could this medicine have raised the count?'],
             ['I smoke', 'Say so when you show the report. Do not decide by yourself that smoking is the only reason.', 'Do we need to look for another reason?'],
-            ['High two times', 'Take both reports to a doctor, even if you feel well.', 'Should I see a hematologist now?'],
+            ['High twice', 'Take both reports to a doctor, even if you feel well.', 'Should I see a hematologist now?'],
             ['A swollen gland', 'If it is not going down, see a doctor soon. Say where it is and how long it has been there.', 'Does this gland need a test?'],
-            ['New bruises', 'With great tiredness or a fever, see a doctor today. If bleeding does not stop, go to a hospital now.', 'Are my platelets and hemoglobin all right?']],
-          cap: 'Whatever you think the reason is, show the report to a doctor. For a high fever with hard shivering or confusion, or trouble breathing, go to a hospital now.' };
+            ['New bruises', 'See a doctor soon, and the same day if there is a fever or great tiredness. If bleeding does not stop, go to a hospital now.', 'Are my platelets and hemoglobin all right?']],
+          cap: 'Whatever you think the reason is, show the report to a doctor. For a high fever with hard shivering, sudden confusion, or trouble breathing, go to a hospital now.' };
     const icon = [
       `<rect x="22" y="8" width="8" height="28" rx="4" fill="#fff" stroke="${C.red}" stroke-width="2"/><circle cx="26" cy="38" r="7" fill="${C.red}"/><rect x="24.5" y="22" width="3" height="14" fill="${C.red}"/>`,
       `<rect x="12" y="16" width="28" height="20" rx="10" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><path d="M26 16v20" stroke="${C.amber}" stroke-width="2"/>`,

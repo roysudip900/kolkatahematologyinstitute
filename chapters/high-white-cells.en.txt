@@ -4,17 +4,17 @@ Her fever was going down when she read the report.
 
 She is thirty-four and teaches at a primary school in Serampore. A bad chest infection had kept her home for five days. Her doctor started an antibiotic and asked for a blood test. By the time the report came she was eating again, but it said her white cells were high. That night, once her son was asleep, she typed the words into her phone. The word that kept coming up was leukaemia.
 
-In Krishnanagar, a retired bus conductor of sixty-six has no fever at all. His white cells were high on a routine test four months ago, and they are high again now. The first time, a man at the medicine shop told him it was an infection and sold him a course of antibiotics. He took it, felt no different and put the report in a drawer. Buttoning his collar, he can feel a few small lumps in his neck. They do not hurt, so he has not told anyone.
+In Krishnanagar, a retired bus conductor of seventy-one has no fever at all. His white cells were high on a routine test four months ago, and they are high again now. The first time, a man at the medicine shop told him it was an infection and sold him a course of antibiotics. He took it, felt no different and put the report in a drawer. Buttoning his collar, he can feel a few small lumps in his neck. They do not hurt, so he has not told anyone.
 
 She is sure it is cancer. He is sure it is nothing.
 
 # Why the count goes up
 
-White cells fight infection. They are made in the bone marrow, the soft tissue inside the bones, which also keeps a large store of them ready. When germs get in, the marrow sends more into the blood, and the count can climb within hours. A report may call this leukocytosis.
+White cells fight infection. They are made in the bone marrow, the soft tissue inside the bones, which also keeps a large store of them ready. When germs get in, the marrow sends more into the blood, and the count can climb within hours. The report prints the count as WBC or TLC, and a doctor may call a high one leukocytosis.
 
 [figure: wbc-send]
 
-So a blood test taken during a fever will often show a high count.
+So a blood test taken during an infection, above all a bacterial one, can show a high count.
 
 # What can push it up
 
@@ -22,13 +22,14 @@ Infection, like the teacher's, is one of the most common reasons. There are othe
 
 - a long-lasting inflammation somewhere in the body
 - some medicines, steroids among them
-- smoking, or being overweight
+- smoking, or obesity
 - a recent operation or injury, very hard exercise, or severe emotional stress
+- having had the spleen removed
 - worms or an allergy, which can raise one kind of white cell, the eosinophil
 
 The usual range is also different for children and in pregnancy.
 
-So the doctor will want to know about recent fevers, and about every medicine, including any tablet or injection bought without a prescription for pain, breathing trouble or a rash. Some of these contain a steroid. If you take one, say so, and do not stop it suddenly on your own.
+So the doctor will want to know about recent fevers, and about every medicine, including any tablet or injection bought without a prescription for pain, asthma or itching. Some of these contain a steroid. If you take one, say so, and do not stop it without asking the doctor.
 
 # High twice, and no fever
 
@@ -44,6 +45,8 @@ See a doctor soon, and ask about a hematologist, if the count is high and you al
 - bruises or bleeding for no clear reason
 - tiredness that does not lift
 - pain or fullness under the left ribs
+
+If bruises or bleeding come with a fever or great tiredness, see a doctor the same day.
 
 A report that also shows a problem with the hemoglobin or the platelets needs the same visit. Other illnesses can cause these signs as well. TB can bring fever, night sweats, weight loss and swollen glands, so the doctor will think of that too.
 
@@ -65,10 +68,11 @@ The conductor's daughter finds the old report in the drawer, sees the new one, a
 
 # Go to a hospital now if
 
-- a high fever comes with hard shivering, confusion or slurred speech
+- there is sudden confusion or slurred speech, even without a fever
+- a high fever comes with hard shivering
 - breathing is difficult or very fast
-- the skin, lips or tongue look blue, grey or blotchy
-- very little urine is passed all day
+- the skin, lips or tongue look blue, grey, pale or blotchy
+- no urine is passed all day, or very little
 - bleeding does not stop
 - the face droops, an arm goes weak, or sight is suddenly blurred or lost
 

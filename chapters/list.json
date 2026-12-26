@@ -786,7 +786,7 @@
   "desc_bn": "রিপোর্টে WBC বেশি মানেই কি ক্যান্সার? কেন শ্বেতকণিকা বাড়ে, কখন আবার পরীক্ষা লাগে, কখন হেমাটোলজিস্ট দেখাবেন, আর কখন এখনই হাসপাতালে যাবেন।",
   "desc_en": "High WBC on your report: is it cancer? Why white cells go up, when the test is repeated, when to see a hematologist, and when to go to a hospital.",
   "card_bn": "রিপোর্টে WBC বেশি? জ্বর সেরে গেছে, তবু চিন্তা যাচ্ছে না? আগেও বেশি এসেছিল?",
-  "card_en": "WBC high on your report? Just had a fever? Or was it high last time too?",
+  "card_en": "WBC high on your report? Fever gone, but still worried? Or was it high last time too?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E3EEF9\"/><circle cx=\"16\" cy=\"17\" r=\"5.5\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"16\" cy=\"17\" r=\"2\" fill=\"#2D6E8E\"/><circle cx=\"30\" cy=\"14\" r=\"5.5\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"30\" cy=\"14\" r=\"2\" fill=\"#2D6E8E\"/><circle cx=\"39\" cy=\"26\" r=\"5.5\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"39\" cy=\"26\" r=\"2\" fill=\"#2D6E8E\"/><circle cx=\"24\" cy=\"28\" r=\"5.5\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"28\" r=\"2\" fill=\"#2D6E8E\"/><circle cx=\"14\" cy=\"33\" r=\"5.5\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"14\" cy=\"33\" r=\"2\" fill=\"#2D6E8E\"/><circle cx=\"32\" cy=\"38\" r=\"5.5\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"32\" cy=\"38\" r=\"2\" fill=\"#2D6E8E\"/>",
   "group": "white"
  },
