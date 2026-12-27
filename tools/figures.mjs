@@ -4314,21 +4314,21 @@ const TRY = {
   'plt-next'(l) {
     const t = l === 'bn'
       ? { h: 'রিপোর্টের সঙ্গে আর কী আছে?', sub: 'আপনার সঙ্গে যেটা মেলে, তাতে চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['কী করবেন', 'জিজ্ঞেস করুন'],
-          p: [['হিমোগ্লোবিনও কম', 'রিপোর্টটা ডাক্তারবাবুকে দেখান। মাসিকে বেশি রক্ত গেলে বা পায়খানায় রক্ত দেখলে সেটাও বলুন। নিজে থেকে আয়রন কিনে খাবেন না।', 'আমার কি আয়রন কম? কম হলে, কেন কম?'],
+          p: [['হিমোগ্লোবিনও কম', 'রিপোর্টটা ডাক্তারবাবুকে দেখান। মাসিকে বেশি রক্ত গেলে সেটাও বলুন। পায়খানায় রক্ত দেখলে এখনই হাসপাতালে যান। নিজে থেকে আয়রন কিনে খাবেন না।', 'আমার কি আয়রন কম? কম হলে, কেন কম?'],
             ['সদ্য অসুখ থেকে উঠেছি', 'যিনি চিকিৎসা করেছেন, তাঁকেই রিপোর্টটা দেখান। অসুখের জন্যই বেড়েছে, নিজে ধরে নেবেন না।', 'আবার কবে রক্ত পরীক্ষা করাব?'],
             ['দুবার বেশি এল', 'দুটো রিপোর্টই সঙ্গে নিয়ে ডাক্তার দেখান, শরীর ভালো থাকলেও।', 'এবার কি হেমাটোলজিস্ট দেখাব?'],
             ['হাত-পা জ্বালা করে', 'তাড়াতাড়ি ডাক্তার দেখান। কখন হয়, আর লাল হয় কি না, বলুন।', 'প্লেটলেট বেশি বলেই কি এমন হচ্ছে?'],
             ['অ্যাসপিরিন কিনেছি', 'আগে ডাক্তারবাবুকে দেখান, তারপর খাবেন কি না ঠিক হবে। ডাক্তার আগে থেকে দিয়ে থাকলে নিজে বন্ধ করবেন না।', 'এটা কি আমার জন্য নিরাপদ?'],
             ['আগে রক্ত জমাট বেঁধেছে', 'তাড়াতাড়ি ডাক্তার দেখান, আর আগের সব কাগজ সঙ্গে নিন।', 'আমার আবার রক্ত জমাট বাঁধার ঝুঁকি কতটা?']],
-          cap: 'কারণ যা-ই মনে হোক, রিপোর্টটা ডাক্তারকে দেখান। মুখ বেঁকে গেলে, হাতে বা পায়ে জোর না পেলে, কথা জড়িয়ে গেলে, বা হঠাৎ শ্বাসকষ্ট কি বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+          cap: 'কারণ যা-ই মনে হোক, রিপোর্টটা ডাক্তারকে দেখান। মুখ বেঁকে গেলে, হঠাৎ এক হাত বা পা অবশ হলে বা জোর না পেলে, কথা জড়িয়ে গেলে, বা হঠাৎ শ্বাসকষ্ট কি বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'What else is there with the report?', sub: 'Tap the one that sounds like yours.', pick: 'Choose one above.', rows: ['What to do', 'Ask'],
-          p: [['Low hemoglobin too', 'Show the report to a doctor, and mention heavy periods or blood in the stool. Do not buy iron on your own.', 'Is my iron low, and if so, why?'],
+          p: [['Low hemoglobin too', 'Show the report to a doctor, and mention heavy periods. If there is blood in the stool, go to a hospital now. Do not buy iron on your own.', 'Is my iron low, and if so, why?'],
             ['Just been ill', 'Show it to the doctor who treated you. Do not decide by yourself that the illness is the reason.', 'When should the test be repeated?'],
             ['High twice', 'Take both reports to a doctor, even if you feel well.', 'Should I see a hematologist now?'],
             ['Burning hands or feet', 'See a doctor soon. Say when it comes, and whether the skin turns red.', 'Could the high platelets be causing this?'],
             ['I bought aspirin', 'Ask a doctor before you take it. If a doctor already prescribed it, do not stop it on your own.', 'Is this safe for me?'],
             ['A clot in the past', 'See a doctor soon, and take the old papers with you.', 'What is my risk of another clot?']],
-          cap: 'Whatever you think the reason is, show the report to a doctor. For a drooping face, a weak arm or leg, slurred speech, sudden breathlessness or chest pain, go to a hospital now.' };
+          cap: 'Whatever you think the reason is, show the report to a doctor. For a drooping face, a weak or numb arm or leg, slurred speech, sudden breathlessness or chest pain, go to a hospital now.' };
     const icon = [
       `<path d="M26 8c-8 11-12 17-12 23a12 12 0 0 0 24 0c0-6-4-12-12-23z" fill="${C.rose}" stroke="${C.red}" stroke-width="2"/><path d="M26 22v13M21 30l5 5 5-5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`,
       `<rect x="22" y="8" width="8" height="28" rx="4" fill="#fff" stroke="${C.red}" stroke-width="2"/><circle cx="26" cy="38" r="7" fill="${C.red}"/><rect x="24.5" y="22" width="3" height="14" fill="${C.red}"/>`,
