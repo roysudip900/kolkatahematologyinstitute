@@ -1,4 +1,4 @@
-> A high white cell count on a report is most often the body's answer to an infection or inflammation, though it can also be a sign of a blood cancer. Show the report to a doctor, who may repeat the test, and see a hematologist if the count stays high and no clear reason is found.
+> A high white cell count on a report is most often the body's answer to an infection or inflammation, though it can also be a sign of a blood cancer. Show the report to a doctor, who may repeat the test, and see a hematologist if the count stays high and the doctor finds no clear reason.
 
 Her fever was going down when she read the report.
 
@@ -90,7 +90,7 @@ Your doctor, or a hematologist if you are referred, can work out why the count i
 
 ## My WBC is high. Is it cancer?
 
-Often it is not. Infection and inflammation are the most common reasons. A blood cancer is one possible reason, so a count that stays high with no clear reason should be seen by a hematologist.
+Often it is not. Infection and inflammation are the most common reasons. A blood cancer is one possible reason, so see a hematologist if the count stays high and the doctor finds no clear reason.
 
 ## Does lymphoma cause a high white cell count?
 
