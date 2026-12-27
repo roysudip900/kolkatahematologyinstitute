@@ -1,4 +1,4 @@
-> A high white cell count on a report is most often the body's answer to an infection or inflammation, though it can also be a sign of a blood cancer. Show the report to a doctor, who may repeat the test, and see a hematologist if the count stays high or no reason is found.
+> A high white cell count on a report is most often the body's answer to an infection or inflammation, though it can also be a sign of a blood cancer. Show the report to a doctor, who may repeat the test, and see a hematologist if the count stays high and the doctor finds no clear reason.
 
 Her fever was going down when she read the report.
 
@@ -29,7 +29,7 @@ Infection, like the teacher's, is one of the most common reasons. There are othe
 
 The usual range is also different for children and in pregnancy.
 
-So the doctor will want to know about recent fevers, and about every medicine, including any tablet or injection bought without a prescription for pain, asthma or itching. Some of these contain a steroid. If you take one, say so, and do not stop it without asking the doctor.
+So the doctor will want to know about recent fevers, and about every medicine, including any tablet or injection bought without a prescription for pain, asthma or itching. Some of these may contain a steroid. If you take one, say so, and do not stop it without asking the doctor.
 
 # High twice, and no fever
 
@@ -90,7 +90,7 @@ Your doctor, or a hematologist if you are referred, can work out why the count i
 
 ## My WBC is high. Is it cancer?
 
-Often it is not. Infection and inflammation are the most common reasons. A blood cancer is one possible reason, so a count that stays high, or that nobody can explain, should be seen by a hematologist.
+Often it is not. Infection and inflammation are the most common reasons. A blood cancer is one possible reason, so see a hematologist if the count stays high and the doctor finds no clear reason.
 
 ## Does lymphoma cause a high white cell count?
 
@@ -108,3 +108,7 @@ Do not start an antibiotic, a steroid or a home remedy because of the report. St
 - National Cancer Institute: Chronic Myeloid Leukemia Treatment | https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq
 - NHS: Sepsis | https://www.nhs.uk/conditions/sepsis/
 - NHS: Antibiotics | https://www.nhs.uk/medicines/antibiotics/
+- NHS: Tuberculosis (TB) | https://www.nhs.uk/conditions/tuberculosis-tb/
+- NHS: Steroids | https://www.nhs.uk/medicines/steroids/
+- NHS: Symptoms of a stroke | https://www.nhs.uk/conditions/stroke/symptoms/
+- Clinical and Therapeutic Profile of Non-Hodgkin's Lymphoma: A Retrospective Study From a Najran Oncology Center, Cureus (2023) | https://pmc.ncbi.nlm.nih.gov/articles/PMC10329418/
