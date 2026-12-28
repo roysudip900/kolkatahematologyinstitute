@@ -162,7 +162,7 @@ const textOf = (tk) => tk.filter((x) => x.t !== 'fig' && x.t !== 'vid' && x.t !=
 function kind(title) {
   if (/^sources?$/i.test(title.trim()) || /তথ্যসূত্র/.test(title)) return 'src';
   if (/go to (a |the )?hospital/i.test(title) || /হাসপাতালে যান/.test(title)) return 'warn';
-  if (/common questions/i.test(title) || /জানতে চান/.test(title)) return 'faq';
+  if (/common questions/i.test(title) || /জানতে চান|সচরাচর প্রশ্ন/.test(title)) return 'faq';
   if (/question|ask your doctor/i.test(title) || /প্রশ্ন|জিজ্ঞেস/.test(title)) return 'ask';
   if (/main points/i.test(title) || /মূল কথা/.test(title)) return 'key';
   return '';
