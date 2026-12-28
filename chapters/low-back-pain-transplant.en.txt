@@ -8,6 +8,14 @@ A woman in her sixties, with myeloma, has been told a transplant is not planned 
 
 Both families want to know what this transplant really is, and who gets it.
 
+# Does a transplant cure myeloma, and how long is recovery?
+
+A transplant of your own stem cells is not a promise of a cure. It makes very strong chemotherapy possible, and that chemotherapy aims to kill the myeloma cells left after the first treatment. The myeloma can still come back, so treatment and regular tests often continue afterwards.
+
+The hospital stay is usually several weeks, and you go home once the team thinks it is safe. Check-ups are usually weekly at first, and full recovery can take up to a year. Infection is a serious risk, because the chemotherapy weakens the body's defences. Bleeding, blood clots, a sore mouth, vomiting, diarrhoea, hair loss and tiredness are common too, and some chemotherapy can affect fertility. Ask your team about your own risks before you decide.
+
+After a transplant, go to a hospital now for fever or shivering, trouble breathing, chest pain, a swollen and painful arm or leg, or bleeding that does not stop.
+
 # What a transplant of your own cells means
 
 Myeloma is treated in phases. The first phase is treatment to bring the disease down. For some people, the next step is high-dose chemotherapy followed by a stem cell transplant.
@@ -87,5 +95,6 @@ Ask your cancer team first, before you take anything.
 
 - National Cancer Institute: Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ), patient version | https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq
 - NHS: What happens during a stem cell or bone marrow transplant | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/how-its-done/
+- NHS: Recovering from a stem cell or bone marrow transplant | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/recovery/
 - NHS: Stem cell or bone marrow transplants, complications | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/complications/
 - NHS: Stem cell or bone marrow transplants, what it is | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/what-it-is/

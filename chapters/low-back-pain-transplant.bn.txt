@@ -8,6 +8,14 @@
 
 দুই পরিবারই জানতে চান, এই ট্রান্সপ্লান্ট আসলে কী, আর কারা পান।
 
+# ট্রান্সপ্লান্টে কি মায়েলোমা সারে, সেরে উঠতে কত দিন লাগে
+
+নিজের স্টেম সেলের ট্রান্সপ্লান্টে মায়েলোমা একেবারে সেরে যাবে, এমন কথা দেওয়া যায় না। এতে খুব জোরালো কেমোথেরাপি দেওয়া সম্ভব হয়, যার লক্ষ্য প্রথম চিকিৎসার পর থেকে যাওয়া মায়েলোমা কোষ মেরে ফেলা। মায়েলোমা তবু ফিরে আসতে পারে, তাই পরেও অনেক সময় চিকিৎসা চলে, নিয়মিত পরীক্ষা হয়।
+
+সাধারণত কয়েক সপ্তাহ হাসপাতালে থাকতে হয়, যতক্ষণ না টিম নিশ্চিত হচ্ছে যে বাড়ি যাওয়া নিরাপদ। প্রথম দিকে সাধারণত প্রতি সপ্তাহে চেকআপ, আর পুরো সেরে উঠতে এক বছর পর্যন্ত লাগতে পারে। কেমোথেরাপিতে শরীরের প্রতিরোধ ক্ষমতা কমে যায়, তাই সংক্রমণ একটা বড় ঝুঁকি। রক্ত পড়া, রক্ত জমাট বাঁধা, মুখে ঘা, বমি, পাতলা পায়খানা, চুল পড়া আর ক্লান্তিও প্রায়ই হয়, আর কিছু কেমোথেরাপিতে সন্তান হওয়ার ক্ষমতা কমতে পারে। সিদ্ধান্ত নেওয়ার আগে আপনার নিজের ঝুঁকি কতটা, টিমকে জিজ্ঞেস করুন।
+
+ট্রান্সপ্লান্টের পর জ্বর বা কাঁপুনি, শ্বাসকষ্ট, বুকে ব্যথা, হাত বা পা ফুলে ব্যথা, বা রক্ত পড়া না থামলে এখনই হাসপাতালে যান।
+
 # নিজের কোষ দিয়ে ট্রান্সপ্লান্ট মানে কী
 
 মায়েলোমার চিকিৎসা ধাপে ধাপে হয়। প্রথম ধাপে রোগ কমানোর চিকিৎসা। কিছু মানুষের পরের ধাপ হল উচ্চমাত্রার কেমোথেরাপি, তারপর স্টেম সেল ট্রান্সপ্লান্ট।
@@ -53,7 +61,7 @@
 
 - জ্বর হয়, কাঁপুনি হয়, বা গরম, ঠান্ডা আর ঘাম লাগে
 - গলা ব্যথা, কাশি, পাতলা পায়খানা, বা প্রস্রাবে ব্যথা হয়
-- বুকে ব্যথা, হঠাৎ হাঁপানি, বা কাশির সঙ্গে রক্ত পড়ে
+- বুকে ব্যথা, হঠাৎ শ্বাসকষ্ট, বা কাশির সঙ্গে রক্ত পড়ে
 - হাত বা পা ফোলা, গরম আর ব্যথা হয়
 - রক্তপাত হয় আর থামে না
 
@@ -87,5 +95,6 @@
 
 - National Cancer Institute: Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ), patient version | https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq
 - NHS: What happens during a stem cell or bone marrow transplant | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/how-its-done/
+- NHS: Recovering from a stem cell or bone marrow transplant | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/recovery/
 - NHS: Stem cell or bone marrow transplants, complications | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/complications/
 - NHS: Stem cell or bone marrow transplants, what it is | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/what-it-is/
