@@ -26,7 +26,7 @@ If a doctor has given your child zinc for loose motions, finish the course as yo
 
 # Vitamin C and G6PD deficiency
 
-Oranges, guava and a squeeze of lemon are ordinary food. The worry is about large amounts, above all through a drip. A review found fourteen reports of red cells breaking down after high doses of vitamin C, and most of those patients had G6PD deficiency. It has happened with vitamin C taken by mouth too, including in two boys of ten in India with G6PD deficiency. If you or your child has it, ask the doctor before any vitamin C supplement or drip.
+Oranges, guava and a squeeze of lemon are ordinary food. The worry is mostly about large amounts, above all through a drip. A review found fourteen reports of red cells breaking down after vitamin C, mostly in high doses but a few in lower ones, and most of those patients had G6PD deficiency. It has happened with vitamin C taken by mouth too, including in two children in India with G6PD deficiency. If you or your child has it, ask the doctor before any vitamin C supplement or drip.
 
 Vitamin C also helps the body take in iron. If your iron is low, ask your doctor whether that matters for you. If you have thalassemia, or another illness in which iron builds up, ask the hematologist before taking it.
 
@@ -78,7 +78,7 @@ Only if you happen to be short of something in it. A low hemoglobin can also com
 
 ## Can my child with G6PD deficiency eat fruit?
 
-The reports are about high doses, given as medicine. Fruit in ordinary meals is a different matter. For food and medicines, follow the list your child's doctor gave you, and ask if something is not on it.
+The reports are about vitamin C given as a medicine or a supplement, mostly in high doses. Fruit in ordinary meals is a different matter. For food and medicines, follow the list your child's doctor gave you, and ask if something is not on it.
 
 ## I chose the zinc myself. What do I do now?
 

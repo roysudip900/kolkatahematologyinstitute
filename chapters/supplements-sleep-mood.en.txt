@@ -33,7 +33,7 @@ On ginseng, the evidence does not agree. The US centre that studies such product
 
 # Melatonin
 
-Melatonin is a hormone the body makes at night. In some countries it is a prescription medicine, and in others it is sold in shops. Tests have shown that the amount in a tablet is often not what the label says. People who take blood thinners should use it only under a doctor. The NHS lists bleeding that does not stop as a serious side effect.
+Melatonin is a hormone the body makes at night. In some countries it is a prescription medicine, and in others it is sold in shops. Tests have shown that the amount in a tablet is often not what the label says. People who take blood thinners should use it only under a doctor.
 
 We found no good study showing that any of the four improves the blood.
 
@@ -91,4 +91,4 @@ If you take a blood thinner, have an illness where the body attacks itself, or h
 - NCCIH, NIH: Ginkgo | https://www.nccih.nih.gov/health/ginkgo
 - NCCIH, NIH: Asian ginseng | https://www.nccih.nih.gov/health/asian-ginseng
 - NCCIH, NIH: Melatonin | https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know
-- NHS: Melatonin | https://www.nhs.uk/medicines/melatonin/
+- NHS: Apixaban | https://www.nhs.uk/medicines/apixaban/
