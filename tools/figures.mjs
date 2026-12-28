@@ -5276,14 +5276,14 @@ const TRY = {
     const t = l === 'bn'
       ? { h: "কোনটা খাচ্ছেন?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
           p: [["পেঁপে পাতা", "ডেঙ্গুর কয়েকটা গবেষণায় প্লেটলেট বেড়েছে। রক্ত পড়া কমে কি না, দেখা হয়নি। নিয়ম করে দেওয়ার পরামর্শ গবেষকরা দেননি। কেমো চললে আগে টিমকে জিজ্ঞেস করুন।", "এই অসুখে এটা দেওয়া কি চলে?"],
-            ["গমের ঘাস", "ভালো করে করা গবেষণায় থ্যালাসেমিয়ায় রক্ত লাগা কমেনি। রক্ত নেওয়া পিছোবেন না।", "পরের বার রক্ত কবে?"],
+            ["গমের ঘাস", "থ্যালাসেমিয়ায় দুটো ছোট গবেষণায় রক্ত কম লেগেছিল, অন্য দুটোয় কমেনি। রক্ত নেওয়া পিছোবেন না।", "পরের বার রক্ত কবে?"],
             ["বিট", "প্রস্রাব গোলাপি হতে পারে, তাতে ক্ষতি নেই। নিশ্চিত না হলে পরীক্ষা করান।", "আমার আয়রন যাচ্ছে কোথায়?"],
             ["সজনে পাতা", "শাক হিসেবে ভালো। দেওয়া আয়রনের বদলে নয়।", "আয়রন ট্যাবলেট কতদিন চলবে?"],
             ["স্পিরুলিনা", "এর বেশিরভাগ বি১২ শরীর কাজে লাগাতে পারে না।", "আমার বি১২ কি পরীক্ষা করা উচিত?"]],
           cap: "বিট না খেয়েও প্রস্রাব লাল হলে, পায়খানা আলকাতরার মতো কালো হলে, রক্ত পড়া না থামলে, বা ডেঙ্গুতে পেটে খুব ব্যথা বা বারবার বমি হলে এখনই হাসপাতালে যান।" }
       : { h: "Which one do you take?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["Papaya leaf", "Platelets rose in several dengue studies. Whether bleeding falls was not studied. The reviewers did not recommend routine use. During chemotherapy, ask your team first.", "Is it all right in this illness?"],
-            ["Wheatgrass", "In the better trials, children with thalassemia needed as much blood as before. Do not put off a transfusion.", "When is the next transfusion?"],
+            ["Wheatgrass", "Two small studies saw less blood needed in thalassemia. Two others did not. Do not put off a transfusion.", "When is the next transfusion?"],
             ["Beetroot", "It can turn urine pink, which does no harm. If you are not sure, have the urine tested.", "Where is my iron going?"],
             ["Moringa leaves", "Good as a vegetable. They cannot replace the iron you were prescribed.", "How long do I take iron tablets?"],
             ["Spirulina", "Most of its vitamin B12 is a form the body cannot use.", "Should my B12 be tested?"]],
@@ -5306,7 +5306,7 @@ const TRY = {
             ["Low iron", "One published case suggests that strong turmeric extract may hold back iron.", "Should I take iron at a separate time?"],
             ["Thalassemia", "Amla is rich in vitamin C, and shilajit contains iron. Ask first.", "How much iron is stored in my body?"],
             ["Operation coming", "Give the surgeon the name of every capsule and powder.", "What do I leave out, and from when?"],
-            ["Pregnant", "Avoid ashwagandha. Turmeric supplements may be unsafe too.", "What else should I avoid?"]],
+            ["Pregnant", "Ashwagandha should be avoided. Turmeric supplements may be unsafe too.", "What else should I avoid?"]],
           cap: "If the eyes turn yellow, urine turns dark, bleeding does not stop, or you have a blow to the head while on a blood thinner, go to a hospital now." };
     return pickList(t, [SI.med, SI.liv, SI.tab, SI.drip, SI.op, SI.preg]);
   },
