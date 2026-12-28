@@ -76,6 +76,16 @@ Yes. If both carry the same condition, such as beta thalassemia, the counsellor 
 
 Before is best. If the date is already fixed, still go, ideally before a pregnancy.
 
+## Which blood groups should not marry?
+
+No blood group needs to stop a marriage. Two people with the same group can marry, and so can two people with different groups.
+
+Families often ask because of the plus or minus sign after the group, and there is something useful to know here. If the woman's group is negative and the man's is positive, their baby's group may be positive. If her body has met positive blood before, in an earlier pregnancy, a miscarriage or a transfusion, it may have made antibodies that can harm the baby's red cells. An anti-D injection at the right time helps stop her body making these antibodies, but it does not work once they are there. If the woman's group is positive, this problem does not arise, whatever the man's group. A few other antibodies can also affect a baby, so she still needs her blood tests in pregnancy.
+
+A woman with a negative group should tell her doctor as soon as she is pregnant, and the same day if she has a miscarriage. If she bleeds, falls or has a blow to the tummy while she is pregnant, she should go to a hospital now and say that her group is negative. If she has already had a pregnancy or a transfusion, it is best to talk to the doctor before the next pregnancy. This calls for care in pregnancy, and it is no reason to turn down a match.
+
+The blood group does not show whether either of you carries thalassemia, sickle cell or HbE. For that, both of you need the carrier test.
+
 # Sources
 
 - NHS: Thalassaemia carriers | https://www.nhs.uk/conditions/thalassaemia/carriers/
@@ -84,3 +94,4 @@ Before is best. If the date is already fixed, still go, ideally before a pregnan
 - National Heart, Lung, and Blood Institute: Sickle cell disease causes and risk factors | https://www.nhlbi.nih.gov/health/sickle-cell-disease/causes
 - Thalassaemia International Federation: Guidelines for the Management of Transfusion Dependent Thalassaemia, 4th edition (2021) | https://thalassaemia.org.cy/wp-content/uploads/2021/06/GUIDELINE-4th-SINGLE-PAGE.pdf
 - NHS: Genetic and genomic testing | https://www.nhs.uk/conditions/genetic-and-genomic-testing/
+- NHS: Haemolytic disease of the fetus and newborn | https://www.nhs.uk/conditions/rhesus-disease/

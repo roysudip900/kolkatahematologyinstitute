@@ -48,7 +48,7 @@ He mentions the tonic to his doctor at last, and is sent for tests to find where
 
 And the young woman has one test, learns she is a carrier, and is told she can leave the iron alone. The thalassemia chapter on this site tells the rest of her story.
 
-# Go to a hospital the same day if
+# Go to a hospital now if
 
 - chest pain, or breathlessness while sitting or lying still
 - fainting, or a racing heartbeat that will not settle
@@ -80,6 +80,18 @@ It is better not to. Iron helps only when a lack of iron is the cause. Taken bli
 
 Mild anaemia is common and can usually be put right. Severe anaemia, left alone, strains the heart, and in pregnancy it can affect both mother and baby.
 
+## Does anaemia mean cancer?
+
+Usually not. Heavy periods, pregnancy and too little iron are more common reasons. Sometimes, though, a cancer of the stomach or bowel bleeds slowly, where nobody can see it, and the iron runs low. Some blood cancers can lower the hemoglobin too.
+
+Your hemoglobin alone cannot tell you whether there is a cancer, so the reason has to be found. This matters most when iron is low in a man, or in a woman whose periods have stopped with age, even if nothing else feels wrong. Tell the doctor if you are losing weight without trying, or if your bowel habit has changed. If your stools are black like tar or have blood in them, go to a hospital now.
+
+## I eat well, yet my report says low hemoglobin. Is it only about food?
+
+It may not be only about your food. Eating well is good for you, and hemoglobin can still fall for other reasons. In India these include heavy periods, slow bleeding from the stomach or bowel, hookworm, malaria, too little vitamin B12 or folic acid, and conditions that run in families, such as thalassemia and sickle cell disease. Food can still be part of it. Tea with meals makes iron harder to take in, and people who eat little or no fish, meat, eggs or milk can run short of vitamin B12.
+
+So please do not blame your cooking, and do not wait to see whether more food will help. Take the report to a doctor, who can find out which reason is yours.
+
 # Sources
 
 - WHO: Anaemia fact sheet | https://www.who.int/news-room/fact-sheets/detail/anaemia
@@ -87,3 +99,4 @@ Mild anaemia is common and can usually be put right. Severe anaemia, left alone,
 - National Heart, Lung, and Blood Institute: Iron-deficiency anemia | https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia
 - MedlinePlus: Anemia | https://medlineplus.gov/ency/article/000560.htm
 - NHS: Thalassaemia | https://www.nhs.uk/conditions/thalassaemia/
+- Nutrients (2024): anaemia in India and its many causes, a review | https://pmc.ncbi.nlm.nih.gov/articles/PMC11174870/
