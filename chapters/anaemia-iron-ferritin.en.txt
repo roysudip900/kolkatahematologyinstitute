@@ -6,6 +6,10 @@ It often begins like this. A woman in her thirties has been tired for most of a 
 
 Her neighbour has a similar number, and her doctor has told her that her iron stores are low. They wonder whether one of the two reports is wrong.
 
+# What a normal ferritin result can miss
+
+A ferritin result marked "normal" does not always mean your iron stores are fine. Ferritin is the protein that stores iron, and low stores can cause tiredness, breathlessness, a fast heartbeat or headache. A laboratory uses its own printed range, which can differ from the cut-off below which doctors diagnose iron deficiency. In September 2026 the American Society of Hematology recommended higher cut-offs, so some results once called normal, especially near the old cut-off, may now count as low. The cut-off is higher still for heavy periods, pregnancy with anaemia, and adults with inflammation, such as infection. Doctors in India may use new or older cut-offs. Show the report to your doctor, who reads it with your symptoms, periods, diet and other illnesses. Do not start or stop iron tablets on your own. Go to a hospital now for chest pain, breathlessness at rest, fainting, very heavy bleeding, vomiting blood, or black tar-like or bloody stools, or if a pregnant woman with anaemia becomes breathless, dizzy or very weak.
+
 # What ferritin is
 
 Iron is stored in a protein called ferritin, and iron is needed to make hemoglobin. Doctors diagnose iron deficiency with blood tests that measure ferritin. When the stores run low, the body is short of iron. This is iron deficiency, and it can come before anaemia. Symptoms can include tiredness, breathlessness, a fast heartbeat, headache and paleness.
@@ -68,11 +72,11 @@ No. Iron tablets are for your doctor to advise, after finding out why the iron r
 
 ## Why did my neighbour's report give a different answer?
 
-The line is not the same for everyone. ASH sets it higher for heavy periods, for pregnancy with anaemia, and for people with inflammation.
+The ferritin cut-off is not the same for everyone. The American Society of Hematology (ASH) sets it higher for heavy periods, for pregnancy with anaemia, and for adults with inflammation, such as infection.
 
 ## Is the new guideline already in use in India?
 
-It was published in the United States in September 2026. Doctors in India may use it or an older line. Ask your own doctor.
+The new guideline on diagnosing iron deficiency, from the American Society of Hematology (ASH), was published in the United States in September 2026. Doctors in India may use it or an older line. Ask your own doctor.
 
 # Sources
 
