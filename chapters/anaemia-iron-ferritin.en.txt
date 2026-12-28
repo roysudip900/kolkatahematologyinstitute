@@ -6,6 +6,10 @@ It often begins like this. A woman in her thirties has been tired for most of a 
 
 Her neighbour has a similar number, and her doctor has told her that her iron stores are low. They wonder whether one of the two reports is wrong.
 
+# What a normal ferritin result can miss
+
+A ferritin result marked "normal" does not always mean that your iron stores are fine. Ferritin is the protein that stores iron, and a low store can cause tiredness, breathlessness, a fast heartbeat or headache. A laboratory marks ferritin as normal against its own printed range, but the line doctors use to diagnose iron deficiency can be different. In September 2026 the American Society of Hematology recommended higher ferritin cut-offs, and the line is higher still for people with heavy periods and pregnant women with anaemia. Doctors in India may use the new cut-offs or older ones, so two people with similar ferritin results can hear different answers. A doctor reads ferritin together with your symptoms, periods, diet, pregnancy and other illnesses. Do not start or stop iron tablets because of a ferritin report alone. Go to a hospital now for chest pain, breathlessness at rest, fainting, very heavy bleeding, vomiting blood, or black or bloody stools, or if a pregnant woman with anaemia becomes breathless, dizzy or very weak.
+
 # What ferritin is
 
 Iron is stored in a protein called ferritin, and iron is needed to make hemoglobin. Doctors diagnose iron deficiency with blood tests that measure ferritin. When the stores run low, the body is short of iron. This is iron deficiency, and it can come before anaemia. Symptoms can include tiredness, breathlessness, a fast heartbeat, headache and paleness.
