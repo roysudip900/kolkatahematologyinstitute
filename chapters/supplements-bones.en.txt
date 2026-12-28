@@ -1,0 +1,88 @@
+> If you take warfarin or acenocoumarol, do not start vitamin K2 or glucosamine on your own. K2 can weaken the blood thinner and glucosamine can make it too strong, so tell your doctor before you start or stop either. Calcium makes it harder for the body to take in iron, and too much vitamin D can raise the calcium in the blood.
+
+Her INR had been steady for six years, and then it fell.
+
+She is sixty-eight, lives in Behala, has a metal heart valve and takes warfarin every evening. She has not missed a tablet. She cooks the same greens. At the clinic they ask three times whether anything is new, and three times she says no. At the bus stop she remembers the bone tablets her daughter brought from abroad: calcium, D3 and something called K2.
+
+In Naihati, a retired jute mill hand of sixty takes acenocoumarol because of a clot in his leg. His knees are bad. A friend from the morning walk has shared a jar of glucosamine. For a week his gums have bled each time he brushes, and there is a bruise on his arm that he cannot explain.
+
+She wants to know how a bone tablet can reach her blood. He wants to know whether the jar is to blame.
+
+# What the INR tells you
+
+Warfarin and acenocoumarol slow down clotting by getting in the way of vitamin K. The INR is a blood test that shows how strongly the medicine is working. If it is too low, a clot can form. If it is too high, you can bleed. The bone tablets pushed hers one way, and the jar may have pushed his the other.
+
+[figure: supp-inr]
+
+# Vitamin K2 can pull it down
+
+Vitamin K helps blood to clot. K2 is one form of it, and it is often sold in the same tablet as vitamin D3, so the name on the front of the box may not mention it.
+
+In a small study, healthy volunteers took acenocoumarol together with K2. Even low amounts brought the INR down in many of them. The researchers' advice was that people on these medicines should avoid K2 supplements. The NHS says the same about vitamin K supplements and warfarin.
+
+Greens are different. You can go on eating spinach and other leafy vegetables. Eat about the same amount from week to week, and talk to your doctor before a big change.
+
+# Glucosamine can push it up
+
+European food safety experts looked at more than forty reports of people on warfarin and similar medicines whose INR rose after they began glucosamine. Some of them bled. The INR came down again when the glucosamine was stopped. Reports like these cannot tell us how often it happens, only that it does.
+
+Newer blood thinners such as apixaban work in another way and do not need an INR. Tell your doctor about any supplement with these too.
+
+If your gums bleed or bruises appear for no reason while you take any blood thinner, old or new, ring your doctor the same day.
+
+# Calcium, vitamin D and magnesium
+
+Calcium helps blood to clot normally, as well as building bones. It also makes it harder to take in iron, so do not swallow a calcium tablet and an iron tablet together. Ask the doctor or pharmacist how far apart to keep them.
+
+Vitamin D keeps bones and muscles healthy. Too much of it for a long time raises the calcium in the blood, which can weaken the bones and harm the kidneys and heart. In myeloma the calcium can already be high, so ask your hematologist before you take calcium or vitamin D. If they have prescribed either one, take it as you were told.
+
+Too much magnesium can cause diarrhoea. We found no good study showing that magnesium changes the blood in a healthy person.
+
+[figure: supp-bones-ask]
+
+# How the stories go on
+
+At the clinic they write K2 on her card. The doctor deals with the low INR that same day, because a clot can form on a metal valve, then plans how to stop the K2 and what to do for her bones without it. Her INR is checked more often until it settles.
+
+He rings his doctor the same day. His INR is too high. The doctor changes his treatment for a while and tells him to leave the jar closed, and his gums stop bleeding. For his knees he gets exercises, and a painkiller his doctor chooses with the blood thinner in mind.
+
+# Go to a hospital now if
+
+- you take a blood thinner and bleeding does not stop, you vomit or cough up blood, or your stool or urine is bloody or your stool is black
+- you take a blood thinner and have had a blow to the head, even if you feel well
+- you have a sudden, very bad headache, or an arm or leg turns weak, the face droops or speech is slurred
+- a leg or arm becomes swollen, warm and painful
+- you have chest pain or trouble breathing
+- you become confused or very drowsy, or you are very thirsty and keep vomiting, above all if you have myeloma
+
+# Take these questions to your doctor
+
+- Is any of my bone tablets a form of vitamin K?
+- Is glucosamine safe with my blood thinner?
+- When should my INR be checked after a change?
+- Do I need calcium or vitamin D, and has my blood level been measured?
+- How far apart should I take calcium and iron?
+- Which painkiller is safe for my knees?
+
+# Common questions
+
+## I have taken K2 with warfarin for months. Should I stop today?
+
+Ring your doctor or clinic today and tell them. Your warfarin may have been set while you were taking K2, so stopping it on your own can send the INR too high. They will plan the change and the tests.
+
+## Can I still eat spinach and other greens?
+
+Yes. Keep the amount about the same each week, and tell the clinic if your food is going to change a lot, such as during a long fast or an illness.
+
+## Does calcium make the blood thick?
+
+We found no good study showing that a calcium tablet makes healthy blood thick. If you have had a clot, or kidney disease, ask your doctor before you take it.
+
+# Sources
+
+- Journal of Thrombosis and Haemostasis (2013): vitamin K2 and blood thinners | https://pubmed.ncbi.nlm.nih.gov/23530987/
+- NHS: Warfarin | https://www.nhs.uk/medicines/warfarin/
+- European Food Safety Authority: glucosamine and blood thinners | https://pmc.ncbi.nlm.nih.gov/articles/PMC13093205/
+- NHS: Vitamin D | https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/
+- NHS: Calcium | https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/
+- Nutrition Bulletin (2023): what helps and hinders iron | https://pubmed.ncbi.nlm.nih.gov/37965925/

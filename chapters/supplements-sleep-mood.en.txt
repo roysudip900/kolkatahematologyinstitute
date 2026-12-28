@@ -1,0 +1,94 @@
+> St John's wort, a herb sold for low mood, can weaken warfarin, imatinib and the transplant medicine ciclosporin, and may not mix with apixaban. Ginkgo, ginseng and melatonin may affect bleeding in people on blood thinners, so tell your doctor before you take any of these four.
+
+His BCR::ABL1 number had been falling for two years, and this time it had gone up.
+
+He is thirty-eight, sells motor parts in Jadavpur and has CML. He has not missed one imatinib tablet. He keeps the empty strips to prove it. What he has not told anybody is that he has been low since the spring, and that a friend in Canada sent him some herbal capsules called St John's wort. The leaflet shows a yellow flower. It did not look like something a doctor would ask about.
+
+In Nabadwip, a woman of seventy-two takes warfarin. She has begun to lose names, first a neighbour's and then a grandchild's. Her son has bought her ginkgo. On Sunday her nose bled for most of the morning.
+
+He wants to know whether the tablet has stopped working. Her son wants to know whether a leaf can make a nose bleed.
+
+# How a herb can weaken a medicine
+
+The liver breaks down most medicines at a steady pace, and the amount you are given allows for that. St John's wort makes the liver work faster. The medicine is cleared too soon, and there is less of it in the blood than your doctor thinks.
+
+[figure: supp-liver]
+
+When twelve healthy volunteers took it along with imatinib, the level of imatinib in the blood fell by nearly a third. In CML, too little medicine can let the disease come back.
+
+St John's wort can also weaken:
+
+- warfarin
+- ciclosporin, which is given after a transplant
+- the birth control pill
+- some other cancer medicines
+
+It is on the NHS list of things that may not mix with apixaban too. If you already take St John's wort with one of these, do not stop it suddenly by yourself. The level of the medicine can then rise. Call your doctor the same day.
+
+# Ginkgo and ginseng
+
+Ginkgo is made from the leaf of a tree. It may raise the risk of bleeding in people who take blood thinners such as warfarin.
+
+On ginseng, the evidence does not agree. The US centre that studies such products says that it may interfere with clotting. A review of bleeding and supplements found no link. Until this is clearer, treat it with care if you take a blood thinner or have an operation coming.
+
+# Melatonin
+
+Melatonin is a hormone the body makes at night. In some countries it is a prescription medicine, and in others it is sold in shops. Tests have shown that the amount in a tablet is often not what the label says. People who take blood thinners should use it only under a doctor.
+
+We found no good study showing that any of the four improves the blood.
+
+# Low mood and bad nights deserve a doctor
+
+Living with a blood disease for a long time can bring low mood, worry and broken sleep. This is common, and it is not a weakness. There is treatment that can be chosen to fit with your other medicines. If you take St John's wort, say so before any medicine for low mood is chosen. The two together can cause harm. Memory that is slipping needs a check too, because some of the causes can be treated, low vitamin B12 among them.
+
+Tell your hematologist or your family doctor. You can also ring Tele-MANAS, the government's free helpline, at 14416 or 1-800-891-4416, at any hour.
+
+[figure: supp-mind-ask]
+
+# How the stories go on
+
+The man with CML finally mentions the capsules, almost as a joke. The hematologist does not laugh. She plans how he will come off them, repeats the test, and asks how he has been since the spring. That conversation takes longer than the one about the number. Some months later the number is falling again, and he sees a counsellor on Saturdays.
+
+Her son takes the woman in Nabadwip to a hospital that same Sunday. A nosebleed that long, on warfarin, should not wait at home. Her INR is checked there. The doctor stops the ginkgo and looks for reasons for the forgetting. Her B12 is low. The names do not all come back, but her nose has not bled since.
+
+# Go to a hospital now if
+
+- bleeding does not stop, or a nosebleed goes on after you have pinched the nose for ten to fifteen minutes
+- you vomit or cough up blood, or your stool or urine is bloody or your stool is black
+- you take a blood thinner and have had a blow to the head, even if you feel well
+- you have a sudden, very bad headache, or an arm or leg turns weak, the face droops or speech is slurred
+- a leg is swollen, warm and painful, or you have chest pain or trouble breathing
+- you have a fever, or feel hot, cold and shivery, during treatment for a blood cancer
+- you have had a transplant and have a fever, a new rash, bad diarrhoea or yellow eyes
+
+# Take these questions to your doctor
+
+- Does any herb or capsule I take weaken my medicine?
+- Should my BCR::ABL1 test or INR be repeated?
+- How do I come off this capsule safely?
+- Is there a treatment for low mood that is safe with my tablets?
+- Could something in my blood explain the poor memory or sleep?
+- Which of these must I leave out before an operation?
+
+# Common questions
+
+## It is only a herb. Can it really matter?
+
+Yes. Many strong medicines first came from plants, and a herb can act like one. Tell every doctor and pharmacist what you take, herbs included.
+
+## Can I take melatonin with a blood thinner for a few nights?
+
+Ask the doctor who gives you the blood thinner first, even for a few nights. Tell them how long you have been sleeping badly.
+
+## Can I drink ginseng tea?
+
+If you take a blood thinner, have an illness where the body attacks itself, or have an operation coming, ask first. Teas vary a great deal in what they contain.
+
+# Sources
+
+- NCCIH, NIH: St. John's wort | https://www.nccih.nih.gov/health/st-johns-wort
+- Clinical Pharmacology and Therapeutics (2004): St John's wort and imatinib | https://pubmed.ncbi.nlm.nih.gov/15470331/
+- NCCIH, NIH: Ginkgo | https://www.nccih.nih.gov/health/ginkgo
+- NCCIH, NIH: Asian ginseng | https://www.nccih.nih.gov/health/asian-ginseng
+- NCCIH, NIH: Melatonin | https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know
+- NHS: Apixaban | https://www.nhs.uk/medicines/apixaban/

@@ -1779,6 +1779,153 @@ const FIG = {
         T(90, 205, t.c, { size: 12.5, w: 600 }) + T(270, 205, t.d, { size: 12.5, w: 600 })),
     };
   },
+  // ---- Food supplements and blood (Dr. Roy, 2026-12-28). Generic names only; no amounts anywhere.
+  // 1: five supplies drop into the marrow and red cells come out.
+  'supp-marrow'(l) {
+    const t = l === 'bn'
+      ? { n: ['আয়রন', 'বি১২', 'ফলিক অ্যাসিড', 'বি৬', 'কপার'], m: 'মজ্জা', cap: 'মজ্জায় রক্ত তৈরি হতে এই পাঁচটাই লাগে। যেটা কম, সেটা না দিলে অন্যগুলো বেশি দিয়ে লাভ হয় না।' }
+      : { n: ['Iron', 'B12', 'Folic acid', 'B6', 'Copper'], m: 'marrow', cap: 'The marrow uses all five to make blood. If one is short, more of the others will not fill its place.' };
+    const K = [C.red, '#D65C9B', C.teal2, C.amber, '#B4692F'];
+    const X = [40, 106, 180, 254, 320];
+    return {
+      cap: t.cap,
+      svg: svg('sm', 360, 226, t.cap,
+        '.sm-d{animation:smd 5s ease-in infinite}@keyframes smd{0%,12%{transform:none;opacity:1}62%{transform:translateY(62px);opacity:1}72%,100%{transform:translateY(74px);opacity:0}}' +
+        '.sm-r{animation:smr 5s linear infinite}@keyframes smr{0%{transform:translateX(0);opacity:0}15%,85%{opacity:1}100%{transform:translateX(250px);opacity:0}}',
+        X.map((x, i) => T(x, 20, t.n[i], { size: 12.5, w: 700, fill: C.teal }) + `<g transform="translate(${x},44)"><circle class="sm-d" style="animation-delay:-${(i * 0.9).toFixed(1)}s" r="10" fill="${K[i]}"/></g>`).join('') +
+        `<path d="M46 116c-20-14-38 8-22 22-16 14 2 36 22 22h268c20 14 38-8 22-22 16-14-2-36-22-22z" fill="#fff" stroke="${C.mintLine}" stroke-width="4"/><rect x="52" y="124" width="256" height="28" rx="14" fill="${C.roseBg}"/>` +
+        T(180, 143, t.m, { size: 13.5, w: 700, fill: '#B3202C' }) +
+        `<rect x="34" y="182" width="292" height="32" rx="16" fill="${C.vessel}"/>` +
+        [0, 1, 2, 3, 4, 5].map((i) => `<g transform="translate(54,198)"><g class="sm-r" style="animation-delay:-${(i * 0.83).toFixed(2)}s">${cell(9, false)}</g></g>`).join('')),
+    };
+  },
+  // 2: the gut wall. Balanced: both get in. A lot of zinc: copper is left outside.
+  'supp-zinc'(l) {
+    const t = l === 'bn'
+      ? { a: 'জিঙ্ক অল্প: কপারও ঢোকে', b: 'জিঙ্ক বেশি: কপার আটকে যায়', z: 'জিঙ্ক', c: 'কপার', cap: 'অন্ত্রে অনেকটা জিঙ্ক এলে শরীর কপার কম টানে। কপার কম পড়লে মজ্জা রক্তের কণিকা কম বানায়।' }
+      : { a: 'A little zinc: copper gets in', b: 'A lot of zinc: copper is shut out', z: 'zinc', c: 'copper', cap: 'When a lot of zinc reaches the gut, the body takes in less copper. Without enough copper, the marrow makes fewer blood cells.' };
+    const dot = (k) => k === 'z' ? `<circle r="7" fill="${C.o2}"/>` : `<circle r="7" fill="#B4692F"/>`;
+    const row = (y, items, n) => `<rect x="14" y="${y - 28}" width="150" height="56" rx="12" fill="${C.amberBg}"/><rect x="206" y="${y - 28}" width="140" height="56" rx="12" fill="${C.vessel}"/>` +
+      `<path d="M185 ${y - 30}v16M185 ${y + 14}v16" stroke="${C.rose}" stroke-width="12" stroke-linecap="round"/>` +
+      items.map(([k, x, dy, go], i) => `<g transform="translate(${x},${y + dy})"><g class="${go ? 'sz-g' : 'sz-n'}" style="--dx:${198 - x}px;--dy:${-dy}px;animation-delay:-${(i * 0.7).toFixed(1)}s">${dot(k)}</g></g>`).join('') +
+      Array.from({ length: n }, (_, i) => `<g transform="translate(${238 + (i % 4) * 26},${y - 12 + Math.floor(i / 4) * 24})">${cell(8, false)}</g>`).join('');
+    return {
+      cap: t.cap,
+      svg: svg('sz', 360, 236, t.cap,
+        '.sz-g{animation:szg 4.2s ease-in-out infinite}@keyframes szg{0%{transform:none;opacity:1}55%{transform:translate(var(--dx),var(--dy));opacity:1}75%,100%{transform:translate(calc(var(--dx) + 26px),var(--dy));opacity:0}}' +
+        '.sz-n{animation:szn 4.2s ease-in-out infinite}@keyframes szn{0%,100%{transform:none}45%{transform:translate(12px,0)}55%{transform:translate(-3px,0)}}',
+        T(14, 20, t.a, { a: 'start', size: 13, w: 700, fill: C.teal }) + row(60, [['z', 36, -10, true], ['c', 62, 10, true], ['z', 92, 12, true], ['c', 116, -8, true]], 8) +
+        T(14, 116, t.b, { a: 'start', size: 13, w: 700, fill: '#B3202C' }) + row(156, [['z', 100, -14, true], ['z', 128, 0, true], ['z', 104, 14, true], ['z', 78, 0, true], ['c', 32, -12, false], ['c', 50, 12, false]], 3) +
+        `<circle cx="90" cy="214" r="7" fill="${C.o2}"/>` + T(102, 219, t.z, { a: 'start', size: 13, w: 600 }) + `<circle cx="206" cy="214" r="7" fill="#B4692F"/>` + T(218, 219, t.c, { a: 'start', size: 13, w: 600 })),
+    };
+  },
+  // 3: the INR as a dial. K2 pulls it towards clots, glucosamine towards bleeding. No numbers.
+  'supp-inr'(l) {
+    const t = l === 'bn'
+      ? { lo: 'জমাট বাঁধার ভয়', hi: 'রক্ত পড়ার ভয়', ok: 'ঠিক জায়গা', a: 'ভিটামিন কে২', b: 'গ্লুকোসামিন', cap: 'আইএনআর-এর কাঁটা মাঝখানে থাকা দরকার। কে২ তাকে নামিয়ে দিতে পারে, গ্লুকোসামিন তুলে দিতে পারে।' }
+      : { lo: 'risk of a clot', hi: 'risk of bleeding', ok: 'right level', a: 'Vitamin K2', b: 'Glucosamine', cap: 'The INR needle should stay in the middle. K2 can pull it down, and glucosamine can push it up.' };
+    const arc = (a1, a2, k) => { const p = (a) => `${(180 + 100 * Math.cos(a)).toFixed(1)} ${(150 - 100 * Math.sin(a)).toFixed(1)}`; return `<path d="M${p(a1)}A100 100 0 0 1 ${p(a2)}" fill="none" stroke="${k}" stroke-width="22"/>`; };
+    const pi = Math.PI;
+    return {
+      cap: t.cap,
+      svg: svg('si', 360, 222, t.cap,
+        '.si-n{transform-origin:180px 150px;animation:sin 9s ease-in-out infinite}@keyframes sin{0%,14%,50%,64%,100%{transform:rotate(0)}26%,40%{transform:rotate(-58deg)}76%,90%{transform:rotate(58deg)}}' +
+        '.si-a{animation:sia 9s ease-in-out infinite}@keyframes sia{0%,14%,48%,100%{opacity:.35}24%,40%{opacity:1}}.si-b{animation:sib 9s ease-in-out infinite}@keyframes sib{0%,64%,98%,100%{opacity:.35}74%,90%{opacity:1}}',
+        arc(pi, pi * 0.68, '#8D74D8') + arc(pi * 0.66, pi * 0.34, C.lung) + arc(pi * 0.32, 0, C.rose) +
+        T(180, 34, t.ok, { size: 13, w: 700, fill: C.teal2 }) +
+        `<g class="si-n"><path d="M174 150L180 66l6 84z" fill="${C.ink}"/></g><circle cx="180" cy="150" r="11" fill="${C.ink}"/>` +
+        T(72, 174, t.lo, { size: 12.5, w: 700, fill: '#5B43A8' }) + T(288, 174, t.hi, { size: 12.5, w: 700, fill: '#B3202C' }) +
+        `<g class="si-a"><rect x="12" y="186" width="120" height="28" rx="14" fill="#EDE7FB"/>${T(72, 205, t.a, { size: 13, w: 600 })}</g>` +
+        `<g class="si-b"><rect x="228" y="186" width="120" height="28" rx="14" fill="${C.roseBg}"/>${T(288, 205, t.b, { size: 13, w: 600 })}</g>`),
+    };
+  },
+  // 4: blood with the usual number of red cells, and crowded, slow blood after anabolic steroids.
+  'supp-thick'(l) {
+    const t = l === 'bn'
+      ? { a: 'স্বাভাবিক রক্ত', b: 'অ্যানাবলিক স্টেরয়েডের পর: ঘন রক্ত', cap: 'অ্যানাবলিক স্টেরয়েডে লোহিত কণিকা বেড়ে যায়। রক্ত ঘন হয়ে ধীরে চলে, জমাট বাঁধার ভয় বাড়ে।' }
+      : { a: 'Normal blood', b: 'After anabolic steroids: thick blood', cap: 'Anabolic steroids raise the number of red cells. The blood gets thicker and slower, and a clot is more likely.' };
+    const lane = (y, n, dur, r) => `<rect x="14" y="${y - 28}" width="332" height="56" rx="10" fill="${C.vessel}"/><path d="M20 ${y - 28}h320M20 ${y + 28}h320" stroke="${C.rose}" stroke-width="5" stroke-linecap="round"/>` +
+      Array.from({ length: n }, (_, i) => `<g transform="translate(24,${y + [-15, 1, 16][i % 3]})"><g class="st-m" style="animation-duration:${dur}s;animation-delay:-${((dur / n) * i).toFixed(2)}s">${cell(r, false)}</g></g>`).join('');
+    return {
+      cap: t.cap,
+      svg: svg('st', 360, 196, t.cap,
+        '.st-m{animation:stm linear infinite}@keyframes stm{0%{transform:translateX(0);opacity:0}6%,94%{opacity:1}100%{transform:translateX(312px);opacity:0}}',
+        T(14, 20, t.a, { a: 'start', size: 13, w: 700, fill: C.teal }) + lane(58, 8, 5, 8) + T(14, 114, t.b, { a: 'start', size: 13, w: 700, fill: '#B3202C' }) + lane(152, 30, 17, 8)),
+    };
+  },
+  // 5: the same blood, two readings. With extra biotin the test's own glue is taken up and the reading moves.
+  'supp-biotin'(l) {
+    const t = l === 'bn'
+      ? { a: 'বায়োটিন ছাড়া', b: 'বাড়তি বায়োটিন নিয়ে', ok: 'ঠিক ফল', no: 'ভুল ফল', cap: 'একই মানুষের একই রক্ত। বাড়তি বায়োটিন (কমলা) পরীক্ষার আঠার জায়গা দখল করে নেয়, তাই মেশিনের সংখ্যা সরে যায়।' }
+      : { a: 'Without biotin', b: 'With extra biotin', ok: 'true result', no: 'false result', cap: 'The same blood from the same person. Extra biotin (orange) takes up the places meant for the test, so the number on the machine moves.' };
+    const side = (ox, bad) => T(ox + 90, 20, bad ? t.b : t.a, { size: 13, w: 700, fill: bad ? '#B3202C' : C.teal }) +
+      `<path d="M${ox + 30} 34h36v74a18 18 0 0 1-36 0z" fill="#fff" stroke="${C.muted}" stroke-width="2.4"/><path d="M${ox + 32} 58h32v50a16 16 0 0 1-32 0z" fill="${C.rose}"/>` +
+      (bad ? [[40, 70], [54, 80], [42, 92], [56, 102], [46, 112]].map(([x, y], i) => `<circle class="sb-o" style="animation-delay:-${(i * 0.6).toFixed(1)}s" cx="${ox + x}" cy="${y}" r="5" fill="${C.amber}"/>`).join('') : '') +
+      `<path d="M${ox + 76} 80h14m-6-6l6 6-6 6" fill="none" stroke="${C.muted}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>` +
+      `<rect x="${ox + 98}" y="44" width="68" height="74" rx="10" fill="${bad ? C.roseBg : C.mint}" stroke="${bad ? C.rose : C.mintLine}" stroke-width="2"/><path d="M${ox + 108} 98h48" stroke="${C.muted}" stroke-width="3" stroke-linecap="round"/><path d="M${ox + 124} 92v12h16v-12" fill="none" stroke="${C.teal2}" stroke-width="2.4"/>` +
+      `<g class="${bad ? 'sb-x' : ''}"><path d="M${ox + 132} 94l-7-14h14z" fill="${bad ? C.red : C.teal2}"/></g>` +
+      T(ox + 132, 138, bad ? t.no : t.ok, { size: 13, w: 700, fill: bad ? '#B3202C' : C.teal2 });
+    return {
+      cap: t.cap,
+      svg: svg('sb', 360, 152, t.cap,
+        '.sb-o{animation:sbo 3s ease-in-out infinite}@keyframes sbo{0%,100%{transform:none}50%{transform:translateY(-6px)}}.sb-x{animation:sbx 6s ease-in-out infinite}@keyframes sbx{0%,10%{transform:none}35%,60%{transform:translateX(21px)}85%{transform:translateX(-21px)}100%{transform:none}}',
+        side(0, false) + `<path d="M180 30v106" stroke="${C.mintLine}" stroke-width="2" stroke-dasharray="4 5"/>` + side(180, true)),
+    };
+  },
+  // 6: platelets plug a cut; when they are less sticky, some drift off and it takes longer.
+  'supp-platelets'(l) {
+    const P = '#7A5AD1';
+    const t = l === 'bn'
+      ? { a: 'প্লেটলেট গায়ে গায়ে লেগে থাকে', b: 'কম আঠালো হলে সময় লাগে', cap: 'প্লেটলেট (বেগুনি) কাটা জায়গা বোজায়। কিছু সাপ্লিমেন্টে ওরা একটু কম আঠালো হতে পারে, রক্ত পাতলা করার ওষুধ খেলে সেটা বোঝা যায় বেশি।' }
+      : { a: 'Platelets stick together', b: 'Less sticky, so it takes longer', cap: 'Platelets (purple) plug a cut. Some supplements may make them a little less sticky, which shows more if you already take a blood thinner.' };
+    const p = (x, y, c, d) => `<g transform="translate(${x},${y})"><ellipse class="${c}" style="animation-delay:-${d}s" rx="9" ry="6" fill="${P}"/></g>`;
+    const lane = (y) => `<rect x="14" y="${y - 26}" width="332" height="50" fill="${C.vessel}"/><path d="M14 ${y - 26}h332M14 ${y + 24}h132M214 ${y + 24}h132" stroke="${C.rose}" stroke-width="5" stroke-linecap="round"/>` +
+      [34, 84, 268, 318].map((x, i) => `<g transform="translate(${x},${y - 6 + (i % 2) * 10})">${cell(7, false)}</g>`).join('');
+    const S = [[156, 20], [173, 22], [190, 22], [205, 19], [165, 10], [182, 11], [198, 9]];
+    return {
+      cap: t.cap,
+      svg: svg('sp', 360, 202, t.cap,
+        '.sp-s{animation:sps 4s ease-in-out infinite}@keyframes sps{0%,100%{transform:none}50%{transform:translateY(-1.5px)}}.sp-f{animation:spf 5s ease-in infinite}@keyframes spf{0%{transform:none;opacity:1}30%{transform:translate(4px,-6px)}100%{transform:translate(120px,-22px);opacity:0}}.sp-d{animation:spd 2.8s ease-in infinite}@keyframes spd{0%{transform:none;opacity:0}20%{opacity:1}100%{transform:translateY(24px);opacity:0}}',
+        T(14, 20, t.a, { a: 'start', size: 13, w: 700, fill: C.teal }) + lane(56) + S.map(([x, d], i) => p(x, 56 + d, 'sp-s', i * 0.4)).join('') +
+        T(14, 112, t.b, { a: 'start', size: 13, w: 700, fill: '#B3202C' }) + lane(148) + S.slice(0, 2).map(([x, d], i) => p(x, 148 + d, 'sp-s', i * 0.4)).join('') +
+        [[190, 20, 0], [180, 8, 1.7], [200, 10, 3.3]].map(([x, d, z]) => p(x, 148 + d, 'sp-f', z)).join('') +
+        [0, 1].map((i) => `<g transform="translate(${190 + i * 14},174)"><g class="sp-d" style="animation-delay:-${i * 1.4}s">${cell(5.5, false)}</g></g>`).join('')),
+    };
+  },
+  // 7: iron from a meal, with and without tea.
+  'supp-tea'(l) {
+    const t = l === 'bn'
+      ? { a: 'চা ছাড়া খাবার', b: 'চায়ের সঙ্গে খাবার', g: 'অন্ত্র', bl: 'রক্ত', cap: 'চায়ের উপাদান (খয়েরি) খাবারের আয়রনকে (লাল) আটকে রাখে, তাই রক্তে কম পৌঁছায়। আয়রন কম থাকলে চা খান দুটো খাবারের মাঝে।' }
+      : { a: 'A meal without tea', b: 'A meal with tea', g: 'gut', bl: 'blood', cap: 'Substances in tea (brown) hold on to the iron in food (red), so less of it reaches the blood. If your iron is low, drink tea between meals.' };
+    const fe = `<circle r="7" fill="${C.red}"/>`;
+    const row = (y, tea) => `<rect x="14" y="${y - 28}" width="166" height="56" rx="12" fill="${C.amberBg}"/><rect x="190" y="${y - 28}" width="156" height="56" rx="12" fill="${C.vessel}"/><path d="M185 ${y - 28}v56" stroke="${C.rose}" stroke-width="7" stroke-dasharray="9 7"/>` +
+      [[38, -12], [70, 10], [104, -10], [136, 12]].map(([x, d], i) => `<g transform="translate(${x},${y + d})"><g class="${!tea || i === 3 ? 'te-g' : 'te-n'}" style="--dx:${(tea ? 110 : 90) + (3 - i) * 32 + 20}px;animation-delay:-${(i * 1.1).toFixed(1)}s">${fe}${tea && i !== 3 ? `<path d="M-11 2a11 11 0 0 1 11-13M11-2a11 11 0 0 1-11 13" fill="none" stroke="#8A5A2B" stroke-width="5" stroke-linecap="round"/>` : ''}</g></g>`).join('');
+    return {
+      cap: t.cap,
+      svg: svg('te', 360, 214, t.cap,
+        '.te-g{animation:teg 5s ease-in-out infinite}@keyframes teg{0%,10%{transform:none;opacity:1}70%{transform:translateX(var(--dx));opacity:1}90%,100%{transform:translateX(var(--dx));opacity:0}}.te-n{animation:ten 5s ease-in-out infinite}@keyframes ten{0%,100%{transform:none}50%{transform:translate(5px,-3px)}}',
+        T(14, 20, t.a, { a: 'start', size: 13, w: 700, fill: C.teal }) + row(60, false) + T(14, 114, t.b, { a: 'start', size: 13, w: 700, fill: '#B3202C' }) + row(154, true) +
+        T(97, 204, t.g, { size: 13, w: 600, fill: C.muted }) + T(268, 204, t.bl, { size: 13, w: 600, fill: C.muted })),
+    };
+  },
+  // 8: the liver clears a medicine; with St John's wort it works faster and less medicine is left.
+  'supp-liver'(l) {
+    const t = l === 'bn'
+      ? { a: 'শুধু ওষুধ', b: 'সঙ্গে সেন্ট জন্স ওয়ার্ট', lv: 'লিভার', m: 'রক্তে ওষুধ', cap: 'সেন্ট জন্স ওয়ার্টে লিভার তাড়াতাড়ি কাজ করে, তাই রক্তে ওষুধ থাকে কম। ছবিতে কোনো আসল মাপ নেই।' }
+      : { a: 'Medicine alone', b: 'With St John\'s wort', lv: 'liver', m: 'medicine in blood', cap: 'St John\'s wort makes the liver work faster, so less medicine stays in the blood. The drawing has no real measurements.' };
+    const pill = `<rect x="-8" y="-4.500" width="16" height="9" rx="4.500" fill="${C.amber}"/><rect x="-8" y="-4.500" width="8" height="9" rx="4" fill="#fff" opacity=".65"/>`;
+    const side = (ox, fast) => T(ox + 90, 20, fast ? t.b : t.a, { size: 13, w: 700, fill: fast ? '#B3202C' : C.teal }) +
+      `<path d="M${ox + 18} 66c4-24 50-30 84-20 8 3 6 16-6 26-14 12-34 14-46 24-12 9-34-4-32-30z" fill="#A9553F"/>` + T(ox + 56, 74, t.lv, { size: 13, w: 700, fill: '#fff' }) +
+      Array.from({ length: fast ? 5 : 2 }, (_, i) => `<g transform="translate(${ox + 38 + i * 9},104)"><g class="sl-p" style="animation-duration:${fast ? 2.2 : 5}s;animation-delay:-${(i * (fast ? 0.44 : 2.5)).toFixed(2)}s">${pill}</g></g>`).join('') +
+      `<rect x="${ox + 122}" y="38" width="34" height="112" rx="8" fill="#fff" stroke="${C.muted}" stroke-width="2"/><rect class="${fast ? 'sl-b' : ''}" x="${ox + 125}" y="${fast ? 104 : 58}" width="28" height="${fast ? 43 : 89}" rx="5" fill="${C.amber}"/>` +
+      T(ox + 112, 172, t.m, { size: 12.5, w: 600 });
+    return {
+      cap: t.cap,
+      svg: svg('sl', 360, 184, t.cap,
+        '.sl-p{animation:slp linear infinite}@keyframes slp{0%{transform:none;opacity:0}20%{opacity:1}100%{transform:translateY(46px);opacity:0}}.sl-b{transform-box:fill-box;transform-origin:50% 100%;animation:slb 6s ease-in-out infinite}@keyframes slb{0%,8%{transform:scaleY(2.05)}45%,100%{transform:none}}',
+        side(0, false) + `<path d="M180 30v126" stroke="${C.mintLine}" stroke-width="2" stroke-dasharray="4 5"/>` + side(180, true)),
+    };
+  },
   // Von Willebrand: a small vessel with a gap in its wall. Top: strands of the sticky protein hold the platelets over the gap.
   // Bottom: too few strands, so the platelets slide past and red cells slip out. No numbers.
   'vwd-glue'(l) {
@@ -2622,6 +2769,28 @@ const pickList = (t, icon) => ({
     `</div><div class="tr-out" aria-live="polite"><p class="tr-pick">${esc(t.pick)}</p>` +
     t.p.map((x, i) => `<div class="tr-p" data-i="${i}" hidden><dl><dt>${esc(t.rows[0])}</dt><dd>${esc(x[1])}</dd><dt>${esc(t.rows[1])}</dt><dd>${esc(x[2])}</dd></dl></div>`).join('') + '</div>',
 });
+
+// Small icons shared by the eight "Food supplements and blood" tap lists.
+const SI = {
+  cap: `<g transform="rotate(-35 26 26)"><rect x="8" y="18" width="36" height="16" rx="8" fill="#fff" stroke="${C.red}" stroke-width="2.2"/><path d="M26 18h10a8 8 0 0 1 0 16H26z" fill="${C.red}"/></g>`,
+  tab: `<circle cx="19" cy="21" r="10" fill="#fff" stroke="${C.teal2}" stroke-width="2.2"/><path d="M12 21h14" stroke="${C.teal2}" stroke-width="2"/><circle cx="34" cy="33" r="10" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2.2"/><path d="M27 33h14" stroke="${C.teal2}" stroke-width="2"/>`,
+  bot: `<rect x="17" y="8" width="18" height="7" rx="2" fill="${C.amber}"/><rect x="13" y="16" width="26" height="29" rx="5" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><path d="M18 27h16M18 34h11" stroke="${C.amber}" stroke-width="2.6" stroke-linecap="round"/>`,
+  tub: `<rect x="9" y="10" width="34" height="8" rx="3" fill="${C.teal2}"/><path d="M12 18h28v22a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M19 31h14" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round"/>`,
+  med: `<path d="M20 7h12v7H20z" fill="${C.muted}"/><rect x="13" y="14" width="26" height="31" rx="5" fill="#fff" stroke="${C.red}" stroke-width="2"/><path d="M26 22v14M19 29h14" stroke="${C.red}" stroke-width="3.4" stroke-linecap="round"/>`,
+  drop: `<path d="M26 7c8 11 13 17 13 24a13 13 0 0 1-26 0c0-7 5-13 13-24z" fill="${C.red}"/><path d="M19 32a7 7 0 0 0 6 7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>`,
+  oil: `<path d="M26 7c8 11 13 17 13 24a13 13 0 0 1-26 0c0-7 5-13 13-24z" fill="${C.amber}"/><path d="M19 32a7 7 0 0 0 6 7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" opacity=".8"/>`,
+  leaf: `<path d="M10 40C8 20 22 9 43 10c1 21-11 34-29 31" fill="${C.lung}" stroke="${C.teal2}" stroke-width="2.2" stroke-linejoin="round"/><path d="M9 45c5-12 13-19 24-26" fill="none" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/>`,
+  cup: `<path d="M10 20h26v12a10 10 0 0 1-10 10h-6a10 10 0 0 1-10-10z" fill="#fff" stroke="${C.teal2}" stroke-width="2.2"/><path d="M12 25h22v7a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8z" fill="${C.lung}"/><path d="M36 23h3a5 5 0 0 1 0 10h-3M18 14c-3-3 2-4 0-7M27 14c-3-3 2-4 0-7" fill="none" stroke="${C.teal2}" stroke-width="2.2" stroke-linecap="round"/>`,
+  bone: `<path d="M15 14a5 5 0 0 1 8-3 5 5 0 0 1 3 8l8 8a5 5 0 0 1 8 3 5 5 0 0 1-5 5 5 5 0 0 1-8 3 5 5 0 0 1-3-8l-8-8a5 5 0 0 1-8-3 5 5 0 0 1 5-5z" transform="translate(-1.500,2)" fill="#fff" stroke="${C.muted}" stroke-width="2.2"/>`,
+  op: `<rect x="9" y="12" width="34" height="28" rx="6" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M26 18v16M18 26h16" stroke="${C.teal2}" stroke-width="3.4" stroke-linecap="round"/>`,
+  preg: `<circle cx="24" cy="12" r="6" fill="${C.teal}"/><path d="M17 44V28c0-6 3-8 7-8 5 0 6 4 6 6 6 1 8 5 8 9s-3 7-8 7v2z" fill="${C.teal}"/><circle cx="30" cy="34" r="4.500" fill="${C.rose}"/>`,
+  plt: [[16, 18], [33, 15], [25, 28], [38, 31], [16, 37], [30, 41]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="6.500" ry="4.500" fill="#7A5AD1"/>`).join(''),
+  germ: `<path d="M26 8v7M26 37v7M8 26h7M37 26h7M13 13l5 5M34 34l5 5M39 13l-5 5M18 34l-5 5" stroke="${C.teal2}" stroke-width="2.6" stroke-linecap="round"/><circle cx="26" cy="26" r="11" fill="${C.lung}" stroke="${C.teal2}" stroke-width="2.2"/><circle cx="23" cy="24" r="2" fill="${C.teal}"/><circle cx="29" cy="29" r="2" fill="${C.teal}"/>`,
+  moon: `<path d="M34 9a18 18 0 1 0 9 26A15 15 0 0 1 34 9z" fill="#8D74D8"/><circle cx="41" cy="14" r="2" fill="${C.amber}"/><circle cx="46" cy="22" r="1.500" fill="${C.amber}"/>`,
+  drip: `<path d="M17 6h18v16a9 9 0 0 1-18 0z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2.2"/><path d="M26 31v6c0 6 10 2 10 9" fill="none" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/><path d="M19 18h14v4a7 7 0 0 1-14 0z" fill="${C.amber}"/>`,
+  flash: `<path d="M29 6L14 29h10l-3 17 17-25H27z" fill="${C.amber}" stroke="#B4692F" stroke-width="1.8" stroke-linejoin="round"/>`,
+  flower: [0, 72, 144, 216, 288].map((a) => `<ellipse cx="26" cy="14" rx="6" ry="9" fill="${C.amber}" transform="rotate(${a} 26 26)"/>`).join('') + `<circle cx="26" cy="26" r="5.500" fill="#B4692F"/>`,
+};
 
 const TRY = {
   // Anaemia, heart and nerves: a slider lowers the hemoglobin; red cells thin out and the heart speeds up.
@@ -4888,6 +5057,159 @@ const TRY = {
       `<path d="M29 8c0 9-13 17-13 25 0 5 5 7 9 5 2 4 9 4 10-1 1-4-1-6-1-10V8" fill="#fff" stroke="${C.teal2}" stroke-width="2.2" stroke-linejoin="round"/><circle cx="23" cy="45" r="2.600" fill="${C.red}"/>`,
       person(14, 30, 0.7) + person(38, 30, 0.7) + person(26, 34, 0.7),
     ]);
+  },
+  // Food supplements and blood: eight tap lists, one per chapter. Never say what to take.
+  'supp-blood-ask'(l) {
+    const t = l === 'bn'
+      ? { h: "আপনার হাতে কোনটা?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
+          p: [["আয়রন", "আগে রক্ত পরীক্ষা, আর কেন কম হল তার খোঁজ। বাচ্চাদের নাগালের বাইরে তালা দিয়ে রাখুন।", "আমার আয়রন কম হল কেন?"],
+            ["ভিটামিন বি১২", "কম থাকলে রক্তের সঙ্গে নার্ভেরও ক্ষতি হয়। ট্যাবলেট না ইনজেকশন, সেটা কারণের উপর নির্ভর করে।", "আমার বি১২ কম কেন, কোন চিকিৎসা লাগবে?"],
+            ["ফলিক অ্যাসিড", "বি১২ কম থাকলে সেটা চাপা দিতে পারে। গর্ভাবস্থায় ডাক্তারবাবু যেমন বলেছেন তেমন খান।", "ফলিক অ্যাসিডের আগে কি বি১২ মাপা হয়েছে?"],
+            ["বি৬ বা বি কমপ্লেক্স", "অনেকদিন বেশি বি৬ খেলে হাতে-পায়ে সাড় কমতে পারে। দুটো শিশির গায়ের লেখা মিলিয়ে দেখুন।", "আমার দুটো ওষুধেই কি বি৬ আছে?"],
+            ["কপার", "কম পড়া চেনা সমস্যা নয়। বেশি জিঙ্ক খেলে কমতে পারে।", "আমার কি কপার মাপা দরকার?"]],
+          cap: "বাচ্চা আয়রন খেয়ে ফেললে তাকে ভালো দেখালেও এখনই হাসপাতালে যান।" }
+      : { h: "Which one is in your hand?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
+          p: [["Iron", "Blood test first, then find out why it is low. Keep it locked away from children.", "Why is my iron low?"],
+            ["Vitamin B12", "Running short harms the nerves as well as the blood. Tablets or injections depend on the cause.", "Why is my B12 low, and which treatment do I need?"],
+            ["Folic acid", "It can hide a low B12. In pregnancy, take it as your doctor told you.", "Was my B12 checked before the folic acid?"],
+            ["B6 or B-complex", "Too much B6 for a long time can take away feeling in the hands and feet. Compare the labels on your bottles.", "Is there B6 in both of my tablets?"],
+            ["Copper", "Running short is uncommon. Taking a lot of zinc can cause it.", "Do I need a copper test?"]],
+          cap: "If a child has swallowed iron, go to a hospital now, even if the child looks well." };
+    return pickList(t, [SI.drop, SI.med, SI.leaf, SI.bot, SI.tab]);
+  },
+  'supp-multi-ask'(l) {
+    const t = l === 'bn'
+      ? { h: "আপনার বেলায় কোনটা?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
+          p: [["রোজ জিঙ্ক খাই", "বেশি জিঙ্কে কপার কমে, রক্তের কণিকাও কমতে পারে।", "আমার কপার আর রক্তের কণিকা কি দেখা উচিত?"],
+            ["জি৬পিডি কম", "বেশি মাত্রার ভিটামিন সি-তে লোহিত কণিকা ভেঙে যেতে পারে, মুখে খেলেও, ড্রিপে সবচেয়ে বেশি।", "কোন ভিটামিন আমার জন্য নিরাপদ?"],
+            ["থ্যালাসেমিয়া", "ভিটামিন সি শরীরে আয়রন বেশি ঢোকায়, আর আয়রন হয়তো আগে থেকেই বেশি।", "আমার কি ভিটামিন সি খাওয়া চলে?"],
+            ["ওয়ারফারিন খাই", "মাল্টিভিটামিনে ভিটামিন কে থাকলে আইএনআর বদলাতে পারে।", "এটা শুরু করলে আইএনআর কবে দেখাব?"],
+            ["কেমো চলছে", "আয়রন, বি১২, ভিটামিন এ, সি বা ই নিজে থেকে শুরু করবেন না।", "চিকিৎসার সময় কোনগুলো বাদ দেব?"],
+            ["গর্ভবতী", "বেশি ভিটামিন এ-তে বাচ্চার ক্ষতি হতে পারে। গায়ের লেখা পড়ুন।", "এই মাল্টিভিটামিনে কি ভিটামিন এ আছে?"]],
+          cap: "প্রস্রাব চায়ের মতো গাঢ় হলে, চোখ হলদে হলে বা হঠাৎ খুব ফ্যাকাশে লাগলে এখনই হাসপাতালে যান।" }
+      : { h: "Which of these is you?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
+          p: [["I take zinc every day", "A lot of zinc lowers copper, and the blood count can fall.", "Should my copper and blood count be checked?"],
+            ["G6PD deficiency", "High doses of vitamin C can break red cells, by mouth too, and above all through a drip.", "Which vitamins are safe for me?"],
+            ["Thalassemia", "Vitamin C lets more iron into the body, and there may be too much already.", "May I take vitamin C at all?"],
+            ["I take warfarin", "Vitamin K inside a multivitamin can change the INR.", "When should my INR be checked if I start this?"],
+            ["On chemo", "Do not start iron, B12 or vitamins A, C or E on your own.", "Which should I leave out during treatment?"],
+            ["Pregnant", "Too much vitamin A can harm the baby. Read the label.", "Does this multivitamin contain vitamin A?"]],
+          cap: "If urine turns dark like tea, the eyes turn yellow, or you suddenly look very pale, go to a hospital now." };
+    return pickList(t, [SI.tab, SI.oil, SI.drop, SI.cap, SI.drip, SI.preg]);
+  },
+  'supp-bones-ask'(l) {
+    const t = l === 'bn'
+      ? { h: "গায়ে কী লেখা আছে?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
+          p: [["ভিটামিন ডি৩", "অনেকদিন খুব বেশি খেলে রক্তে ক্যালসিয়াম বাড়ে।", "রক্তে মেপে দেখে তারপর খাব কি?"],
+            ["ভিটামিন কে২", "ওয়ারফারিন বা অ্যাসেনোকুমারলের জোর কমিয়ে দিতে পারে।", "আমি রক্ত পাতলা করার ওষুধ খাই, এটা কি চলবে?"],
+            ["ক্যালসিয়াম", "আয়রন ট্যাবলেটের সঙ্গে একসঙ্গে খাবেন না। মায়েলোমা থাকলে আগে জিজ্ঞেস করুন।", "আয়রনের কতটা তফাতে খাব?"],
+            ["ম্যাগনেসিয়াম", "বেশি হলে পাতলা পায়খানা হতে পারে। রক্তে এর কোনো প্রমাণিত প্রভাব পাইনি।", "আমার কিডনির জন্য এটা কি ঠিক?"],
+            ["গ্লুকোসামিন", "ওয়ারফারিন বা অ্যাসেনোকুমারলের জোর বাড়িয়ে দিতে পারে।", "হাঁটুর ব্যথায় আর কী করা যায়?"]],
+          cap: "রক্ত পাতলা করার ওষুধ খান আর রক্ত পড়া থামছে না বা মাথায় চোট লেগেছে, এমন হলে এখনই হাসপাতালে যান।" }
+      : { h: "What does the label say?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
+          p: [["Vitamin D3", "Too much for a long time raises the calcium in the blood.", "Should my level be measured first?"],
+            ["Vitamin K2", "It can weaken warfarin or acenocoumarol.", "I take a blood thinner. Can I have this at all?"],
+            ["Calcium", "Do not take it together with an iron tablet. With myeloma, ask first.", "How far from my iron tablet should it be?"],
+            ["Magnesium", "Too much can cause diarrhoea. We found no proven effect on the blood.", "Is it right for my kidneys?"],
+            ["Glucosamine", "It can make warfarin or acenocoumarol too strong.", "What else can help my knees?"]],
+          cap: "If you take a blood thinner and bleeding does not stop, or you have had a blow to the head, go to a hospital now." };
+    return pickList(t, [SI.tab, SI.leaf, SI.bone, SI.bot, SI.cap]);
+  },
+  'supp-gym-ask'(l) {
+    const t = l === 'bn'
+      ? { h: "কৌটোয় কী আছে?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
+          p: [["হুই বা উদ্ভিজ্জ প্রোটিন", "এটা খাবার। হিমোগ্লোবিন কম হলে তার চিকিৎসা নয়।", "আমার কি বাড়তি প্রোটিন লাগবে?"],
+            ["\"মেডিক্যাল\" প্রোটিন", "রোগীদের জন্য, ডাক্তার বা ডায়েটিশিয়ানের পরামর্শে।", "আমার রোগীর কি এটা লাগবে, আর কোনটা?"],
+            ["ক্রিয়েটিন", "কিডনির পরীক্ষায় ক্রিয়েটিনিন একটু বাড়িয়ে দেখাতে পারে।", "এই রিপোর্টটা কি ক্রিয়েটিনের জন্য?"],
+            ["ফ্যাট বার্নার, জিমের আগের গুঁড়ো", "লুকোনো ওষুধ এই ধরনের জিনিসেই বেশি পাওয়া গেছে।", "এতে আমার বুক ধড়ফড় করতে পারে?"],
+            ["বিসিএএ বা মাস গেনার", "রক্ত ভালো হয়, এমন ভালো গবেষণা পাইনি। মাস গেনারে চিনি বা শর্করা বেশি থাকে।", "সুগার থাকলে এটা কি খাওয়া যায়?"],
+            ["নুন-জলের ড্রিঙ্ক", "ইলেকট্রোলাইট মানে জলে গোলা নুন। কিডনি বা হার্টের অসুখ থাকলে আগে জিজ্ঞেস করুন।", "আমার কি এগুলো লাগবে?"]],
+          cap: "বুকে ব্যথা, শ্বাসকষ্ট, হঠাৎ খুব মাথা ব্যথা, হাত বা পা দুর্বল, বা একটা পা ফুলে ব্যথা হলে এখনই হাসপাতালে যান।" }
+      : { h: "What is in the tub?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
+          p: [["Whey or plant protein", "It is food. It does not treat a low hemoglobin.", "Do I need extra protein?"],
+            ["\"Medical\" protein", "For patients, on the advice of a doctor or dietitian.", "Does our patient need one, and which?"],
+            ["Creatine", "It can raise creatinine a little on a kidney test.", "Could creatine explain this report?"],
+            ["Pre-workout, fat burner", "Hidden drugs were found most often in products like these.", "Could this make my heart race?"],
+            ["BCAA or mass gainer", "We found no good study showing it helps the blood. Mass gainers hold a lot of sugar or starch.", "Can I have this with diabetes?"],
+            ["Electrolytes", "Salts in water. With kidney or heart disease, ask first.", "Do I need these at all?"]],
+          cap: "For chest pain, trouble breathing, a sudden very bad headache, a weak arm or leg, or one swollen, painful leg, go to a hospital now." };
+    return pickList(t, [SI.tub, SI.med, SI.bot, SI.flash, SI.tab, SI.drip]);
+  },
+  'supp-hair-ask'(l) {
+    const t = l === 'bn'
+      ? { h: "কী খাচ্ছেন বা নিচ্ছেন?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
+          p: [["বায়োটিন", "থাইরয়েড আর আরও কিছু পরীক্ষার ফল ভুল আসতে পারে।", "পরীক্ষার আগে কতদিন বাদ দেব?"],
+            ["চুল-নখের ট্যাবলেট", "ভেতরে বায়োটিন থাকতে পারে। প্যাকেটের গায়ের লেখা পড়ুন।", "এর কোনোটায় কি আমার রিপোর্ট বদলাবে?"],
+            ["গ্লুটাথায়ন ড্রিপ", "ত্বক বিশেষজ্ঞরা ড্রিপ নিতে বারণ করেছেন। সঙ্গে ভিটামিন সি থাকলে জি৬পিডি-র কথা ভাবতে হয়।", "আমার কি জি৬পিডি পরীক্ষা লাগবে?"],
+            ["কোলাজেন", "একটা প্রোটিন। রক্তে বদল আসে, এমন ভালো গবেষণা পাইনি।", "আমার অন্য ওষুধের সঙ্গে এটা চলবে?"],
+            ["প্রিমরোজ অয়েল", "পেটের গোলমাল হতে পারে।", "রক্ত পাতলা করার ওষুধের সঙ্গে খাওয়া যায়?"]],
+          cap: "ড্রিপের সময় বা পরে শ্বাসকষ্ট, মুখ বা গলা ফোলা, বা কাঁপুনি দিয়ে জ্বর এলে এখনই হাসপাতালে যান।" }
+      : { h: "What are you taking?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
+          p: [["Biotin", "Thyroid and some other blood tests can read wrongly.", "How long should I leave it off before a test?"],
+            ["Hair and nail tablet", "There may be biotin inside. Read the label.", "Could anything in this change my report?"],
+            ["Glutathione drip", "Skin specialists advise against the drip. If it has vitamin C too, G6PD matters.", "Do I need a G6PD test?"],
+            ["Collagen", "A protein. We found no good study showing it changes the blood.", "Is it fine with my other medicines?"],
+            ["Evening primrose oil", "It can upset the stomach.", "Can I take it with a blood thinner?"]],
+          cap: "If you have trouble breathing, swelling of the face or throat, or fever with shivering during or after a drip, go to a hospital now." };
+    return pickList(t, [SI.bot, SI.tab, SI.drip, SI.tub, SI.oil]);
+  },
+  'supp-bleed-ask'(l) {
+    const t = l === 'bn'
+      ? { h: "আপনার বেলায় কোনটা?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
+          p: [["রক্ত পাতলা করার ওষুধ", "নতুন ক্যাপসুল শুরু করার আগে জানান। ওষুধটা নিজে থেকে বন্ধ করবেন না।", "কোন ক্যাপসুল আমার জন্য একেবারে বাদ?"],
+            ["অ্যাসপিরিন বা ক্লোপিডোগ্রেল", "প্লেটলেট আগে থেকেই কম আঠালো। রসুনের ক্যাপসুলে তা আরও বাড়তে পারে।", "আমার রক্ত পড়ার ঝুঁকি কতটা?"],
+            ["প্লেটলেট কম", "সামান্য প্রভাবও বড় হয়ে উঠতে পারে।", "এগুলোর কোনোটা কি আমার চলে?"],
+            ["সামনে অপারেশন", "সার্জেন আর অ্যানেস্থেটিস্টকে সব ক্যাপসুলের নাম বলুন।", "কোনটা বাদ দেব, কবে থেকে?"],
+            ["ক্যান্সারের চিকিৎসা", "কোএনজাইম কিউ১০ কিছু চিকিৎসার সঙ্গে না-ও মিলতে পারে।", "চিকিৎসার সময় কোন ক্যাপসুলগুলো বাদ দেব?"],
+            ["এর কোনোটাই না", "রান্নার রসুন বা তিসি আলাদা কথা। তবু ডাক্তার দেখানোর সময় ক্যাপসুলের নাম বলুন।", "এগুলো কি আমার আদৌ লাগবে?"]],
+          cap: "রক্ত পড়া না থামলে, রক্তবমি হলে, পায়খানা কালো হলে বা মাথায় চোট লাগলে এখনই হাসপাতালে যান।" }
+      : { h: "Which of these is you?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
+          p: [["On a blood thinner", "Tell the doctor before a new capsule. Never stop the blood thinner by yourself.", "Which capsules must I avoid completely?"],
+            ["Aspirin or clopidogrel", "Your platelets are already less sticky. Garlic capsules may add to that.", "How high is my risk of bleeding?"],
+            ["Low platelets", "Even a small effect can matter.", "Can I have any of these?"],
+            ["Operation coming", "Give the surgeon and the anaesthetist the name of every capsule.", "What do I leave out, and from when?"],
+            ["Cancer treatment", "Coenzyme Q10 may not suit some treatments.", "Which capsules should I leave out during treatment?"],
+            ["None of these", "Garlic or flaxseed in cooking is a different matter. Still, name your capsules when you see a doctor.", "Do I need these at all?"]],
+          cap: "If bleeding does not stop, you vomit blood, your stool is black, or you have had a blow to the head, go to a hospital now." };
+    return pickList(t, [SI.cap, SI.tab, SI.plt, SI.op, SI.drip, SI.oil]);
+  },
+  'supp-gut-ask'(l) {
+    const t = l === 'bn'
+      ? { h: "কোনটা খাচ্ছেন?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
+          p: [["প্রোবায়োটিক", "জীবন্ত জীবাণু। কেমো, ট্রান্সপ্লান্ট বা কম শ্বেত কণিকায় আগে টিমকে জিজ্ঞেস করুন।", "আমার শ্বেত কণিকা কি যথেষ্ট?"],
+            ["গ্রিন টি বা নির্যাস", "চা খান দুটো খাবারের মাঝে। নির্যাসে লিভারের ক্ষতি হয়েছে, মায়েলোমার ওষুধেও বাধা পড়তে পারে।", "আমার চিকিৎসার সঙ্গে এটা কি চলবে?"],
+            ["গার্সিনিয়া, রোগা হওয়ার গুঁড়ো", "লিভারের গুরুতর ক্ষতির খবর আছে। লুকোনো ওষুধও পাওয়া গেছে।", "আমার লিভার কি পরীক্ষা করা উচিত?"],
+            ["অ্যালোভেরা", "পাতার নির্যাস খেয়ে লিভারে প্রদাহ হয়েছে, এমন ঘটনা আছে।", "অপারেশনের আগে কি এটা ছাড়ব?"],
+            ["ত্রিফলা", "কিছু ওষুধ শরীর থেকে বেরোতে দেরি করাতে পারে। রোগীদের উপর তেমন পরীক্ষা হয়নি।", "আমার ওষুধের সঙ্গে ত্রিফলা চলবে?"],
+            ["ইসবগুল, ভিনিগার", "ইসবগুল ওষুধের থেকে তফাতে খান। ভিনিগারে রক্তের কিছু হয়, এমন প্রমাণ পাইনি।", "কতটা তফাতে খাব?"]],
+          cap: "চোখ হলদে বা প্রস্রাব গাঢ় হলে, কেমোর সময় বা ট্রান্সপ্লান্টের পরে জ্বর এলে, বা পায়খানা কালো হলে এখনই হাসপাতালে যান।" }
+      : { h: "Which one do you take?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
+          p: [["Probiotic", "Living germs. Ask your team first during chemotherapy, after a transplant or with low white cells.", "Are my white cells high enough?"],
+            ["Green tea or extract", "Drink tea between meals. The extract has harmed the liver, and may block a myeloma medicine.", "Is it all right with my treatment?"],
+            ["Garcinia, slimming mix", "Serious liver damage has been reported. Hidden drugs have been found too.", "Should my liver be tested?"],
+            ["Aloe vera", "Inflammation of the liver has been reported after taking the leaf extract.", "Should I leave it off before an operation?"],
+            ["Triphala", "It may slow the clearing of some medicines. It has hardly been tested in patients.", "Is it all right with my medicines?"],
+            ["Isabgol, vinegar", "Keep isabgol apart from medicines. We found no proof that vinegar does anything for the blood.", "How far apart should I keep them?"]],
+          cap: "If the eyes turn yellow, urine turns dark, a fever comes during chemotherapy or after a transplant, or stool turns black, go to a hospital now." };
+    return pickList(t, [SI.germ, SI.cup, SI.flash, SI.leaf, SI.bot, SI.tub]);
+  },
+  'supp-mind-ask'(l) {
+    const t = l === 'bn'
+      ? { h: "কোনটা মেলে?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
+          p: [["সেন্ট জন্স ওয়ার্ট", "ওয়ারফারিন, ইমাটিনিব, সাইক্লোস্পোরিন আর জন্মনিয়ন্ত্রণের বড়ির জোর কমাতে পারে। হঠাৎ নিজে থেকে ছাড়বেন না, সেদিনই ডাক্তারবাবুকে ফোন করুন।", "এটা নিরাপদে ছাড়ব কীভাবে?"],
+            ["গিঙ্কগো", "রক্ত পাতলা করার ওষুধের সঙ্গে রক্ত পড়ার ঝুঁকি বাড়তে পারে।", "আমার ওষুধের সঙ্গে এটা কি বাদ?"],
+            ["জিনসেং", "গবেষণাগুলো একমত নয়। অপারেশনের আগে জানিয়ে রাখুন।", "অপারেশনের আগে কবে ছাড়ব?"],
+            ["মেলাটোনিন", "প্যাকেটের গায়ের লেখার সঙ্গে ভেতরের পরিমাণ প্রায়ই মেলে না। রক্ত পাতলা করার ওষুধ খেলে আগে জিজ্ঞেস করুন।", "আমার ঘুম না হওয়ার কারণ কী?"],
+            ["কিছুই না, মনটা ভার", "লম্বা অসুখে এমন হয়, আর এর চিকিৎসা আছে। টেলি-মানস: ১৪৪১৬।", "কার সঙ্গে কথা বলতে পারি?"]],
+          cap: "রক্ত পড়া না থামলে, মাথায় চোট লাগলে, বা হাত-পা দুর্বল হয়ে কথা জড়িয়ে গেলে এখনই হাসপাতালে যান।" }
+      : { h: "Which one fits?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
+          p: [["St John's wort", "It can weaken warfarin, imatinib, ciclosporin and the birth control pill. Do not stop it suddenly by yourself; call your doctor the same day.", "How do I come off it safely?"],
+            ["Ginkgo", "It may add to the risk of bleeding with a blood thinner.", "Must I leave it out with my medicine?"],
+            ["Ginseng", "The studies disagree. Mention it before an operation.", "When should I stop before the operation?"],
+            ["Melatonin", "The amount inside often differs from the label. If you take a blood thinner, ask first.", "What is keeping me awake?"],
+            ["None, but I feel low", "This happens in a long illness, and there is treatment. Tele-MANAS: 14416.", "Whom can I talk to?"]],
+          cap: "If bleeding does not stop, you have had a blow to the head, or an arm or leg turns weak and speech is slurred, go to a hospital now." };
+    return pickList(t, [SI.flower, SI.leaf, SI.bot, SI.moon, SI.cup]);
   },
   // Donor: tap the worry; each says what the chapter says and one thing to ask. Never says whether to donate.
   'donor-ask'(l) {

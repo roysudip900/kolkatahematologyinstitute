@@ -61,6 +61,8 @@ const GROUPS = [
   ['white', 'শ্বেতকণিকা ও রক্তের ক্যান্সার', 'White cells and blood cancers'],
   ['tests', 'রক্তের পরীক্ষা', 'Blood tests'],
   ['treat', 'চিকিৎসা', 'Treatments'],
+  // Dr. Roy, 2026-12-28: a "Food supplements section", only about what they do to the blood.
+  ['supplements', 'ফুড সাপ্লিমেন্ট ও রক্ত', 'Food supplements and blood'],
   ['counselling', 'জেনেটিক কাউন্সেলিং', 'Genetic counselling'],
   // Dr. Roy, 2026-12-13: living with a long-term blood condition is its own group, after Genetic counselling.
   ['living', 'রক্তের অসুখের সঙ্গে পথচলা', 'Living with blood conditions'],

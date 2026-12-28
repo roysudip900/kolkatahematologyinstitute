@@ -1090,5 +1090,132 @@
   "card_bn": "এনজিএস রিপোর্টে তিন পাতা জিনের নাম? কোনটা আসল?",
   "card_en": "Three pages of gene names on your NGS report? Which ones matter?",
   "coauthor": "mridha"
+ },
+ {
+  "id": "supplements-blood-vitamins",
+  "related": [
+   "anaemia-iron",
+   "anaemia-iron-ferritin",
+   "anaemia-b12"
+  ],
+  "bn": "আয়রন, বি১২ আর রক্তের ভিটামিন",
+  "en": "Iron, B12 and blood vitamins",
+  "desc_bn": "আয়রন, ভিটামিন বি১২, ফলিক অ্যাসিড, বি৬, বি কমপ্লেক্স আর কপার রক্তে কী করে, কেন আগে রক্ত পরীক্ষা দরকার, আর কোনটা বেশি খেলে ক্ষতি হয়। সহজ ভাষায়।",
+  "desc_en": "What iron, vitamin B12, folic acid, B6, B-complex and copper do for the blood, why a blood test comes first, and which ones do harm when you take too much.",
+  "card_bn": "দোকানের রক্তের ভিটামিন খাচ্ছেন, তবু ক্লান্তি যাচ্ছে না?",
+  "card_en": "Taking blood vitamins from the shop, and still tired?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDEDEE\"/><path d=\"M26 11c6 9 10 13 10 19a10 10 0 0 1-20 0c0-6 4-10 10-19z\" fill=\"#D8323F\"/><g transform=\"translate(37,36) rotate(-35)\"><rect x=\"-11\" y=\"-5.5\" width=\"22\" height=\"11\" rx=\"5.5\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M0-5.5h5.5a5.5 5.5 0 0 1 0 11H0z\" fill=\"#126158\"/></g>",
+  "group": "supplements"
+ },
+ {
+  "id": "supplements-multivitamins",
+  "related": [
+   "anaemia",
+   "low-white-cells",
+   "blood-cancers-mds"
+  ],
+  "bn": "মাল্টিভিটামিন, জিঙ্ক আর ভিটামিন সি",
+  "en": "Zinc, vitamin C and multivitamins",
+  "desc_bn": "মাল্টিভিটামিন কি সবার লাগে? বেশি জিঙ্কে রক্ত কমে কেন, জি৬পিডি কম থাকলে ভিটামিন সি কেন সাবধানে, আর ভিটামিন এ, ই ও সেলেনিয়াম নিয়ে কী জানা আছে।",
+  "desc_en": "Does everyone need a multivitamin? How too much zinc can cause anaemia, why vitamin C needs care in G6PD deficiency, and what is known about vitamins A and E and selenium.",
+  "card_bn": "রোজ জিঙ্ক বা ভিটামিন সি খান ইমিউনিটির জন্য? রক্তে তার কী হয়?",
+  "card_en": "Zinc or vitamin C every day for immunity? What does it do to your blood?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FFF1DC\"/><circle cx=\"26\" cy=\"27\" r=\"13\" fill=\"#E39A2D\"/><circle cx=\"26\" cy=\"27\" r=\"9.5\" fill=\"#fff\" opacity=\".45\"/><path d=\"M26 18v18M17 27h18M20 21l12 12M32 21L20 33\" stroke=\"#E39A2D\" stroke-width=\"1.8\"/>",
+  "group": "supplements"
+ },
+ {
+  "id": "supplements-bones",
+  "related": [
+   "coagulation",
+   "clots"
+  ],
+  "bn": "ক্যালসিয়াম, ভিটামিন ডি, কে২ আর গ্লুকোসামিন",
+  "en": "Calcium, vitamin D, K2 and glucosamine",
+  "desc_bn": "ওয়ারফারিন খেলে ভিটামিন কে২ আর গ্লুকোসামিন কেন নিজে থেকে নয়, ক্যালসিয়াম আর আয়রন কেন একসঙ্গে নয়, আর মায়েলোমায় ভিটামিন ডি নিয়ে কী জিজ্ঞেস করবেন।",
+  "desc_en": "Why vitamin K2 and glucosamine can upset warfarin, why calcium and iron tablets should be kept apart, and what to ask about vitamin D if you have myeloma.",
+  "card_bn": "ওয়ারফারিন খান, সঙ্গে কে২ বা গ্লুকোসামিনও?",
+  "card_en": "On warfarin, and also taking K2 or glucosamine?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M15 14a5 5 0 0 1 8-3 5 5 0 0 1 3 8l8 8a5 5 0 0 1 8 3 5 5 0 0 1-5 5 5 5 0 0 1-8 3 5 5 0 0 1-3-8l-8-8a5 5 0 0 1-8-3 5 5 0 0 1 5-5z\" transform=\"translate(-1.5,2)\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"2\"/>",
+  "group": "supplements"
+ },
+ {
+  "id": "supplements-protein",
+  "related": [
+   "high-hemoglobin",
+   "clots",
+   "chemotherapy"
+  ],
+  "bn": "প্রোটিন পাউডার আর জিমের সাপ্লিমেন্ট",
+  "en": "Protein powder and gym supplements",
+  "desc_bn": "প্রোটিন পাউডারে কি রক্ত বাড়ে? লুকোনো অ্যানাবলিক স্টেরয়েডে রক্ত ঘন হয় কীভাবে, ক্রিয়েটিনে কিডনির রিপোর্ট বদলায় কেন, আর \"মেডিক্যাল\" প্রোটিন কাদের জন্য।",
+  "desc_en": "Does protein powder raise your blood count? How hidden anabolic steroids thicken the blood, why creatine changes a kidney test, and who \"medical\" protein is meant for.",
+  "card_bn": "জিমের পাউডার খাওয়ার পর হিমোগ্লোবিন বেশি? রোগীর জন্য প্রোটিনের টিন কিনবেন?",
+  "card_en": "High hemoglobin since the gym powder? Buying a protein tin for a patient?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><rect x=\"13\" y=\"13\" width=\"26\" height=\"6\" rx=\"2\" fill=\"#126158\"/><path d=\"M15 19h22v17a4 4 0 0 1-4 4H19a4 4 0 0 1-4-4z\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M20 30h12M20 26v8M32 26v8\" stroke=\"#D8323F\" stroke-width=\"2.6\" stroke-linecap=\"round\"/>",
+  "group": "supplements"
+ },
+ {
+  "id": "supplements-hair-skin",
+  "related": [
+   "anaemia-iron",
+   "heavy-periods",
+   "cbc"
+  ],
+  "bn": "বায়োটিন, কোলাজেন আর গ্লুটাথায়ন",
+  "en": "Biotin, collagen and glutathione",
+  "desc_bn": "চুলের জন্য বায়োটিন খেলে থাইরয়েড আর অন্য রক্ত পরীক্ষার ফল ভুল আসতে পারে কেন, চুল পড়া কি আয়রন কমার লক্ষণ, আর গ্লুটাথায়ন ড্রিপ নিয়ে কী জানা আছে।",
+  "desc_en": "Why biotin for hair can make thyroid and other blood tests read wrongly, when hair fall is a sign of low iron, and what is known about glutathione drips.",
+  "card_bn": "চুলের জন্য বায়োটিন খাচ্ছেন, আর থাইরয়েডের রিপোর্ট অদ্ভুত?",
+  "card_en": "Taking biotin for hair, and now a strange thyroid report?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><path d=\"M17 38c-5-14 2-25 12-24 8 1 10 9 6 16\" fill=\"none\" stroke=\"#7A5AD1\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M22 39c-3-11 1-19 8-18M27 39c-1-7 0-11 4-13\" fill=\"none\" stroke=\"#7A5AD1\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><g transform=\"translate(37,36) rotate(-35)\"><rect x=\"-11\" y=\"-5.5\" width=\"22\" height=\"11\" rx=\"5.5\" fill=\"#fff\" stroke=\"#E39A2D\" stroke-width=\"2\"/><path d=\"M0-5.5h5.5a5.5 5.5 0 0 1 0 11H0z\" fill=\"#E39A2D\"/></g>",
+  "group": "supplements"
+ },
+ {
+  "id": "supplements-fish-oil-garlic",
+  "related": [
+   "clots",
+   "low-platelets",
+   "coagulation"
+  ],
+  "bn": "ফিশ অয়েল, রসুন আর কোএনজাইম কিউ১০",
+  "en": "Fish oil, garlic and coenzyme Q10",
+  "desc_bn": "ফিশ অয়েল, তিসির তেল, রসুন আর কোএনজাইম কিউ১০-এ কি রক্ত পাতলা হয়? রক্ত পাতলা করার ওষুধ, কম প্লেটলেট বা অপারেশনের আগে কী জানাবেন।",
+  "desc_en": "Do fish oil, flaxseed oil, garlic and coenzyme Q10 thin the blood? What to tell your doctor if you take a blood thinner, have low platelets or have an operation coming.",
+  "card_bn": "রক্ত পাতলা করার ওষুধ খান, সঙ্গে রসুন বা ফিশ অয়েলের ক্যাপসুল?",
+  "card_en": "On a blood thinner, and taking garlic or fish oil capsules too?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FFF1DC\"/><path d=\"M26 11c6 9 10 13 10 19a10 10 0 0 1-20 0c0-6 4-10 10-19z\" fill=\"#E39A2D\"/><path d=\"M36 14c6 1 8 6 6 10M10 38c4-4 9-4 12 0-3 4-8 4-12 0zM10 38l-4-3v6z\" fill=\"none\" stroke=\"#126158\" stroke-width=\"2\" stroke-linejoin=\"round\"/>",
+  "group": "supplements"
+ },
+ {
+  "id": "supplements-digestion",
+  "related": [
+   "anaemia-iron",
+   "low-back-pain",
+   "cancer-blood-low-counts"
+  ],
+  "bn": "প্রোবায়োটিক, ত্রিফলা আর গ্রিন টি",
+  "en": "Probiotics, triphala and green tea",
+  "desc_bn": "কেমোর সময় প্রোবায়োটিক কেন নিজে থেকে নয়, চায়ে আয়রন কমে কীভাবে, গার্সিনিয়া আর গ্রিন টি-র নির্যাসে লিভারের ক্ষতি, আর ত্রিফলা, ইসবগুল, অ্যালোভেরা নিয়ে কী জানা আছে।",
+  "desc_en": "Why not to start probiotics on your own during chemotherapy, how tea holds back iron, liver damage from garcinia and green tea extract, and what is known about triphala, isabgol and aloe vera.",
+  "card_bn": "রোগা হওয়ার গুঁড়ো বা ত্রিফলা খাচ্ছেন? কেমোর সময় প্রোবায়োটিক চলে?",
+  "card_en": "A slimming mix or triphala? Probiotics during chemotherapy?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M12 21h24v11a9 9 0 0 1-9 9h-6a9 9 0 0 1-9-9z\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M14 27h20v5a7 7 0 0 1-7 7h-6a7 7 0 0 1-7-7z\" fill=\"#9ED2C6\"/><path d=\"M36 24h2a4 4 0 0 1 0 9h-2M20 16c-2-3 2-4 0-7M28 16c-2-3 2-4 0-7\" fill=\"none\" stroke=\"#126158\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+  "group": "supplements"
+ },
+ {
+  "id": "supplements-sleep-mood",
+  "related": [
+   "blood-cancers-cml",
+   "living-cml",
+   "clots"
+  ],
+  "bn": "মেলাটোনিন, গিঙ্কগো আর জিনসেং",
+  "en": "Melatonin, ginkgo and ginseng",
+  "desc_bn": "সেন্ট জন্স ওয়ার্টে ওয়ারফারিন আর ইমাটিনিবের জোর কমে কেন, গিঙ্কগো, জিনসেং আর মেলাটোনিনে রক্ত পড়ার ভয় আছে কি, আর ঘুম বা মন খারাপ থাকলে কাকে বলবেন।",
+  "desc_en": "Why St John's wort can weaken warfarin and imatinib, whether ginkgo, ginseng and melatonin add to bleeding, and whom to tell about bad sleep or low mood.",
+  "card_bn": "ভেষজ ক্যাপসুল খাচ্ছেন? রক্তের ওষুধের সঙ্গে চলে?",
+  "card_en": "Taking a herbal capsule? Does it fit with your blood medicine?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><path d=\"M33 11a16 16 0 1 0 8 23A13 13 0 0 1 33 11z\" fill=\"#7A5AD1\"/><circle cx=\"38\" cy=\"15\" r=\"2\" fill=\"#E39A2D\"/><circle cx=\"43\" cy=\"22\" r=\"1.500\" fill=\"#E39A2D\"/>",
+  "group": "supplements"
  }
 ]
