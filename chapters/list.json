@@ -715,6 +715,20 @@
   "group": "bleed"
  },
  {
+  "id": "haemophilia-vwd",
+  "related": [
+   "heavy-periods"
+  ],
+  "parent": "haemophilia",
+  "bn": "হিমোফিলিয়া: ভন উইলিব্র্যান্ড রোগ",
+  "en": "Haemophilia: von Willebrand disease",
+  "desc_bn": "সহজে কালশিটে, নাক দিয়ে রক্ত, দাঁত তোলার পর রক্ত থামে না? ভন উইলিব্র্যান্ড রোগ কী, ছেলেদেরও হয় কি না, পরীক্ষা, চিকিৎসা, অপারেশন আর প্রসবের আগে কী বলবেন।",
+  "desc_en": "Easy bruising, nosebleeds, a tooth that keeps bleeding: what von Willebrand disease is, who gets it, the tests and treatment, and what to tell a dentist.",
+  "card_bn": "দাঁত তোলার পর রক্ত থামছিল না? নাক দিয়ে বারবার রক্ত? মায়েরও কি এমন হয়?",
+  "card_en": "A tooth that would not stop bleeding? Nosebleeds, bruises, and your mother has them too?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDEDEE\"/><path d=\"M17 12c4-3 6 1 9 1s5-4 9-1c5 4 4 11 2 15-2 4-2 12-4 12-4 0-3-10-7-10s-3 10-7 10c-2 0-2-8-4-12-2-4-3-11 2-15z\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M37 32c-3 4-4 6-4 8a4 4 0 0 0 8 0c0-2-1-4-4-8z\" fill=\"#D8323F\"/>"
+ },
+ {
   "id": "clots",
   "bn": "রক্ত জমাট বাঁধা ও রক্ত পাতলা করার ওষুধ",
   "en": "Blood clots and blood thinners",

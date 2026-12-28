@@ -1732,6 +1732,32 @@ const FIG = {
         body),
     };
   },
+  // Von Willebrand: a small vessel with a gap in its wall. Top: strands of the sticky protein hold the platelets over the gap.
+  // Bottom: too few strands, so the platelets slide past and red cells slip out. No numbers.
+  'vwd-glue'(l) {
+    const P = '#7A5AD1';
+    const t = l === 'bn'
+      ? { a: 'আঠা আছে: তাপ্পি টিকে থাকে', b: 'আঠা কম: তাপ্পি টেকে না', cap: 'ওপরে: ভন উইলিব্র্যান্ড ফ্যাক্টর (সবুজ সুতো) আঠার মতো প্লেটলেটকে (বেগুনি) কাটা জায়গায় ধরে রাখে, রক্ত পড়া থামে। নিচে: এই প্রোটিন কম থাকলে প্লেটলেট সরে যায়, রক্ত অনেকক্ষণ পড়ে।' }
+      : { a: 'Enough glue: the patch holds', b: 'Too little glue: it slips away', cap: 'Top: von Willebrand factor (green strands) works like glue and holds the platelets (purple) over a cut, so the bleeding stops. Bottom: with too little of it, the platelets slip past and the bleeding goes on for longer.' };
+    const plt = (x, y, c = '', d = 0) => `<g transform="translate(${x},${y})"><ellipse${c ? ` class="${c}" style="animation-delay:-${d}s"` : ''} rx="8" ry="5.6" fill="${P}"/></g>`;
+    const lane = (y, ok) => T(14, y - 40, ok ? t.a : t.b, { a: 'start', size: 13, w: 700, fill: ok ? C.teal : '#B3202C' }) +
+      `<rect x="14" y="${y - 26}" width="332" height="50" fill="${C.vessel}"/><path d="M14 ${y - 26}h332M14 ${y + 24}h136M210 ${y + 24}h136" stroke="${C.rose}" stroke-width="5" stroke-linecap="round"/>` +
+      [30, 78, 126, 236, 284, 326].map((x, i) => `<g transform="translate(${x},${y - 10 + (i % 2) * 12})">${cell(7, false)}</g>`).join('') +
+      (ok
+        ? `<g class="vg-s"><path d="M152 ${y + 22}q8-10 16 0t16 0t16 0t10 0M154 ${y + 14}q8-10 16 0t16 0t16 0" fill="none" stroke="${C.teal2}" stroke-width="2.6" stroke-linecap="round"/></g>` +
+          [[158, 17], [174, 19], [190, 17], [204, 19], [166, 7], [183, 8], [198, 7]].map(([x, d], i) => `<g class="vg-p" style="animation-delay:${(i * 0.35).toFixed(2)}s">${plt(x, y + d)}</g>`).join('')
+        : `<path d="M152 ${y + 22}q8-10 16 0" fill="none" stroke="${C.teal2}" stroke-width="2.6" stroke-linecap="round"/>` + plt(162, y + 14) +
+          [0, 1, 2].map((i) => plt(176, y + 8, 'vg-f', i * 1.4)).join('') +
+          [0, 1, 2].map((i) => `<g transform="translate(${180 + (i - 1) * 9},${y + 26})"><g class="vg-d" style="animation-delay:-${(i * 0.9).toFixed(1)}s">${cell(5.5, false)}</g></g>`).join(''));
+    return {
+      cap: t.cap,
+      svg: svg('vg', 360, 222, t.cap,
+        '.vg-p{animation:vgp 7s ease-out infinite}@keyframes vgp{0%{opacity:0;transform:translate(-40px,-14px)}14%,92%{opacity:1;transform:none}100%{opacity:0;transform:none}}' +
+        '.vg-f{animation:vgf 4.2s linear infinite}@keyframes vgf{0%{transform:translateX(-120px);opacity:0}15%,80%{opacity:1}100%{transform:translateX(130px);opacity:0}}' +
+        '.vg-d{animation:vgd 2.7s ease-in infinite}@keyframes vgd{0%{transform:none;opacity:0}20%{opacity:1}100%{transform:translateY(24px);opacity:0}}',
+        lane(62, true) + lane(166, false)),
+    };
+  },
   // Clots: a simple outline of a leg and the lungs joined by a vein. A small clot sits in the calf; a piece breaks off and
   // travels up the vein to the lungs, where a red mark lights up. No faces, no numbers.
   'clot-travel'(l) {
@@ -4730,6 +4756,34 @@ const TRY = {
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="tr-tabs">${tabs}</div>` +
       `<div class="tr-out" aria-live="polite"><p class="tr-pick">${esc(t.pick)}</p>${panels}</div>`;
     return { cap: t.cap, cls: 'tr wg', html };
+  },
+  // Von Willebrand: tap a moment in life; each says what to do and what to ask. Never says who has the disease.
+  'vwd-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'সামনে কী আছে?', sub: 'যেটা মেলে, তাতে চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['কী করবেন', 'জিজ্ঞেস করুন'],
+          p: [['দাঁত তোলা', 'দিন ঠিক করার আগে দাঁতের ডাক্তারকে জানান, আর হেমাটোলজিস্টের চিঠি নিয়ে যান।', 'দাঁত তোলার আগে কি ওষুধ লাগবে?'],
+            ['অপারেশন', 'ছোট অপারেশন হলেও সার্জেনকে আগেই জানান।', 'রক্ত বেশি পড়লে কী ওষুধ তৈরি থাকবে?'],
+            ['গর্ভাবস্থা', 'স্ত্রীরোগ বিশেষজ্ঞ আর হেমাটোলজিস্ট দুজনকেই গোড়াতেই বলুন।', 'প্রসবের পরিকল্পনাটা কি লিখে দেবেন?'],
+            ['ব্যথা বা জ্বর', 'অ্যাসপিরিন বা আইবুপ্রোফেন নিজে থেকে কিনে খাবেন না।', 'আমার জন্য কোন ব্যথার ওষুধ নিরাপদ?'],
+            ['নাক দিয়ে রক্ত', 'বসে সামনে ঝুঁকুন, নাকের নরম জায়গাটা দশ-পনেরো মিনিট চেপে ধরুন। না থামলে হাসপাতালে যান।', 'বারবার হলে বাড়িতে কী ওষুধ রাখব?'],
+            ['ভাই, বোন, সন্তান', 'শরীর ভালো থাকলেও ওঁদের পরীক্ষার কথা জিজ্ঞেস করুন।', 'ওদের কার কবে পরীক্ষা করানো উচিত?']],
+          cap: 'রক্ত পড়া না থামলে, বা মাথায় চোট লাগলে, এখনই হাসপাতালে যান।' }
+      : { h: 'What is coming up?', sub: 'Tap the one that fits.', pick: 'Choose one above.', rows: ['What to do', 'Ask'],
+          p: [['A tooth out', 'Tell the dentist before the date is fixed, and take a letter from the hematologist.', 'Do I need medicine before the tooth is pulled?'],
+            ['An operation', 'Tell the surgeon early, even for a small one.', 'Which medicine will be ready if I bleed?'],
+            ['Pregnancy', 'Tell the obstetrician and the hematologist, both, from the start.', 'Can we have a written plan for the birth?'],
+            ['Pain or fever', 'Do not buy aspirin or ibuprofen for yourself.', 'Which painkiller is safe for me?'],
+            ['A nosebleed', 'Sit, lean forward and pinch the soft part of the nose for ten to fifteen minutes. If it does not stop, go to a hospital.', 'If they keep coming, what should I have at home?'],
+            ['Brother, sister, child', 'Ask about tests for them, even if they feel well.', 'Who should be tested, and when?']],
+          cap: 'If bleeding does not stop, or after a blow to the head, go to a hospital now.' };
+    return pickList(t, [
+      `<path d="M15 10c5-3 7 1 11 1s6-4 11-1c6 4 5 13 2 18-2 5-2 14-5 14-4 0-3-12-8-12s-4 12-8 12c-3 0-3-9-5-14-3-5-4-14 2-18z" fill="#fff" stroke="${C.teal2}" stroke-width="2.2" stroke-linejoin="round"/>`,
+      `<rect x="9" y="12" width="34" height="28" rx="6" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M26 18v16M18 26h16" stroke="${C.teal2}" stroke-width="3.4" stroke-linecap="round"/>`,
+      `<circle cx="24" cy="12" r="6" fill="${C.teal}"/><path d="M17 44V28c0-6 3-8 7-8 5 0 6 4 6 6 6 1 8 5 8 9s-3 7-8 7v2z" fill="${C.teal}"/><circle cx="30" cy="34" r="4.500" fill="${C.rose}"/>`,
+      `<rect x="9" y="14" width="34" height="24" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/>${[[18, 22], [26, 22], [34, 22], [18, 31], [26, 31], [34, 31]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" fill="${C.mint}" stroke="${C.teal2}" stroke-width="1.6"/>`).join('')}`,
+      `<path d="M29 8c0 9-13 17-13 25 0 5 5 7 9 5 2 4 9 4 10-1 1-4-1-6-1-10V8" fill="#fff" stroke="${C.teal2}" stroke-width="2.2" stroke-linejoin="round"/><circle cx="23" cy="45" r="2.600" fill="${C.red}"/>`,
+      person(14, 30, 0.7) + person(38, 30, 0.7) + person(26, 34, 0.7),
+    ]);
   },
   // Donor: tap the worry; each says what the chapter says and one thing to ask. Never says whether to donate.
   'donor-ask'(l) {
