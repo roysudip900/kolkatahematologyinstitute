@@ -1,0 +1,94 @@
+> Most people who eat a mixed diet get the vitamins they need from food, and too much of some supplements can harm the blood. Too much zinc can cause anaemia, and large amounts of vitamin C have broken red cells in people with G6PD deficiency, so show your doctor everything you take.
+
+He had taken zinc every morning since the pandemic, and never thought of it as a medicine.
+
+He is seventy-one, a retired bank clerk in Chinsurah. A cousin told him it was good for immunity. Later he added a multivitamin, which has zinc in it too. This winter he is pale and slow on the stairs. His report shows low hemoglobin and low white cells, a doctor has mentioned a bone marrow test, and nobody in the house is sleeping well.
+
+In Siliguri, a mother is buying vitamin C for her son before the cold weather. He is nine and has G6PD deficiency, which means some medicines can break his red cells. The list of what he must avoid is stuck to the fridge. A neighbour says a big dose every day will see him through the winter. She reads the list twice, and vitamin C is not on it.
+
+His family wants to know what is happening to his blood. She wants to know whether a vitamin can hurt her son.
+
+# Does everyone need a multivitamin?
+
+No. Rice, dal, fish, eggs, vegetables and fruit between them give most people the vitamins they need. If a blood test shows a shortage, or illness keeps you from eating, your doctor may advise a supplement.
+
+A multivitamin does not treat anaemia. If your hemoglobin is low, find out why first.
+
+# Zinc can shut copper out
+
+The body needs a little zinc and a little copper. When a lot of zinc comes in, the gut takes in less copper, and without copper the marrow cannot make enough red and white cells. Anaemia and a low white count can follow, and sometimes numb, unsteady legs.
+
+This is uncommon and easy to miss. A review of 37 reported patients found that it was often taken at first for a marrow disease called MDS. Most had been taking zinc supplements, for weeks or for years. In most of them the blood recovered once the zinc was stopped and copper was given. The nerves were slower to heal, and some did not heal fully.
+
+If a doctor has given your child zinc for loose motions, finish the course as you were told.
+
+[figure: supp-zinc]
+
+# Vitamin C and G6PD deficiency
+
+Oranges, guava and a squeeze of lemon are ordinary food. The worry is about large amounts, above all through a drip. A review found fourteen reports of red cells breaking down after high doses of vitamin C, and most of those patients had G6PD deficiency. If you or your child has it, ask the doctor before any vitamin C supplement or drip.
+
+Vitamin C also helps the body take in iron. That helps when iron is low. If you have thalassemia, or another illness in which iron builds up, ask the hematologist before taking it.
+
+# Vitamins A and E, and selenium
+
+Large trials of vitamin E found slightly more strokes from bleeding and slightly fewer from clots. If you take a blood thinner or aspirin, or your platelets are low, ask before you take it.
+
+Being short of vitamin A can add to anaemia, and a doctor can treat that. Too much over many years may weaken the bones, and in pregnancy too much can harm the baby.
+
+Too much selenium can make hair and nails fall out. We found no good study showing that selenium helps the blood.
+
+# With warfarin, or during chemotherapy
+
+Some multivitamins contain vitamin K, which works against warfarin, and even a small amount has changed the INR in some people. Tell your doctor before you start or stop one, so that the INR can be checked.
+
+One study followed women having chemotherapy for breast cancer. Those who took iron or B12 supplements did less well, and there was a hint of the same with vitamins A, C and E. A multivitamin made no difference. A study like this cannot prove that the supplements were to blame, but the researchers advise caution. If your own team has prescribed iron or B12, keep taking it, and ask them if you are worried.
+
+[figure: supp-multi-ask]
+
+# How the stories go on
+
+The bank clerk's son puts every bottle on the hematologist's table. Blood tests show high zinc and low copper. The doctor stops the zinc and gives him copper, and over the next months his counts climb. The marrow test is put off, and in the end he does not need it.
+
+The mother rings her son's doctor with the vitamin C in her hand. The doctor tells her that fruit is enough for him, and she adds a line to the list on the fridge.
+
+# Go to a hospital now if
+
+- urine turns dark like tea or cola, or the eyes turn yellow, or someone suddenly looks very pale, above all with G6PD deficiency
+- you are breathless or have chest pain while resting, or you faint
+- you have a fever and your white cells are low, or you are having chemotherapy
+- bleeding does not stop, or there is blood in vomit or stool
+- you have a sudden, very bad headache, or an arm or leg turns weak, the face droops or speech is slurred
+- a child has swallowed a number of vitamin tablets, which may contain iron
+
+# Take these questions to your doctor
+
+- Does my blood test show that I am short of anything?
+- Do two of my bottles contain the same thing?
+- Could zinc explain my low counts, and should my copper be checked?
+- Do I, or does my child, have G6PD deficiency?
+- Is this multivitamin safe with my blood thinner?
+- Which of these should I leave out during my cancer treatment?
+
+# Common questions
+
+## Will a multivitamin raise my hemoglobin?
+
+Only if you happen to be short of something in it. A low hemoglobin can also come from bleeding, thalassemia, a long illness or the marrow, and no multivitamin will show you which.
+
+## Can my child with G6PD deficiency eat fruit?
+
+The reports are about high doses, given as medicine. Fruit in ordinary meals is a different matter. For food and medicines, follow the list your child's doctor gave you, and ask if something is not on it.
+
+## I chose the zinc myself. What do I do now?
+
+Take the bottle to your doctor, and say how long you have taken it. If your counts are low, go this week. The doctor will tell you how to stop and whether you need copper.
+
+# Sources
+
+- NHS: Vitamins and minerals (zinc, copper, selenium) | https://www.nhs.uk/conditions/vitamins-and-minerals/others/
+- Biological Trace Element Research (2026): zinc excess, low copper and blood counts | https://pubmed.ncbi.nlm.nih.gov/42087025/
+- Indian Journal of Critical Care Medicine (2022): vitamin C and red cell breakdown | https://pmc.ncbi.nlm.nih.gov/articles/PMC8857720/
+- BMJ (2010): vitamin E and types of stroke | https://pmc.ncbi.nlm.nih.gov/articles/PMC2974412/
+- Annals of Pharmacotherapy (2003): multivitamins and warfarin | https://pubmed.ncbi.nlm.nih.gov/14565795/
+- Journal of Clinical Oncology (2020): supplements during chemotherapy | https://pmc.ncbi.nlm.nih.gov/articles/PMC7062457/
