@@ -68,6 +68,7 @@ The clerk's blood test leads to more tests, and he is found to have myeloma. It 
 # Go to a hospital now if
 
 - bleeding that does not stop, or a child who is very pale, drowsy or breathless
+- bruises or bleeding for no reason, such as from the gums or nose, together with a fever or great tiredness
 - a high fever with shivering in anyone being treated for a blood cancer
 - sudden numbness or weakness in the legs, being unable to walk or stand, or losing control of urine or stools
 - sudden confusion
