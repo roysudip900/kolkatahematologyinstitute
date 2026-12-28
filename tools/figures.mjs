@@ -4859,15 +4859,15 @@ const TRY = {
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['ball', 'বাচ্চার সব কালশিটেই খেলতে গিয়ে পড়ে যাওয়ার', 'সত্যি?', 'চোট ছাড়া, পিঠে বা পেটে, বা লাল ফুটকির সঙ্গে কালশিটে হলে ডাক্তার আর রক্ত পরীক্ষা লাগবে।'],
             ['tube', 'যেকোনো ছোপে মলম লাগিয়ে অপেক্ষা করলেই হবে', 'সত্যি?', 'চোট লেগে হওয়া কালশিটে অপেক্ষা করতে পারে। চোট ছাড়া ছোপ বা লাল ফুটকি থাকলে আগে ডাক্তার দেখান।'],
-            ['dots', 'পায়ের ছোট লাল ফুটকি ঘামাচি', 'সত্যি?', 'প্লেটলেট কম থাকার দাগ হতে পারে। সঙ্গে জ্বর থাকলে সঙ্গে সঙ্গে হাসপাতালে যান।'],
+            ['dots', 'পায়ের ছোট লাল ফুটকি ঘামাচি', 'সত্যি?', 'প্লেটলেট কম থাকার দাগ হতে পারে। সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে এখনই হাসপাতালে যান।'],
             ['pill', 'কালশিটের ব্যথায় আইবুপ্রোফেন দেওয়াই যায়', 'সত্যি?', 'প্লেটলেট কম থাকলে এতে রক্তপাত বাড়তে পারে। আগে ডাক্তারকে জিজ্ঞেস করুন।']],
           cap: 'চোট ছাড়া কালশিটে বা লাল ফুটকির সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে, বাচ্চা ঝিমিয়ে পড়লে, বা রক্ত বন্ধ না হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['ball', 'Every bruise on a child is from a fall at play', 'True?', 'Bruises without a knock, on the back or tummy, or with red dots, need a doctor and a blood test.'],
             ['tube', 'Rub in an ointment and wait for any patch to fade', 'True?', 'A bruise from a clear knock can wait. Patches without a knock, or with red dots, need a doctor first.'],
-            ['dots', 'Tiny red dots on the legs are just a heat rash', 'True?', 'They can be bleeding spots from low platelets. With a fever, go to a hospital at once.'],
+            ['dots', 'Tiny red dots on the legs are just a heat rash', 'True?', 'They can be bleeding spots from low platelets. With a fever or great tiredness, go to a hospital now.'],
             ['pill', 'Ibuprofen is fine for the pain of a bruise', 'True?', 'With low platelets it can make bleeding worse. Ask the doctor first.']],
-          cap: 'Bruises without a knock or red spots, with a fever or great tiredness, a drowsy child, or bleeding that will not stop, needs a hospital now.' };
+          cap: 'Go to a hospital now if red spots, or bruises without a knock, come with a fever or great tiredness, if the child is drowsy, or if bleeding will not stop.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
