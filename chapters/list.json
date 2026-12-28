@@ -704,6 +704,28 @@
   "group": "tests"
  },
  {
+  "id": "marrow-aspiration",
+  "parent": "marrow",
+  "bn": "বোন ম্যারো পরীক্ষা: অ্যাসপিরেশন",
+  "en": "The bone marrow test: aspiration",
+  "desc_bn": "বোন ম্যারো অ্যাসপিরেশনে কী টেনে নেওয়া হয়, কতটা ব্যথা লাগে, তরল মজ্জায় কী দেখা যায়, আর রিপোর্টে ড্রাই ট্যাপ লেখা থাকলে তার মানে কী।",
+  "desc_en": "What bone marrow aspiration draws out, how the pull feels and what helps with the pain, what the liquid can show, and what a dry tap means.",
+  "card_bn": "সিরিঞ্জে মজ্জা এলই না? টানার সময় কতটা ব্যথা লাগে?",
+  "card_en": "Nothing came into the syringe? How much does the pull hurt?",
+  "coauthor": "mridha"
+ },
+ {
+  "id": "marrow-biopsy",
+  "parent": "marrow",
+  "bn": "বোন ম্যারো পরীক্ষা: বায়োপসি",
+  "en": "The bone marrow test: biopsy",
+  "desc_bn": "বোন ম্যারো বায়োপসি মানেই ক্যান্সার নয়। সরু টুকরোটা কেন লাগে, কেমন লাগে, তরল নমুনার সঙ্গে তফাত কী, আর রিপোর্ট আসতে দেরি হয় কেন।",
+  "desc_en": "A bone marrow biopsy does not mean cancer. Why the thin core is needed, how it feels, how it differs from aspiration, and why the report is slow.",
+  "card_bn": "ফর্মে বায়োপসি লেখা? তার মানে কি ক্যান্সার? রিপোর্ট আসতে এত দেরি কেন?",
+  "card_en": "The form says biopsy? Does that mean cancer? Why is the report so late?",
+  "coauthor": "mridha"
+ },
+ {
   "id": "haemophilia",
   "bn": "হিমোফিলিয়া",
   "en": "Haemophilia",
