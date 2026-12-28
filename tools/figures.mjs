@@ -4377,12 +4377,12 @@ const TRY = {
           c: [['sp', 'পিলে বড় হওয়া মানেই ক্যান্সার', 'সত্যি?', 'সংক্রমণ, লিভারের অসুখ, থ্যালাসেমিয়া সমেত অনেক কারণে হয়। ডাক্তার কারণ খোঁজেন।'],
             ['knife', 'বড় পিলে সবসময় কেটে বাদ দিতে হয়', 'সত্যি?', 'সাধারণত কারণের চিকিৎসা হয় আর পিলের ওপর নজর রাখা হয়। বাদ দেওয়া হয় শুধু কিছু ক্ষেত্রে।'],
             ['ball', 'পিলে বড় থাকলেও ফুটবল-কবাডি খেলায় অসুবিধা নেই', 'সত্যি?', 'চোট লাগলে বড় পিলে ফেটে যেতে পারে। ধাক্কাধাক্কির খেলা এড়িয়ে চলুন।']],
-          cap: 'চোটের পর বাঁ পাঁজরের নিচে ব্যথা আর মাথা ঘোরা, বা পিলে না থাকলে খুব জ্বর হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'চোটের পর বাঁ পাঁজরের নিচে ব্যথা বা মাথা ঘোরা, বা পিলে না থাকলে খুব জ্বর হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['sp', 'An enlarged spleen means cancer', 'True?', 'It has many causes, including infections, liver disease and thalassemia. The doctor looks for the cause.'],
             ['knife', 'An enlarged spleen always has to be removed', 'True?', 'Usually the cause is treated and the spleen is watched. It is removed only in some cases.'],
             ['ball', 'Football or kabaddi is fine with a big spleen', 'True?', 'A blow can make an enlarged spleen burst. Avoid contact sports.']],
-          cap: 'Pain behind the left ribs with dizziness after an injury, or a high fever without a spleen, needs a hospital at once.' };
+          cap: 'Pain behind the left ribs or dizziness after an injury, or a high fever without a spleen, needs a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +

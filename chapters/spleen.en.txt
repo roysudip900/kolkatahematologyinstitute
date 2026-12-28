@@ -1,4 +1,4 @@
-> An enlarged spleen (splenomegaly) is a sign, not a disease: something such as an infection, a liver illness, thalassemia or a blood cancer is making it grow. Treatment is aimed at that cause, and the spleen is removed only in some cases. An enlarged spleen can burst after a blow to the belly, so pain behind the left ribs with dizziness after an injury needs a hospital at once.
+> An enlarged spleen (splenomegaly) is a sign, not a disease: something such as an infection, a liver illness, thalassemia or a blood cancer is making it grow. Treatment is aimed at that cause, and the spleen is removed only in some cases. An enlarged spleen can burst after a blow to the belly, so pain behind the left ribs or dizziness after an injury needs a hospital at once.
 
 The doctor pressed under his left ribs and frowned.
 
@@ -10,7 +10,7 @@ He wants to know why his spleen has grown. Her parents want to know whether the 
 
 # Why a spleen grows, and whether it must come out
 
-An enlarged spleen (splenomegaly) is a sign that something else is making the spleen grow, and doctors do not usually remove it just because it is large. Causes include infections such as kala-azar, liver disease such as cirrhosis, thalassemia, haemolytic anaemia, and blood cancers such as chronic leukaemia and lymphoma. Many people notice nothing. Others feel full after little food, have discomfort behind the left ribs, feel tired or bruise easily. An examination, blood tests and a scan help find the cause, and that cause is treated. In thalassemia, regular and adequate transfusions can keep the spleen from growing. An enlarged spleen can burst, so avoid contact sports and rough play. Go to a hospital now if, after a blow to the belly, even weeks later, there is pain behind the left ribs with dizziness or a racing heartbeat, or if bleeding will not stop. A person without a spleen needs a hospital now for a high fever, shivering, a severe headache, or a headache with drowsiness or a rash.
+An enlarged spleen (splenomegaly) is a sign that something else is making it grow, and doctors do not usually remove it just because it is large. Causes include infections such as kala-azar, liver disease such as cirrhosis, thalassemia, haemolytic anaemia, and blood cancers such as chronic leukaemia and lymphoma. A physician or hematologist looks for the cause with blood tests and a scan, and that cause is treated. Removal is considered only for some patients, because it brings risks such as serious infection and blood clots. In thalassemia major, regular, adequate transfusions can help keep the spleen from growing. A blow can burst an enlarged spleen, so avoid contact sports and rough play while it is large. Go to a hospital now for bleeding that will not stop, or for pain behind the left ribs, dizziness or a racing heartbeat after a blow, fall or accident, even weeks later. Without a spleen, go now for high fever, shivering, severe headache, or drowsiness or a rash with a headache.
 
 # What the spleen does
 
@@ -24,7 +24,7 @@ A person can live without a spleen, because the liver takes over many of its job
 
 [figure: spleen-map]
 
-# Why the spleen grows
+# Causes of a large spleen
 
 Causes include:
 
@@ -82,7 +82,7 @@ The girl's hematologist checks that her transfusions are keeping her haemoglobin
 
 Go at once, and do not drive yourself, if:
 
-- after a blow to the belly, a fall or an accident, even days or weeks later, there is pain behind the left ribs, with dizziness or a racing heartbeat
+- after a blow to the belly, a fall or an accident, even days or weeks later, there is pain behind the left ribs, dizziness or a racing heartbeat
 - someone with no spleen has a high fever, shivering, a severe headache, or a headache with drowsiness or a rash
 - a child with sickle cell disease suddenly has a swollen belly, or becomes very pale and weak
 - there is bleeding that will not stop, or many bruises without injury
