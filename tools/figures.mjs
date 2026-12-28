@@ -1911,8 +1911,8 @@ const FIG = {
   // 9: dengue. The trials counted platelets; the water leaking out of the vessel is where the danger is.
   'supp-leak'(l) {
     const t = l === 'bn'
-      ? { a: 'গোনা হয়েছে: প্লেটলেট', b: 'দেখা হয়নি: চুঁইয়ে বেরোনো জল', v: 'রক্তনালী', cap: 'গবেষণাগুলোয় প্লেটলেট (বেগুনি) গোনা হয়েছিল। ডেঙ্গুর বড় বিপদ আসে রক্তনালী থেকে জল (নীল) বেরিয়ে গেলে, সেটা দেখা হয়নি। ছবিতে কোনো আসল মাপ নেই।' }
-      : { a: 'Counted: platelets', b: 'Not studied: the leaking water', v: 'blood vessel', cap: 'The trials counted platelets (purple). The main danger in dengue comes when water (blue) leaks out of the vessel, and that was not studied. The drawing has no real measurements.' };
+      ? { a: 'গোনা হয়েছে: প্লেটলেট', b: 'দেখা হয়নি: চুঁইয়ে বেরোনো জলীয় অংশ', v: 'রক্তনালী', cap: 'গবেষণাগুলোয় প্লেটলেট (বেগুনি) গোনা হয়েছিল। ডেঙ্গুর বড় বিপদ আসে রক্তনালী থেকে রক্তের জলীয় অংশ (নীল) বেরিয়ে গেলে, সেটা দেখা হয়নি। ছবিতে কোনো আসল মাপ নেই।' }
+      : { a: 'Counted: platelets', b: 'Not studied: the watery part leaking out', v: 'blood vessel', cap: 'The trials counted platelets (purple). The main danger in dengue comes when the watery part of the blood (blue) leaks out of the vessel, and that was not studied. The drawing has no real measurements.' };
     const gaps = [70, 150, 230, 310];
     let wall = '', x0 = 14;
     gaps.forEach((g) => { wall += `M${x0} 104H${g - 9}`; x0 = g + 9; });
@@ -5275,19 +5275,19 @@ const TRY = {
   'supp-plant-ask'(l) {
     const t = l === 'bn'
       ? { h: "কোনটা খাচ্ছেন?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
-          p: [["পেঁপে পাতা", "ডেঙ্গুর কয়েকটা গবেষণায় প্লেটলেট বেড়েছে। রক্ত পড়া কমে কি না, দেখা হয়নি। কেমো চললে আগে টিমকে জিজ্ঞেস করুন।", "এই অসুখে এটা দেওয়া কি চলে?"],
+          p: [["পেঁপে পাতা", "ডেঙ্গুর কয়েকটা গবেষণায় প্লেটলেট বেড়েছে। রক্ত পড়া কমে কি না, দেখা হয়নি। নিয়ম করে দেওয়ার পরামর্শ গবেষকরা দেননি। কেমো চললে আগে টিমকে জিজ্ঞেস করুন।", "এই অসুখে এটা দেওয়া কি চলে?"],
             ["গমের ঘাস", "ভালো করে করা গবেষণায় থ্যালাসেমিয়ায় রক্ত লাগা কমেনি। রক্ত নেওয়া পিছোবেন না।", "পরের বার রক্ত কবে?"],
             ["বিট", "প্রস্রাব গোলাপি হতে পারে, তাতে ক্ষতি নেই। নিশ্চিত না হলে পরীক্ষা করান।", "আমার আয়রন যাচ্ছে কোথায়?"],
             ["সজনে পাতা", "শাক হিসেবে ভালো। দেওয়া আয়রনের বদলে নয়।", "আয়রন ট্যাবলেট কতদিন চলবে?"],
             ["স্পিরুলিনা", "এর বেশিরভাগ বি১২ শরীর কাজে লাগাতে পারে না।", "আমার বি১২ কি পরীক্ষা করা উচিত?"]],
-          cap: "বিট না খেয়েও প্রস্রাব লাল হলে, পায়খানা কালো হলে, রক্ত পড়া না থামলে, বা ডেঙ্গুতে পেটে খুব ব্যথা বা বারবার বমি হলে এখনই হাসপাতালে যান।" }
+          cap: "বিট না খেয়েও প্রস্রাব লাল হলে, পায়খানা আলকাতরার মতো কালো হলে, রক্ত পড়া না থামলে, বা ডেঙ্গুতে পেটে খুব ব্যথা বা বারবার বমি হলে এখনই হাসপাতালে যান।" }
       : { h: "Which one do you take?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
-          p: [["Papaya leaf", "Platelets rose in several dengue studies. Whether bleeding falls was not studied. During chemotherapy, ask your team first.", "Is it all right in this illness?"],
+          p: [["Papaya leaf", "Platelets rose in several dengue studies. Whether bleeding falls was not studied. The reviewers did not recommend routine use. During chemotherapy, ask your team first.", "Is it all right in this illness?"],
             ["Wheatgrass", "In the better trials, children with thalassemia needed as much blood as before. Do not put off a transfusion.", "When is the next transfusion?"],
             ["Beetroot", "It can turn urine pink, which does no harm. If you are not sure, have the urine tested.", "Where is my iron going?"],
             ["Moringa leaves", "Good as a vegetable. They cannot replace the iron you were prescribed.", "How long do I take iron tablets?"],
             ["Spirulina", "Most of its vitamin B12 is a form the body cannot use.", "Should my B12 be tested?"]],
-          cap: "If urine is red and you have not eaten beetroot, stool is black, bleeding does not stop, or in dengue there is severe stomach pain or repeated vomiting, go to a hospital now." };
+          cap: "If urine is red and you have not eaten beetroot, stool is black like tar, bleeding does not stop, or in dengue there is severe stomach pain or repeated vomiting, go to a hospital now." };
     return pickList(t, [SI.leaf, SI.grass, SI.beet, SI.tub, SI.tab]);
   },
   'supp-herb-ask'(l) {
@@ -5295,15 +5295,15 @@ const TRY = {
       ? { h: "কোনটা মেলে?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
           p: [["রক্ত পাতলা করার ওষুধ", "হলুদের কড়া ক্যাপসুলে রক্ত পড়ার ঝুঁকি বাড়তে পারে। আদা আর আমলকীর নির্যাসের কথাও জানান।", "আইএনআর কি আগে দেখা দরকার?"],
             ["লিভারের অসুখ", "অশ্বগন্ধা আর গুলঞ্চের সঙ্গে লিভারের ক্ষতির যোগ পাওয়া গেছে। যাঁদের আগে থেকে অসুখ ছিল, তাঁদের বিপদ বেশি হয়েছে।", "আমার কোনগুলো বাদ দেওয়া উচিত?"],
-            ["আয়রন কম", "হলুদের কড়া নির্যাসে শরীর আয়রন কম টানতে পারে।", "আয়রন কি আলাদা সময়ে খাব?"],
+            ["আয়রন কম", "একটা ছাপা ঘটনা থেকে মনে হয়, হলুদের কড়া নির্যাসে শরীর আয়রন কম টানতে পারে।", "আয়রন কি আলাদা সময়ে খাব?"],
             ["থ্যালাসেমিয়া", "আমলকীতে অনেক ভিটামিন সি, শিলাজিতে আয়রন। আগে জিজ্ঞেস করুন।", "আমার শরীরে আয়রন কতটা জমে আছে?"],
             ["সামনে অপারেশন", "সব ক্যাপসুল আর গুঁড়োর নাম সার্জনকে জানান।", "কোনটা কবে থেকে বাদ দেব?"],
-            ["গর্ভবতী", "অশ্বগন্ধা খাবেন না। হলুদের সাপ্লিমেন্টেও বিপদ হতে পারে।", "আর কী কী এড়িয়ে চলব?"]],
+            ["গর্ভবতী", "অশ্বগন্ধা এড়িয়ে চলতে বলা হয়। হলুদের সাপ্লিমেন্টও নিরাপদ না-ও হতে পারে।", "আর কী কী এড়িয়ে চলব?"]],
           cap: "চোখ হলদে বা প্রস্রাব গাঢ় হলে, রক্ত পড়া না থামলে, বা রক্ত পাতলা করার ওষুধ খাওয়ার সময় মাথায় চোট লাগলে এখনই হাসপাতালে যান।" }
       : { h: "Which one fits you?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["On a blood thinner", "Strong turmeric capsules may add to bleeding. Mention ginger and amla extracts too.", "Should my INR be checked sooner?"],
             ["Liver disease", "Ashwagandha and giloy have been linked with liver damage. People who already had liver disease fared worse.", "Which of these should I leave out?"],
-            ["Low iron", "Strong turmeric extract may hold back iron.", "Should I take iron at a separate time?"],
+            ["Low iron", "One published case suggests that strong turmeric extract may hold back iron.", "Should I take iron at a separate time?"],
             ["Thalassemia", "Amla is rich in vitamin C, and shilajit contains iron. Ask first.", "How much iron is stored in my body?"],
             ["Operation coming", "Give the surgeon the name of every capsule and powder.", "What do I leave out, and from when?"],
             ["Pregnant", "Avoid ashwagandha. Turmeric supplements may be unsafe too.", "What else should I avoid?"]],
@@ -5314,14 +5314,14 @@ const TRY = {
     const t = l === 'bn'
       ? { h: "আপনার সঙ্গে কোনটা মেলে?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
           p: [["লেবেল নেই", "ভেতরে কী আছে, দেখে বোঝা যায় না। প্যাকেটটাই সঙ্গে নিয়ে যান।", "এটা কি পরীক্ষা করানো যায়?"],
-            ["লেবেলে সতর্কবাণী", "Caution লেখা থাকলে চিকিৎসকের নজরদারিতে খাওয়ার কথা।", "আমার উপর নজর রাখছেন কে?"],
+            ["লেবেলে সতর্কবাণী", "Caution লেখা থাকলে চিকিৎসকের তত্ত্বাবধানে খাওয়ার কথা। লেখা না থাকলেই সীসা নেই, এমন নয়।", "এটা কার তত্ত্বাবধানে খাব?"],
             ["পেটে ব্যথা, অ্যানিমিয়া", "কারণ পাওয়া না গেলে সীসার কথা ভাবা যায়। যা যা খান, সব জানান।", "রক্তে সীসা দেখা উচিত?"],
             ["গর্ভবতী, বা চাইছেন", "রক্তের সীসা বাচ্চার কাছে পৌঁছাতে পারে।", "এটা কি আমার চলে?"],
             ["থ্যালাসেমিয়া", "লৌহ আর মণ্ডূর ভস্ম লোহা থেকে তৈরি। শরীরে হয়তো এমনিতেই বেশি আয়রন জমে আছে।", "এতে কি আমার আয়রন বাড়বে?"]],
           cap: "খিঁচুনি হলে, সব গুলিয়ে গেলে, পেটে খুব জোরে ব্যথা হলে, বা কোনো বাচ্চা এগুলো খেয়ে ফেললে এখনই হাসপাতালে যান।" }
       : { h: "Which one fits you?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["No label", "Nobody can tell what is inside by looking. Take the packet itself along.", "Can this be tested?"],
-            ["A caution on it", "The word Caution means it is to be taken under medical supervision.", "Who is keeping watch on me?"],
+            ["A caution on it", "The word Caution means it is to be taken under medical supervision. No caution does not mean no lead.", "Who will supervise this medicine?"],
             ["Belly pain, anaemia", "If no cause has been found, lead is worth thinking of. Name everything you take.", "Should my blood lead be tested?"],
             ["Pregnant, or hoping", "Lead in the blood can reach the baby.", "Is this all right for me?"],
             ["Thalassemia", "Lauha and mandura bhasma are made from iron. Your body may already hold too much.", "Will this add to my iron?"]],
