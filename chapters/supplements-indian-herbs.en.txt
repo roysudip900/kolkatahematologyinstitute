@@ -14,7 +14,7 @@ Turmeric, ginger, garlic, amla and tulsi are part of daily life here. What we fo
 
 # Turmeric
 
-A 2022 review looked at supplements and bleeding. In people on blood thinners, turmeric supplements were linked with a risk of bleeding. In people who took no blood thinner, the reviewers found no such evidence.
+In a 2022 review, turmeric supplements were linked with a risk of bleeding in people on blood thinners. In people who took no blood thinner, the reviewers found no such evidence.
 
 Strong turmeric may also hold back iron. In 2019, doctors in the United States wrote about one man who became short of iron while taking a great deal of turmeric extract. He got better within weeks of stopping it, on the same iron tablets as before. He had also been giving blood for years, so nobody can be sure that the turmeric did it.
 
@@ -34,9 +34,9 @@ The liver makes most of the proteins that help blood to clot. When it is badly h
 
 For ginger, studies of bleeding do not agree. A review of warfarin and food puts it among the things that may add to bleeding, though most foods in ordinary amounts are all right.
 
-Amla is rich in vitamin C, which helps the body take in iron from food. That may help if your iron is low. If you have thalassemia or G6PD deficiency, or have had many transfusions, ask your doctor before taking amla capsules or powders. In one small study of ten patients in Hyderabad, amla extract made platelets stick together less and bleeding take longer to stop. So mention the extract if you take aspirin, clopidogrel or a blood thinner. Chyawanprash is a sweet paste made mainly from amla. We found no good study of what it does to the blood.
+Amla is rich in vitamin C, which helps the body take in iron from food. If you have thalassemia or G6PD deficiency, or have had many transfusions, ask your doctor before taking amla capsules or powders. In one small study of ten patients in Hyderabad, amla extract made platelets stick together less and bleeding take longer to stop. So mention the extract if you take aspirin, clopidogrel or a blood thinner. Chyawanprash is a sweet paste made mainly from amla. We found no good study of what it does to the blood.
 
-A review of 24 studies of tulsi in people reported no serious side effects. We found nothing in it about bleeding. If you take a blood thinner, mention tulsi capsules all the same.
+A review of 24 studies of tulsi in people reported no serious side effects. We found nothing in it about bleeding. If you take a blood thinner, mention tulsi capsules too.
 
 # Shilajit, shatavari, neem, karela and jamun
 
@@ -48,7 +48,7 @@ Shilajit is a dark resin from mountain rocks, and it contains iron. If you have 
 
 The schoolteacher takes the bottle along to his test. The doctor reads the label and asks him to leave it out while he is on warfarin, and to have the test again soon. His dal and fish curry stay as yellow as ever.
 
-The same night, in Raiganj, her husband sees in the light of the kitchen that her eyes are yellow. They go to the hospital at once. The dark urine was already reason enough to go. The tests show a troubled liver, and blood that is slow to clot. The powder and the juice are stopped. Nobody can say which of the two did it. She is watched closely, and over some weeks the yellow fades and she is hungry again.
+That night, in Raiganj, her husband sees in the kitchen light that her eyes are yellow. They go to the hospital at once. The dark urine was already reason enough to go. The tests show a troubled liver, and blood that is slow to clot. The powder and the juice are stopped. Nobody can say which of the two did it. She is watched closely, and over some weeks the yellow fades and she is hungry again.
 
 # Go to a hospital now if
 
@@ -73,11 +73,11 @@ The same night, in Raiganj, her husband sees in the light of the kitchen that he
 
 ## Should I stop eating turmeric in food?
 
-No. What we describe here is about strong extracts. If you take a blood thinner, keep your meals steady and tell your doctor about any capsule.
+There is no need. What we describe here is about strong extracts. If you take a blood thinner, keep your meals steady and tell your doctor about any capsule.
 
 ## It is from a plant. Can it still harm me?
 
-Yes, some plants can. Show your doctor the packet.
+People have trusted plants for generations, and still a few can. Show your doctor the packet.
 
 ## I take a blood thinner and have already started a herbal capsule. What now?
 
@@ -85,13 +85,13 @@ Call your doctor today and read out the label. Ask whether to stop the capsule, 
 
 ## Do these herbs clean the blood?
 
-We found no good study showing that they do. The liver and kidneys do that work every day.
+Many people take them for this. We found no good study showing that they do. The liver and kidneys do that work every day.
 
 # Sources
 
 - NCCIH, NIH: Turmeric | https://www.nccih.nih.gov/health/turmeric
 - Baylor University Medical Center Proceedings (2022): supplements and bleeding | https://pubmed.ncbi.nlm.nih.gov/36304597/
 - NCCIH, NIH: Ashwagandha | https://www.nccih.nih.gov/health/ashwagandha
-- Hepatology Communications (2022): giloy and liver injury in 13 Indian hospitals | https://pubmed.ncbi.nlm.nih.gov/35037744/
+- Hepatology Communications (2022 and 2023): giloy, ashwagandha and liver injury in Indian hospitals
 - Journal of Ayurveda and Integrative Medicine (2023): a reply to an earlier report on giloy and the liver | https://pubmed.ncbi.nlm.nih.gov/36400639/
-- Phytomedicine (2014): amla extract and platelets, a small study | https://pubmed.ncbi.nlm.nih.gov/24291054/
+- Smaller reports: Phytomedicine (2014), amla; Cureus (2019), turmeric and iron; Biological Trace Element Research (2022), shilajit; Evidence-Based Complementary and Alternative Medicine (2017), tulsi; British Journal of Clinical Pharmacology (2021), warfarin, food and herbs

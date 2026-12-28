@@ -61,8 +61,8 @@ const GROUPS = [
   ['white', 'শ্বেতকণিকা ও রক্তের ক্যান্সার', 'White cells and blood cancers'],
   ['tests', 'রক্তের পরীক্ষা', 'Blood tests'],
   ['treat', 'চিকিৎসা', 'Treatments'],
-  // Dr. Roy, 2026-12-28: a "Food supplements section", only about what they do to the blood.
-  ['supplements', 'ফুড সাপ্লিমেন্ট ও রক্ত', 'Food supplements and blood'],
+  // Dr. Roy, 2026-12-28: a "Food supplements section", only about what they do to the blood. Traditional medicines are named too, because bhasma is not a food.
+  ['supplements', 'ফুড সাপ্লিমেন্ট, দেশি ওষুধ ও রক্ত', 'Food supplements, traditional medicines and blood'],
   ['counselling', 'জেনেটিক কাউন্সেলিং', 'Genetic counselling'],
   // Dr. Roy, 2026-12-13: living with a long-term blood condition is its own group, after Genetic counselling.
   ['living', 'রক্তের অসুখের সঙ্গে পথচলা', 'Living with blood conditions'],
@@ -116,6 +116,11 @@ const ICON = {
 const read = (p) => readFileSync(join(ROOT, p), 'utf8');
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const ic = (art, cls = 'ic') => `<svg class="${cls}" viewBox="0 0 52 52" aria-hidden="true">${art}</svg>`;
+// Dr. Roy, 2026-12-28 ("Solve all the legal comments"): every page of the supplements group ends by saying that it teaches and sells nothing.
+const LEARN = {
+  bn: 'এই আলোচনা শুধু জানার জন্য। এখানে কিছু বিক্রি হয় না। কোনো অসুখের জন্য কোনো জিনিস খাওয়ার পরামর্শও এখানে দেওয়া হচ্ছে না। কিছু শুরু বা বন্ধ করার আগে ডাক্তারবাবুর সঙ্গে কথা বলুন।',
+  en: 'This chapter is only for learning. It sells nothing, and it does not recommend any product or suggest one for any illness. Please talk to your doctor before you start or stop anything.',
+};
 const PATHS = {}; // chapter id -> address on the site, filled in once chapters/list.json is read
 const url = (id, l) => (l === 'en' ? `/en/${PATHS[id] || id}/` : `/${PATHS[id] || id}/`);
 const BN_DIGITS = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
@@ -386,7 +391,7 @@ for (const c of chapters) {
         ? `<b>${l === 'bn' ? `লিখেছেন ${coau(co, l)} ও ${au('bn')}` : `By ${coau(co, l)} and ${au('en')}`}</b>${co[l]}: ${co.cred[l]}<br>${AUTHOR[l]}: ${CRED[l]}<br>`
         : `<b>${l === 'bn' ? `লিখেছেন ${au('bn')}` : `By ${au('en')}`}</b>${CRED[l]}<br>`) + `${l === 'bn' ? `শেষ আপডেট ${niceDate(date, 'bn')}` : `Last updated ${niceDate(date, 'en')}`}</div></div>` +
         partsNav(c, l) +
-        `<article>${b.html}</article>` + nextPart(c, l) + relatedCards(c, l) +
+        `<article>${b.html}</article>` + (c.group === 'supplements' ? `<p class="learn" style="margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--sans);font-size:.95rem;line-height:1.65;color:var(--muted)">${LEARN[l]}</p>` : '') + nextPart(c, l) + relatedCards(c, l) +
         `<aside class="endcard">${AVATAR}<div><div class="k">${l === 'bn' ? 'লেখক' : (co ? 'Authors' : 'Author')}</div>` +
         (co ? `<div class="who">${coau(co, l)}</div><div class="cred">${co.cred[l]}</div>` : '') +
         `<div class="who">${au(l)}</div><div class="cred">${CRED[l]}</div></div></aside>` +

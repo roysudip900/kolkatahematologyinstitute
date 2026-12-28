@@ -5179,20 +5179,20 @@ const TRY = {
   'supp-gym-ask'(l) {
     const t = l === 'bn'
       ? { h: "কৌটোয় কী আছে?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
-          p: [["হুই বা উদ্ভিজ্জ প্রোটিন", "এটা খাবার। হিমোগ্লোবিন কম হলে তার চিকিৎসা নয়।", "আমার কি বাড়তি প্রোটিন লাগবে?"],
+          p: [["হুই বা উদ্ভিজ্জ প্রোটিন", "এটা খাবার। হিমোগ্লোবিন কম হলে তার আলাদা চিকিৎসা লাগে।", "আমার কি বাড়তি প্রোটিন লাগবে?"],
             ["\"মেডিক্যাল\" প্রোটিন", "রোগীদের জন্য, ডাক্তার বা ডায়েটিশিয়ানের পরামর্শে।", "আমার রোগীর কি এটা লাগবে, আর কোনটা?"],
             ["ক্রিয়েটিন", "কিডনির পরীক্ষায় ক্রিয়েটিনিন একটু বাড়িয়ে দেখাতে পারে।", "এই রিপোর্টটা কি ক্রিয়েটিনের জন্য?"],
             ["ফ্যাট বার্নার, জিমের আগের গুঁড়ো", "লুকোনো ওষুধ এই ধরনের জিনিসেই বেশি পাওয়া গেছে।", "এতে আমার বুক ধড়ফড় করতে পারে?"],
             ["বিসিএএ বা মাস গেনার", "রক্ত ভালো হয়, এমন ভালো গবেষণা পাইনি। মাস গেনারে চিনি বা শর্করা বেশি থাকে।", "সুগার থাকলে এটা কি খাওয়া যায়?"],
-            ["নুন-জলের ড্রিঙ্ক", "ইলেকট্রোলাইট মানে জলে গোলা নুন। কিডনি বা হার্টের অসুখ থাকলে আগে জিজ্ঞেস করুন।", "আমার কি এগুলো লাগবে?"]],
+            ["নুন-জলের ড্রিঙ্ক", "ইলেকট্রোলাইট মানে জলে গোলা নুন। কিডনি বা হার্টের অসুখ থাকলে আগে জিজ্ঞেস করুন।", "এগুলো কি আমার চলে?"]],
           cap: "বুকে ব্যথা, শ্বাসকষ্ট, হঠাৎ খুব মাথা ব্যথা, হাত বা পা দুর্বল, বা একটা পা ফুলে ব্যথা হলে এখনই হাসপাতালে যান।" }
       : { h: "What is in the tub?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
-          p: [["Whey or plant protein", "It is food. It does not treat a low hemoglobin.", "Do I need extra protein?"],
+          p: [["Whey or plant protein", "It is food. A low hemoglobin needs its own treatment.", "Do I need extra protein?"],
             ["\"Medical\" protein", "For patients, on the advice of a doctor or dietitian.", "Does our patient need one, and which?"],
             ["Creatine", "It can raise creatinine a little on a kidney test.", "Could creatine explain this report?"],
             ["Pre-workout, fat burner", "Hidden drugs were found most often in products like these.", "Could this make my heart race?"],
             ["BCAA or mass gainer", "We found no good study showing it helps the blood. Mass gainers hold a lot of sugar or starch.", "Can I have this with diabetes?"],
-            ["Electrolytes", "Salts in water. With kidney or heart disease, ask first.", "Do I need these at all?"]],
+            ["Electrolytes", "Salts in water. With kidney or heart disease, ask first.", "Are these all right for me?"]],
           cap: "For chest pain, trouble breathing, a sudden very bad headache, a weak arm or leg, or one swollen, painful leg, go to a hospital now." };
     return pickList(t, [SI.tub, SI.med, SI.bot, SI.flash, SI.tab, SI.drip]);
   },
@@ -5222,7 +5222,7 @@ const TRY = {
             ["প্লেটলেট কম", "সামান্য প্রভাবও বড় হয়ে উঠতে পারে।", "এগুলোর কোনোটা কি আমার চলে?"],
             ["সামনে অপারেশন", "সার্জেন আর অ্যানেস্থেটিস্টকে সব ক্যাপসুলের নাম বলুন।", "কোনটা বাদ দেব, কবে থেকে?"],
             ["ক্যান্সারের চিকিৎসা", "কোএনজাইম কিউ১০ কিছু চিকিৎসার সঙ্গে না-ও মিলতে পারে।", "চিকিৎসার সময় কোন ক্যাপসুলগুলো বাদ দেব?"],
-            ["এর কোনোটাই না", "রান্নার রসুন বা তিসি আলাদা কথা। তবু ডাক্তার দেখানোর সময় ক্যাপসুলের নাম বলুন।", "এগুলো কি আমার আদৌ লাগবে?"]],
+            ["এর কোনোটাই না", "রান্নার রসুন বা তিসি আলাদা কথা। তবু ডাক্তার দেখানোর সময় ক্যাপসুলের নাম বলুন।", "এগুলো কি আমি খেয়ে যেতে পারি?"]],
           cap: "রক্ত পড়া না থামলে, রক্তবমি হলে, পায়খানা কালো হলে বা মাথায় চোট লাগলে এখনই হাসপাতালে যান।" }
       : { h: "Which of these is you?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["On a blood thinner", "Tell the doctor before a new capsule. Never stop the blood thinner by yourself.", "Which capsules must I avoid completely?"],
@@ -5230,7 +5230,7 @@ const TRY = {
             ["Low platelets", "Even a small effect can matter.", "Can I have any of these?"],
             ["Operation coming", "Give the surgeon and the anaesthetist the name of every capsule.", "What do I leave out, and from when?"],
             ["Cancer treatment", "Coenzyme Q10 may not suit some treatments.", "Which capsules should I leave out during treatment?"],
-            ["None of these", "Garlic or flaxseed in cooking is a different matter. Still, name your capsules when you see a doctor.", "Do I need these at all?"]],
+            ["None of these", "Garlic or flaxseed in cooking is a different matter. Still, name your capsules when you see a doctor.", "Can I go on taking these?"]],
           cap: "If bleeding does not stop, you vomit blood, your stool is black, or you have had a blow to the head, go to a hospital now." };
     return pickList(t, [SI.cap, SI.tab, SI.plt, SI.op, SI.drip, SI.oil]);
   },
@@ -5242,7 +5242,7 @@ const TRY = {
             ["গার্সিনিয়া, রোগা হওয়ার গুঁড়ো", "লিভারের গুরুতর ক্ষতির খবর আছে। লুকোনো ওষুধও পাওয়া গেছে।", "আমার লিভার কি পরীক্ষা করা উচিত?"],
             ["অ্যালোভেরা", "পাতার নির্যাস খেয়ে লিভারে প্রদাহ হয়েছে, এমন ঘটনা আছে।", "অপারেশনের আগে কি এটা ছাড়ব?"],
             ["ত্রিফলা", "কিছু ওষুধ শরীর থেকে বেরোতে দেরি করাতে পারে। রোগীদের উপর তেমন পরীক্ষা হয়নি।", "আমার ওষুধের সঙ্গে ত্রিফলা চলবে?"],
-            ["ইসবগুল, ভিনিগার", "ইসবগুল ওষুধের থেকে তফাতে খান। ভিনিগারে রক্তের কিছু হয়, এমন প্রমাণ পাইনি।", "কতটা তফাতে খাব?"]],
+            ["ইসবগুল, ভিনিগার", "ইসবগুল ওষুধের থেকে তফাতে খান। ভিনিগার আর রক্ত নিয়ে ভালো গবেষণা পাইনি।", "কতটা তফাতে খাব?"]],
           cap: "চোখ হলদে বা প্রস্রাব গাঢ় হলে, কেমোর সময় বা ট্রান্সপ্লান্টের পরে জ্বর এলে, বা পায়খানা কালো হলে এখনই হাসপাতালে যান।" }
       : { h: "Which one do you take?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["Probiotic", "Living germs. Ask your team first during chemotherapy, after a transplant or with low white cells.", "Are my white cells high enough?"],
@@ -5250,7 +5250,7 @@ const TRY = {
             ["Garcinia, slimming mix", "Serious liver damage has been reported. Hidden drugs have been found too.", "Should my liver be tested?"],
             ["Aloe vera", "Inflammation of the liver has been reported after taking the leaf extract.", "Should I leave it off before an operation?"],
             ["Triphala", "It may slow the clearing of some medicines. It has hardly been tested in patients.", "Is it all right with my medicines?"],
-            ["Isabgol, vinegar", "Keep isabgol apart from medicines. We found no proof that vinegar does anything for the blood.", "How far apart should I keep them?"]],
+            ["Isabgol, vinegar", "Keep isabgol apart from medicines. We found no good study on vinegar and the blood.", "How far apart should I keep them?"]],
           cap: "If the eyes turn yellow, urine turns dark, a fever comes during chemotherapy or after a transplant, or stool turns black, go to a hospital now." };
     return pickList(t, [SI.germ, SI.cup, SI.flash, SI.leaf, SI.bot, SI.tub]);
   },
@@ -5278,14 +5278,14 @@ const TRY = {
           p: [["পেঁপে পাতা", "ডেঙ্গুর কয়েকটা গবেষণায় প্লেটলেট বেড়েছে। রক্ত পড়া কমে কি না, দেখা হয়নি। নিয়ম করে দেওয়ার পরামর্শ গবেষকরা দেননি। কেমো চললে আগে টিমকে জিজ্ঞেস করুন।", "এই অসুখে এটা দেওয়া কি চলে?"],
             ["গমের ঘাস", "থ্যালাসেমিয়ায় দুটো ছোট গবেষণায় রক্ত কম লেগেছিল, অন্য দুটোয় কমেনি। রক্ত নেওয়া পিছোবেন না।", "পরের বার রক্ত কবে?"],
             ["বিট", "প্রস্রাব গোলাপি হতে পারে, তাতে ক্ষতি নেই। নিশ্চিত না হলে পরীক্ষা করান।", "আমার আয়রন যাচ্ছে কোথায়?"],
-            ["সজনে পাতা", "শাক হিসেবে ভালো। দেওয়া আয়রনের বদলে নয়।", "আয়রন ট্যাবলেট কতদিন চলবে?"],
+            ["সজনে পাতা", "শাক হিসেবে ভালো। ডাক্তারবাবুর দেওয়া আয়রনও খেয়ে যান।", "আয়রন ট্যাবলেট কতদিন চলবে?"],
             ["স্পিরুলিনা", "এর বেশিরভাগ বি১২ শরীর কাজে লাগাতে পারে না।", "আমার বি১২ কি পরীক্ষা করা উচিত?"]],
           cap: "বিট না খেয়েও প্রস্রাব লাল হলে, পায়খানা আলকাতরার মতো কালো হলে, রক্ত পড়া না থামলে, বা ডেঙ্গুতে পেটে খুব ব্যথা বা বারবার বমি হলে এখনই হাসপাতালে যান।" }
       : { h: "Which one do you take?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["Papaya leaf", "Platelets rose in several dengue studies. Whether bleeding falls was not studied. The reviewers did not recommend routine use. During chemotherapy, ask your team first.", "Is it all right in this illness?"],
             ["Wheatgrass", "Two small studies saw less blood needed in thalassemia. Two others did not. Do not put off a transfusion.", "When is the next transfusion?"],
             ["Beetroot", "It can turn urine pink, which does no harm. If you are not sure, have the urine tested.", "Where is my iron going?"],
-            ["Moringa leaves", "Good as a vegetable. They cannot replace the iron you were prescribed.", "How long do I take iron tablets?"],
+            ["Moringa leaves", "Good as a vegetable. Keep taking the iron you were prescribed too.", "How long do I take iron tablets?"],
             ["Spirulina", "Most of its vitamin B12 is a form the body cannot use.", "Should my B12 be tested?"]],
           cap: "If urine is red and you have not eaten beetroot, stool is black like tar, bleeding does not stop, or in dengue there is severe stomach pain or repeated vomiting, go to a hospital now." };
     return pickList(t, [SI.leaf, SI.grass, SI.beet, SI.tub, SI.tab]);
@@ -5314,14 +5314,14 @@ const TRY = {
     const t = l === 'bn'
       ? { h: "আপনার সঙ্গে কোনটা মেলে?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
           p: [["লেবেল নেই", "ভেতরে কী আছে, দেখে বোঝা যায় না। প্যাকেটটাই সঙ্গে নিয়ে যান।", "এটা কি পরীক্ষা করানো যায়?"],
-            ["লেবেলে সতর্কবাণী", "Caution লেখা থাকলে চিকিৎসকের তত্ত্বাবধানে খাওয়ার কথা। লেখা না থাকলেই সীসা নেই, এমন নয়।", "এটা কার তত্ত্বাবধানে খাব?"],
+            ["লেবেলে সতর্কবাণী", "Caution লেখা থাকলে চিকিৎসকের তত্ত্বাবধানে খাওয়ার কথা। লেখা না থাকলেও ভেতরে সীসা থাকতে পারে।", "এটা কার তত্ত্বাবধানে খাব?"],
             ["পেটে ব্যথা, অ্যানিমিয়া", "কারণ পাওয়া না গেলে সীসার কথা ভাবা যায়। যা যা খান, সব জানান।", "রক্তে সীসা দেখা উচিত?"],
             ["গর্ভবতী, বা চাইছেন", "রক্তের সীসা বাচ্চার কাছে পৌঁছাতে পারে।", "এটা কি আমার চলে?"],
             ["থ্যালাসেমিয়া", "লৌহ আর মণ্ডূর ভস্ম লোহা থেকে তৈরি। শরীরে হয়তো এমনিতেই বেশি আয়রন জমে আছে।", "এতে কি আমার আয়রন বাড়বে?"]],
           cap: "খিঁচুনি হলে, সব গুলিয়ে গেলে, পেটে খুব জোরে ব্যথা হলে, বা কোনো বাচ্চা এগুলো খেয়ে ফেললে এখনই হাসপাতালে যান।" }
       : { h: "Which one fits you?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["No label", "Nobody can tell what is inside by looking. Take the packet itself along.", "Can this be tested?"],
-            ["A caution on it", "The word Caution means it is to be taken under medical supervision. No caution does not mean no lead.", "Who will supervise this medicine?"],
+            ["A caution on it", "The line asks you to take it under medical supervision. A packet without the line may still have lead in it.", "Who will supervise this medicine?"],
             ["Belly pain, anaemia", "If no cause has been found, lead is worth thinking of. Name everything you take.", "Should my blood lead be tested?"],
             ["Pregnant, or hoping", "Lead in the blood can reach the baby.", "Is this all right for me?"],
             ["Thalassemia", "Lauha and mandura bhasma are made from iron. Your body may already hold too much.", "Will this add to my iron?"]],
