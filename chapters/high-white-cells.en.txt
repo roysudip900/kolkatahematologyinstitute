@@ -100,6 +100,14 @@ It can, but in many people with lymphoma the count is not high. The more usual s
 
 Do not start an antibiotic, a steroid or a home remedy because of the report. Steroids have side effects, infections among them, and an antibiotic works only against certain infections. Let a doctor find the reason first.
 
+## My report says high eosinophils. What should I do?
+
+Show it to your doctor, and do not take a worm tablet or an allergy tablet only because of the report. The eosinophil is one kind of white cell. Worms, an allergy or a reaction to a medicine are common reasons for it to go up. There are other reasons too, and sometimes a blood cancer is one of them.
+
+Take along every medicine you use, with any herbal medicines and supplements, and your older reports. The doctor may repeat the count or test your stool, and may send you to a hematologist if the count is very high or stays high. If a rash and a fever come after you start a new medicine, go to a hospital now and take the medicine with you.
+
+Your child can still have the worm tablet that the school gives to every child.
+
 # Sources
 
 - Riley LK, Rupert J. Evaluation of patients with leukocytosis. Am Fam Physician. 2015;92(11):1004-11.
@@ -112,3 +120,4 @@ Do not start an antibiotic, a steroid or a home remedy because of the report. St
 - NHS: Steroids | https://www.nhs.uk/medicines/steroids/
 - NHS: Symptoms of a stroke | https://www.nhs.uk/conditions/stroke/symptoms/
 - Clinical and Therapeutic Profile of Non-Hodgkin's Lymphoma: A Retrospective Study From a Najran Oncology Center, Cureus (2023) | https://pmc.ncbi.nlm.nih.gov/articles/PMC10329418/
+- Seminars in Hematology (2012): finding the cause of a high eosinophil count | https://pmc.ncbi.nlm.nih.gov/articles/PMC3314223/

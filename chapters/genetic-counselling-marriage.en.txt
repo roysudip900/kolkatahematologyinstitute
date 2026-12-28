@@ -76,6 +76,14 @@ Yes. If both carry the same condition, such as beta thalassemia, the counsellor 
 
 Before is best. If the date is already fixed, still go, ideally before a pregnancy.
 
+## Which blood groups should not marry?
+
+No blood group needs to stop a marriage. Two people with the same group can marry, and so can two people with different groups.
+
+Families often ask because of the plus or minus sign after the group, and there is something useful to know here. If the woman's group is negative and the man's is positive, their baby's group may be positive. If her body has met positive blood before, in an earlier pregnancy or a transfusion, it may have made antibodies that can harm the baby's red cells. So a woman with a negative group should tell her doctor as soon as she is pregnant, and also if she has a miscarriage. An anti-D injection at the right time helps prevent this.
+
+The blood group does not show whether either of you carries thalassemia, sickle cell or HbE. For that, both of you need the carrier test.
+
 # Sources
 
 - NHS: Thalassaemia carriers | https://www.nhs.uk/conditions/thalassaemia/carriers/
@@ -84,3 +92,4 @@ Before is best. If the date is already fixed, still go, ideally before a pregnan
 - National Heart, Lung, and Blood Institute: Sickle cell disease causes and risk factors | https://www.nhlbi.nih.gov/health/sickle-cell-disease/causes
 - Thalassaemia International Federation: Guidelines for the Management of Transfusion Dependent Thalassaemia, 4th edition (2021) | https://thalassaemia.org.cy/wp-content/uploads/2021/06/GUIDELINE-4th-SINGLE-PAGE.pdf
 - NHS: Genetic and genomic testing | https://www.nhs.uk/conditions/genetic-and-genomic-testing/
+- NHS: Haemolytic disease of the fetus and newborn | https://www.nhs.uk/conditions/rhesus-disease/

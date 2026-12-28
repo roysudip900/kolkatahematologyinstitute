@@ -94,6 +94,12 @@
 
 ট্যাবলেটের সঙ্গে বা পরে এক গ্লাস কমলালেবুর রস খেলে শরীর আয়রনটা আরও ভালো টেনে নিতে পারে। পাতি লেবুতেও কমলালেবুর মতো ভিটামিন সি আছে, তাই খাবারে একটু পাতি লেবু চিপে নিলেও সাহায্য হতে পারে। ট্যাবলেট আর চা, কফি বা দুধের মাঝে সময়ের ফাঁক রাখুন। কীভাবে খেলে সবচেয়ে ভালো, ডাক্তারবাবু বা ফার্মাসিস্ট বলে দেবেন।
 
+## অঙ্গনওয়াড়ি বা স্বাস্থ্যকেন্দ্র থেকে কৃমির ওষুধ দিচ্ছে। এটা কি অ্যানিমিয়ার জন্য দরকার?
+
+কাজে লাগতে পারে। কিছু কৃমি অন্ত্রে থাকে, সেখান থেকে অল্প অল্প রক্ত বেরোয়, আর শরীর আয়রনও কম টানতে পারে। তাই আমাদের দেশের সরকারি অ্যানিমিয়া কর্মসূচিতে বাচ্চা, কিশোর-কিশোরী আর মহিলাদের আয়রনের সঙ্গে কৃমির ওষুধও দেওয়া হয়। কৃমি কমলে আয়রন ট্যাবলেটে আরও ভালো কাজ হয়।
+
+যে আয়রন শরীর থেকে বেরিয়ে গেছে, কৃমির ওষুধে তা ফিরে আসে না। তাই যে আয়রন খেতে দেওয়া হয়েছে, সেটা খেয়ে যান। আপনি গর্ভবতী হলে, বা হতে পারেন মনে হলে, স্বাস্থ্যকর্মীকে আগে জানান, কারণ গর্ভাবস্থার প্রথম কয়েক মাসে কৃমির ওষুধ দেওয়া হয় না। পরিষ্কার জল, শৌচাগার ব্যবহার, হাত ধোয়া আর বাইরে চটি পরে হাঁটলে কৃমি সহজে ফিরে আসে না।
+
 # তথ্যসূত্র
 
 - NHS: Iron deficiency anaemia | https://www.nhs.uk/conditions/iron-deficiency-anaemia/
@@ -101,3 +107,4 @@
 - World Health Organization: Anaemia | https://www.who.int/news-room/fact-sheets/detail/anaemia
 - NHS: Side effects of ferrous sulfate | https://www.nhs.uk/medicines/ferrous-sulfate/side-effects-of-ferrous-sulfate/
 - Ministry of Health and Family Welfare: Anemia Mukt Bharat Abhiyaan Operational Guidelines (2026) | https://nhm.gov.in/New-Update-2025-26/Nutrition/AMB-guidelines/AMB-Abhiyaan-Guidelines.pdf
+- World Health Organization: Soil-transmitted helminth infections | https://www.who.int/news-room/fact-sheets/detail/soil-transmitted-helminth-infections
