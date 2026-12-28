@@ -2,7 +2,7 @@
 
 The nurse asked what medicines she took, and she said none.
 
-She is fifty and runs a saree shop in Bolpur. Tomorrow she has an operation for gallstones. She takes no daily tablets, and she is proud of that. Only when she is folding her clothes in the ward does she mention the garlic capsules and the fish oil. They are food, after all. The nurse picks up her pen again.
+She is fifty and runs a saree shop in Bolpur. Tomorrow she has an operation for gallstones. She takes no daily tablets, and she is proud of that. Only when she is folding her clothes in the ward does she mention the garlic capsules and the fish oil. To her they are food, so it had not crossed her mind. The nurse picks up her pen again.
 
 In Howrah, a retired school caretaker of sixty-nine takes a blood thinner, apixaban, because of a clot in his lung. His son in Dubai has sent a box: fish oil, flaxseed oil, coenzyme Q10. "Good for your age, Baba." Within a few weeks there are bruises on both arms, and one on his thigh as big as a saucer.
 
@@ -12,7 +12,7 @@ She wants to know why something from the kitchen matters in an operating theatre
 
 When you are cut, tiny cells called platelets rush in and stick together to plug the gap. Then the clotting proteins make the plug firm. Some supplements may make platelets a little less sticky. In a healthy person that seldom shows. It can show if a medicine is already slowing the blood down, if platelets are few, or during an operation.
 
-These capsules are sold with many promises. Here we look only at the blood.
+People take these capsules for many reasons. Here we look only at the blood.
 
 [figure: supp-platelets]
 
@@ -30,9 +30,9 @@ Garlic in cooking and a strong garlic capsule are two different things, and the 
 
 This one may push the other way. Laboratory work suggests that the body may clear warfarin faster, so the blood thinner could become weaker. The US centre that studies such products also says that it may not suit some cancer treatments. If you take warfarin or acenocoumarol, or are having treatment for cancer, ask first.
 
-# Nothing here replaces a blood thinner
+# Please do not stop a blood thinner on your own
 
-Garlic, fish oil and flaxseed oil cannot do the work of the medicine that keeps you from having a clot. If you stop the medicine and take capsules in its place, a clot can form. Never stop a blood thinner, aspirin or clopidogrel on your own, even before an operation. The doctors will tell you what to stop, and when.
+You may have heard that garlic or fish oil thins the blood. Even so, garlic, fish oil and flaxseed oil cannot do the work of the medicine that keeps you from having a clot. If you stop the medicine and take capsules in its place, a clot can form. Never stop a blood thinner, aspirin or clopidogrel on your own, even before an operation. The doctors will tell you what to stop, and when.
 
 [figure: supp-bleed-ask]
 
@@ -57,7 +57,7 @@ The caretaker goes to the hospital the day he sees the big bruise, and takes the
 - Could it have caused these bruises?
 - Should my platelets, kidneys or INR be checked?
 - Which capsules should I leave out before the operation, and from when?
-- Do I need any of these at all?
+- Can I go on taking these?
 - Is coenzyme Q10 safe during my cancer treatment?
 
 # Common questions

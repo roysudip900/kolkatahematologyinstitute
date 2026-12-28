@@ -2,7 +2,7 @@
 
 He had taken zinc every morning since the pandemic, and never thought of it as a medicine.
 
-He is seventy-one, a retired bank clerk in Chinsurah. A cousin told him it was good for immunity. Later he added a multivitamin, which has zinc in it too. This winter he is pale and slow on the stairs. His report shows low hemoglobin and low white cells, a doctor has mentioned a bone marrow test, and nobody in the house is sleeping well.
+He is seventy-one, a retired bank clerk in Chinsurah. A cousin told him it was good for immunity. Later he added a multivitamin, which also has zinc. This winter he is pale and slow on the stairs. His report shows low hemoglobin and low white cells, a doctor has mentioned a bone marrow test, and nobody in the house is sleeping well.
 
 In Siliguri, a mother is buying vitamin C for her son before the cold weather. He is nine and has G6PD deficiency, which means some medicines can break his red cells. The list of what he must avoid is stuck to the fridge. A neighbour says a big dose every day will see him through the winter. She reads the list twice, and vitamin C is not on it.
 
@@ -10,11 +10,11 @@ His family wants to know what is happening to his blood. She wants to know wheth
 
 # Does everyone need a multivitamin?
 
-No. Rice, dal, fish, eggs, vegetables and fruit between them give most people the vitamins they need. If a blood test shows a shortage, or illness keeps you from eating, your doctor may advise a supplement.
+Many people take one every day, hoping to stay well. Not everyone needs one. Rice, dal, fish, eggs, vegetables and fruit between them give most people the vitamins they need. If a blood test shows a shortage, or illness keeps you from eating, your doctor may advise a supplement.
 
 Vegetarians can run short of iron, and of vitamin B12 if they take little milk or egg, so ask whether you need a test. If you are pregnant or hoping to be, your doctor will tell you which supplements to take, folic acid among them.
 
-A multivitamin does not treat anaemia. If your hemoglobin is low, find out why first.
+If your hemoglobin is low, find out why first. A multivitamin cannot show the reason.
 
 # Zinc can shut copper out
 
@@ -22,7 +22,7 @@ The body needs a little zinc and a little copper. When a lot of zinc comes in, t
 
 This is uncommon and easy to miss. A review of 37 reported patients found that it was often taken at first for a marrow disease called MDS. Most had been taking zinc supplements, for weeks or for years. In most of them the blood recovered once the zinc was stopped and copper was given. The nerves were slower to heal, and some did not heal fully.
 
-If a doctor has given your child zinc for loose motions, finish the course as you were told. If a doctor prescribed zinc for you for any other reason, do not stop it. Ask whether your copper should be checked.
+If a doctor has given your child zinc for loose motions, finish the course as told. If a doctor prescribed zinc for another reason, do not stop it. Ask whether your copper should be checked.
 
 [figure: supp-zinc]
 
@@ -76,11 +76,11 @@ The mother rings her son's doctor with the vitamin C in her hand. The doctor tel
 
 ## Will a multivitamin raise my hemoglobin?
 
-Only if you happen to be short of something in it. A low hemoglobin can also come from bleeding, thalassemia, a long illness or the marrow, and no multivitamin will show you which.
+That depends on why it is low. A shortage of iron, B12 or folic acid needs its own treatment. A low hemoglobin can also come from bleeding, thalassemia, a long illness or the marrow, so ask your doctor which it is.
 
 ## Can my child with G6PD deficiency eat fruit?
 
-The reports are about vitamin C given as a medicine or a supplement, mostly in high doses. Fruit in ordinary meals is a different matter. For food and medicines, follow the list your child's doctor gave you, and ask if something is not on it.
+The reports are about vitamin C given as a medicine or a supplement, mostly in high doses. Fruit in ordinary meals is different. For food and medicines, follow the list your child's doctor gave you, and ask if something is not on it.
 
 ## I chose the zinc myself. What do I do now?
 

@@ -4,13 +4,13 @@ The packets are small, folded from white paper, and they live in the drawer with
 
 He is forty-four and runs a cloth shop in Siliguri. For two months a dull cramp in his belly has come and gone. He is constipated, tired and pale. The scan was clean, and so was the camera test of the stomach. His hemoglobin is low, and iron tablets have not moved it. Nobody has asked about the grey powder in the packets, and he has not brought it up.
 
-In Balurghat, a young woman is four months pregnant. Her doctor has given her iron tablets, which upset her stomach. Her grandmother has sent her lauha bhasma, made from iron, and says it is the same thing and kinder.
+In Balurghat, a young woman is four months pregnant. Her doctor has given her iron tablets, which upset her stomach. Her grandmother has sent her lauha bhasma, made from iron, and says it has iron too, and hopes it will be gentler on the stomach.
 
 He wants a name for the pain. She wants to know if she can change one iron for the other.
 
 # What bhasma is
 
-Bhasma is a fine ash. It is made by heating a metal or mineral again and again with plant juices. Some are made from iron, others from copper, mercury, lead or other minerals. Medicines made with metals or minerals are also called rasa medicines, or rasaushadhi.
+Bhasma is a fine ash that people take as a medicine. In some families it has been used for a long time. It is made by heating a metal or mineral again and again with plant juices. Some are made from iron, others from copper, mercury, lead or other minerals. Medicines made with metals or minerals are also called rasa medicines, or rasaushadhi.
 
 This chapter is about some preparations that contain metals, not about Ayurveda as a whole. Many Ayurvedic medicines are made only from plants. Show your doctor and your Ayurvedic practitioner everything you take, the plant medicines too.
 
@@ -32,7 +32,7 @@ These reports come from people who were already ill, so they cannot tell how oft
 
 # What a label can tell you
 
-The government's Drugs Rules have a list of poisonous substances for the Ayurvedic, Siddha and Unani systems of medicine. In the copy we read, which runs to 31 December 2016, mercury, cinnabar, arsenic and copper sulphate are on it. In that copy, a medicine for internal use made from any of them must carry the words "Caution: To be taken under medical supervision", in English and in Hindi. The rules may have changed since. Look for that line, and for the full list of what is inside. We did not find lead on the government's list of poisonous substances. So a label without the line does not mean there is no lead. Only a test can show that. If a packet has no label at all, take the packet itself to your doctor.
+Look for two things on the packet. One is the full list of what is inside. The other is a line of caution, such as "Caution: To be taken under medical supervision". Some of these medicines contain mercury or arsenic, so if you see that line, show it to your doctor and ask who will supervise you. A packet without the line may still have lead in it, and only a test can show that. If a packet has no label at all, take the packet itself to your doctor.
 
 [figure: supp-metal-ask]
 
@@ -44,7 +44,7 @@ Lauha and mandura bhasma are made from iron. Nobody can tell by looking at a pow
 
 At his next visit a young doctor asks the shopkeeper one more question: what else do you take? He goes home and brings the packets. His blood is tested for lead, and it is high. The powder is stopped, and he is given a medicine that carries lead out of the body. Over the next months the cramps go, and his colour comes back. His Ayurvedic practitioner is told as well.
 
-The young woman shows her doctor the jar. The doctor asks her to keep it aside, changes her to an iron tablet that suits her stomach better, and tests her blood for lead to be sure. It is all right. Her grandmother knows now that she is taking her iron.
+The young woman shows her doctor the jar. The doctor asks her to keep it aside, changes her to an iron tablet that suits her stomach better, and tests her blood for lead to be sure. It is all right. Her grandmother is glad that she is taking her iron.
 
 # Go to a hospital now if
 
@@ -74,7 +74,7 @@ Do not panic. Take the packet to your doctor this week, and sooner if you are pr
 
 ## Does a normal hemoglobin mean there is no lead?
 
-No. A hemoglobin test does not look for lead. Only a blood lead test can show it.
+Hemoglobin cannot tell you that. The test does not look for lead. Only a blood lead test can show it.
 
 ## Can the lead be taken out?
 
@@ -86,4 +86,3 @@ Often, yes. First the source has to stop. Then the doctor decides whether a medi
 - Clinical Toxicology (2017): lead and unexplained belly pain in Ludhiana | https://pubmed.ncbi.nlm.nih.gov/27957879/
 - Journal of Medical Toxicology (2014): three people with arsenic poisoning in Chandigarh | https://pubmed.ncbi.nlm.nih.gov/24696169/
 - NCCIH, NIH: Ayurvedic medicine, in depth | https://www.nccih.nih.gov/health/ayurvedic-medicine-in-depth
-- India Code: Drugs and Cosmetics Rules, 1945, Schedule E(1) and rule 161 | https://indiacode.gov.in/handle/123456789/507619
