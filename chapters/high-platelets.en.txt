@@ -2,17 +2,17 @@
 
 She went in for tiredness and came home with a new word to worry about.
 
-She is thirty-one and works at the billing counter of a shop in Behala. For months she has had to stop for breath on the stairs, and she blamed the long hours on her feet. A blood test showed low hemoglobin and high platelets. On the bus home she looked that up, and two lines below the word thrombocytosis the phone said cancer.
+She is thirty-one and works at the billing counter of a shop in Behala. For months she has had to stop for breath on the stairs, and she blamed the long hours on her feet. A blood test showed low hemoglobin and high platelets. On the bus home she looked up the platelets, and two lines below the word thrombocytosis the phone said cancer.
 
 In Ranaghat, a tailor of sixty-three has high platelets for the second time this year. He has had headaches since the Pujas, and by evening his palms turn red and burn, so he holds them against a cold steel glass. A customer said so many platelets make the blood thick, and told him to take aspirin. He has bought a strip, and it sits unopened in his shirt pocket.
 
-She wants to know if it is cancer. He wants to know if he should start the tablets.
+She wants to know if it is cancer. He wants to know whether to start the tablets.
 
 # Two ways to have too many
 
 Platelets are tiny blood cells made in the bone marrow, the soft tissue inside the bones. When you cut yourself, they stick together and plug the gap.
 
-A count can go up in two ways. Something else, such as low iron, pushes the marrow to make more. Or the marrow itself has changed and makes too many. The first is more common.
+Something in the body, such as low iron, can push the marrow to make more. Or the marrow itself has changed and makes too many. The first is more common.
 
 [figure: plt-two]
 
@@ -64,9 +64,9 @@ If no cause turns up, a hematologist may test for a gene change such as JAK2, an
 
 # How the stories go on
 
-Her doctor confirms that her iron is low and asks about her periods. They have been heavy for over a year, and she had never thought to mention it. She gets iron tablets and an appointment about the bleeding.
+Her doctor confirms that her iron is low and asks about her periods. They have been heavy for over a year, but she never mentioned it. She gets iron tablets, an appointment about the bleeding, and a date to repeat the blood test.
 
-The tailor shows the strip to his doctor before opening it, and the doctor sends him to a hematologist. The tests find a JAK2 change, and a bone marrow test confirms ET. The hematologist chooses his medicines, and he will need check-ups for years. His son has learnt the signs below.
+The tailor shows the strip to his doctor before opening it, and the doctor sends him to a hematologist. The tests find a JAK2 change, and a bone marrow test confirms ET. The hematologist chooses his medicines, and he will need check-ups for years. His son learns the signs below.
 
 # Go to a hospital now if
 
@@ -94,7 +94,7 @@ Most of the time it is not. But ET is a slow-growing blood cancer, and some othe
 
 ## What is the difference between thrombocytosis and thrombocythaemia?
 
-Thrombocytosis usually means that something else, such as low iron, has raised the platelets. Thrombocythaemia means the marrow is making too many by itself.
+Thrombocytosis usually means something else, such as low iron, has raised the platelets. Thrombocythaemia means the marrow is making too many by itself.
 
 ## Can high platelets cause a blood clot?
 
