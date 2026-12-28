@@ -63,11 +63,11 @@ The supervisor's tests show polycythaemia vera. He has venesection at the hospit
 
 The woman's tests show ET. The hematologist plans her treatment and talks to her surgeon about the operation. She learns which signs mean the hospital.
 
-# Go to a hospital the same day if
+# Go to a hospital now if
 
 - pain, swelling, redness or warmth in one leg
-- sudden breathlessness, chest pain, or coughing up blood. Go at once.
-- a face that droops, an arm or leg that goes weak, or speech that is slurred, which may be a stroke. Go at once.
+- sudden breathlessness, chest pain, or coughing up blood
+- a face that droops, an arm or leg that goes weak, or speech that is slurred, which may be a stroke
 - bleeding that does not stop
 
 # Take these questions to your doctor
