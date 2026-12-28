@@ -742,7 +742,7 @@ function find(){
      the "In short" box and all the text of the page, also similar words. Pages with all the typed words come first,
      then pages with some of them. */
   /* The pages say ফোলা (Dr. Roy, 2026-12-28); a reader who types ডেলা gets the same results. */
-  var terms=norm(raw).split(' ').filter(function(w){return w.length>1;}).map(function(w){return w==='ডেলা'?'ফোলা':w;}),l=root.getAttribute('data-lang')||'bn',hits=[];
+  var terms=(' '+norm(raw)+' ').replace(/ ডেলা(টা)? /g,' গ্রন্থি ফোলা ').split(' ').filter(function(w){return w.length>1;}),l=root.getAttribute('data-lang')||'bn',hits=[];
   if(!terms.length)return;
   var mw=terms.map(function(t){var m={},st=stem(t),k,w;
     for(k in V){w=0;if(k.indexOf(t)===0)w=1;else if(SK[k]===st||(st.length>=4&&k.indexOf(st)===0))w=.8;else if(t.length>=5&&lev1(t,k))w=.5;if(w)m[k]=w;}
