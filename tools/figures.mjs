@@ -1839,6 +1839,32 @@ const FIG = {
         body),
     };
   },
+  // Donating stem cells: blood leaves the donor along the top tube, the machine keeps the stem cells (amber) in a bag,
+  // and the rest goes back along the bottom tube. No needles, no numbers.
+  'donor-loop'(l) {
+    const t = l === 'bn'
+      ? { d: 'দাতা', m: 'মেশিন', b: 'স্টেম সেল', o: 'রক্ত মেশিনে যায়', r: 'বাকি রক্ত ফিরে আসে', cap: 'দাতার রক্ত মেশিনে যায়। মেশিন স্টেম সেলগুলো (কমলা) আলাদা করে ব্যাগে রাখে, আর বাকি রক্ত শরীরে ফিরিয়ে দেয়।' }
+      : { d: 'Donor', m: 'Machine', b: 'Stem cells', o: 'blood goes out', r: 'the rest comes back', cap: 'Blood goes from the donor to the machine. The machine keeps the stem cells (orange) in a bag and returns the rest of the blood to the donor.' };
+    const stem = `<circle r="7" fill="${C.amber}"/><circle r="3" fill="#9A5A0C"/>`;
+    const lane = (y, cls, kinds) => `<rect x="84" y="${y - 13}" width="132" height="26" rx="13" fill="${C.vessel}"/>` +
+      kinds.map((k, i) => `<g transform="translate(92,${y})"><g class="${cls}" style="transform:translateX(${12 + i * 23}px);animation-delay:-${(6 / kinds.length * i).toFixed(2)}s">${k ? stem : cell(7.5, false)}</g></g>`).join('');
+    return {
+      cap: t.cap,
+      svg: svg('dl', 360, 200, t.cap,
+        '.dl-o{animation:dlo 6s linear infinite}.dl-r{animation:dlr 6s linear infinite}.dl-k{animation:dlk 3s ease-in infinite}' +
+        '@keyframes dlo{0%{transform:translateX(0);opacity:0}10%,88%{opacity:1}100%{transform:translateX(118px);opacity:0}}' +
+        '@keyframes dlr{0%{transform:translateX(118px);opacity:0}10%,88%{opacity:1}100%{transform:translateX(0);opacity:0}}' +
+        '@keyframes dlk{0%{transform:translateX(-26px);opacity:0}25%{opacity:1}100%{transform:translateX(0)}}',
+        person(46, 100, 1.7) + T(46, 158, t.d, { size: 13, w: 700 }) +
+        lane(72, 'dl-o', [0, 1, 0, 0, 1]) + lane(130, 'dl-r', [0, 0, 0, 0, 0]) +
+        T(150, 46, t.o, { size: 12.5, fill: C.muted }) + T(150, 164, t.r, { size: 12.5, fill: C.muted }) +
+        `<rect x="212" y="44" width="62" height="112" rx="14" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="243" cy="84" r="17" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M243 73a11 11 0 1 1-10 6" fill="none" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/><rect x="226" y="116" width="34" height="8" rx="4" fill="${C.mintLine}"/><rect x="226" y="130" width="22" height="8" rx="4" fill="${C.mintLine}"/>` +
+        T(243, 178, t.m, { size: 13, w: 700 }) + `<path d="M274 100h20" stroke="${C.teal2}" stroke-width="3"/>` +
+        `<path d="M300 66h40a6 6 0 0 1 6 6v52a14 14 0 0 1-14 14h-24a14 14 0 0 1-14-14V72a6 6 0 0 1 6-6z" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><path d="M314 66v-8h12v8" fill="none" stroke="${C.amber}" stroke-width="2"/>` +
+        [[309, 122], [325, 125], [334, 110], [316, 108]].map(([x, y]) => `<g transform="translate(${x},${y})">${stem}</g>`).join('') +
+        `<g transform="translate(312,92)"><g class="dl-k">${stem}</g></g>` + T(318, 158, t.b, { size: 12.5, w: 700, fill: '#9A5A0C' })),
+    };
+  },
   // Transfusion: a drip bag on a stand with a line to an arm. Three checks light up in turn beside it: the blood
   // sample that matches the group, the signature, and pulse, temperature and blood pressure. No numbers.
   'transfusion-steps'(l) {
@@ -2514,6 +2540,15 @@ const yAt = (pts, x) => {
   }
   return pts[pts.length - 1][1];
 };
+
+// One tap list ('tr wg'): a tile per item, each opening what is good to know and what to ask.
+const pickList = (t, icon) => ({
+  cap: t.cap, cls: 'tr wg',
+  html: `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="tr-tabs">` +
+    t.p.map((x, i) => `<button type="button" class="tr-b" aria-pressed="false" data-i="${i}"><svg viewBox="0 0 52 52" aria-hidden="true">${icon[i]}</svg><span>${esc(x[0])}</span></button>`).join('') +
+    `</div><div class="tr-out" aria-live="polite"><p class="tr-pick">${esc(t.pick)}</p>` +
+    t.p.map((x, i) => `<div class="tr-p" data-i="${i}" hidden><dl><dt>${esc(t.rows[0])}</dt><dd>${esc(x[1])}</dd><dt>${esc(t.rows[1])}</dt><dd>${esc(x[2])}</dd></dl></div>`).join('') + '</div>',
+});
 
 const TRY = {
   // Anaemia, heart and nerves: a slider lowers the hemoglobin; red cells thin out and the heart speeds up.
@@ -4695,6 +4730,34 @@ const TRY = {
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="tr-tabs">${tabs}</div>` +
       `<div class="tr-out" aria-live="polite"><p class="tr-pick">${esc(t.pick)}</p>${panels}</div>`;
     return { cap: t.cap, cls: 'tr wg', html };
+  },
+  // Donor: tap the worry; each says what the chapter says and one thing to ask. Never says whether to donate.
+  'donor-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'কোনটা নিয়ে ভাবছেন?', sub: 'যেটা মেলে, তাতে চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['জেনে রাখুন', 'টিমকে জিজ্ঞেস করুন'],
+          p: [['সুচ', 'কোষ প্রায় সবসময় রক্ত থেকেই নেওয়া হয়, শিরদাঁড়া থেকে নয়। সুচে ভয় থাকলে আগেই জানান, এ ভয় অনেক দাতারই থাকে।', 'কতবার সুচ ফোটাতে হবে?'],
+            ['ব্যথা', 'ইনজেকশনের দিনগুলোয় হাড়ে ব্যথা প্রায়ই হয়। চেপে না রেখে জানান।', 'আমার জন্য কোন ব্যথার ওষুধ নিরাপদ?'],
+            ['কাজ আর খরচ', 'কয়েক দিন ছুটি লাগতে পারে। দিন ঠিক হওয়ার আগেই খরচের কথা বলে নিন।', 'আমার পরীক্ষা আর যাতায়াতের খরচ কে দেবে?'],
+            ['দাতা আমার সন্তান', 'বাবা-মা সম্মতি দেন, তবে সন্তানের কথাও শুনতে হয়, আত্মীয়দের সামনে নয়।', 'ও কি একা ডাক্তারবাবুর সঙ্গে কথা বলতে পারে?'],
+            ['মন ঠিক করতে পারছি না', 'মিলে যাওয়া মানে কথা দেওয়া নয়। টিমকে আড়ালে আর তাড়াতাড়ি জানান।', 'ভাবার জন্য কত দিন সময় আছে?'],
+            ['যদি কাজ না করে', 'ট্রান্সপ্লান্ট নানা কারণে কাজ না করতে পারে। তাতে দাতার দোষ নেই।', 'আমি কি কাউন্সেলরের সঙ্গে কথা বলতে পারি?']],
+          cap: 'ইনজেকশনের সময় বা কোষ দেওয়ার পর পেটের উপরের বাঁ দিকে হঠাৎ জোরে ব্যথা, শ্বাসকষ্ট বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+      : { h: 'What is on your mind?', sub: 'Tap the one that sounds like you.', pick: 'Choose one above.', rows: ['Good to know', 'Ask the team'],
+          p: [['Needles', 'The cells almost always come from the blood, never from the backbone. If needles frighten you, say so early. Many donors feel the same.', 'How many times will I need a needle?'],
+            ['Pain', 'Bone pain is common on the days of the injections. Do not keep it to yourself.', 'Which pain medicine is safe for me?'],
+            ['Work and money', 'You may need some days off. Talk about costs before the dates are fixed.', 'Who pays for my tests and travel?'],
+            ['My child is the donor', 'Parents give consent, but the child needs to be heard too, and not in front of relatives.', 'Can my child talk to a doctor alone?'],
+            ['I am not sure', 'Being a match is not a promise. Tell the team privately, and early.', 'How long do I have to think?'],
+            ['What if it fails', 'A transplant can fail for many reasons. None of them is the fault of the donor.', 'Can I talk to a counsellor?']],
+          cap: 'During the injections or after donating, go to a hospital now for sudden severe pain in the upper left side of the belly, trouble breathing or chest pain.' };
+    return pickList(t, [
+      `<g transform="rotate(-35 26 26)"><rect x="7" y="18" width="38" height="16" rx="8" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><rect x="19" y="18" width="14" height="16" fill="#fff" stroke="${C.amber}" stroke-width="2"/></g>`,
+      `<path d="M15 14a5 5 0 0 1 8-3 5 5 0 0 1 3 8l8 8a5 5 0 0 1 8 3 5 5 0 0 1-5 5 5 5 0 0 1-8 3 5 5 0 0 1-3-8l-8-8a5 5 0 0 1-8-3 5 5 0 0 1 5-5z" transform="translate(-1.500,2)" fill="#fff" stroke="${C.red}" stroke-width="2"/><path d="M39 9l3-4M43 14l5-2M34 7l-1-5" stroke="${C.red}" stroke-width="2.2" stroke-linecap="round"/>`,
+      `<rect x="8" y="18" width="36" height="24" rx="4" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2"/><path d="M20 18v-5h12v5M8 28h36" fill="none" stroke="${C.amber}" stroke-width="2"/><rect x="23" y="25" width="6" height="6" rx="1.5" fill="${C.amber}"/>`,
+      person(20, 26, 0.95) + person(39, 33, 0.62),
+      `<path d="M26 44V30M26 30L14 16M26 30l12-14" fill="none" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round"/><path d="M13 23v-8h8M39 23v-8h-8" fill="none" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`,
+      `<path d="M8 14h24a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H20l-7 6v-6H8a0 0 0 0 1 0 0z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2" stroke-linejoin="round"/><path d="M40 22h4v16h-4v5l-6-5h-8" fill="none" stroke="${C.muted}" stroke-width="2" stroke-linejoin="round"/>`,
+    ]);
   },
   // Blood report (CBC): tap a line on the report to see what it measures and what to ask the doctor.
   'cbc-reader'(l) {
