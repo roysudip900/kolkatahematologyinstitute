@@ -5092,7 +5092,7 @@ const TRY = {
             ["G6PD deficiency", "High doses of vitamin C can break red cells, above all through a drip.", "Which vitamins are safe for me?"],
             ["Thalassemia", "Vitamin C lets more iron into the body, and there may be too much already.", "May I take vitamin C at all?"],
             ["I take warfarin", "Vitamin K inside a multivitamin can change the INR.", "When should my INR be checked if I start this?"],
-            ["Having chemotherapy", "Do not start iron, B12 or vitamins A, C or E on your own.", "Which should I leave out during treatment?"],
+            ["On chemo", "Do not start iron, B12 or vitamins A, C or E on your own.", "Which should I leave out during treatment?"],
             ["Pregnant", "Too much vitamin A can harm the baby. Read the label.", "Does this multivitamin contain vitamin A?"]],
           cap: "If urine turns dark like tea, the eyes turn yellow, or you suddenly look very pale, go to a hospital now." };
     return pickList(t, [SI.tab, SI.oil, SI.drop, SI.cap, SI.drip, SI.preg]);
