@@ -55,7 +55,7 @@ The student's marrow test shows aplastic anaemia. The hematologist tells her it 
 
 The farmer's marrow test also shows aplastic anaemia. He starts treatment, his son takes over the spraying with a mask and gloves, and he learns which signs mean the hospital.
 
-# Go to a hospital the same day if
+# Go to a hospital now if
 
 - a fever or shivering, above all during treatment
 - bleeding that does not stop, or blood in vomit, urine or stools

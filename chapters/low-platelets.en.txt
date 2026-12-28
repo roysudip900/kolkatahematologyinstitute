@@ -1,4 +1,4 @@
-> A low platelet count means the blood has fewer of the tiny cells that help stop bleeding. A mild drop often causes no trouble and is found by chance, but the cause still needs a doctor, and bleeding that will not stop needs a hospital the same day.
+> A low platelet count means the blood has fewer of the tiny cells that help stop bleeding. A mild drop often causes no trouble and is found by chance, but the cause still needs a doctor, and bleeding that will not stop needs a hospital now.
 
 The report had one line printed in bold, with a small L beside it: platelets.
 
@@ -68,7 +68,7 @@ The man shows the report to a hematologist. The repeat count is a little low but
 
 The boy's count is very low, and the doctor thinks it is ITP after his cold. He has no bleeding apart from the spots, so for now he is watched closely, kept away from rough games, and his mother knows exactly when to bring him in.
 
-# Go to a hospital the same day if
+# Go to a hospital now if
 
 - bleeding that does not stop after pressing on it firmly
 - blood in vomit, black or bloody stool, or blood in urine

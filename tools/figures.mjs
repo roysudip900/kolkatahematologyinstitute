@@ -2861,14 +2861,14 @@ const TRY = {
           s: ['হিমোগ্লোবিন স্বাভাবিক। অনেক লোহিত কণিকা অক্সিজেন বয়ে নিয়ে যায়, হৃৎপিণ্ড চলে নিজের সহজ তালে।',
             'একটু কম। প্রতিটা ধুকপুকে অক্সিজেন কম যায়, তাই হৃৎপিণ্ড একটু তাড়াতাড়ি চলে।',
             'কম। সিঁড়ি ভাঙলেই বুক ধড়ফড় করে, অল্প পরিশ্রমেই হাঁফ ধরে।',
-            'খুব কম। বসে থাকলেও বুক ধড়ফড়, বসে থাকলেও শ্বাসকষ্ট। সেদিনই হাসপাতালে যান।'],
+            'খুব কম। বসে থাকলেও বুক ধড়ফড়, বসে থাকলেও শ্বাসকষ্ট। এখনই হাসপাতালে যান।'],
           v: ['স্বাভাবিক', 'একটু কম', 'কম', 'খুব কম'],
           cap: 'স্লাইডার সরিয়ে হিমোগ্লোবিন কমান, আর হৃৎপিণ্ডটা দেখুন। লোহিত কণিকা কম থাকলে শরীরের দরকারি অক্সিজেন পৌঁছাতে হৃৎপিণ্ডকে তাড়াতাড়ি চলতে হয়। ছবিতে কোনো আসল মাপ নেই।' }
       : { lbl: 'Move the slider: hemoglobin', lo: 'Normal', hi: 'Very low', blood: 'blood', heart: 'heart',
           s: ['Normal hemoglobin. Plenty of red cells carry the oxygen, and the heart keeps an easy pace.',
             'A little low. Each beat carries less oxygen, so the heart beats a little faster.',
             'Low. The heart pounds on the stairs, and you get breathless on small effort.',
-            'Very low. The heart races and you are breathless even sitting still. Go to a hospital the same day.'],
+            'Very low. The heart races and you are breathless even sitting still. Go to a hospital now.'],
           v: ['Normal', 'A little low', 'Low', 'Very low'],
           cap: 'Slide to lower the hemoglobin and watch the heart. With fewer red cells, the heart has to beat faster to deliver the oxygen the body needs. The drawing has no real numbers.' };
     const S = [[8, 1.15, 6], [6, 0.82, 4.6], [4, 0.6, 3.6], [2, 0.42, 2.8]].map(([n, b, f], i) => ({ n, b, f, t: t.s[i], v: t.v[i] }));
@@ -3538,12 +3538,12 @@ const TRY = {
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['clock', 'লিউকেমিয়া মানেই সঙ্গে সঙ্গে চিকিৎসা', 'সত্যি?', 'সিএলএল সাধারণত খুব ধীরে বাড়ে। অনেকের প্রথমে নিয়মিত চেকআপ হয়, দরকার হলে চিকিৎসা।'],
             ['eye', 'চিকিৎসা হচ্ছে না, মানে ডাক্তার হাল ছেড়ে দিয়েছেন', 'সত্যি?', 'নজরে রেখে অপেক্ষা একটা পরিকল্পনা। নিয়মিত পরীক্ষা হয়, আর দরকার বোঝা গেলেই চিকিৎসা শুরু হয়।'],
-            ['therm', 'সিএলএল-এ বারবার জ্বর এমনিই হয়, ডাক্তারকে বলার কিছু নেই', 'সত্যি?', 'সিএলএল-এ সংক্রমণ বেশি হয়। জ্বর হলে হেমাটোলজিস্টকে জানান, খুব জ্বর বা কাঁপুনি হলে সেদিনই হাসপাতালে যান।']],
+            ['therm', 'সিএলএল-এ বারবার জ্বর এমনিই হয়, ডাক্তারকে বলার কিছু নেই', 'সত্যি?', 'সিএলএল-এ সংক্রমণ বেশি হয়। জ্বর হলে হেমাটোলজিস্টকে জানান, খুব জ্বর বা কাঁপুনি হলে এখনই হাসপাতালে যান।']],
           cap: 'নতুন কোনো লক্ষণ হলে পরের চেকআপের জন্য বসে থাকবেন না।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['clock', 'Leukaemia always needs treatment at once', 'True?', 'CLL usually grows very slowly. Many people first have regular check-ups, and treatment when needed.'],
             ['eye', 'No treatment means the doctor has given up', 'True?', 'Watch and wait is a plan. Regular tests are done, and treatment starts as soon as it is needed.'],
-            ['therm', 'Fevers just happen with CLL, no need to tell the doctor', 'True?', 'Infections are more common with CLL. Tell the hematologist about a fever, and go to hospital the same day for a high fever or shivering.']],
+            ['therm', 'Fevers just happen with CLL, no need to tell the doctor', 'True?', 'Infections are more common with CLL. Tell the hematologist about a fever, and go to a hospital now for a high fever or shivering.']],
           cap: 'New signs do not need to wait for the next check-up.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
@@ -4144,12 +4144,12 @@ const TRY = {
           c: [['boy', 'আইটিপি হলে বাচ্চার সব খেলা বন্ধ', 'সত্যি?', 'কোন খেলা নিরাপদ, ডাক্তারকে জিজ্ঞেস করুন। গায়ে গায়ে লাগা খেলা এড়ানোই ভালো। নিজে ঠিক করে সব বন্ধ করবেন না।'],
             ['form', 'দোকানের যেকোনো ব্যথার ওষুধ চলবে', 'সত্যি?', 'কিছু ব্যথার ওষুধ রক্তপাত বাড়াতে পারে। কোনোটা খাওয়ার আগে ডাক্তারকে জিজ্ঞেস করুন।'],
             ['kin', 'প্রতিটা রিপোর্ট নিয়ে চিন্তা করা মানে দুর্বলতা', 'সত্যি?', 'দীর্ঘ অসুখে দুশ্চিন্তা হওয়া স্বাভাবিক। ডাক্তারকে বললে সাহায্য মিলতে পারে। চাইলে টেলি-মানসেও কথা বলা যায়: 14416।']],
-          cap: 'রক্ত পড়া না থামলে, বমি বা পায়খানায় রক্ত হলে, বা আঘাতের পর হঠাৎ খুব মাথাব্যথা হলে সেদিনই হাসপাতালে যান।' }
+          cap: 'রক্ত পড়া না থামলে, বমি বা পায়খানায় রক্ত হলে, বা আঘাতের পর হঠাৎ খুব মাথাব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'With ITP a child must stop all play', 'True?', 'Ask the doctor which activities are safe. Contact sports are best avoided. Do not decide on your own to stop all play.'],
             ['form', 'Any painkiller from the shop is fine', 'True?', 'Some painkillers can make bleeding worse. Ask your doctor before taking any.'],
             ['kin', 'Worrying about every report means I am weak', 'True?', 'Worry is common in a long illness. Telling the doctor can bring support. Tele-MANAS on 14416 can also listen.']],
-          cap: 'Bleeding that will not stop, blood in vomit or stool, or a sudden severe headache after a knock needs a hospital the same day.' };
+          cap: 'Bleeding that will not stop, blood in vomit or stool, or a sudden severe headache after a knock needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4348,10 +4348,10 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [["boy", "বয়স হলে হঠাৎ সব গুলিয়ে যাওয়া স্বাভাবিক", "সত্যি?", "হঠাৎ গুলিয়ে যাওয়ার অনেক কারণ থাকতে পারে, রক্তে বেশি ক্যালসিয়াম তার একটা। সেদিনই ডাক্তার দেখান।"], ["form", "রক্তে ক্যালসিয়াম বেশি মানে হাড় মজবুত", "সত্যি?", "মায়েলোমায় হাড় ক্ষয়ে ক্যালসিয়াম রক্তে চলে আসতে পারে। তাতে হাড় আরও দুর্বল হয়।"], ["kin", "মায়েলোমা কিডনির কোনো ক্ষতি করে না", "সত্যি?", "মায়েলোমার কোষের বানানো প্রোটিন আর বেশি ক্যালসিয়াম কিডনির ক্ষতি করতে পারে। ডাক্তার রক্ত আর প্রস্রাব পরীক্ষায় তা দেখেন।"]],
+          c: [["boy", "বয়স হলে হঠাৎ সব গুলিয়ে যাওয়া স্বাভাবিক", "সত্যি?", "হঠাৎ গুলিয়ে যাওয়ার অনেক কারণ থাকতে পারে, রক্তে বেশি ক্যালসিয়াম তার একটা। এখনই হাসপাতালে নিয়ে যান।"], ["form", "রক্তে ক্যালসিয়াম বেশি মানে হাড় মজবুত", "সত্যি?", "মায়েলোমায় হাড় ক্ষয়ে ক্যালসিয়াম রক্তে চলে আসতে পারে। তাতে হাড় আরও দুর্বল হয়।"], ["kin", "মায়েলোমা কিডনির কোনো ক্ষতি করে না", "সত্যি?", "মায়েলোমার কোষের বানানো প্রোটিন আর বেশি ক্যালসিয়াম কিডনির ক্ষতি করতে পারে। ডাক্তার রক্ত আর প্রস্রাব পরীক্ষায় তা দেখেন।"]],
           cap: "হঠাৎ সব গুলিয়ে গেলে, প্রস্রাব খুব কমে গেলে, বা পায়ে দুর্বলতা এলে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [["boy", "Sudden confusion is normal at an older age", "True?", "Sudden confusion can have many causes, and high calcium in the blood is one. See a doctor the same day."], ["form", "High calcium in the blood means strong bones", "True?", "In myeloma, bone wears away and its calcium can enter the blood. The bone becomes weaker."], ["kin", "Myeloma does not affect the kidneys", "True?", "Protein made by myeloma cells and high calcium can both damage the kidneys. Blood and urine tests show it."]],
+          c: [["boy", "Sudden confusion is normal at an older age", "True?", "Sudden confusion can have many causes, and high calcium in the blood is one. Go to a hospital now."], ["form", "High calcium in the blood means strong bones", "True?", "In myeloma, bone wears away and its calcium can enter the blood. The bone becomes weaker."], ["kin", "Myeloma does not affect the kidneys", "True?", "Protein made by myeloma cells and high calcium can both damage the kidneys. Blood and urine tests show it."]],
           cap: "Sudden confusion, very little urine, or sudden weakness of the legs needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
@@ -5008,14 +5008,14 @@ const TRY = {
   'iron-troubles'(l) {
     const t = l === 'bn'
       ? { h: 'ট্যাবলেট নিয়ে কী হচ্ছে?', sub: 'আপনার সঙ্গে যেটা মেলে, তাতে চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['এর মানে', 'ডাক্তারবাবুকে জিজ্ঞেস করুন'],
-          p: [['পায়খানা কালচে', 'আয়রন ট্যাবলেটে প্রায়ই পায়খানা স্বাভাবিকের চেয়ে কালচে হয়, সাধারণত চিন্তার কিছু নেই। তবে আলকাতরার মতো কালো, বা লাল, বা রক্তমাখা পায়খানা হলে সেদিনই হাসপাতালে যান।', 'আমার পায়খানার রং কি আয়রনের জন্যই?'],
+          p: [['পায়খানা কালচে', 'আয়রন ট্যাবলেটে প্রায়ই পায়খানা স্বাভাবিকের চেয়ে কালচে হয়, সাধারণত চিন্তার কিছু নেই। তবে আলকাতরার মতো কালো, বা লাল, বা রক্তমাখা পায়খানা হলে এখনই হাসপাতালে যান।', 'আমার পায়খানার রং কি আয়রনের জন্যই?'],
             ['পেট গোলায়', 'খাবারের সঙ্গে বা খাওয়ার একটু পরে খেলে কম হতে পারে। ট্যাবলেট চালিয়ে যান আর ডাক্তারবাবুকে জানান, আয়রন একরকমের নয়।', 'খাবারের সঙ্গে খাওয়া যায়, নাকি অন্য আয়রন দেওয়া যায়?'],
             ['কোষ্ঠকাঠিন্য', 'আয়রনে এটা হতে পারে। খাওয়া চালিয়ে যান, আর অসুবিধা হলে ডাক্তারবাবুকে বলুন।', 'কোষ্ঠকাঠিন্যের জন্য কী করতে পারি?'],
             ['চায়ের সঙ্গে খাই', 'চা, কফি আর দুধে শরীর আয়রন কম টেনে নেয়। এগুলো ট্যাবলেটের সময় থেকে সরিয়ে রাখুন।', 'আমার ট্যাবলেট খাওয়ার সবচেয়ে ভালো সময় কোনটা?'],
             ['হিমোগ্লোবিন বাড়ছে না', 'ডাক্তারবাবুর কাছে ফিরে যান। ট্যাবলেট বাদ পড়ছে, এখনও রক্ত বেরিয়ে যাচ্ছে, পেট খাবার থেকে আয়রন টানছে না, বা আয়রনের অভাবই নয়, এর কোনটা দেখতে হবে।', 'আমার হিমোগ্লোবিন বাড়ছে না কেন?']],
           cap: 'যা-ই হোক, বন্ধ না করে ডাক্তারবাবুকে জানান। প্রায়ই খাওয়ার নিয়মটা বদলে নেওয়া যায়।' }
       : { h: 'What is happening with your tablets?', sub: 'Tap the one that sounds like you.', pick: 'Choose one above.', rows: ['What it means', 'Ask your doctor'],
-          p: [['Dark stools', 'Iron tablets often make stools darker than usual, and that is usually nothing to worry about. Stools that are black and tar-like, or red, or have blood in them need a hospital the same day.', 'Is the colour of my stools from the iron?'],
+          p: [['Dark stools', 'Iron tablets often make stools darker than usual, and that is usually nothing to worry about. Stools that are black and tar-like, or red, or have blood in them need a hospital now.', 'Is my?'],
             ['Upset stomach', 'Taking the tablet with food, or soon after, may help. Keep taking it and tell the doctor. There is more than one kind of iron.', 'Can I take it with food, or try another kind?'],
             ['Constipation', 'Iron can cause it. Keep taking it, and tell the doctor if it troubles you.', 'What can I do about the constipation?'],
             ['Taking it with tea', 'Tea, coffee and milk make it harder for the body to take in iron. Keep them away from the tablet.', 'When is the best time for me to take the tablet?'],
@@ -5389,7 +5389,7 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'বাড়িতে কী হচ্ছে?', sub: 'আপনার সঙ্গে যেটা মেলে, তাতে চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['কী করবেন', 'জিজ্ঞেস করুন'],
           p: [['খেয়ে গা গোলায়', 'চুপচাপ বন্ধ না করে টিচার বা স্বাস্থ্যকর্মীকে জানান। প্রথম কয়েক সপ্তাহে অনেক সময় কমে আসে, আর কর্মসূচি বলে খাওয়ার পরে খেতে।', 'খাওয়ার পরে খাওয়ানো যায়?'],
-            ['পায়খানা কালচে', 'আয়রনে পায়খানা কালচে হতে পারে, কর্মসূচি বলে এটা স্বাভাবিক। আলকাতরার মতো কালো, লাল বা রক্তমাখা পায়খানা হলে সেদিনই হাসপাতালে যান।', 'এই রং কি আয়রনের জন্য?'],
+            ['পায়খানা কালচে', 'আয়রনে পায়খানা কালচে হতে পারে, কর্মসূচি বলে এটা স্বাভাবিক। আলকাতরার মতো কালো, লাল বা রক্তমাখা পায়খানা হলে এখনই হাসপাতালে যান।', 'এই রং কি আয়রনের জন্য?'],
             ['জ্বর বা পেট খারাপ', 'পরের বার খাওয়ানোর আগে স্বাস্থ্যকর্মী বা ডাক্তারবাবুকে জিজ্ঞেস করুন। অসুখের সময় কর্মসূচি নিয়মিত আয়রন বন্ধ রাখে, তখন ডাক্তার ঠিক করেন।', 'অসুখের মধ্যে আয়রন চলবে?'],
             ['টনিকও কিনেছি', 'নিজে থেকে টনিক বা বাড়তি আয়রন যোগ করবেন না। বেশি আয়রন ছোট বাচ্চার প্রাণ নিতে পারে। দুটোই ডাক্তারবাবুকে দেখান।', 'কর্মসূচির আয়রন ছাড়া আর কিছু লাগবে?'],
             ['থ্যালাসেমিয়া মেজর আছে', 'স্কুলের স্বাস্থ্য দলকে জানান। এই বাচ্চাদের কর্মসূচির নিয়মিত আয়রন দেওয়া হয় না, আয়রনের ব্যাপারে ওদের ডাক্তারবাবুই ঠিক করেন।', 'স্বাস্থ্য দলকে কী জানাব?'],
@@ -5397,7 +5397,7 @@ const TRY = {
           cap: 'যা-ই হোক, কিছু বদলানোর আগে স্বাস্থ্যকর্মী বা ডাক্তারবাবুকে জানান। হাসপাতালে যাওয়ার লক্ষণগুলো সব সময় মনে রাখুন।' }
       : { h: 'What is happening at home?', sub: 'Tap the one that sounds like yours.', pick: 'Choose one above.', rows: ['What to do', 'Ask'],
           p: [['Feels sick after it', 'Tell the teacher or the health worker instead of quietly stopping it. It often fades in the first few weeks, and the programme suggests taking it after a meal.', 'Can my child take it after a meal?'],
-            ['Stools gone dark', 'Iron can turn stools dark, and the programme says this is expected. Stools that are black and tar-like, or red, or have blood in them need a hospital the same day.', 'Is this colour from the iron?'],
+            ['Stools gone dark', 'Iron can turn stools dark, and the programme says this is expected. Stools that are black and tar-like, or red, or have blood in them need a hospital now.', 'Is this colour from the iron?'],
             ['Fever or loose motions', 'Ask the health worker or your child’s doctor before the next dose. During an illness the programme holds back its routine iron, and a doctor decides.', 'Should the iron go on while my child is ill?'],
             ['Bought a tonic too', 'Do not add a tonic or more iron on your own. Too much iron can be fatal for a small child. Show both to the doctor.', 'Does my child need anything besides the programme’s iron?'],
             ['Has thalassemia major', 'Tell the school health team. The programme does not give its routine iron to these children, and their own doctor decides about iron.', 'What should I tell the school health team?'],
