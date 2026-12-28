@@ -1,4 +1,4 @@
-> An M band means that one group of cells in the bone marrow is making a lot of one single protein, and the report alone cannot tell you whether that is cancer. Many people with an M band have MGUS, which is not cancer but needs regular check-ups because it can become cancer. A smaller number have myeloma, so show the report to a hematologist.
+> An M band means that one group of cells in the bone marrow is making a lot of one single protein, and the report alone cannot tell you whether that is cancer. Many people with an M band have MGUS, which is not cancer but needs regular check-ups because it can become cancer. A smaller number have myeloma, so show the report to your doctor, who may send you to a hematologist.
 
 The check-up was a birthday present from his son.
 
@@ -22,7 +22,7 @@ Sometimes one plasma cell multiplies into a group, and the whole group makes exa
 
 It may or may not be, and the band alone cannot settle it. Two possibilities matter most here.
 
-MGUS is short for a long name, monoclonal gammopathy of undetermined significance. There is a small amount of the protein, few of the abnormal cells, and no harm to the body. MGUS is not cancer. It is common, more so as people grow older, and it is often found by chance, as it was in the bank clerk. In most people the protein stays at the same level for years and never becomes anything worse. In some it does become cancer, and nobody can promise that it will not.
+MGUS is short for a long name, monoclonal gammopathy of undetermined significance. There is a small amount of the protein, few of the abnormal cells, and no harm to the body. MGUS is not cancer. It is common, more so as people grow older, and it is often found by chance, as it was in the bank clerk. In most people the protein stays at the same level for years and never becomes anything worse. In some it does become cancer, and in some the protein causes trouble in the kidneys, heart or nerves. Nobody can promise that it will not.
 
 Myeloma is a cancer of the plasma cells. The protein is usually only one part of the picture, along with things such as bone pain, anaemia or trouble in the kidneys. Some people with myeloma feel nothing at first, so feeling well does not rule it out.
 
@@ -42,7 +42,7 @@ Carry the whole report with you, and any older ones. An old report can show whet
 
 # If it is MGUS
 
-You do not need treatment. You do need check-ups, even if you feel well. The doctor repeats the blood tests after some months, and if they are steady the gap between visits can become longer. The important thing to see is whether the protein is rising.
+MGUS itself does not need treatment. Keep taking the medicines you have for anything else. You do need check-ups, even if you feel well. The doctor repeats the blood tests after some months, and if they are steady the gap between visits can become longer. The important thing to see is whether the protein is rising.
 
 People often stop going after two or three good reports. Keep going. Regular check-ups can find a change before it does harm.
 
@@ -58,9 +58,11 @@ The woman in Kalna has anaemia, and a scan shows damage in the bones of her back
 
 - your arms or legs suddenly turn weak or numb, or you cannot stand or walk
 - you suddenly cannot pass urine, or cannot control your urine or stool
+- you pass very little urine
 - you are suddenly confused or very drowsy
 - you have trouble breathing or chest pain
 - a sudden, severe pain starts in your back or another bone
+- you have been told you have myeloma, and you have a high fever with shivering
 
 Do not drive yourself. Take the report with you and say that it shows an M band.
 
@@ -76,15 +78,15 @@ Do not drive yourself. Take the report with you and say that it shows an M band.
 
 ## Should I repeat the test at another laboratory?
 
-See a hematologist first, with the report. The hematologist will tell you whether it needs repeating, and which other tests to do with it.
+See your doctor first, with the report. The doctor will tell you whether it needs repeating, and which other tests to do with it.
 
 ## Must I eat less protein?
 
-No. The M protein is made inside the body by plasma cells, and it does not come from dal, eggs or fish. Do not change your diet because of this report without asking your doctor.
+Not because of this report. The M protein is made inside the body by plasma cells, and it does not come from dal, eggs or fish. If a doctor has already limited your protein, keep to that.
 
 ## Can a powder, a juice or a herbal remedy remove the band?
 
-No treatment has been proven to remove MGUS or to stop it from changing. Show the doctor anything you are taking.
+No treatment has been proven to remove MGUS or to stop it from changing. Myeloma is different: it has treatment, which the hematologist plans. Show the doctor anything you are taking.
 
 ## Should my children be tested?
 

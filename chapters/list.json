@@ -833,8 +833,8 @@
   "en": "\"M band\" on a protein report (MGUS)",
   "desc_bn": "রিপোর্টে M band বা M protein এসেছে? এটা কি ক্যান্সার, এমজিইউএস কী, এরপর কোন পরীক্ষা, কতদিন চেকআপ, আর কখন এখনই হাসপাতালে যাবেন।",
   "desc_en": "Does an M band or M protein on a report mean cancer? What MGUS is, which tests come next, why check-ups go on, and when to go to a hospital now.",
-  "card_bn": "রিপোর্টে লেখা M band? খুঁজে দেখেছেন, এখন ভয় করছে? এটা কি ক্যান্সার?",
-  "card_en": "Your report says M band? You looked it up, and now you are frightened? Is it cancer?",
+  "card_bn": "রিপোর্টে লেখা M band? মোবাইলে খুঁজে দেখেছেন, এখন ভাবছেন এর মানে কী?",
+  "card_en": "Your report says M band? You looked it up on your phone, and now you wonder what it means?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EEE9FB\"/><rect x=\"13\" y=\"9\" width=\"26\" height=\"34\" rx=\"4\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M18 17h16\" stroke=\"#126158\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"23\" width=\"16\" height=\"6\" rx=\"2\" fill=\"#126158\" opacity=\".25\"/><rect x=\"18\" y=\"33\" width=\"16\" height=\"3.500\" rx=\"1.500\" fill=\"#7A5AD1\"/>"
  },
  {
