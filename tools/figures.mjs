@@ -1756,6 +1756,29 @@ const FIG = {
         ys.map(([x, d, r], i) => `<g class="ap-c" style="animation-delay:${(0.4 + i * 0.4).toFixed(1)}s">${y(x, 164 + d, r)}</g>`).join('')),
     };
   },
+  // M band: left, many different plasma cells make many proteins, a wide soft smudge; right, one group makes one protein, one sharp line.
+  'mband-lines'(l) {
+    const t = l === 'bn'
+      ? { a: 'নানা রকম প্রোটিন', b: 'একই প্রোটিন, অনেকটা', c: 'চওড়া, আবছা ছোপ', d: 'সরু দাগ: M band', cap: 'বাঁ দিকে: নানা প্লাজমা সেল নানা রকম অ্যান্টিবডি বানায়, পরীক্ষায় দেখা যায় আবছা ছোপ। ডান দিকে: একটা দলের সবাই একই প্রোটিন বানায়, দেখা যায় একটা স্পষ্ট দাগ। দাগটা দেখে ক্যান্সার কি না বলা যায় না।' }
+      : { a: 'Many kinds of protein', b: 'A lot of one protein', c: 'A wide, soft smudge', d: 'One sharp line: M band', cap: 'Left: different plasma cells make many kinds of antibody, which show as a soft smudge. Right: one group of cells all make the same protein, which shows as one sharp line. The line alone cannot tell you whether it is cancer.' };
+    const K = ['#4C74D9', C.amber, C.teal2, '#D65C9B', '#7A5AD1', '#8A6A3A'];
+    const pc = (x, y, k) => `<ellipse cx="${x}" cy="${y}" rx="13" ry="10" fill="${k}" opacity=".28"/><ellipse cx="${x}" cy="${y}" rx="13" ry="10" fill="none" stroke="${k}" stroke-width="1.8"/><circle cx="${x - 4}" cy="${y}" r="5" fill="${k}"/>`;
+    const y3 = (x, y, k, d) => `<g transform="translate(${x},${y})"><g class="mb-y" style="animation-delay:-${d}s"><path d="M0 6V0M0 0l-4.500-5M0 0l4.500-5" fill="none" stroke="${k}" stroke-width="2.600" stroke-linecap="round"/></g></g>`;
+    const P = [[34, 48], [78, 42], [122, 50], [50, 76], [98, 78], [140, 80]];
+    const side = (ox, one) => P.map(([x, y], i) => pc(ox + x, y, one ? '#7A5AD1' : K[i])).join('') + P.map(([x, y], i) => y3(ox + x, 104, one ? '#7A5AD1' : K[i], (i * 0.7).toFixed(1))).join('');
+    const strip = (x) => `<rect x="${x}" y="152" width="156" height="34" rx="6" fill="#fff" stroke="${C.line}" stroke-width="1.5"/>` + [[14, 16], [44, 6], [66, 8]].map(([a, w]) => `<rect x="${x + a}" y="157" width="${w}" height="24" rx="3" fill="${C.teal}" opacity=".32"/>`).join('');
+    return {
+      cap: t.cap,
+      svg: svg('mb', 360, 214, t.cap,
+        '.mb-y{animation:mby 4.2s ease-in infinite}@keyframes mby{0%{transform:translateY(-14px);opacity:0}25%{opacity:1}100%{transform:translateY(40px);opacity:0}}' +
+        '.mb-s{animation:mbs 6s ease-out infinite}@keyframes mbs{0%{opacity:.1}35%,100%{opacity:1}}',
+        `<defs><linearGradient id="mbg"><stop offset="0" stop-color="${C.teal}" stop-opacity="0"/><stop offset=".5" stop-color="${C.teal}" stop-opacity=".45"/><stop offset="1" stop-color="${C.teal}" stop-opacity="0"/></linearGradient></defs>` +
+        T(90, 20, t.a, { size: 13, w: 700, fill: C.teal }) + T(270, 20, t.b, { size: 13, w: 700, fill: C.teal }) +
+        side(2, false) + side(182, true) + strip(12) + strip(192) +
+        `<rect class="mb-s" x="92" y="157" width="68" height="24" fill="url(#mbg)"/><rect class="mb-s" x="302" y="155" width="5" height="28" rx="2" fill="#7A5AD1"/>` +
+        T(90, 205, t.c, { size: 12.5, w: 600 }) + T(270, 205, t.d, { size: 12.5, w: 600 })),
+    };
+  },
   // Von Willebrand: a small vessel with a gap in its wall. Top: strands of the sticky protein hold the platelets over the gap.
   // Bottom: too few strands, so the platelets slide past and red cells slip out. No numbers.
   'vwd-glue'(l) {
@@ -4804,6 +4827,39 @@ const TRY = {
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
         `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
     return { cap: t.cap, cls: 'flipset', html };
+  },
+  // M band: signs to carry to the hematologist. It never says cancer or no cancer.
+  'mband-signs'(l) {
+    const t = l === 'bn'
+      ? { h: 'রিপোর্ট নিয়ে যাওয়ার আগে', sub: 'যেগুলো আপনার আছে, সেগুলোয় চাপ দিন।',
+          g: [['ব্যথা আর হাড়', ['পিঠ, কোমর বা পাঁজরে ব্যথা, যা কমছে না', 'অল্প চোটেই হাড় ভেঙেছে']],
+            ['শরীর', ['অকারণে খুব ক্লান্ত লাগে', 'চেষ্টা ছাড়াই ওজন কমছে', 'বারবার সংক্রমণ হয়', 'সহজে কালশিটে পড়ে']],
+            ['জল আর প্রস্রাব', ['খুব জলতেষ্টা পায়', 'আগের চেয়ে বেশি প্রস্রাব হয়']]],
+          red: ['এখন এর কোনোটা হচ্ছে?', ['হঠাৎ হাত বা পা দুর্বল বা অসাড়', 'মল-মূত্র আটকাতে পারছেন না', 'হঠাৎ সব গুলিয়ে যাওয়া', 'শ্বাসকষ্ট বা বুকে ব্যথা']],
+          none: 'এখনও কিছু বাছেননি। কোনো লক্ষণ না থাকলেও রিপোর্টটা হেমাটোলজিস্টকে দেখান।',
+          many: 'আপনি {n}টা লক্ষণ বেছেছেন। এগুলো অন্য কারণেও হতে পারে, আর এই তালিকা দেখে M band কেন এসেছে, বলা যায় না। তালিকা আর রিপোর্ট নিয়ে শিগগির হেমাটোলজিস্ট দেখান।',
+          warn: 'এখনই হাসপাতালে যান। অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না।',
+          share: 'তালিকাটা পাঠান (হোয়াটসঅ্যাপ বা অন্য কোথাও)', copied: 'তালিকা কপি হয়েছে',
+          head: 'আমার রিপোর্টে M band এসেছে। আমার যে লক্ষণগুলো আছে:', ask: 'ডাক্তারবাবুকে জিজ্ঞেস করব: এটা কি এমজিইউএস, না অন্য কিছু? আর কোন পরীক্ষা লাগবে?',
+          cap: 'তালিকাটা ডাক্তারবাবুর কাছে নিয়ে যান। আপনি নিজে না পাঠালে কিছুই কোথাও জমা থাকে না বা যায় না।' }
+      : { h: 'Before you take the report', sub: 'Tap the ones you have.',
+          g: [['Pain and bones', ['Pain in the back, hips or ribs that does not go away', 'A bone broke after a small knock']],
+            ['Body', ['Very tired for no reason', 'Losing weight without trying', 'Infections keep coming back', 'Bruising easily']],
+            ['Water and urine', ['Very thirsty', 'Passing more urine than before']]],
+          red: ['Any of these now?', ['Arms or legs suddenly weak or numb', 'Cannot control urine or stool', 'Sudden confusion', 'Trouble breathing or chest pain']],
+          none: 'Nothing ticked yet. Show the report to a hematologist even if you have no signs.',
+          many: 'You have ticked {n}. These can have other causes, and a list like this cannot tell you why the M band is there. See a hematologist soon with this list and your report.',
+          warn: 'Go to a hospital now. Do not wait for an appointment.',
+          share: 'Send this list (WhatsApp or anywhere)', copied: 'List copied',
+          head: 'My report shows an M band. Signs I have:', ask: 'I want to ask my doctor: is this MGUS or something else, and which tests do I need?',
+          cap: 'Take this list to your doctor. Nothing you tap is saved or sent anywhere unless you send it.' };
+    const group = (k, items, red) => `<div class="chk-g${red ? ' red' : ''}"><p class="k">${esc(k)}</p><div class="chk-l">` +
+      items.map((x) => btn(`chk-i${red ? ' red' : ''}`, x, ' aria-pressed="false"')).join('') + '</div></div>';
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p>` +
+      t.g.map(([k, items]) => group(k, items, false)).join('') + group(t.red[0], t.red[1], true) +
+      `<div class="chk-out"><p class="chk-warn" hidden>${esc(t.warn)}</p><p class="chk-msg" aria-live="polite">${esc(t.none)}</p>` +
+      `${btn('chk-share', t.share, ' hidden')}</div>`;
+    return { cap: t.cap, cls: 'chk', data: { none: t.none, many: t.many, head: t.head, ask: t.ask, copied: t.copied }, html };
   },
   // Von Willebrand: tap a moment in life; each says what to do and what to ask. Never says who has the disease.
   'vwd-ask'(l) {

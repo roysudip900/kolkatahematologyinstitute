@@ -1,0 +1,97 @@
+> An M band means that one group of cells in the bone marrow is making a lot of one single protein, and the report alone cannot tell you whether that is cancer. Many people with an M band have MGUS, which is not cancer but needs regular check-ups because it can become cancer. A smaller number have myeloma, so show the report to a hematologist.
+
+The check-up was a birthday present from his son.
+
+He is sixty-one, a retired bank clerk in Arambagh, and he feels perfectly well. He walks to the market each morning and complains about the price of fish. The report ran to eleven pages. Ten of them were ordinary. On the last page someone had typed, "M band seen. Clinical correlation advised."
+
+His son looked it up on his phone in the car, and read one word, and put the phone away. Neither of them spoke until they reached home. That night the father found the same page on his own.
+
+In Kalna, a woman of fifty-eight has had pain in her back for four months. She is tired in a way that sleep does not mend. Her doctor sent blood for several tests, and hers has come back with an M band too.
+
+Both families are asking whether it is cancer. The same two words are on both reports, and the two answers will turn out to be different.
+
+# What the M band is
+
+The bone marrow has cells called plasma cells. Their work is to make antibodies, the proteins that fight germs. Healthy plasma cells make many kinds, and on this blood test they show up as a wide, soft smudge.
+
+Sometimes one plasma cell multiplies into a group, and the whole group makes exactly the same protein. It shows up as one sharp line. That line is the M band. Your report may call the same thing an M protein, an M spike or a monoclonal protein.
+
+[figure: mband-lines]
+
+# Is it cancer?
+
+It may or may not be, and the band alone cannot settle it. Two possibilities matter most here.
+
+MGUS is short for a long name, monoclonal gammopathy of undetermined significance. There is a small amount of the protein, few of the abnormal cells, and no harm to the body. MGUS is not cancer. It is common, more so as people grow older, and it is often found by chance, as it was in the bank clerk. In most people the protein stays at the same level for years and never becomes anything worse. In some it does become cancer, and nobody can promise that it will not.
+
+Myeloma is a cancer of the plasma cells. The protein is usually only one part of the picture, along with things such as bone pain, anaemia or trouble in the kidneys. Some people with myeloma feel nothing at first, so feeling well does not rule it out.
+
+# What the hematologist checks next
+
+- how much of the protein there is, and exactly which kind
+- a blood count, calcium and kidney tests
+- a urine test for the same protein
+- in some people, a scan of the bones
+- in some people, a bone marrow test
+
+Not everyone needs all of these. If the first results are reassuring, your doctor may not advise a marrow test or a scan. Ask why a test is or is not being done for you.
+
+Carry the whole report with you, and any older ones. An old report can show whether the protein is new or has been there for years.
+
+[figure: mband-signs]
+
+# If it is MGUS
+
+You do not need treatment. You do need check-ups, even if you feel well. The doctor repeats the blood tests after some months, and if they are steady the gap between visits can become longer. The important thing to see is whether the protein is rising.
+
+People often stop going after two or three good reports. Keep going. Regular check-ups can find a change before it does harm.
+
+This applies only when a hematologist has said that you have MGUS. If you have been told you have myeloma, your doctor will plan treatment with you.
+
+# How the stories go on
+
+The bank clerk's other tests are normal. The hematologist tells him he has MGUS, explains that it is not cancer today, and gives him a date to come back. He asks whether he may still eat fish. He may. For some weeks he checks his back for pain every morning, and then, mostly, he forgets.
+
+The woman in Kalna has anaemia, and a scan shows damage in the bones of her back. She has myeloma. It is frightening news, and there is treatment for it. Her daughter writes down the plan as the hematologist explains it.
+
+# Go to a hospital now if
+
+- your arms or legs suddenly turn weak or numb, or you cannot stand or walk
+- you suddenly cannot pass urine, or cannot control your urine or stool
+- you are suddenly confused or very drowsy
+- you have trouble breathing or chest pain
+- a sudden, severe pain starts in your back or another bone
+
+Do not drive yourself. Take the report with you and say that it shows an M band.
+
+# Take these questions to your doctor
+
+- Is this MGUS, myeloma, or something else?
+- How much of the protein is there, and has it changed?
+- Which more tests do I need, and why?
+- When should I come back, and which tests will you repeat?
+- Which signs should make me come sooner?
+
+# Common questions
+
+## Should I repeat the test at another laboratory?
+
+See a hematologist first, with the report. The hematologist will tell you whether it needs repeating, and which other tests to do with it.
+
+## Must I eat less protein?
+
+No. The M protein is made inside the body by plasma cells, and it does not come from dal, eggs or fish. Do not change your diet because of this report without asking your doctor.
+
+## Can a powder, a juice or a herbal remedy remove the band?
+
+No treatment has been proven to remove MGUS or to stop it from changing. Show the doctor anything you are taking.
+
+## Should my children be tested?
+
+People without any signs are not usually tested. If someone in your family has had myeloma, tell the hematologist and ask.
+
+# Sources
+
+- National Cancer Institute: Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ), patient version | https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq
+- Liu Y, Parks AL: Diagnosis and management of monoclonal gammopathy of undetermined significance, a review (JAMA Internal Medicine, 2025) | https://pmc.ncbi.nlm.nih.gov/articles/PMC11975479/
+- NHS: Symptoms of myeloma | https://www.nhs.uk/conditions/myeloma/symptoms/
