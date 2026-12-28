@@ -77,7 +77,7 @@ There is no need. What we describe here is about strong extracts. If you take a 
 
 ## It is from a plant. Can it still harm me?
 
-People have trusted plants for generations, and still a few can. Show your doctor the packet.
+Some plants can, even ones that people have trusted for generations. Show your doctor the packet.
 
 ## I take a blood thinner and have already started a herbal capsule. What now?
 
@@ -93,5 +93,5 @@ Many people take them for this. We found no good study showing that they do. The
 - Baylor University Medical Center Proceedings (2022): supplements and bleeding | https://pubmed.ncbi.nlm.nih.gov/36304597/
 - NCCIH, NIH: Ashwagandha | https://www.nccih.nih.gov/health/ashwagandha
 - Hepatology Communications (2022 and 2023): giloy, ashwagandha and liver injury in Indian hospitals
-- Journal of Ayurveda and Integrative Medicine (2023): a reply to an earlier report on giloy and the liver | https://pubmed.ncbi.nlm.nih.gov/36400639/
-- Smaller reports: Phytomedicine (2014), amla; Cureus (2019), turmeric and iron; Biological Trace Element Research (2022), shilajit; Evidence-Based Complementary and Alternative Medicine (2017), tulsi; British Journal of Clinical Pharmacology (2021), warfarin, food and herbs
+- Journal of Ayurveda and Integrative Medicine (2023): a reply to an earlier report on giloy and the liver
+- Other papers: Phytomedicine (2014), amla; Cureus (2019), turmeric and iron; Biological Trace Element Research (2022), shilajit; Evidence-Based Complementary and Alternative Medicine (2017), tulsi; British Journal of Clinical Pharmacology (2021), warfarin, food and herbs

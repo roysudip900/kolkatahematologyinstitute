@@ -77,7 +77,7 @@
 
 ## গাছগাছড়ার জিনিস, তাতেও ক্ষতি হয়?
 
-গাছগাছড়ায় মানুষের ভরসা বহু দিনের। তবু কয়েকটায় ক্ষতি হতে পারে, তাই প্যাকেটটা ডাক্তারবাবুকে দেখান।
+গাছগাছড়ায় মানুষের ভরসা বহু দিনের। তবু কিছু গাছে ক্ষতি হতে পারে, তাই প্যাকেটটা ডাক্তারবাবুকে দেখান।
 
 ## রক্ত পাতলা করার ওষুধ খাই, এর মধ্যেই ভেষজ ক্যাপসুল শুরু করে ফেলেছি। এখন?
 
@@ -93,5 +93,5 @@
 - Baylor University Medical Center Proceedings (2022): supplements and bleeding | https://pubmed.ncbi.nlm.nih.gov/36304597/
 - NCCIH, NIH: Ashwagandha | https://www.nccih.nih.gov/health/ashwagandha
 - Hepatology Communications (2022 and 2023): giloy, ashwagandha and liver injury in Indian hospitals
-- Journal of Ayurveda and Integrative Medicine (2023): a reply to an earlier report on giloy and the liver | https://pubmed.ncbi.nlm.nih.gov/36400639/
-- Smaller reports: Phytomedicine (2014), amla; Cureus (2019), turmeric and iron; Biological Trace Element Research (2022), shilajit; Evidence-Based Complementary and Alternative Medicine (2017), tulsi; British Journal of Clinical Pharmacology (2021), warfarin, food and herbs
+- Journal of Ayurveda and Integrative Medicine (2023): a reply to an earlier report on giloy and the liver
+- Other papers: Phytomedicine (2014), amla; Cureus (2019), turmeric and iron; Biological Trace Element Research (2022), shilajit; Evidence-Based Complementary and Alternative Medicine (2017), tulsi; British Journal of Clinical Pharmacology (2021), warfarin, food and herbs

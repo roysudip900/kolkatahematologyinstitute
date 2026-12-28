@@ -80,7 +80,7 @@ Tell the doctor that you take it, and let the doctor decide. The result can be r
 # Sources
 
 - Medicine (2025): whey protein powders tested in India
-- Frontiers in Sports and Active Living (2026): banned substances in supplements | https://pmc.ncbi.nlm.nih.gov/articles/PMC13021601/
+- Frontiers in Sports and Active Living (2026): banned substances in supplements
 - JAMA Network Open (2018): unapproved drugs in supplements | https://pmc.ncbi.nlm.nih.gov/articles/PMC6324457/
 - Reviews in Endocrine and Metabolic Disorders (2015): the harms of anabolic steroids | https://pubmed.ncbi.nlm.nih.gov/26373946/
 - BMC Nephrology (2025): creatine and the kidneys | https://pmc.ncbi.nlm.nih.gov/articles/PMC12590749/

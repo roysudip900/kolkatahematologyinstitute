@@ -5242,7 +5242,7 @@ const TRY = {
             ["গার্সিনিয়া, রোগা হওয়ার গুঁড়ো", "লিভারের গুরুতর ক্ষতির খবর আছে। লুকোনো ওষুধও পাওয়া গেছে।", "আমার লিভার কি পরীক্ষা করা উচিত?"],
             ["অ্যালোভেরা", "পাতার নির্যাস খেয়ে লিভারে প্রদাহ হয়েছে, এমন ঘটনা আছে।", "অপারেশনের আগে কি এটা ছাড়ব?"],
             ["ত্রিফলা", "কিছু ওষুধ শরীর থেকে বেরোতে দেরি করাতে পারে। রোগীদের উপর তেমন পরীক্ষা হয়নি।", "আমার ওষুধের সঙ্গে ত্রিফলা চলবে?"],
-            ["ইসবগুল, ভিনিগার", "ইসবগুল ওষুধের থেকে তফাতে খান। ভিনিগার আর রক্ত নিয়ে ভালো গবেষণা পাইনি।", "কতটা তফাতে খাব?"]],
+            ["ইসবগুল, ভিনিগার", "ইসবগুল ওষুধের থেকে তফাতে খান। ভিনিগারে রক্তের উপকার হয়, এমন ভালো গবেষণা পাইনি।", "কতটা তফাতে খাব?"]],
           cap: "চোখ হলদে বা প্রস্রাব গাঢ় হলে, কেমোর সময় বা ট্রান্সপ্লান্টের পরে জ্বর এলে, বা পায়খানা কালো হলে এখনই হাসপাতালে যান।" }
       : { h: "Which one do you take?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["Probiotic", "Living germs. Ask your team first during chemotherapy, after a transplant or with low white cells.", "Are my white cells high enough?"],
@@ -5250,7 +5250,7 @@ const TRY = {
             ["Garcinia, slimming mix", "Serious liver damage has been reported. Hidden drugs have been found too.", "Should my liver be tested?"],
             ["Aloe vera", "Inflammation of the liver has been reported after taking the leaf extract.", "Should I leave it off before an operation?"],
             ["Triphala", "It may slow the clearing of some medicines. It has hardly been tested in patients.", "Is it all right with my medicines?"],
-            ["Isabgol, vinegar", "Keep isabgol apart from medicines. We found no good study on vinegar and the blood.", "How far apart should I keep them?"]],
+            ["Isabgol, vinegar", "Keep isabgol apart from medicines. We found no good study showing that vinegar helps the blood.", "How far apart should I keep them?"]],
           cap: "If the eyes turn yellow, urine turns dark, a fever comes during chemotherapy or after a transplant, or stool turns black, go to a hospital now." };
     return pickList(t, [SI.germ, SI.cup, SI.flash, SI.leaf, SI.bot, SI.tub]);
   },

@@ -20,7 +20,7 @@
 
 সব দোকানের সব কৌটো, বা একই পাউডারের অন্য ব্যাচের কথা এই গবেষণা থেকে বলা যায় না। তাই যেখান থেকেই কিনুন, টিনটা একবার ডাক্তার বা ডায়েটিশিয়ানকে দেখিয়ে নিন।
 
-# লেখা নেই, অথচ ভেতরে স্টেরয়েড
+# লেবেলে লেখা নেই এমন স্টেরয়েড আর উত্তেজক ওষুধ
 
 ল্যাবরেটরিতে পরীক্ষা করলে দেখা যায়, খেলাধুলো আর জিমের সাপ্লিমেন্টের দশটার মধ্যে প্রায় একটায় নিষিদ্ধ বা অনুমোদন না পাওয়া কিছু আছে। বেশিরভাগই ব্যায়ামের আগে খাওয়ার (প্রি-ওয়ার্কআউট), চর্বি কমানোর আর পেশি বানানোর জিনিস। কোনোটায় লুকোনো থাকে উত্তেজক ওষুধ, কোনোটায় অ্যানাবলিক স্টেরয়েড। আইটিপি, লিউকেমিয়া বা হাঁপানির জন্য ডাক্তারবাবু যে স্টেরয়েড দেন, এগুলো তা নয়। সেগুলো কখনো নিজে থেকে বন্ধ করবেন না।
 
@@ -80,7 +80,7 @@
 # তথ্যসূত্র
 
 - Medicine (2025): whey protein powders tested in India
-- Frontiers in Sports and Active Living (2026): banned substances in supplements | https://pmc.ncbi.nlm.nih.gov/articles/PMC13021601/
+- Frontiers in Sports and Active Living (2026): banned substances in supplements
 - JAMA Network Open (2018): unapproved drugs in supplements | https://pmc.ncbi.nlm.nih.gov/articles/PMC6324457/
 - Reviews in Endocrine and Metabolic Disorders (2015): the harms of anabolic steroids | https://pubmed.ncbi.nlm.nih.gov/26373946/
 - BMC Nephrology (2025): creatine and the kidneys | https://pmc.ncbi.nlm.nih.gov/articles/PMC12590749/
