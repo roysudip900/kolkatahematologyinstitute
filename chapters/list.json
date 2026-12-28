@@ -1217,5 +1217,53 @@
   "card_en": "Taking a herbal capsule? Does it fit with your blood medicine?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><path d=\"M33 11a16 16 0 1 0 8 23A13 13 0 0 1 33 11z\" fill=\"#7A5AD1\"/><circle cx=\"38\" cy=\"15\" r=\"2\" fill=\"#E39A2D\"/><circle cx=\"43\" cy=\"22\" r=\"1.500\" fill=\"#E39A2D\"/>",
   "group": "supplements"
+ },
+ {
+  "id": "supplements-papaya-leaf",
+  "related": [
+   "low-platelets-dengue",
+   "thalassemia",
+   "anaemia-iron"
+  ],
+  "bn": "পেঁপে পাতা, গমের ঘাস আর বিট",
+  "en": "Papaya leaf, wheatgrass and beetroot",
+  "desc_bn": "পেঁপে পাতার রসে প্লেটলেট বাড়ে কি, গমের ঘাসে থ্যালাসেমিয়ায় রক্ত নেওয়া কমে কি, বিট খেলে প্রস্রাব গোলাপি হয় কেন, আর সজনে পাতা ও স্পিরুলিনা নিয়ে কী জানা আছে।",
+  "desc_en": "Whether papaya leaf raises platelets, whether wheatgrass cuts down transfusions in thalassemia, why beetroot turns urine pink, and what is known about moringa leaves and spirulina.",
+  "card_bn": "পেঁপে পাতার রস বা বিটে কি রক্ত বাড়ে?",
+  "card_en": "Does papaya leaf juice or beetroot raise the blood count?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M26 9c5 0 6 5 9 11 4 8 5 23-9 23s-13-15-9-23c3-6 4-11 9-11z\" fill=\"#F0913F\" stroke=\"#3E9A5B\" stroke-width=\"2.6\"/><path d=\"M26 20c4 2 6 7 5 12-1 4-3 6-5 6s-4-2-5-6c-1-5 1-10 5-12z\" fill=\"#FFD9A8\"/><circle cx=\"26\" cy=\"25\" r=\"1.700\" fill=\"#2B2320\"/><circle cx=\"24\" cy=\"29\" r=\"1.700\" fill=\"#2B2320\"/><circle cx=\"28.500\" cy=\"29.500\" r=\"1.700\" fill=\"#2B2320\"/><circle cx=\"25.500\" cy=\"33.500\" r=\"1.700\" fill=\"#2B2320\"/>",
+  "group": "supplements"
+ },
+ {
+  "id": "supplements-indian-herbs",
+  "related": [
+   "coagulation",
+   "clots",
+   "anaemia-iron"
+  ],
+  "bn": "হলুদ, গুলঞ্চ আর অশ্বগন্ধা",
+  "en": "Turmeric, giloy and ashwagandha",
+  "desc_bn": "হলুদের ক্যাপসুলে রক্ত পড়া বা আয়রনের কী হয়, অশ্বগন্ধা আর গুলঞ্চে লিভার নিয়ে কী জানা গেছে, আর আমলকী, আদা, তুলসী ও শিলাজিৎ নিয়ে কী জানা আছে, কী জানা নেই।",
+  "desc_en": "What turmeric capsules may do to bleeding and iron, what is known about ashwagandha, giloy and the liver, and what is and is not known about amla, ginger, tulsi and shilajit.",
+  "card_bn": "হলুদ, গুলঞ্চ বা অশ্বগন্ধা খান? রক্তে কী হয়?",
+  "card_en": "Turmeric, giloy or ashwagandha? What do they do to the blood?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FFF1DC\"/><path d=\"M12 31c1-6 6-8 11-7 1-5 4-9 8-9 4 1 4 5 2 9 5-1 9 2 8 6-1 5-7 6-12 5-3 4-8 6-11 4-2-1-2-3-1-4-3 0-5-2-5-4z\" fill=\"#E39A2D\" stroke=\"#B4692F\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M20 27l3 5M28 22l3 4M31 29l3 3\" stroke=\"#B4692F\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>",
+  "group": "supplements"
+ },
+ {
+  "id": "supplements-bhasma",
+  "related": [
+   "anaemia",
+   "anaemia-children",
+   "pregnancy-blood"
+  ],
+  "bn": "ভস্ম আর ধাতু মেশানো ওষুধ",
+  "en": "Bhasma and metal-based medicines",
+  "desc_bn": "ধাতু মেশানো কিছু পুরোনো ধারার ওষুধে সীসা থাকলে রক্তে কী হয়, ভারতের হাসপাতাল কী জানিয়েছে, লেবেলে কী খুঁজবেন, আর লৌহ ভস্ম আর আয়রন ট্যাবলেট কি এক।",
+  "desc_en": "What lead in some traditional metal-based medicines does to the blood, what Indian hospitals have reported, what to look for on the label, and whether iron bhasma can replace iron tablets.",
+  "card_bn": "ভস্ম খান? কী দিয়ে তৈরি?",
+  "card_en": "Do you take a bhasma? What is in it?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDF1F2\"/><path d=\"M11 27h30c0 8-6 14-15 14s-15-6-15-14z\" fill=\"#8C979C\" stroke=\"#4B565C\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><path d=\"M15 27c3-6 8-9 12-9 5 0 8 4 10 9z\" fill=\"#C5CDD0\"/><path d=\"M30 21l9-12\" stroke=\"#4B565C\" stroke-width=\"4\" stroke-linecap=\"round\"/>",
+  "group": "supplements"
  }
 ]
