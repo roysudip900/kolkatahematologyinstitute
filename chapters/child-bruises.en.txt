@@ -6,11 +6,11 @@ She is four and lives in Howrah. She had a cold the week before and was playing 
 
 In Bardhaman, a boy of nine plays football every evening on the field behind his school. His shins are always blue and green, and his mother cannot remember a week without a new bruise. He is cheerful, eats well, and has no other trouble. She has started to wonder whether something is wrong with his blood.
 
-One mother wants to know where the patches came from. The other wants to know whether her son's bruises are normal.
+One mother wants to know where the patches came from, the other whether her son's bruises are normal.
 
 # Bruises from play, or something in the blood?
 
-Most bruises on an active child come from knocks and fade by themselves. Bruises become common once a child crawls or walks, mostly on the front of the body, over bony parts such as the shins and knees. A child's bruises need a doctor when they come without a knock, are large, or appear on the back, tummy, chest or face. So do tiny red or purple dots, nosebleeds that come often or last long, bleeding gums, and any bruise on a baby who is not yet crawling or pulling up to stand. They can be signs of low platelets, a bleeding disorder such as haemophilia, or sometimes leukaemia, and a blood count usually helps the doctor find out which. A child who has red or purple spots with a fever, or who seems unwell or drowsy, needs a hospital now, and so does a child whose bleeding will not stop. Do not give a bruised child ibuprofen or aspirin without asking a doctor, because both can make bleeding worse.
+Most bruises on an active child come from knocks and fade by themselves, but bruises that come without a knock, are large, or appear on the back, tummy, chest or face need a doctor. Bruises from play become common once a child crawls or walks, mostly on bony parts such as shins and knees. Also see a doctor for tiny red or purple spots, frequent or long nosebleeds, bleeding gums, or any bruise on a baby not yet crawling or pulling up to stand. These can be signs of low platelets, a bleeding disorder such as haemophilia, or sometimes leukaemia. A blood count and sometimes clotting tests help the doctor tell which. Go to a hospital now if red or purple spots come with a fever, a child with bruises or spots seems unwell or drowsy, or has a head injury or bad headache, there is black stool or blood in vomit or urine, or bleeding will not stop. Ask a doctor before giving ibuprofen or aspirin, as both can worsen bleeding.
 
 A bruise with a clear cause, on a child who is otherwise well, usually needs only time.
 
@@ -20,7 +20,7 @@ A bruise is blood that has leaked under the skin from a small blood vessel, usua
 
 [figure: bruise-seal]
 
-Three kinds of marks are worth knowing:
+Three kinds of marks:
 
 - a bruise: a blue, purple or black patch that turns green and yellow as it fades
 - petechiae: tiny flat red or purple dots, like pinpricks
@@ -41,15 +41,15 @@ Show your child to a doctor if:
 - a baby bled for a long time after a blood test, from the cord stump or after circumcision, or someone in the family, often on the mother's side for a boy, has a bleeding disorder
 - the child is also pale, tired, feverish, has bone pain or swollen glands
 
-These can be signs of low platelets, as in immune thrombocytopenia (ITP), which in children can follow a viral infection; of a bleeding disorder such as haemophilia or von Willebrand disease, which can run in families; of dengue after a fever; or sometimes of leukaemia. A rash of raised red or purple spots, usually on the legs and bottom can also come from Henoch-Schönlein purpura, a condition that affects the blood vessels and is commoner in children.
+These can be signs of low platelets, as in immune thrombocytopenia (ITP), which in children can follow a viral infection; of a bleeding disorder such as haemophilia or von Willebrand disease, which can run in families; of dengue after a fever; or sometimes of leukaemia. A rash of raised red or purple spots, usually on the legs and bottom, can also come from Henoch-Schönlein purpura, a condition that affects the blood vessels and is commoner in children.
 
-A blood count, and sometimes clotting tests, usually show the doctor which it is, and sometimes more tests are needed. Tell the doctor about bleeding in the family, and about any medicine the child has taken.
+A blood count, and sometimes clotting or other tests, usually show the doctor which it is. Tell the doctor where the bruises are, whether there was a knock, about bleeding in the family, and about any medicine the child has taken.
 
 [figure: bruise-cards]
 
 # What not to do at home
 
-- Do not give ibuprofen or aspirin for pain or fever without asking the doctor.
+- Do not give painkillers such as ibuprofen or aspirin for pain or fever without asking the doctor.
 - If the bruises are like those in the list above, do not rub in an ointment and wait for them to fade.
 - Do not give steroid medicine or any tonic on your own.
 
@@ -61,7 +61,7 @@ The boy's mother shows his shins to the doctor at his next check-up. His bruises
 
 # Go to a hospital now if
 
-Go at once, and do not wait for the spots to fade, if:
+Go at once, without waiting for the spots to fade, if:
 
 - the child has tiny red or purple spots or patches and a fever, or seems unwell, drowsy or hard to wake
 - the spots or patches do not fade when a glass is pressed against them and the child is unwell (on dark skin, look at the palms, the soles, inside the eyelids or the roof of the mouth)
