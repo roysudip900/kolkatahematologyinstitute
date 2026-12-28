@@ -740,6 +740,21 @@
   "group": "bleed"
  },
  {
+  "id": "clots-antiphospholipid",
+  "related": [
+   "pregnancy-blood",
+   "coagulation"
+  ],
+  "parent": "clots",
+  "bn": "রক্ত জমাট বাঁধা: অ্যান্টিফসফোলিপিড সিনড্রোম",
+  "en": "Blood clots: antiphospholipid syndrome (sticky blood)",
+  "desc_bn": "বারবার গর্ভপাত কি রক্ত জমাট বাঁধার রোগে হতে পারে? অ্যান্টিফসফোলিপিড সিনড্রোম কী, পরীক্ষা দুবার কেন, চিকিৎসা, আর বাচ্চা নেওয়ার আগে কী জানবেন।",
+  "desc_en": "Could repeated miscarriages be a clotting problem? What antiphospholipid syndrome is, why the test is done twice, treatment, and planning a baby.",
+  "card_bn": "বারবার গর্ভপাত হচ্ছে? কারণ ছাড়া রক্ত জমাট বেঁধেছে? রক্তেই কি গোলমাল?",
+  "card_en": "Miscarriages again and again? A clot nobody can explain? Could it be your blood?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FBE4E6\"/><path d=\"M8 18h36M8 36h36\" stroke=\"#D8323F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"29\" r=\"4.500\" fill=\"#7A5AD1\"/><circle cx=\"28\" cy=\"30\" r=\"4.500\" fill=\"#7A5AD1\"/><circle cx=\"24\" cy=\"23.500\" r=\"4.500\" fill=\"#7A5AD1\"/><path d=\"M36 31v-4M36 27l-4-4M36 27l4-4\" fill=\"none\" stroke=\"#C77800\" stroke-width=\"2.600\" stroke-linecap=\"round\"/>"
+ },
+ {
   "id": "sickle-cell",
   "bn": "সিকল সেল ডিজিজ",
   "en": "Sickle cell disease",

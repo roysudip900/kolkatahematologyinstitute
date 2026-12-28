@@ -1732,6 +1732,30 @@ const FIG = {
         body),
     };
   },
+  // Antiphospholipid syndrome: top, blood flows freely; bottom, antibodies (orange Y) join in and a clot builds up in the vessel.
+  'aps-sticky'(l) {
+    const P = '#7A5AD1';
+    const t = l === 'bn'
+      ? { a: 'রক্ত সহজে বয়ে যায়', b: 'অ্যান্টিবডি থাকলে জমাট বাঁধতে পারে', cap: 'ওপরে রক্ত স্বাভাবিক ভাবে বয়ে যাচ্ছে। নিচে অ্যান্টিবডি (কমলা) প্লেটলেটের (বেগুনি) সঙ্গে জুড়ে গিয়ে জমাট তৈরি করছে, রক্তের রাস্তা সরু হয়ে যাচ্ছে।' }
+      : { a: 'Blood flows freely', b: 'With the antibodies, a clot can form', cap: 'Top: blood flows as it should. Bottom: antibodies (orange) join up with platelets (purple), a clot builds, and the path for blood gets narrow.' };
+    const y = (x, z, r) => `<path transform="translate(${x},${z}) rotate(${r})" d="M0 6V0M0 0l-5-6M0 0l5-6" fill="none" stroke="${C.amber}" stroke-width="2.8" stroke-linecap="round"/>`;
+    const pl = (x, z) => `<ellipse cx="${x}" cy="${z}" rx="7.5" ry="5.4" fill="${P}"/>`;
+    const wall = (z) => `<rect x="14" y="${z - 26}" width="332" height="52" fill="${C.vessel}"/><path d="M14 ${z - 26}h332M14 ${z + 26}h332" stroke="${C.rose}" stroke-width="5" stroke-linecap="round"/>`;
+    const flow = (z, c, dy) => [0, 1, 2, 3, 4, 5].map((i) => `<g transform="translate(0,${z + dy[i % dy.length]})"><g class="${c}" style="animation-delay:-${(i * 1.1).toFixed(1)}s">${i % 3 === 2 ? pl(0, 0) : cell(7, false)}</g></g>`).join('');
+    const clot = [[150, 20], [165, 21], [180, 21], [195, 21], [210, 20], [157, 11], [173, 12], [188, 12], [203, 11], [166, 2], [181, 3], [196, 2], [174, -7], [188, -7]];
+    const ys = [[158, 17, 20], [187, 17, -15], [165, 7, -30], [195, 7, 25], [181, -2, 0], [150, 11, -40], [210, 11, 40]];
+    return {
+      cap: t.cap,
+      svg: svg('ap', 360, 216, t.cap,
+        '.ap-f{animation:apf 6.6s linear infinite}@keyframes apf{0%{transform:translateX(24px);opacity:0}8%,92%{opacity:1}100%{transform:translateX(336px);opacity:0}}' +
+        '.ap-n{animation:apn 6.6s linear infinite}@keyframes apn{0%{transform:translate(24px,0);opacity:0}8%{opacity:1}38%{transform:translate(130px,0)}48%{transform:translate(168px,-17px)}60%{transform:translate(214px,-17px)}72%{transform:translate(250px,0)}92%{opacity:1}100%{transform:translate(336px,0);opacity:0}}' +
+        '.ap-c{animation:apc 9s ease-out infinite}@keyframes apc{0%{opacity:0;transform:translate(-30px,-12px)}12%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}',
+        T(14, 22, t.a, { a: 'start', size: 13, w: 700, fill: C.teal }) + wall(60) + flow(60, 'ap-f', [-12, 3, 13]) +
+        T(14, 126, t.b, { a: 'start', size: 13, w: 700, fill: '#B3202C' }) + wall(164) + flow(164, 'ap-n', [-2, -6, -3]) +
+        clot.map(([x, d], i) => `<g class="ap-c" style="animation-delay:${(i * 0.22).toFixed(2)}s">${pl(x, 164 + d)}</g>`).join('') +
+        ys.map(([x, d, r], i) => `<g class="ap-c" style="animation-delay:${(0.4 + i * 0.4).toFixed(1)}s">${y(x, 164 + d, r)}</g>`).join('')),
+    };
+  },
   // Von Willebrand: a small vessel with a gap in its wall. Top: strands of the sticky protein hold the platelets over the gap.
   // Bottom: too few strands, so the platelets slide past and red cells slip out. No numbers.
   'vwd-glue'(l) {
@@ -4756,6 +4780,30 @@ const TRY = {
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="tr-tabs">${tabs}</div>` +
       `<div class="tr-out" aria-live="polite"><p class="tr-pick">${esc(t.pick)}</p>${panels}</div>`;
     return { cap: t.cap, cls: 'tr wg', html };
+  },
+  // Antiphospholipid syndrome: three beliefs from the stories; each card turns over to what the chapter says.
+  'aps-cards'(l) {
+    const ic = {
+      bus: `<rect x="5" y="10" width="30" height="19" rx="4" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M5 20h30M15 10v10M25 10v10" stroke="${C.teal2}" stroke-width="2"/><circle cx="12" cy="30" r="3.5" fill="${C.teal}"/><circle cx="28" cy="30" r="3.5" fill="${C.teal}"/>`,
+      rep: `<rect x="8" y="5" width="24" height="30" rx="3" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M13 13h14M13 19h9" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/><path d="M20 28h8M24 24v8" stroke="${C.red}" stroke-width="2.6" stroke-linecap="round"/>`,
+      pill: `<g transform="rotate(-35 20 20)"><rect x="8" y="14" width="12" height="12" rx="6" fill="${C.amberBg}"/><rect x="8" y="14" width="24" height="12" rx="6" fill="none" stroke="${C.amber}" stroke-width="2"/><path d="M20 14v12" stroke="${C.amber}" stroke-width="2"/></g>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['bus', 'বাসে চড়া বা বালতি তোলার জন্যই গর্ভ নষ্ট হয়েছে', 'সত্যি?', 'এই রোগ চলাফেরা বা খাবার থেকে হয় না। গর্ভপাত অনেক সময় হয় গর্ভটা যেভাবে বাড়ছিল, তার গোলমালে।'],
+            ['rep', 'একবার পজিটিভ মানেই এই রোগ', 'সত্যি?', 'কারও কারও অ্যান্টিবডি থাকে, অথচ কোনোদিন জমাট বাঁধে না। মাস তিনেক পরে পরীক্ষাটা আবার করতে হয়।'],
+            ['pill', 'শরীর ভালো, এবার ওষুধ ছাড়া যায়', 'সত্যি?', 'বেশিরভাগ মানুষের জমাট বাঁধার ঝুঁকি থেকে যায়। ওষুধ বন্ধ বা বদল শুধু ডাক্তারবাবু ঠিক করবেন।']],
+          cap: 'ওষুধ খেতে খেতে গর্ভবতী হয়েছেন মনে হলে, সেদিনই ডাক্তারবাবুকে ফোন করুন।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['bus', 'I lost the baby because I took a bus or lifted a bucket', 'True?', 'Travel and food do not cause this syndrome. Often a miscarriage comes from a problem in the way the pregnancy was developing.'],
+            ['rep', 'One positive test means I have it', 'True?', 'Some people carry these antibodies and never have a clot. The test is repeated about three months later.'],
+            ['pill', 'I feel well, so I can stop the medicine', 'True?', 'For most people the risk of a clot stays. Only your doctor should stop or change the medicine.']],
+          cap: 'If you think you are pregnant while taking a blood thinner, call your doctor that same day.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
   },
   // Von Willebrand: tap a moment in life; each says what to do and what to ask. Never says who has the disease.
   'vwd-ask'(l) {
