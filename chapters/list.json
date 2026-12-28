@@ -746,8 +746,8 @@
    "coagulation"
   ],
   "parent": "clots",
-  "bn": "রক্ত জমাট বাঁধা: অ্যান্টিফসফোলিপিড সিনড্রোম",
-  "en": "Blood clots: antiphospholipid syndrome (sticky blood)",
+  "bn": "রক্ত জমাট বাঁধা: বারবার জমাট বা গর্ভপাত (অ্যান্টিফসফোলিপিড সিনড্রোম)",
+  "en": "Blood clots: sticky blood (antiphospholipid syndrome)",
   "desc_bn": "বারবার গর্ভপাত কি রক্ত জমাট বাঁধার রোগে হতে পারে? অ্যান্টিফসফোলিপিড সিনড্রোম কী, পরীক্ষা দুবার কেন, চিকিৎসা, আর বাচ্চা নেওয়ার আগে কী জানবেন।",
   "desc_en": "Could repeated miscarriages be a clotting problem? What antiphospholipid syndrome is, why the test is done twice, treatment, and planning a baby.",
   "card_bn": "বারবার গর্ভপাত হচ্ছে? কারণ ছাড়া রক্ত জমাট বেঁধেছে? রক্তেই কি গোলমাল?",
@@ -829,7 +829,7 @@
    "low-back-pain",
    "cbc"
   ],
-  "bn": "রিপোর্টে M band (এমজিইউএস)",
+  "bn": "রিপোর্টে লেখা M band (এমজিইউএস)",
   "en": "\"M band\" on a protein report (MGUS)",
   "desc_bn": "রিপোর্টে M band বা M protein এসেছে? এটা কি ক্যান্সার, এমজিইউএস কী, এরপর কোন পরীক্ষা, কতদিন চেকআপ, আর কখন এখনই হাসপাতালে যাবেন।",
   "desc_en": "Does an M band or M protein on a report mean cancer? What MGUS is, which tests come next, why check-ups go on, and when to go to a hospital now.",
