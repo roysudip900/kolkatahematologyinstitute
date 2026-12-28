@@ -1595,8 +1595,8 @@ const FIG = {
   'marrow-pull'(l) {
     const P = '#7A5AD1';
     const t = l === 'bn'
-      ? { a: 'মজ্জা আসছে', b: 'ড্রাই ট্যাপ', bone: 'হাড়ের ভেতর', a2: 'তরল, তাই উঠে আসে', b2: 'ঠাসা বা শক্ত, তাই নড়ে না',
-          cap: 'বাঁ দিকে মজ্জা তরল, সিরিঞ্জে উঠে আসছে। ডান দিকে মজ্জা কোষে ঠাসা বা শক্ত হয়ে গেছে, তাই সিরিঞ্জ খালি। কারণ খুঁজতে তখন সরু টুকরোটা কাজে লাগে।' }
+      ? { a: 'মজ্জা আসছে', b: 'ড্রাই ট্যাপ', bone: 'হাড়ের ভেতর', a2: 'তরল, তাই উঠে আসে', b2: 'ঠাসা বা আঁশে ভরা, তাই আসে না',
+          cap: 'বাঁ দিকে মজ্জা তরল, সিরিঞ্জে উঠে আসছে। ডান দিকে মজ্জা কোষে ঠাসা বা ক্ষতচিহ্নের মতো আঁশে ভরা, তাই সিরিঞ্জ খালি। কারণ খুঁজতে তখন সরু টুকরোটা কাজে লাগে।' }
       : { a: 'marrow comes', b: 'dry tap', bone: 'inside the bone', a2: 'liquid, so it rises', b2: 'packed or scarred, so it stays',
           cap: 'On the left the marrow is liquid and rises into the syringe. On the right it is packed with cells or scarred, so the syringe stays empty, and the thin core helps to find out why.' };
     const side = (x, dry) => {
@@ -1620,7 +1620,8 @@ const FIG = {
     };
     const body = side(92, false) + side(268, true) +
       T(92, 22, t.a, { size: 14, fill: C.teal2, w: 700 }) + T(268, 22, t.b, { size: 14, fill: C.teal2, w: 700 }) +
-      T(92, 230, t.a2, { size: 12.5, fill: C.muted, w: 600 }) + T(268, 230, t.b2, { size: 12.5, fill: C.muted, w: 600 });
+      T(92, 230, t.a2, { size: 12.5, fill: C.muted, w: 600 }) + T(268, 230, t.b2, { size: 12.5, fill: C.muted, w: 600 }) +
+      T(180, 132, t.bone, { size: 12.5, fill: C.muted, w: 600 });
     return {
       cap: t.cap,
       svg: svg('mp', 360, 242, t.cap,
@@ -1634,10 +1635,10 @@ const FIG = {
   'marrow-core'(l) {
     const P = '#7A5AD1';
     const t = l === 'bn'
-      ? { liq: 'তরল নমুনা', core: 'সরু টুকরো', l2: 'আলাদা আলাদা কোষ', patch: 'দল বেঁধে থাকা কোষ', space: 'ফাঁকা জায়গা', bone: 'হাড়',
-          cap: 'তরল নমুনায় কোষগুলো আলাদা আলাদা দেখা যায়। সরু টুকরোয় হাড়, ফাঁকা জায়গা আর কোষ যে যার জায়গায় থাকে, তাই এক কোণে দল বেঁধে থাকা কোষও চোখে পড়ে।' }
-      : { liq: 'liquid sample', core: 'thin core', l2: 'single cells', patch: 'cells in a patch', space: 'empty spaces', bone: 'bone',
-          cap: 'The liquid sample shows cells one by one. In the thin core the bone, the empty spaces and the cells all stay in their places, so a patch of cells in one corner can be seen.' };
+      ? { liq: 'তরল নমুনা', core: 'সরু টুকরো', l2: 'আলাদা আলাদা কোষ', patch: 'দল বেঁধে থাকা কোষ', space: 'চর্বি', bone: 'হাড়',
+          cap: 'তরল নমুনায় কোষগুলো আলাদা আলাদা দেখা যায়। সরু টুকরোয় হাড়, চর্বি আর কোষ যে যার জায়গায় থাকে, তাই এক কোণে দল বেঁধে থাকা কোষও চোখে পড়ে।' }
+      : { liq: 'liquid sample', core: 'thin core', l2: 'single cells', patch: 'cells in a patch', space: 'fat', bone: 'bone',
+          cap: 'The liquid sample shows cells one by one. In the thin core the bone, the fat and the cells all stay in their places, so a patch of cells in one corner can be seen.' };
     let b = T(180, 22, t.liq, { size: 14, fill: C.teal2, w: 700 }) +
       `<rect x="50" y="32" width="260" height="58" rx="8" fill="#fff" stroke="${C.mintLine}" stroke-width="2.4"/><ellipse cx="180" cy="61" rx="100" ry="22" fill="${C.roseBg}"/>`;
     [[100, 60], [122, 50], [138, 70], [158, 56], [178, 72], [196, 52], [214, 66], [236, 54], [252, 66]].forEach(([x, y], i) => {
@@ -3654,14 +3655,14 @@ const TRY = {
           p: [['অবশ করা', 'ইনজেকশনের সময় একটু জ্বালা করতে পারে। তারপর চামড়া আর হাড়ের ওপরটা অবশ হয়ে আসে।', 'আগে কখনো অবশ করার ইনজেকশনে অসুবিধা হয়ে থাকলে ডাক্তারবাবুকে জানান।'],
             ['সুচ ঢোকা', 'চাপ লাগে। কারও কারও একবার তীক্ষ্ণ ব্যথা হয়।', 'স্থির হয়ে থাকুন। বেশি ব্যথা লাগলে মুখে বলুন।'],
             ['মজ্জা টানা', 'কোমরে হঠাৎ জোরে টান ধরতে বা কনকন করতে পারে। তাড়াতাড়ি কেটে যায়।', 'টানার ঠিক আগে জানিয়ে দিতে বলুন, আর আস্তে আস্তে শ্বাস নিন।'],
-            ['হয়ে যাওয়ার পরে', 'জায়গাটা কয়েক দিন ব্যথা লাগতে পারে।', 'বাড়ি যাওয়ার আগে জেনে নিন ব্যথা হলে কী করবেন, আর কাকে ফোন করবেন।']],
-          cap: 'ভয় করলে পরীক্ষার আগেই ডাক্তারবাবুকে বলুন। রক্ত না থামলে, জ্বর এলে, বা কোমর, পাছা বা উরু ক্রমশ ফুললে এখনই হাসপাতালে যান।' }
+            ['হয়ে যাওয়ার পরে', 'জায়গাটায় কয়েক দিন ব্যথা থাকতে পারে।', 'বাড়ি যাওয়ার আগে জেনে নিন ব্যথা হলে কী করবেন, আর কাকে ফোন করবেন।']],
+          cap: 'ভয় করলে পরীক্ষার আগেই ডাক্তারবাবুকে বলুন। রক্ত না থামলে, জ্বর এলে, কোমর, পাছা বা উরু ক্রমশ ফুললে বা ব্যথা তাড়াতাড়ি বাড়লে, বা মাথা ঘুরে পড়ে যাওয়ার মতো বা হঠাৎ খুব দুর্বল লাগলে এখনই হাসপাতালে যান। পুরো তালিকা নিচে আছে।' }
       : { h: 'What does each moment feel like?', sub: 'Tap a moment of the test.', pick: 'Choose one above.', rows: ['What you may feel', 'What you can do'],
           p: [['Numbing', 'The injection can sting a little. Then the skin and the surface of the bone go numb.', 'Tell the doctor if a numbing injection has ever caused you trouble.'],
             ['The needle', 'Pressure. Some people feel one sharp pain.', 'Stay still. If it hurts a lot, say so aloud.'],
             ['The pull', 'A sudden, strong pull or ache in the hip. It passes quickly.', 'Ask to be told just before the pull, and breathe slowly.'],
             ['Afterwards', 'The spot may be sore for a few days.', 'Before you go home, ask what to do for pain and whom to call.']],
-          cap: 'If you are afraid, tell the doctor before the test. If bleeding does not stop, a fever comes, or the hip, buttock or thigh keeps swelling, go to a hospital now.' };
+          cap: 'If you are afraid, tell the doctor before the test. Go to a hospital now if bleeding does not stop, a fever comes, the hip, buttock or thigh keeps swelling, the pain builds up quickly, or you feel faint or suddenly very weak. The full list is below.' };
     const icon = [
       `<path d="M26 10c-8 11-12 17-12 23a12 12 0 0 0 24 0c0-6-4-12-12-23z" fill="${C.lung}" stroke="${C.teal2}" stroke-width="2"/>`,
       `<path d="M26 8v22M17 22l9 9 9-9" fill="none" stroke="${C.teal2}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 40h28" stroke="#b8b8c4" stroke-width="6" stroke-linecap="round"/>`,
@@ -3683,12 +3684,12 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['form', 'বায়োপসি মানেই ক্যান্সার', 'সত্যি?', 'বায়োপসি হল নমুনা নেওয়ার একটা উপায়। কারণ অনেক রকম হতে পারে।'],
-            ['clock', 'রিপোর্ট আসতে দেরি মানেই খারাপ খবর', 'সত্যি?', 'হাড় নরম করে, কেটে, রং করতে সময় লাগে। বাড়তি রং লাগলে আরও বেশি।'],
+          c: [['form', 'বায়োপসি মানেই ক্যান্সার', 'সত্যি?', 'বায়োপসি হল নমুনা নেওয়ার একটা উপায়। ক্যান্সার ধরা পড়তে পারে, আবার অন্য অনেক কারণও।'],
+            ['clock', 'রিপোর্ট আসতে দেরি মানেই খারাপ খবর', 'সত্যি?', 'হাড় নরম করে, কেটে, রং করতে সময় লাগে। আরও কয়েক রকম রং করতে হলে আরও বেশি।'],
             ['two', 'তরল মজ্জা নিয়েছে, তাহলে টুকরোটা বাড়তি', 'সত্যি?', 'একটায় যা বাদ পড়ে, অন্যটায় তা ধরা পড়তে পারে। কোনটা লাগবে, হেমাটোলজিস্ট ঠিক করেন।']],
           cap: 'আপনার বায়োপসি কেন করা হচ্ছে আর রিপোর্ট কবে আসবে, হেমাটোলজিস্টকে জিজ্ঞেস করে নিন।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['form', 'Biopsy means cancer', 'True?', 'A biopsy is a way of taking a sample. There can be many causes.'],
+          c: [['form', 'Biopsy means cancer', 'True?', 'A biopsy is a way of taking a sample. It can find a cancer, or many other causes.'],
             ['clock', 'A late report means bad news', 'True?', 'The bone has to be softened, cut and stained first. Extra stains take longer.'],
             ['two', 'They took the liquid, so the core is extra', 'True?', 'Each can show what the other misses. The hematologist decides which you need.']],
           cap: 'Ask the hematologist why you need the biopsy and when the report will come.' };

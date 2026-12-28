@@ -14,7 +14,7 @@ A biopsy is a small sample taken from the body to be looked at under a microscop
 
 In a bone marrow biopsy the sample is a thin core. Push a straw into a soft sandesh and lift it out, and a small plug stays inside the straw. The biopsy needle does the same with bone and the marrow in it. Reports often call it a trephine biopsy.
 
-The test can find a cancer, and it can also find many causes that are not cancer. In one study of a hundred people at a hospital in Haryana, more than half did not have a cancer. Nobody can tell from the form which group a person will be in, so his mother needs the test, and she needs to know what it is. She will be awake for it, and people who are told what to expect have unbearable pain less often.
+The test can find a cancer, and it can also find many causes that are not cancer. In one study of a hundred people at a hospital in Haryana, more than half did not have a cancer. Nobody can tell from the form what will be found, and that is why the hematologist has asked for the test. It is her test, so she should know what it is and be able to ask her own questions before she signs. She will also be awake for it, and in one study fewer people had unbearable pain when they had been told what to expect.
 
 # Why the liquid is not enough
 
@@ -22,12 +22,12 @@ At the same sitting the doctor usually also draws some liquid marrow, called the
 
 The core keeps everything where it was. The pathologist can see:
 
-- how full the marrow is, and how much of it is empty
+- how full of blood-making cells the marrow is, and how much of it is fat
 - whether there is scarring
 - whether unusual cells sit together in patches, which the liquid can miss
 - why the syringe stayed empty, if no liquid came out
 
-Each sample does some things better. The liquid is better for the shape of single cells and for stored iron. The core is better for how the marrow is built. In two studies from hospitals in north India, the two samples did not always give the same answer, and the doctors who did them advise using both together.
+Each sample does some things better. The liquid is better for the shape of single cells and for stored iron. The core is better for how the marrow is built. In two studies from hospitals in north India, the two samples did not always give the same answer, and the doctors who did them wrote that each one adds to the other.
 
 Sometimes the hematologist needs only the liquid. Ask what is planned for you.
 
@@ -37,7 +37,7 @@ Sometimes the hematologist needs only the liquid. Ask what is planned for you.
 
 The skin is cleaned, and an injection numbs the skin and the surface of the bone. The biopsy needle is a little wider than the one for the liquid. The doctor pushes it into the bone by hand, so you feel strong pressure, and some people feel a sharp pain as it goes in.
 
-The whole test, with the liquid sample, usually takes ten to thirty minutes. Most people have pain that is short and mild to moderate, and for some it is severe. If you are very anxious, or an earlier test hurt badly, say so before the day. The doctor can decide whether you need more pain relief or a medicine to help you relax. Young children may be given a general anaesthetic.
+The whole test, with the liquid sample, usually takes ten to thirty minutes. On average the pain is short and mild to moderate, but for some people it is severe. If you are very anxious, or an earlier test hurt badly, say so before the day. The doctor can decide whether you need more pain relief or a medicine to help you relax. A small child may be put fully to sleep for the test.
 
 Afterwards the spot is pressed and covered, and you are usually watched for about an hour before you go home. If you were given a medicine to help you relax, it takes longer, and someone should take you home.
 
@@ -55,7 +55,7 @@ When it comes, take it to your hematologist. The report is read together with th
 
 # Keeping the test safe
 
-Serious problems after a marrow test are rare. The main one is bleeding, and very rarely it has been life-threatening. The risk can be higher with blood thinners or aspirin, and in some blood diseases.
+Serious problems after a marrow test are rare. The main one is bleeding, and very rarely a person has died of it. The risk of bleeding can be higher with blood thinners or aspirin, and in some blood diseases. The spot can sometimes get infected.
 
 Before the test, tell the doctor about every medicine you take, any allergy, and any bleeding problem in you or your family. The doctor decides what to do about each one. Do not stop a blood thinner, aspirin or any other medicine on your own.
 
@@ -79,6 +79,8 @@ After a marrow test:
 
 If the spot is red, hot, swollen or more painful each day, but you have no fever and feel well, call the doctor the same day. If you cannot reach the doctor, go to a hospital.
 
+A swelling or bruise that keeps growing, or pain that builds up quickly, is different. Go to a hospital now, even without a fever.
+
 If you have been told your white cells are low, or you are on chemotherapy, do not wait for a fever. Go to a hospital now for any of these changes at the spot.
 
 # Take these questions to your doctor
@@ -96,7 +98,7 @@ Ask the hematologist:
 
 ## Does a bone marrow biopsy mean I have cancer?
 
-No. A biopsy is a way of taking a sample. The test is done to find out why something is wrong with the blood, and there are many causes. The report and your doctor will tell you which one it is.
+Not by itself. A biopsy is a way of taking a sample. The test can find a cancer, and it can also find many causes that are not cancer. The report helps your doctor find the cause, and sometimes more tests are needed.
 
 ## Why does the bone marrow biopsy report take so long?
 

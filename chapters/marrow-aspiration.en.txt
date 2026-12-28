@@ -14,7 +14,7 @@ Blood cells are made in the soft marrow inside the bones. Part of this marrow is
 
 Some of it is spread on glass slides straight away, so that a pathologist can look at the cells one by one under a microscope. Some may be sent for special tests.
 
-It usually comes from the back of the hip bone. In some adults the doctor may choose the breastbone, and in a small baby the shin bone. The needle does not go into the spine.
+It usually comes from the back of the hip bone. In some adults the doctor may choose the breastbone. That place has some risks of its own, so ask why it was chosen. In a small baby it may be the shin bone. The needle does not go into the spine.
 
 # What the pull feels like
 
@@ -22,7 +22,7 @@ The skin is cleaned, and an injection numbs the skin and the surface of the bone
 
 Then comes the part the student is afraid of. When the syringe is pulled back, many people feel a sudden, strong pull or ache in the hip, because the numbing injection cannot fully stop it. It passes quickly. Doctors who reviewed the studies found that the pain of a marrow test is, on average, short, mild to moderate, and less than people had feared. For some people it is severe.
 
-People who were told beforehand what would happen had unbearable pain less often. So ask, even if the question feels small. Tell the doctor if you are very anxious, and if an earlier test hurt, say at which moment it hurt most. The doctor can then decide whether you need more pain relief or a medicine to help you relax. Young children may be given a general anaesthetic, so they sleep through it.
+In one study, fewer people had unbearable pain when they had been told beforehand what would happen. So ask, even if the question feels small. Tell the doctor if you are very anxious, and if an earlier test hurt, say at which moment it hurt most. The doctor can then decide whether you need more pain relief or a medicine to help you relax. A small child may be put fully to sleep for the test.
 
 [figure: asp-moments]
 
@@ -40,7 +40,7 @@ Do not start or stop iron, tonics or any other medicine because of a line in the
 
 # When nothing comes out
 
-Doctors call it a dry tap. It happens in a small number of tests, and people used to blame it on the doctor's hand.
+Doctors call it a dry tap. It happens in some tests, and people used to blame it on the doctor's hand.
 
 When doctors at an American hospital looked back at several years of tests, they found that in most dry taps the reason was in the marrow itself. It was scarred, or so tightly packed with cells that they could not flow into the needle. Marrow with very few cells can also give a dry tap.
 
@@ -52,7 +52,7 @@ Sometimes liquid does come, but it is mixed with too much blood or has too few m
 
 # Keeping the test safe
 
-Serious problems after a marrow test are rare. The main one is bleeding, and very rarely it has been life-threatening. The risk can be higher with blood thinners or aspirin, and in some blood diseases.
+Serious problems after a marrow test are rare. The main one is bleeding, and very rarely a person has died of it. The risk of bleeding can be higher with blood thinners or aspirin, and in some blood diseases. The spot can sometimes get infected.
 
 Before the test, tell the doctor about every medicine you take, any allergy, and any bleeding problem in you or your family. The doctor decides what to do about each one. Do not stop a blood thinner, aspirin or any other medicine on your own.
 
@@ -60,7 +60,7 @@ After the needle comes out, the spot is pressed firmly to stop the bleeding, and
 
 # How the stories go on
 
-The next morning the daughter asks the hematologist what went wrong. The doctor draws a bone on the back of a form and shows her why the marrow would not flow, and tells her that the thin core is already in the laboratory. In her father's case the core shows the reason, and his treatment is planned from it. The uncle comes along to the next visit and asks most of the questions.
+The next morning the daughter and her father ask the hematologist what went wrong. The doctor draws a bone on the back of a form, shows them why the marrow would not flow, and tells them that the thin core is already in the laboratory. In his case the core shows the reason, and his treatment is planned from it. The uncle comes along to the next visit and asks most of the questions.
 
 The student tells her mother first, and then the doctor. She learns which moment will hurt and that it will be short. It does hurt, for a moment, and then it is over. Her hip is sore for two days. She sits her exam the week after.
 
@@ -73,10 +73,13 @@ After a marrow test:
 - the spot keeps bleeding after you press on it for a while
 - the hip, buttock or thigh swells or bruises more and more, or the pain there builds up quickly
 - you feel faint or suddenly very weak
+- you have chest pain or trouble breathing after a sample was taken from the breastbone
 - you get a fever or shivering
 - the spot becomes red, hot, swollen or more painful each day, and you have a fever or feel unwell
 
 If the spot is red, hot, swollen or more painful each day, but you have no fever and feel well, call the doctor the same day. If you cannot reach the doctor, go to a hospital.
+
+A swelling or bruise that keeps growing, or pain that builds up quickly, is different. Go to a hospital now, even without a fever.
 
 If you have been told your white cells are low, or you are on chemotherapy, do not wait for a fever. Go to a hospital now for any of these changes at the spot.
 
@@ -95,7 +98,7 @@ Ask the hematologist:
 
 ## Is bone marrow aspiration painful?
 
-The skin and the surface of the bone are numbed, but many people feel a strong pull or ache for a short time when the marrow is drawn. For most it is mild to moderate, and for some it is severe. Tell the doctor beforehand if you are afraid or if an earlier test hurt.
+The skin and the surface of the bone are numbed, but many people feel a strong pull or ache for a short time when the marrow is drawn. On average it is mild to moderate, but for some people it is severe. Tell the doctor beforehand if you are afraid or if an earlier test hurt.
 
 ## What does "dry tap" mean on my report?
 
@@ -103,7 +106,7 @@ It means the needle was in the bone but no liquid marrow came out. The reason is
 
 ## My platelets are low. Can I still have a marrow test?
 
-Often, yes. In one American hospital, none of the people with low platelets had serious bleeding after a marrow biopsy guided by a scan. Your doctor checks your counts and your medicines first, and decides what you need before the test.
+Often, yes. In one American hospital, none of the people with low platelets had serious bleeding after a marrow biopsy guided by a scan. Your doctor checks your counts and your medicines first, and decides what you need before the test. Your test may be done without a scan, and bleeding is still possible.
 
 # Sources
 
