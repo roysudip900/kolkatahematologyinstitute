@@ -10,6 +10,10 @@ In another home, a different worry. A baby of nine months, who used to finish he
 
 Two families, and the same word: thalassemia. Yet one of them is healthy and needs just one more test, while the other has no time to lose. This page is about telling the two apart.
 
+# Thalassemia trait and thalassemia major: the difference
+
+A thalassemia carrier (trait or minor) is healthy and needs no treatment for it, while a child born with thalassemia major needs regular blood transfusions for life. Transfusions supply hemoglobin, and medicines remove the iron they leave. A bone marrow transplant can cure some children but has serious risks. Ask early. When both parents are beta thalassemia carriers, every pregnancy has a 1 in 4 chance of a baby with thalassemia major. HbE in one parent and beta thalassemia in the other may cause serious thalassemia. If one partner is a carrier, test the other before the wedding or a pregnancy, and show a hematologist both reports. Two carriers can marry and have healthy children, but should plan every pregnancy with a doctor. Anyone with thalassemia major needs a hospital now for any fever, breathlessness at rest, chest pain or fainting, or for shivering, a rash or dark urine during or soon after transfusion. So does any child who is very pale, drowsy or too weak to feed or play.
+
 # What is going on in the blood
 
 Blood is red because of hemoglobin, the part of the red cell that carries oxygen from the lungs to every corner of the body. Think of it as a fleet of lorries, delivering oxygen street by street.
@@ -40,7 +44,7 @@ What she needs stands on two legs. The first is a blood transfusion every few we
 
 One leg is no use without the other. Some families stretch the gap between transfusions to save a trip. The body cannot make up the difference, and the bones, the spleen and the heart pay for it. And the details are different for every child: how often, how much, which medicine, which tests. That is what the regular visits are for.
 
-Some children can even be cured, through a bone marrow transplant. It is best considered early in childhood, so ask soon after the diagnosis, not years later.
+Some children can even be cured, through a bone marrow transplant. It is best considered early in childhood, so ask soon after the diagnosis, not years later. It carries serious risks, which the team will explain.
 
 [figure: trait-or-major]
 
@@ -52,7 +56,7 @@ The baby starts regular transfusions. She begins to feed and play again. It asks
 
 Reading helps, but the families who do best are the ones who never miss a transfusion, never skip the iron medicine, and keep every check up.
 
-# Go to a hospital the same day if
+# Go to a hospital now if
 
 - fever, above all if the spleen has been removed or the person takes iron-removing medicine
 - breathlessness at rest, chest pain or fainting
@@ -61,7 +65,7 @@ Reading helps, but the families who do best are the ones who never miss a transf
 
 # Take these questions to your doctor
 
-Whichever story is closer to yours, the next step is the same. Take your reports to a hematologist, and ask:
+Take your reports to a hematologist, and ask:
 
 - Am I a carrier, or do I have the disease? Which type is it?
 - Who else in my family should be tested?
@@ -81,7 +85,7 @@ No. Thalassemia minor means being a carrier. It needs no treatment. What matters
 
 ## Can thalassemia be cured?
 
-A bone marrow transplant can cure it in some children, and it is best considered early. Most people live well with thalassemia through regular transfusion, iron-removing medicine and check ups.
+A bone marrow transplant can cure it in some children but has serious risks. Ask early. Most people live well with thalassemia through regular transfusion, iron-removing medicine and check ups.
 
 # Sources
 
@@ -89,4 +93,4 @@ A bone marrow transplant can cure it in some children, and it is best considered
 - NHS: Thalassaemia | https://www.nhs.uk/conditions/thalassaemia/
 - NHS: Thalassaemia, treatment | https://www.nhs.uk/conditions/thalassaemia/treatment/
 - National Heart, Lung, and Blood Institute: Living with thalassemia | https://www.nhlbi.nih.gov/health/thalassemia/living-with
-- MedlinePlus Genetics: Beta thalassemia | https://medlineplus.gov/genetics/condition/beta-thalassemia/
+- National Heart, Lung, and Blood Institute: Thalassemia symptoms | https://www.nhlbi.nih.gov/health/thalassemia/symptoms
