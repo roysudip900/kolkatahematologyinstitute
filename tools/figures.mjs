@@ -2906,7 +2906,7 @@ const TRY = {
           red: ['আজ এর কোনোটা হচ্ছে?', ['বুকে ব্যথা', 'বসে থাকলেও শ্বাসকষ্ট', 'অজ্ঞান হয়ে যাওয়া', 'হঠাৎ মুখ, হাত বা শরীরের এক দিক দুর্বল']],
           none: 'এখনও কিছু বাছেননি।',
           many: 'আপনি {n}টা লক্ষণ টের পেয়েছেন। এই তালিকা দেখে অ্যানিমিয়া আছে কিনা বলা যায় না, সেটা বোঝা যায় রক্ত পরীক্ষায়। তালিকাটা ডাক্তারবাবুকে দেখান।',
-          warn: 'আজই হাসপাতালে যান। অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না।',
+          warn: 'এখনই হাসপাতালে যান। অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না।',
           share: 'তালিকাটা পাঠান (হোয়াটসঅ্যাপ বা অন্য কোথাও)', copied: 'তালিকা কপি হয়েছে',
           head: 'আমি যে লক্ষণগুলো টের পেয়েছি:', ask: 'ডাক্তারবাবুকে জিজ্ঞেস করব: এটা কি অ্যানিমিয়া হতে পারে? একটা রক্ত পরীক্ষা করা যায়?',
           cap: 'তালিকাটা ডাক্তারবাবুর কাছে নিয়ে যান। আপনি নিজে না পাঠালে কিছুই কোথাও জমা থাকে না বা যায় না।' }
@@ -2917,7 +2917,7 @@ const TRY = {
           red: ['Any of these today?', ['Chest pain', 'Breathless even sitting still', 'Fainting', 'Sudden weakness of the face, an arm or one side']],
           none: 'Nothing ticked yet.',
           many: 'You have noticed {n}. A list like this cannot tell you whether you have anaemia. A blood count can. Show this list to your doctor.',
-          warn: 'Go to a hospital today. Do not wait for an appointment.',
+          warn: 'Go to a hospital now. Do not wait for an appointment.',
           share: 'Send this list (WhatsApp or anywhere)', copied: 'List copied',
           head: 'Signs I have noticed:', ask: 'I want to ask my doctor: could this be anaemia, and can we do a blood count?',
           cap: 'Take this list to your doctor. Nothing you tap is saved or sent anywhere unless you send it.' };
@@ -3289,7 +3289,7 @@ const TRY = {
           red: ['আজ এর কোনোটা হচ্ছে?', ['চেপে ধরলেও রক্ত পড়া থামছে না', 'বমি, প্রস্রাব বা পায়খানায় রক্ত, বা কালো পায়খানা', 'হঠাৎ খুব মাথাব্যথা, ঝিমুনি বা সব গুলিয়ে যাওয়া', 'জ্বরের মধ্যে বা পরে পেটে খুব ব্যথা বা বারবার বমি', 'জ্বরের মধ্যে বা পরে মাড়ি বা নাক দিয়ে রক্ত, অস্থির লাগা, বা ঠান্ডা ফ্যাকাশে চামড়া']],
           none: 'এখনও কিছু বাছেননি।',
           many: 'আপনি {n}টা বেছেছেন। এই তালিকা দেখে প্লেটলেট কেন কম, বলা যায় না। রিপোর্টের সঙ্গে তালিকাটা ডাক্তারবাবুকে দেখান।',
-          warn: 'আজই হাসপাতালে যান। অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না।',
+          warn: 'এখনই হাসপাতালে যান। অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না।',
           share: 'তালিকাটা পাঠান (হোয়াটসঅ্যাপ বা অন্য কোথাও)', copied: 'তালিকা কপি হয়েছে',
           head: 'যা যা চোখে পড়েছে:', ask: 'ডাক্তারবাবুকে জিজ্ঞেস করব: প্লেটলেট কেন কম, আর আবার কবে পরীক্ষা করাতে হবে?',
           cap: 'তালিকাটা ডাক্তারবাবুর কাছে নিয়ে যান। আপনি নিজে না পাঠালে কিছুই কোথাও জমা থাকে না বা যায় না।' }
@@ -3300,7 +3300,7 @@ const TRY = {
           red: ['Any of these today?', ['Bleeding that will not stop with pressure', 'Blood in vomit, urine or stool, or black stool', 'A sudden severe headache, drowsiness or confusion', 'Severe stomach pain or vomiting again and again, during or after a fever', 'Bleeding gums or nose, restlessness, or cold pale skin, during or after a fever']],
           none: 'Nothing ticked yet.',
           many: 'You have ticked {n}. A list like this cannot tell you why the count is low. Show it to your doctor with the report.',
-          warn: 'Go to a hospital today. Do not wait for an appointment.',
+          warn: 'Go to a hospital now. Do not wait for an appointment.',
           share: 'Send this list (WhatsApp or anywhere)', copied: 'List copied',
           head: 'Things I have noticed:', ask: 'I want to ask my doctor: why is my platelet count low, and when should it be checked again?',
           cap: 'Take this list to your doctor. Nothing you tap is saved or sent anywhere unless you send it.' };
@@ -3432,7 +3432,7 @@ const TRY = {
           red: ['আজ এর কোনোটা হচ্ছে?', ['রক্ত পড়া থামছে না', 'হঠাৎ পা দুর্বল, হাঁটতে পারছেন না', 'হঠাৎ সব গুলিয়ে যাওয়া', 'হঠাৎ মুখ বা গলা ফুলে লাল']],
           none: 'এখনও কিছু বাছেননি।',
           many: 'আপনি {n}টা লক্ষণ টের পেয়েছেন। এই তালিকা দেখে রক্তের ক্যান্সার কিনা বলা যায় না, আর বেশিরভাগ সময় কারণটা অন্য কিছু। প্রথম ধাপ একটা রক্ত পরীক্ষা। তালিকাটা ডাক্তারবাবুকে দেখান।',
-          warn: 'আজই হাসপাতালে যান। অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না।',
+          warn: 'এখনই হাসপাতালে যান। অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না।',
           share: 'তালিকাটা পাঠান (হোয়াটসঅ্যাপ বা অন্য কোথাও)', copied: 'তালিকা কপি হয়েছে',
           head: 'আমি যে লক্ষণগুলো টের পেয়েছি, যা সারছে না:', ask: 'ডাক্তারবাবুকে জিজ্ঞেস করব: একটা রক্ত পরীক্ষা করা যায়?',
           cap: 'তালিকাটা ডাক্তারবাবুর কাছে নিয়ে যান। আপনি নিজে না পাঠালে কিছুই কোথাও জমা থাকে না বা যায় না।' }
@@ -3443,7 +3443,7 @@ const TRY = {
           red: ['Any of these today?', ['Bleeding that will not stop', 'Sudden weakness of the legs, cannot walk', 'Sudden confusion', 'Face or neck suddenly swollen and red']],
           none: 'Nothing ticked yet.',
           many: 'You have noticed {n}. A list like this cannot tell you whether you have a blood cancer, and most of the time the cause is something else. A blood count is the first step. Show this list to your doctor.',
-          warn: 'Go to a hospital today. Do not wait for an appointment.',
+          warn: 'Go to a hospital now. Do not wait for an appointment.',
           share: 'Send this list (WhatsApp or anywhere)', copied: 'List copied',
           head: 'Signs I have noticed that have not gone away:', ask: 'I want to ask my doctor: can we do a blood count?',
           cap: 'Take this list to your doctor. Nothing you tap is saved or sent anywhere unless you send it.' };
@@ -4488,12 +4488,12 @@ const TRY = {
           c: [['kin', 'বাহক মানেই সিকল সেল ডিজিজ', 'সত্যি?', 'বাহক সাধারণত ভালো থাকেন। দুজন বাহকের বাচ্চার অসুখটা হতে পারে, তাই বিয়ের আগে পরীক্ষা কাজে লাগে।'],
             ['hand', 'বাচ্চার হাত-পা ফোলা মানে শুধু চোট', 'সত্যি?', 'ছোট বাচ্চার হাত আর পায়ের পাতা ফুলে ব্যথা সিকল সেল ডিজিজের লক্ষণ হতে পারে। হেমাটোলজিস্ট দেখান।'],
             ['cell', 'সিকল সেল ডিজিজে কিছুই করার নেই', 'সত্যি?', 'জল, গরম থাকা, টিকা, ওষুধ আর নিয়মিত চেকআপে অনেক ক্রাইসিস আর জটিলতা আটকানো যায়।']],
-          cap: 'জ্বর হলে সেদিনই ডাক্তারকে ফোন করুন।' }
+          cap: 'সিকল সেল ডিজিজে যেকোনো জ্বরে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['kin', 'A carrier has sickle cell disease', 'True?', 'Carriers usually stay well. Two carriers can have a child with the disease, so a blood test before marriage helps.'],
             ['hand', 'Swollen hands and feet in a child are only an injury', 'True?', 'Painful swelling of the hands and feet in a small child can be a sign of sickle cell disease. See a hematologist.'],
             ['cell', 'Nothing can be done for sickle cell disease', 'True?', 'Water, warmth, vaccines, medicines and regular check-ups prevent many crises and complications.']],
-          cap: 'Any fever needs a call to the doctor the same day.' };
+          cap: 'In sickle cell disease, any fever needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5015,7 +5015,7 @@ const TRY = {
             ['হিমোগ্লোবিন বাড়ছে না', 'ডাক্তারবাবুর কাছে ফিরে যান। ট্যাবলেট বাদ পড়ছে, এখনও রক্ত বেরিয়ে যাচ্ছে, পেট খাবার থেকে আয়রন টানছে না, বা আয়রনের অভাবই নয়, এর কোনটা দেখতে হবে।', 'আমার হিমোগ্লোবিন বাড়ছে না কেন?']],
           cap: 'যা-ই হোক, বন্ধ না করে ডাক্তারবাবুকে জানান। প্রায়ই খাওয়ার নিয়মটা বদলে নেওয়া যায়।' }
       : { h: 'What is happening with your tablets?', sub: 'Tap the one that sounds like you.', pick: 'Choose one above.', rows: ['What it means', 'Ask your doctor'],
-          p: [['Dark stools', 'Iron tablets often make stools darker than usual, and that is usually nothing to worry about. Stools that are black and tar-like, or red, or have blood in them need a hospital now.', 'Is my?'],
+          p: [['Dark stools', 'Iron tablets often make stools darker than usual, and that is usually nothing to worry about. Stools that are black and tar-like, or red, or have blood in them need a hospital now.', 'Is the colour of my stools from the iron?'],
             ['Upset stomach', 'Taking the tablet with food, or soon after, may help. Keep taking it and tell the doctor. There is more than one kind of iron.', 'Can I take it with food, or try another kind?'],
             ['Constipation', 'Iron can cause it. Keep taking it, and tell the doctor if it troubles you.', 'What can I do about the constipation?'],
             ['Taking it with tea', 'Tea, coffee and milk make it harder for the body to take in iron. Keep them away from the tablet.', 'When is the best time for me to take the tablet?'],
