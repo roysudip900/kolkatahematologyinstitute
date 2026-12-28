@@ -12,7 +12,7 @@ The first woman wants to know how a gummy can change a thyroid report. The bride
 
 Many laboratory tests are built with biotin inside them, where it works like glue. When there is a lot of extra biotin in your blood, it gets in the way of that glue, and the machine gives a number that is too high or too low. Your body may be perfectly well.
 
-Thyroid tests are the best known example. Some other hormone tests, and some tumour marker tests such as CEA and CA 125, can be affected too. Newer test kits cope better, but the laboratory cannot allow for biotin unless it knows. An ordinary blood count is measured in a different way.
+Thyroid tests are the best known example. Some other hormone tests, and some tumour marker tests such as CEA and CA 125, can be affected too, and so can some tests for a heart attack. Newer test kits cope better, but the laboratory cannot allow for biotin unless it knows. An ordinary blood count is measured in a different way.
 
 Biotin is easy to miss. It is in "hair, skin and nail" tablets, in many multivitamins and in B-complex.
 
@@ -32,7 +32,7 @@ Dark skin is healthy skin. It needs no treatment.
 
 # Collagen and evening primrose oil
 
-Collagen is a protein. Evening primrose oil is pressed from the seeds of a flower. It is probably safe for most adults, though it can upset the stomach. We found no good study showing that either of them changes the blood in a healthy person. If you take a blood thinner or any regular medicine, or your platelets are low, ask your doctor first.
+Collagen is a protein. Evening primrose oil is pressed from the seeds of a flower. It can upset the stomach. We found no good study showing that either of them changes the blood in a healthy person. If you take a blood thinner or any regular medicine, or your platelets are low, ask your doctor first.
 
 [figure: supp-hair-ask]
 
@@ -72,13 +72,13 @@ No good study we found shows that. If your hair is falling and you are tired or 
 
 ## My thyroid report is strange but I feel well. What should I do?
 
-Do not start or change a thyroid medicine by yourself. Take every supplement you use to the doctor and ask whether the test should be repeated.
+Do not start, stop or change a thyroid medicine by yourself. Take every supplement you use to the doctor and ask whether the test should be repeated.
 
 # Sources
 
 - Practical Laboratory Medicine (2025): biotin and laboratory tests | https://pmc.ncbi.nlm.nih.gov/articles/PMC12099460/
-- NHS: Iron deficiency anaemia | https://www.nhs.uk/conditions/iron-deficiency-anaemia/
 - NHS: Hair loss | https://www.nhs.uk/conditions/hair-loss/
 - International Journal of Dermatology (2025): glutathione for skin lightening | https://pubmed.ncbi.nlm.nih.gov/39444151/
 - Indian Journal of Critical Care Medicine (2022): vitamin C and red cell breakdown | https://pmc.ncbi.nlm.nih.gov/articles/PMC8857720/
 - NCCIH, NIH: Evening primrose oil | https://www.nccih.nih.gov/health/evening-primrose-oil
+- Journal of Applied Laboratory Medicine (2019): biotin and a heart attack test | https://pubmed.ncbi.nlm.nih.gov/31659079/

@@ -20,15 +20,15 @@ The body needs a little zinc and a little copper. When a lot of zinc comes in, t
 
 This is uncommon and easy to miss. A review of 37 reported patients found that it was often taken at first for a marrow disease called MDS. Most had been taking zinc supplements, for weeks or for years. In most of them the blood recovered once the zinc was stopped and copper was given. The nerves were slower to heal, and some did not heal fully.
 
-If a doctor has given your child zinc for loose motions, finish the course as you were told.
+If a doctor has given your child zinc for loose motions, finish the course as you were told. If a doctor prescribed zinc for you for any other reason, do not stop it. Ask whether your copper should be checked.
 
 [figure: supp-zinc]
 
 # Vitamin C and G6PD deficiency
 
-Oranges, guava and a squeeze of lemon are ordinary food. The worry is about large amounts, above all through a drip. A review found fourteen reports of red cells breaking down after high doses of vitamin C, and most of those patients had G6PD deficiency. If you or your child has it, ask the doctor before any vitamin C supplement or drip.
+Oranges, guava and a squeeze of lemon are ordinary food. The worry is about large amounts, above all through a drip. A review found fourteen reports of red cells breaking down after high doses of vitamin C, and most of those patients had G6PD deficiency. It has happened with vitamin C taken by mouth too, including in two boys of ten in India with G6PD deficiency. If you or your child has it, ask the doctor before any vitamin C supplement or drip.
 
-Vitamin C also helps the body take in iron. That helps when iron is low. If you have thalassemia, or another illness in which iron builds up, ask the hematologist before taking it.
+Vitamin C also helps the body take in iron. If your iron is low, ask your doctor whether that matters for you. If you have thalassemia, or another illness in which iron builds up, ask the hematologist before taking it.
 
 # Vitamins A and E, and selenium
 
@@ -48,18 +48,18 @@ One study followed women having chemotherapy for breast cancer. Those who took i
 
 # How the stories go on
 
-The bank clerk's son puts every bottle on the hematologist's table. Blood tests show high zinc and low copper. The doctor stops the zinc and gives him copper, and over the next months his counts climb. The marrow test is put off, and in the end he does not need it.
+The bank clerk's son puts every bottle on the hematologist's table. Blood tests show high zinc and low copper. The doctor stops the zinc and gives him copper, and over the next months his counts climb. The hematologist decides that the marrow test can wait while the counts are watched, and in his case it is not needed. Do not put off such a test on your own.
 
 The mother rings her son's doctor with the vitamin C in her hand. The doctor tells her that fruit is enough for him, and she adds a line to the list on the fridge.
 
 # Go to a hospital now if
 
 - urine turns dark like tea or cola, or the eyes turn yellow, or someone suddenly looks very pale, above all with G6PD deficiency
-- you are breathless or have chest pain while resting, or you faint
+- you have chest pain, or you are breathless even at rest, or your heart races and will not settle, or you faint
 - you have a fever and your white cells are low, or you are having chemotherapy
 - bleeding does not stop, or there is blood in vomit or stool
 - you have a sudden, very bad headache, or an arm or leg turns weak, the face droops or speech is slurred
-- a child has swallowed a number of vitamin tablets, which may contain iron
+- a child has swallowed vitamin tablets or syrup that may contain iron, or you think so, even if the child looks well
 
 # Take these questions to your doctor
 

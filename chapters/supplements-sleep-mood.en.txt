@@ -39,7 +39,7 @@ We found no good study showing that any of the four improves the blood.
 
 # Low mood and bad nights deserve a doctor
 
-Living with a blood disease for a long time can bring low mood, worry and broken sleep. These are part of the illness, and there is treatment that can be chosen to fit with your other medicines. Memory that is slipping needs a check too, because some of the causes can be treated, low vitamin B12 among them.
+Living with a blood disease for a long time can bring low mood, worry and broken sleep. This is common, and it is not a weakness. There is treatment that can be chosen to fit with your other medicines. If you take St John's wort, say so before any medicine for low mood is chosen. The two together can cause harm. Memory that is slipping needs a check too, because some of the causes can be treated, low vitamin B12 among them.
 
 Tell your hematologist or your family doctor. You can also ring Tele-MANAS, the government's free helpline, at 14416 or 1-800-891-4416, at any hour.
 
@@ -49,7 +49,7 @@ Tell your hematologist or your family doctor. You can also ring Tele-MANAS, the 
 
 The man with CML finally mentions the capsules, almost as a joke. The hematologist does not laugh. She plans how he will come off them, repeats the test, and asks how he has been since the spring. That conversation takes longer than the one about the number. Some months later the number is falling again, and he sees a counsellor on Saturdays.
 
-The woman in Nabadwip has her INR checked the same day. The doctor stops the ginkgo and looks for reasons for the forgetting. Her B12 is low. The names do not all come back, but her nose has not bled since.
+Her son takes the woman in Nabadwip to a hospital that same Sunday. A nosebleed that long, on warfarin, should not wait at home. Her INR is checked there. The doctor stops the ginkgo and looks for reasons for the forgetting. Her B12 is low. The names do not all come back, but her nose has not bled since.
 
 # Go to a hospital now if
 
@@ -58,6 +58,7 @@ The woman in Nabadwip has her INR checked the same day. The doctor stops the gin
 - you take a blood thinner and have had a blow to the head, even if you feel well
 - you have a sudden, very bad headache, or an arm or leg turns weak, the face droops or speech is slurred
 - a leg is swollen, warm and painful, or you have chest pain or trouble breathing
+- you have a fever, or feel hot, cold and shivery, during treatment for a blood cancer
 - you have had a transplant and have a fever, a new rash, bad diarrhoea or yellow eyes
 
 # Take these questions to your doctor
@@ -87,7 +88,7 @@ If you take a blood thinner, have an illness where the body attacks itself, or h
 
 - NCCIH, NIH: St. John's wort | https://www.nccih.nih.gov/health/st-johns-wort
 - Clinical Pharmacology and Therapeutics (2004): St John's wort and imatinib | https://pubmed.ncbi.nlm.nih.gov/15470331/
-- NHS: Apixaban | https://www.nhs.uk/medicines/apixaban/
 - NCCIH, NIH: Ginkgo | https://www.nccih.nih.gov/health/ginkgo
 - NCCIH, NIH: Asian ginseng | https://www.nccih.nih.gov/health/asian-ginseng
 - NCCIH, NIH: Melatonin | https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know
+- NHS: Melatonin | https://www.nhs.uk/medicines/melatonin/

@@ -4,7 +4,7 @@ Her cousin's parcel arrived the week before the fifth injection.
 
 She is fifty-two, from Medinipur, and has myeloma. The treatment has upset her stomach, and everyone has a remedy. In the parcel are probiotic capsules, a bottle of green tea extract "to clean the body", and a loving letter. The injection she gets is called bortezomib.
 
-In Berhampore, a college student of twenty has found a slimming mix online, with garcinia in it. She also drinks green tea with every meal. Her friends say how good she looks. Her periods are heavy, she is dizzy on the college stairs, and this week her mother has noticed that the whites of her eyes look yellow.
+In Berhampore, a college student of twenty has found a slimming mix online, with garcinia in it. She also drinks green tea with every meal. Nobody has asked her what is in it. Her periods are heavy, she is dizzy on the college stairs, and this week her mother has noticed that the whites of her eyes look yellow.
 
 The first wants to know whether the parcel can do any harm. The second has not thought of the mix at all.
 
@@ -22,7 +22,7 @@ The extract in a capsule is much stronger than the drink. Liver damage from it i
 
 # Slimming products and the liver
 
-Garcinia is a sour fruit, and its extract is sold for losing weight. Doctors have reported liver damage in people who took it, sometimes severe. The US drug regulator has also found medicines hidden in slimming products, with nothing about them on the label.
+Garcinia is a sour fruit, and its extract is sold for losing weight. Doctors have reported liver damage in people who took it, sometimes severe, though this seems to be uncommon. The US drug regulator has also found medicines hidden in slimming products, with nothing about them on the label.
 
 The liver makes most of the proteins that help blood to clot. When it is badly damaged, a person can bruise and bleed easily.
 
@@ -30,13 +30,13 @@ The liver makes most of the proteins that help blood to clot. When it is badly d
 
 Aloe vera leaf extract, taken by mouth, has been linked with sudden inflammation of the liver. There is also a weak link with bleeding during operations.
 
-Triphala, a mix of three dried fruits, may be sold as an Ayurvedic medicine or as a supplement. In a laboratory study at Jadavpur University it slowed down two of the liver enzymes that clear many medicines, though only weakly. It has not been properly tested in patients, so tell your doctor if you take it.
+Triphala is a mix of three dried fruits. In a laboratory study at Jadavpur University it slowed down two of the liver enzymes that clear many medicines, though only weakly. It has not been properly tested in patients, so tell your doctor if you take it.
 
-Isabgol and other fibre can be useful, but bran and other whole grains can hold back iron. Ask your pharmacist how far to keep fibre from your medicines. For apple cider vinegar, we found no good study showing that it does anything for the blood.
+Isabgol is a kind of fibre. Wheat bran and other whole grains can hold back iron. Ask your pharmacist how far to keep fibre from your medicines. For apple cider vinegar, we found no good study showing that it does anything for the blood.
 
 # When it is more than digestion
 
-Losing weight without trying, blood in the stool, or a change in your bowel habit that does not settle needs a doctor before it needs a capsule. Slow bleeding in the bowel is a common cause of low iron.
+Losing weight without trying, or a change in your bowel habit that does not settle, needs a doctor before it needs a capsule. Blood in the stool, or black stool, needs a hospital now. Slow bleeding in the bowel is a common cause of low iron.
 
 [figure: supp-gut-ask]
 
@@ -53,7 +53,7 @@ The student is taken to hospital the same evening. Her blood tests show a troubl
 - you vomit blood, or your stool is black or bloody
 - you are sleepy or confused and have yellow eyes
 - bleeding does not stop, or large bruises appear for no reason
-- you are breathless or have chest pain while resting, or you faint
+- you have chest pain, or you are breathless even at rest, or your heart races and will not settle, or you faint
 - you have severe pain in the belly
 
 # Take these questions to your doctor
@@ -73,7 +73,7 @@ Ask your team. Curd also has living bacteria in it. The rules differ from one ho
 
 ## Can I drink green tea if my iron is low?
 
-Yes, between meals. Keep it away from food and from iron tablets.
+Yes, between meals. Keep it away from food and from iron tablets. If you are being treated for myeloma, ask your team first.
 
 ## Does triphala or vinegar clean the blood?
 
@@ -85,5 +85,5 @@ We found no good study showing that it does. The liver and kidneys do that work 
 - NCCIH, NIH: Green tea | https://www.nccih.nih.gov/health/green-tea
 - Blood (2009): green tea substances and bortezomib | https://pubmed.ncbi.nlm.nih.gov/19190249/
 - NCCIH, NIH: Garcinia cambogia | https://www.nccih.nih.gov/health/garcinia-cambogia
-- NCCIH, NIH: Aloe vera | https://www.nccih.nih.gov/health/aloe-vera
 - Journal of Ethnopharmacology (2011): triphala and liver enzymes, a laboratory study | https://pubmed.ncbi.nlm.nih.gov/20883765/
+- Nutrition Bulletin (2023): what helps and holds back iron from food | https://pubmed.ncbi.nlm.nih.gov/37965925/

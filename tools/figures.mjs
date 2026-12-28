@@ -1842,8 +1842,8 @@ const FIG = {
   // 4: blood with the usual number of red cells, and crowded, slow blood after anabolic steroids.
   'supp-thick'(l) {
     const t = l === 'bn'
-      ? { a: 'স্বাভাবিক রক্ত', b: 'স্টেরয়েডের পর: ঘন রক্ত', cap: 'অ্যানাবলিক স্টেরয়েডে লোহিত কণিকা বেড়ে যায়। রক্ত ঘন হয়ে ধীরে চলে, জমাট বাঁধার ভয় বাড়ে।' }
-      : { a: 'Normal blood', b: 'After steroids: thick blood', cap: 'Anabolic steroids raise the number of red cells. The blood gets thicker and slower, and a clot is more likely.' };
+      ? { a: 'স্বাভাবিক রক্ত', b: 'অ্যানাবলিক স্টেরয়েডের পর: ঘন রক্ত', cap: 'অ্যানাবলিক স্টেরয়েডে লোহিত কণিকা বেড়ে যায়। রক্ত ঘন হয়ে ধীরে চলে, জমাট বাঁধার ভয় বাড়ে।' }
+      : { a: 'Normal blood', b: 'After anabolic steroids: thick blood', cap: 'Anabolic steroids raise the number of red cells. The blood gets thicker and slower, and a clot is more likely.' };
     const lane = (y, n, dur, r) => `<rect x="14" y="${y - 28}" width="332" height="56" rx="10" fill="${C.vessel}"/><path d="M20 ${y - 28}h320M20 ${y + 28}h320" stroke="${C.rose}" stroke-width="5" stroke-linecap="round"/>` +
       Array.from({ length: n }, (_, i) => `<g transform="translate(24,${y + [-15, 1, 16][i % 3]})"><g class="st-m" style="animation-duration:${dur}s;animation-delay:-${((dur / n) * i).toFixed(2)}s">${cell(r, false)}</g></g>`).join('');
     return {
@@ -5081,7 +5081,7 @@ const TRY = {
     const t = l === 'bn'
       ? { h: "আপনার বেলায় কোনটা?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
           p: [["রোজ জিঙ্ক খাই", "বেশি জিঙ্কে কপার কমে, রক্তের কণিকাও কমতে পারে।", "আমার কপার আর রক্তের কণিকা কি দেখা উচিত?"],
-            ["জি৬পিডি কম", "বেশি মাত্রার ভিটামিন সি-তে লোহিত কণিকা ভেঙে যেতে পারে, ড্রিপে সবচেয়ে বেশি।", "কোন ভিটামিন আমার জন্য নিরাপদ?"],
+            ["জি৬পিডি কম", "বেশি মাত্রার ভিটামিন সি-তে লোহিত কণিকা ভেঙে যেতে পারে, মুখে খেলেও, ড্রিপে সবচেয়ে বেশি।", "কোন ভিটামিন আমার জন্য নিরাপদ?"],
             ["থ্যালাসেমিয়া", "ভিটামিন সি শরীরে আয়রন বেশি ঢোকায়, আর আয়রন হয়তো আগে থেকেই বেশি।", "আমার কি ভিটামিন সি খাওয়া চলে?"],
             ["ওয়ারফারিন খাই", "মাল্টিভিটামিনে ভিটামিন কে থাকলে আইএনআর বদলাতে পারে।", "এটা শুরু করলে আইএনআর কবে দেখাব?"],
             ["কেমো চলছে", "আয়রন, বি১২, ভিটামিন এ, সি বা ই নিজে থেকে শুরু করবেন না।", "চিকিৎসার সময় কোনগুলো বাদ দেব?"],
@@ -5089,7 +5089,7 @@ const TRY = {
           cap: "প্রস্রাব চায়ের মতো গাঢ় হলে, চোখ হলদে হলে বা হঠাৎ খুব ফ্যাকাশে লাগলে এখনই হাসপাতালে যান।" }
       : { h: "Which of these is you?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["I take zinc every day", "A lot of zinc lowers copper, and the blood count can fall.", "Should my copper and blood count be checked?"],
-            ["G6PD deficiency", "High doses of vitamin C can break red cells, above all through a drip.", "Which vitamins are safe for me?"],
+            ["G6PD deficiency", "High doses of vitamin C can break red cells, by mouth too, and above all through a drip.", "Which vitamins are safe for me?"],
             ["Thalassemia", "Vitamin C lets more iron into the body, and there may be too much already.", "May I take vitamin C at all?"],
             ["I take warfarin", "Vitamin K inside a multivitamin can change the INR.", "When should my INR be checked if I start this?"],
             ["On chemo", "Do not start iron, B12 or vitamins A, C or E on your own.", "Which should I leave out during treatment?"],
@@ -5122,7 +5122,7 @@ const TRY = {
             ["\"মেডিক্যাল\" প্রোটিন", "রোগীদের জন্য, ডাক্তার বা ডায়েটিশিয়ানের পরামর্শে।", "আমার রোগীর কি এটা লাগবে, আর কোনটা?"],
             ["ক্রিয়েটিন", "কিডনির পরীক্ষায় ক্রিয়েটিনিন একটু বাড়িয়ে দেখাতে পারে।", "এই রিপোর্টটা কি ক্রিয়েটিনের জন্য?"],
             ["ফ্যাট বার্নার, জিমের আগের গুঁড়ো", "লুকোনো ওষুধ এই ধরনের জিনিসেই বেশি পাওয়া গেছে।", "এতে আমার বুক ধড়ফড় করতে পারে?"],
-            ["বিসিএএ বা মাস গেনার", "রক্ত ভালো হয়, এমন ভালো গবেষণা পাইনি। মাস গেনারে চিনি বেশি থাকে।", "সুগার থাকলে এটা কি খাওয়া যায়?"],
+            ["বিসিএএ বা মাস গেনার", "রক্ত ভালো হয়, এমন ভালো গবেষণা পাইনি। মাস গেনারে চিনি বা শর্করা বেশি থাকে।", "সুগার থাকলে এটা কি খাওয়া যায়?"],
             ["নুন-জলের ড্রিঙ্ক", "ইলেকট্রোলাইট মানে জলে গোলা নুন। কিডনি বা হার্টের অসুখ থাকলে আগে জিজ্ঞেস করুন।", "আমার কি এগুলো লাগবে?"]],
           cap: "বুকে ব্যথা, শ্বাসকষ্ট, হঠাৎ খুব মাথা ব্যথা, হাত বা পা দুর্বল, বা একটা পা ফুলে ব্যথা হলে এখনই হাসপাতালে যান।" }
       : { h: "What is in the tub?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
@@ -5139,17 +5139,17 @@ const TRY = {
     const t = l === 'bn'
       ? { h: "কী খাচ্ছেন বা নিচ্ছেন?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
           p: [["বায়োটিন", "থাইরয়েড আর আরও কিছু পরীক্ষার ফল ভুল আসতে পারে।", "পরীক্ষার আগে কতদিন বাদ দেব?"],
-            ["চুল-নখের ট্যাবলেট", "ভেতরে বায়োটিন থাকতে পারে। গায়ের লেখা পড়ুন।", "এর কোনোটায় কি আমার রিপোর্ট বদলাবে?"],
+            ["চুল-নখের ট্যাবলেট", "ভেতরে বায়োটিন থাকতে পারে। প্যাকেটের গায়ের লেখা পড়ুন।", "এর কোনোটায় কি আমার রিপোর্ট বদলাবে?"],
             ["গ্লুটাথায়ন ড্রিপ", "ত্বক বিশেষজ্ঞরা ড্রিপ নিতে বারণ করেছেন। সঙ্গে ভিটামিন সি থাকলে জি৬পিডি-র কথা ভাবতে হয়।", "আমার কি জি৬পিডি পরীক্ষা লাগবে?"],
             ["কোলাজেন", "একটা প্রোটিন। রক্তে বদল আসে, এমন ভালো গবেষণা পাইনি।", "আমার অন্য ওষুধের সঙ্গে এটা চলবে?"],
-            ["প্রিমরোজ অয়েল", "বেশিরভাগ বড়দের মোটামুটি নিরাপদ, পেটের গোলমাল হতে পারে।", "রক্ত পাতলা করার ওষুধের সঙ্গে খাওয়া যায়?"]],
+            ["প্রিমরোজ অয়েল", "পেটের গোলমাল হতে পারে।", "রক্ত পাতলা করার ওষুধের সঙ্গে খাওয়া যায়?"]],
           cap: "ড্রিপের সময় বা পরে শ্বাসকষ্ট, মুখ বা গলা ফোলা, বা কাঁপুনি দিয়ে জ্বর এলে এখনই হাসপাতালে যান।" }
       : { h: "What are you taking?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["Biotin", "Thyroid and some other blood tests can read wrongly.", "How long should I leave it off before a test?"],
             ["Hair and nail tablet", "There may be biotin inside. Read the label.", "Could anything in this change my report?"],
             ["Glutathione drip", "Skin specialists advise against the drip. If it has vitamin C too, G6PD matters.", "Do I need a G6PD test?"],
             ["Collagen", "A protein. We found no good study showing it changes the blood.", "Is it fine with my other medicines?"],
-            ["Evening primrose oil", "Probably safe for most adults, but it can upset the stomach.", "Can I take it with a blood thinner?"]],
+            ["Evening primrose oil", "It can upset the stomach.", "Can I take it with a blood thinner?"]],
           cap: "If you have trouble breathing, swelling of the face or throat, or fever with shivering during or after a drip, go to a hospital now." };
     return pickList(t, [SI.bot, SI.tab, SI.drip, SI.tub, SI.oil]);
   },
@@ -5160,7 +5160,7 @@ const TRY = {
             ["অ্যাসপিরিন বা ক্লোপিডোগ্রেল", "প্লেটলেট আগে থেকেই কম আঠালো। রসুনের ক্যাপসুলে তা আরও বাড়তে পারে।", "আমার রক্ত পড়ার ঝুঁকি কতটা?"],
             ["প্লেটলেট কম", "সামান্য প্রভাবও বড় হয়ে উঠতে পারে।", "এগুলোর কোনোটা কি আমার চলে?"],
             ["সামনে অপারেশন", "সার্জেন আর অ্যানেস্থেটিস্টকে সব ক্যাপসুলের নাম বলুন।", "কোনটা বাদ দেব, কবে থেকে?"],
-            ["ক্যান্সারের চিকিৎসা", "কোএনজাইম কিউ১০ কিছু চিকিৎসার সঙ্গে না-ও মিলতে পারে।", "চিকিৎসার সময় কোনগুলো বন্ধ থাকবে?"],
+            ["ক্যান্সারের চিকিৎসা", "কোএনজাইম কিউ১০ কিছু চিকিৎসার সঙ্গে না-ও মিলতে পারে।", "চিকিৎসার সময় কোন ক্যাপসুলগুলো বাদ দেব?"],
             ["এর কোনোটাই না", "রান্নার রসুন বা তিসি আলাদা কথা। তবু ডাক্তার দেখানোর সময় ক্যাপসুলের নাম বলুন।", "এগুলো কি আমার আদৌ লাগবে?"]],
           cap: "রক্ত পড়া না থামলে, রক্তবমি হলে, পায়খানা কালো হলে বা মাথায় চোট লাগলে এখনই হাসপাতালে যান।" }
       : { h: "Which of these is you?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
@@ -5168,7 +5168,7 @@ const TRY = {
             ["Aspirin or clopidogrel", "Your platelets are already less sticky. Garlic capsules may add to that.", "How high is my risk of bleeding?"],
             ["Low platelets", "Even a small effect can matter.", "Can I have any of these?"],
             ["Operation coming", "Give the surgeon and the anaesthetist the name of every capsule.", "What do I leave out, and from when?"],
-            ["Cancer treatment", "Coenzyme Q10 may not suit some treatments.", "What should stay closed during treatment?"],
+            ["Cancer treatment", "Coenzyme Q10 may not suit some treatments.", "Which capsules should I leave out during treatment?"],
             ["None of these", "Garlic or flaxseed in cooking is a different matter. Still, name your capsules when you see a doctor.", "Do I need these at all?"]],
           cap: "If bleeding does not stop, you vomit blood, your stool is black, or you have had a blow to the head, go to a hospital now." };
     return pickList(t, [SI.cap, SI.tab, SI.plt, SI.op, SI.drip, SI.oil]);
@@ -5176,13 +5176,13 @@ const TRY = {
   'supp-gut-ask'(l) {
     const t = l === 'bn'
       ? { h: "কোনটা খাচ্ছেন?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
-          p: [["প্রোবায়োটিক", "জ্যান্ত জীবাণু। কেমো, ট্রান্সপ্লান্ট বা কম শ্বেত কণিকায় আগে টিমকে জিজ্ঞেস করুন।", "আমার শ্বেত কণিকা কি যথেষ্ট?"],
+          p: [["প্রোবায়োটিক", "জীবন্ত জীবাণু। কেমো, ট্রান্সপ্লান্ট বা কম শ্বেত কণিকায় আগে টিমকে জিজ্ঞেস করুন।", "আমার শ্বেত কণিকা কি যথেষ্ট?"],
             ["গ্রিন টি বা নির্যাস", "চা খান দুটো খাবারের মাঝে। নির্যাসে লিভারের ক্ষতি হয়েছে, মায়েলোমার ওষুধেও বাধা পড়তে পারে।", "আমার চিকিৎসার সঙ্গে এটা কি চলবে?"],
             ["গার্সিনিয়া, রোগা হওয়ার গুঁড়ো", "লিভারের গুরুতর ক্ষতির খবর আছে। লুকোনো ওষুধও পাওয়া গেছে।", "আমার লিভার কি পরীক্ষা করা উচিত?"],
             ["অ্যালোভেরা", "পাতার নির্যাস খেয়ে লিভারে প্রদাহ হয়েছে, এমন ঘটনা আছে।", "অপারেশনের আগে কি এটা ছাড়ব?"],
             ["ত্রিফলা", "কিছু ওষুধ শরীর থেকে বেরোতে দেরি করাতে পারে। রোগীদের উপর তেমন পরীক্ষা হয়নি।", "আমার ওষুধের সঙ্গে ত্রিফলা চলবে?"],
             ["ইসবগুল, ভিনিগার", "ইসবগুল ওষুধের থেকে তফাতে খান। ভিনিগারে রক্তের কিছু হয়, এমন প্রমাণ পাইনি।", "কতটা তফাতে খাব?"]],
-          cap: "চোখ হলদে বা প্রস্রাব গাঢ় হলে, কেমোর সময় জ্বর এলে, বা পায়খানা কালো হলে এখনই হাসপাতালে যান।" }
+          cap: "চোখ হলদে বা প্রস্রাব গাঢ় হলে, কেমোর সময় বা ট্রান্সপ্লান্টের পরে জ্বর এলে, বা পায়খানা কালো হলে এখনই হাসপাতালে যান।" }
       : { h: "Which one do you take?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["Probiotic", "Living germs. Ask your team first during chemotherapy, after a transplant or with low white cells.", "Are my white cells high enough?"],
             ["Green tea or extract", "Drink tea between meals. The extract has harmed the liver, and may block a myeloma medicine.", "Is it all right with my treatment?"],
@@ -5190,20 +5190,20 @@ const TRY = {
             ["Aloe vera", "Inflammation of the liver has been reported after taking the leaf extract.", "Should I leave it off before an operation?"],
             ["Triphala", "It may slow the clearing of some medicines. It has hardly been tested in patients.", "Is it all right with my medicines?"],
             ["Isabgol, vinegar", "Keep isabgol apart from medicines. We found no proof that vinegar does anything for the blood.", "How far apart should I keep them?"]],
-          cap: "If the eyes turn yellow, urine turns dark, a fever comes during chemotherapy, or stool turns black, go to a hospital now." };
+          cap: "If the eyes turn yellow, urine turns dark, a fever comes during chemotherapy or after a transplant, or stool turns black, go to a hospital now." };
     return pickList(t, [SI.germ, SI.cup, SI.flash, SI.leaf, SI.bot, SI.tub]);
   },
   'supp-mind-ask'(l) {
     const t = l === 'bn'
       ? { h: "কোনটা মেলে?", sub: "যেটা মেলে, তাতে চাপ দিন।", pick: "উপরে একটা বেছে নিন।", rows: ["জেনে রাখুন", "ডাক্তারবাবুকে জিজ্ঞেস করুন"],
-          p: [["সেন্ট জন্স ওয়ার্ট", "ওয়ারফারিন, ইমাটিনিব, সাইক্লোস্পোরিন আর জন্মনিয়ন্ত্রণের বড়ির জোর কমাতে পারে। হঠাৎ নিজে থেকে ছাড়বেন না।", "এটা নিরাপদে ছাড়ব কীভাবে?"],
+          p: [["সেন্ট জন্স ওয়ার্ট", "ওয়ারফারিন, ইমাটিনিব, সাইক্লোস্পোরিন আর জন্মনিয়ন্ত্রণের বড়ির জোর কমাতে পারে। হঠাৎ নিজে থেকে ছাড়বেন না, সেদিনই ডাক্তারবাবুকে ফোন করুন।", "এটা নিরাপদে ছাড়ব কীভাবে?"],
             ["গিঙ্কগো", "রক্ত পাতলা করার ওষুধের সঙ্গে রক্ত পড়ার ঝুঁকি বাড়তে পারে।", "আমার ওষুধের সঙ্গে এটা কি বাদ?"],
             ["জিনসেং", "গবেষণাগুলো একমত নয়। অপারেশনের আগে জানিয়ে রাখুন।", "অপারেশনের আগে কবে ছাড়ব?"],
-            ["মেলাটোনিন", "গায়ের লেখার সঙ্গে ভেতরের পরিমাণ প্রায়ই মেলে না। রক্ত পাতলা করার ওষুধ খেলে আগে জিজ্ঞেস করুন।", "আমার ঘুম না হওয়ার কারণ কী?"],
+            ["মেলাটোনিন", "প্যাকেটের গায়ের লেখার সঙ্গে ভেতরের পরিমাণ প্রায়ই মেলে না। রক্ত পাতলা করার ওষুধ খেলে আগে জিজ্ঞেস করুন।", "আমার ঘুম না হওয়ার কারণ কী?"],
             ["কিছুই না, মনটা ভার", "লম্বা অসুখে এমন হয়, আর এর চিকিৎসা আছে। টেলি-মানস: ১৪৪১৬।", "কার সঙ্গে কথা বলতে পারি?"]],
           cap: "রক্ত পড়া না থামলে, মাথায় চোট লাগলে, বা হাত-পা দুর্বল হয়ে কথা জড়িয়ে গেলে এখনই হাসপাতালে যান।" }
       : { h: "Which one fits?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
-          p: [["St John's wort", "It can weaken warfarin, imatinib, ciclosporin and the birth control pill. Do not stop it suddenly by yourself.", "How do I come off it safely?"],
+          p: [["St John's wort", "It can weaken warfarin, imatinib, ciclosporin and the birth control pill. Do not stop it suddenly by yourself; call your doctor the same day.", "How do I come off it safely?"],
             ["Ginkgo", "It may add to the risk of bleeding with a blood thinner.", "Must I leave it out with my medicine?"],
             ["Ginseng", "The studies disagree. Mention it before an operation.", "When should I stop before the operation?"],
             ["Melatonin", "The amount inside often differs from the label. If you take a blood thinner, ask first.", "What is keeping me awake?"],

@@ -1,4 +1,4 @@
-> Protein powder is a food, and it does not treat low hemoglobin or low platelets. Some gym products hide steroids that thicken the blood, some powders sold in India did not match their labels, and creatine can change a kidney test, so show your doctor the tub.
+> Protein powder is a food, and it does not treat low hemoglobin or low platelets. Some gym products hide anabolic steroids that thicken the blood, some powders sold in India did not match their labels, and creatine can change a kidney test, so show your doctor the tub.
 
 The tub had no label, only a strip of tape with the trainer's handwriting.
 
@@ -16,13 +16,13 @@ Some powders are sold for patients. These are meant to be used under a doctor or
 
 # What was found inside the tubs
 
-Researchers in India tested 34 whey powders sold here and published the results in 2025. The gym-type powders mostly matched their labels. The 18 sold by medicine companies had much less protein on average, and most of them did not match. Many had added sugar that was not on the label. Metals such as arsenic and cadmium, and a poison made by mould, turned up more often in this group.
+Researchers in India tested 34 whey powders sold here, one batch of each, and published the results in 2025. Those marketed as medical products had much less protein on average, and most did not match their labels. Some had sugar that the label did not mention. Metals were found in both groups, more often in the medical one. The gym-type powders came closer to their labels, but not all of them matched.
 
-The study cannot speak for every tub in every shop. It does show that a chemist's shelf is no guarantee.
+The study cannot speak for every tub in every shop, or for other batches of the same powder. It does show that a chemist's shelf is no guarantee.
 
 # Steroids and stimulants that are not on the label
 
-When laboratories test gym supplements, about one in ten contains something banned or not approved. Most of these are pre-workout, fat-burning and muscle-building products. Some hide stimulants, and some hide anabolic steroids.
+When laboratories test gym supplements, about one in ten contains something banned or not approved. Most of these are pre-workout, fat-burning and muscle-building products. Some hide stimulants, and some hide anabolic steroids. These are not the steroids a doctor gives for ITP, leukaemia or asthma. Never stop those on your own.
 
 Anabolic steroids push the body to make more red cells. The blood becomes thicker, and clots and strokes become more likely. The headaches and the red face may be the first sign. The doctor can check with a blood count, but only if you say what you have taken.
 
@@ -30,11 +30,11 @@ Anabolic steroids push the body to make more red cells. The blood becomes thicke
 
 # Creatine and the kidney test
 
-The body turns creatine into creatinine, and creatinine is what the common kidney test measures. In studies, people taking creatine had a small rise in creatinine while the kidneys went on filtering as before. A doctor who does not know may think the kidneys are failing. If you have kidney disease or myeloma, ask before you take creatine at all.
+The body turns creatine into creatinine, and creatinine is what the common kidney test measures. In studies, people taking creatine had a small rise in creatinine while the kidneys went on filtering as before. A doctor who does not know may think the kidneys are failing. But a raised creatinine can also mean real kidney trouble, so never put it down to creatine yourself. If you have kidney disease or myeloma, ask before you take creatine at all.
 
 # BCAA, mass gainers and electrolytes
 
-BCAA are three of the building blocks of protein. Mass gainers are powders with a lot of starch or sugar. Electrolytes are salts in water. We found no good study showing that any of them improves the blood. If you have kidney disease, heart disease or diabetes, ask your doctor before you use them.
+BCAA are three of the building blocks of protein. Mass gainers are powders with a lot of starch or sugar. Electrolytes are salts in water, sold as gym drinks. (The ORS a doctor advises for loose motions is a different matter.) We found no good study showing that any of them improves the blood. If you have kidney disease, heart disease or diabetes, ask your doctor before you use them.
 
 [figure: supp-gym-ask]
 
@@ -50,7 +50,7 @@ The cancer team looks inside the father's mouth and finds sores, which is why he
 - an arm or leg turns weak, the face droops, speech is slurred or sight goes, even if it passes
 - you have a sudden, very bad headache
 - a leg becomes swollen, warm and painful
-- the heart races and you feel faint
+- the heart races and will not settle, or you faint or nearly faint
 - the eyes turn yellow or urine turns dark, or you pass hardly any urine
 - you have a fever during chemotherapy
 
@@ -67,7 +67,7 @@ The cancer team looks inside the father's mouth and finds sores, which is why he
 
 ## Will ordinary whey protein harm my blood?
 
-We found no good study showing that whey protein by itself harms healthy blood. The worry is what else is in the tub. Do not use one that has no label, or one that promises muscles in a few weeks.
+We found no good study showing that whey protein by itself harms healthy blood. The worry is what else is in the tub. Do not use one that has no label, or one that promises muscles in a few weeks. If you have been taking one, show it to a doctor soon.
 
 ## My child is thin and pale. Should I give a protein drink?
 
@@ -84,3 +84,4 @@ Tell the doctor that you take it, and let the doctor decide. The result can be r
 - JAMA Network Open (2018): unapproved drugs in supplements | https://pmc.ncbi.nlm.nih.gov/articles/PMC6324457/
 - Reviews in Endocrine and Metabolic Disorders (2015): the harms of anabolic steroids | https://pubmed.ncbi.nlm.nih.gov/26373946/
 - BMC Nephrology (2025): creatine and the kidneys | https://pmc.ncbi.nlm.nih.gov/articles/PMC12590749/
+- NHS: Anabolic steroid misuse | https://www.nhs.uk/conditions/anabolic-steroid-misuse/
