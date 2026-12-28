@@ -1,4 +1,4 @@
-> An enlarged spleen (splenomegaly) is a sign, not a disease: something such as an infection, a liver illness, thalassemia or a blood cancer is making it grow. Treatment is aimed at that cause, and the spleen is removed only in some cases. An enlarged spleen can burst after a blow to the belly, so pain behind the left ribs with dizziness after an injury needs a hospital at once.
+> An enlarged spleen (splenomegaly) is a sign, not a disease: something such as an infection, a liver illness, thalassemia or a blood cancer is making it grow. Treatment is aimed at that cause, and the spleen is removed only in some cases. An enlarged spleen can burst after a blow to the belly, so pain behind the left ribs, dizziness or a racing heartbeat after an injury needs a hospital at once.
 
 The doctor pressed under his left ribs and frowned.
 
@@ -7,6 +7,10 @@ He is forty and has come to Kolkata from his village for work. For months he has
 In Bardhaman, a girl of ten has thalassemia major and has blood transfusions. At her check-up the hematologist says her spleen has grown, and her parents hear the word "operation" for the first time.
 
 He wants to know why his spleen has grown. Her parents want to know whether the spleen must come out.
+
+# Why a spleen grows, and whether it must come out
+
+An enlarged spleen (splenomegaly) is a sign that something else is making it grow, and doctors do not usually remove it just because it is large. Causes include infections such as kala-azar, liver disease such as cirrhosis, thalassemia, haemolytic anaemia, and blood cancers such as chronic leukaemia and lymphoma. A physician or hematologist looks for the cause with blood tests and a scan, and that cause is treated. Removal is considered only for some patients, because it brings risks such as serious infection and blood clots. In thalassemia major, regular, adequate transfusions can help keep the spleen from growing. A blow can burst an enlarged spleen, so avoid contact sports and rough play while it is large. Go to a hospital now for bleeding that will not stop, or for pain behind the left ribs, dizziness or a racing heartbeat after a blow, fall or accident, even weeks later. Without a spleen, go to hospital now for high fever, shivering, severe headache, or drowsiness or a rash with a headache.
 
 # What the spleen does
 
@@ -20,9 +24,9 @@ A person can live without a spleen, because the liver takes over many of its job
 
 [figure: spleen-map]
 
-# Why the spleen grows
+# Causes of a large spleen
 
-An enlarged spleen is a sign that something else is going on. Causes include:
+Causes include:
 
 - infections. In India, one of these is kala-azar (visceral leishmaniasis), which causes fever on and off, weight loss, a large spleen and liver, and anaemia
 - liver disease, such as cirrhosis
@@ -32,8 +36,6 @@ An enlarged spleen is a sign that something else is going on. Causes include:
 - lymphoma, a cancer of the lymph glands, which can also reach the spleen
 - other blood conditions in which the marrow makes too many cells, such as polycythaemia vera and myelofibrosis
 - rheumatoid arthritis and some other long-term illnesses
-
-The hematologist or physician looks for the cause, because that is what needs treatment.
 
 # Signs
 
@@ -54,12 +56,9 @@ Doctors can often feel an enlarged spleen by pressing on the belly. An ultrasoun
 # What treatment can do
 
 - The cause is treated: the infection, the liver disease, the thalassemia or the blood cancer, and the spleen is watched.
-- The spleen is not usually removed just because it is enlarged.
-- In thalassemia, regular and adequate transfusions can keep the spleen from growing, and a spleen that grew during a time of too little blood can shrink again. Removing the spleen is kept for some patients, because it brings its own risks: serious infections, blood clots and high pressure in the lung vessels.
+- In thalassemia, regular and adequate transfusions can help keep the spleen from growing, and a spleen that grew during a time of too little blood can shrink again. Removing the spleen is kept for some patients, because it brings its own risks: serious infections, blood clots and high pressure in the lung vessels.
 - Kala-azar can be treated and cured with medicine, and needs treatment early.
 - If the spleen must be removed, it is usually done by keyhole surgery. Vaccines are given before the operation when there is time.
-
-While the spleen is enlarged, avoid contact sports and rough play, because a blow can make it burst.
 
 # Living without a spleen
 
@@ -83,7 +82,7 @@ The girl's hematologist checks that her transfusions are keeping her haemoglobin
 
 Go at once, and do not drive yourself, if:
 
-- after a blow to the belly, a fall or an accident, even days or weeks later, there is pain behind the left ribs, with dizziness or a racing heartbeat
+- after a blow to the belly, a fall or an accident, even days or weeks later, there is pain behind the left ribs, dizziness or a racing heartbeat
 - someone with no spleen has a high fever, shivering, a severe headache, or a headache with drowsiness or a rash
 - a child with sickle cell disease suddenly has a swollen belly, or becomes very pale and weak
 - there is bleeding that will not stop, or many bruises without injury
@@ -109,7 +108,7 @@ Yes. The liver takes over many of its jobs. There is a small lifelong risk of se
 
 ## My child has thalassemia and a big spleen. Must it be removed?
 
-Not always. Adequate regular transfusions can stop it growing and sometimes shrink it. The hematologist considers removal only for some patients, because it has risks of its own.
+Not always. Adequate regular transfusions can help stop it growing and sometimes shrink it. The hematologist considers removal only for some patients, because it has risks of its own.
 
 # Sources
 
