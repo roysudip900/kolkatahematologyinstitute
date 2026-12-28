@@ -8,6 +8,10 @@ In Bardhaman, a girl of ten has thalassemia major and has blood transfusions. At
 
 He wants to know why his spleen has grown. Her parents want to know whether the spleen must come out.
 
+# Why a spleen grows, and whether it must come out
+
+An enlarged spleen (splenomegaly) is a sign that something else is making the spleen grow, and doctors do not usually remove it just because it is large. Causes include infections such as kala-azar, liver disease such as cirrhosis, thalassemia, haemolytic anaemia, and blood cancers such as chronic leukaemia and lymphoma. Many people notice nothing. Others feel full after little food, have discomfort behind the left ribs, feel tired or bruise easily. An examination, blood tests and a scan help find the cause, and that cause is treated. In thalassemia, regular and adequate transfusions can keep the spleen from growing. An enlarged spleen can burst, so avoid contact sports and rough play. Go to a hospital now if, after a blow to the belly, even weeks later, there is pain behind the left ribs with dizziness or a racing heartbeat, or if bleeding will not stop. A person without a spleen needs a hospital now for a high fever, shivering, a severe headache, or a headache with drowsiness or a rash.
+
 # What the spleen does
 
 The spleen is about the size of a fist. It lies high on the left side of the belly, tucked behind the lower ribs. It:
@@ -22,7 +26,7 @@ A person can live without a spleen, because the liver takes over many of its job
 
 # Why the spleen grows
 
-An enlarged spleen is a sign that something else is going on. Causes include:
+Causes include:
 
 - infections. In India, one of these is kala-azar (visceral leishmaniasis), which causes fever on and off, weight loss, a large spleen and liver, and anaemia
 - liver disease, such as cirrhosis
@@ -32,8 +36,6 @@ An enlarged spleen is a sign that something else is going on. Causes include:
 - lymphoma, a cancer of the lymph glands, which can also reach the spleen
 - other blood conditions in which the marrow makes too many cells, such as polycythaemia vera and myelofibrosis
 - rheumatoid arthritis and some other long-term illnesses
-
-The hematologist or physician looks for the cause, because that is what needs treatment.
 
 # Signs
 
@@ -54,12 +56,9 @@ Doctors can often feel an enlarged spleen by pressing on the belly. An ultrasoun
 # What treatment can do
 
 - The cause is treated: the infection, the liver disease, the thalassemia or the blood cancer, and the spleen is watched.
-- The spleen is not usually removed just because it is enlarged.
 - In thalassemia, regular and adequate transfusions can keep the spleen from growing, and a spleen that grew during a time of too little blood can shrink again. Removing the spleen is kept for some patients, because it brings its own risks: serious infections, blood clots and high pressure in the lung vessels.
 - Kala-azar can be treated and cured with medicine, and needs treatment early.
 - If the spleen must be removed, it is usually done by keyhole surgery. Vaccines are given before the operation when there is time.
-
-While the spleen is enlarged, avoid contact sports and rough play, because a blow can make it burst.
 
 # Living without a spleen
 
