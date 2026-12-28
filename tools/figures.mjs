@@ -3704,12 +3704,12 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['leg', 'বাচ্চা হওয়ার পর পা ফোলা নিয়ে ভাবার কিছু নেই', 'সত্যি?', 'এক পায়ে ব্যথা আর ফোলা জমাট হতে পারে। তাড়াতাড়ি ডাক্তার দেখান।'],
+          c: [['leg', 'বাচ্চা হওয়ার পর পা ফোলা নিয়ে ভাবার কিছু নেই', 'সত্যি?', 'এক পায়ে ব্যথা আর ফোলা জমাট হতে পারে। এখনই হাসপাতালে যান।'],
             ['pill', 'শরীর ভালো লাগলে রক্ত পাতলা করার ওষুধ বন্ধ করা যায়', 'সত্যি?', 'শুধু ডাক্তারের পরামর্শেই বন্ধ করুন। তাড়াতাড়ি বন্ধ করলে আবার জমাট বাঁধতে পারে।'],
             ['drop', 'রক্ত পাতলা করার ওষুধ রক্তকে জলের মতো করে দেয়', 'সত্যি?', 'এরা রক্ত জমাট বাঁধার গতি কমায়। তাই রক্ত পড়াই প্রধান সাইড এফেক্ট।']],
           cap: 'অন্য যেকোনো ওষুধ খাওয়ার আগে ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞেস করুন।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['leg', 'A swollen leg after a baby is nothing to worry about', 'True?', 'Pain and swelling in one leg can be a clot. See a doctor soon.'],
+          c: [['leg', 'A swollen leg after a baby is nothing to worry about', 'True?', 'Pain and swelling in one leg can be a clot. Go to a hospital now.'],
             ['pill', 'Feeling well means the blood thinner can stop', 'True?', 'Only stop on your doctor\'s advice. Stopping early can let a clot form again.'],
             ['drop', 'Blood thinners make the blood watery', 'True?', 'They slow down clotting, which is why bleeding is the main side effect.']],
           cap: 'Ask your doctor or pharmacist before taking any other medicine.' };
@@ -4624,7 +4624,7 @@ const TRY = {
             ['ধূমপান করি', 'রিপোর্ট দেখানোর সময় সেটাও বলুন। শুধু ধূমপানের জন্যই বেড়েছে, নিজে ধরে নেবেন না।', 'অন্য কারণ আছে কি না, দেখা দরকার?'],
             ['দুবার বেশি এল', 'দুটো রিপোর্টই সঙ্গে নিয়ে ডাক্তার দেখান, শরীর ভালো থাকলেও।', 'এবার কি হেমাটোলজিস্ট দেখাব?'],
             ['গ্রন্থি ফুলে আছে', 'ফোলা না কমলে তাড়াতাড়ি ডাক্তার দেখান। কোথায় ফুলেছে আর কতদিন, বলুন।', 'গ্রন্থিটা পরীক্ষা করানো দরকার?'],
-            ['কালশিটে পড়ছে', 'তাড়াতাড়ি ডাক্তার দেখান, সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে সেদিনই। রক্ত পড়া না থামলে এখনই হাসপাতালে যান।', 'প্লেটলেট আর হিমোগ্লোবিন ঠিক আছে?']],
+            ['কালশিটে পড়ছে', 'তাড়াতাড়ি ডাক্তার দেখান। সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে, বা রক্ত পড়া না থামলে, এখনই হাসপাতালে যান।', 'প্লেটলেট আর হিমোগ্লোবিন ঠিক আছে?']],
           cap: 'কারণ যা-ই মনে হোক, রিপোর্টটা ডাক্তারকে দেখান। খুব জ্বরের সঙ্গে প্রচণ্ড কাঁপুনি, হঠাৎ মাথা গুলিয়ে যাওয়া বা শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।' }
       : { h: 'What else is there with the report?', sub: 'Tap the one that sounds like yours.', pick: 'Choose one above.', rows: ['What to do', 'Ask'],
           p: [['Fever or cough now', 'Show the report to the doctor treating the fever, and take what was prescribed as written.', 'Should the blood be tested again after I recover?'],
@@ -4632,7 +4632,7 @@ const TRY = {
             ['I smoke', 'Say so when you show the report. Do not decide by yourself that smoking is the only reason.', 'Do we need to look for another reason?'],
             ['High twice', 'Take both reports to a doctor, even if you feel well.', 'Should I see a hematologist now?'],
             ['A swollen gland', 'If it is not going down, see a doctor soon. Say where it is and how long it has been there.', 'Does this gland need a test?'],
-            ['New bruises', 'See a doctor soon, and the same day if there is a fever or great tiredness. If bleeding does not stop, go to a hospital now.', 'Are my platelets and hemoglobin all right?']],
+            ['New bruises', 'See a doctor soon. If there is also a fever or great tiredness, or bleeding does not stop, go to a hospital now.', 'Are my platelets and hemoglobin all right?']],
           cap: 'Whatever you think the reason is, show the report to a doctor. For a high fever with hard shivering, sudden confusion, or trouble breathing, go to a hospital now.' };
     const icon = [
       `<rect x="22" y="8" width="8" height="28" rx="4" fill="#fff" stroke="${C.red}" stroke-width="2"/><circle cx="26" cy="38" r="7" fill="${C.red}"/><rect x="24.5" y="22" width="3" height="14" fill="${C.red}"/>`,
@@ -4715,12 +4715,12 @@ const TRY = {
           c: [['sp', 'পিলে বড় হওয়া মানেই ক্যান্সার', 'সত্যি?', 'সংক্রমণ, লিভারের অসুখ, থ্যালাসেমিয়া সমেত অনেক কারণে হয়। ডাক্তার কারণ খোঁজেন।'],
             ['knife', 'বড় পিলে সবসময় কেটে বাদ দিতে হয়', 'সত্যি?', 'সাধারণত কারণের চিকিৎসা হয় আর পিলের ওপর নজর রাখা হয়। বাদ দেওয়া হয় শুধু কিছু ক্ষেত্রে।'],
             ['ball', 'পিলে বড় থাকলেও ফুটবল-কবাডি খেলায় অসুবিধা নেই', 'সত্যি?', 'চোট লাগলে বড় পিলে ফেটে যেতে পারে। ধাক্কাধাক্কির খেলা এড়িয়ে চলুন।']],
-          cap: 'চোটের পর বাঁ পাঁজরের নিচে ব্যথা, মাথা ঘোরা বা বুক ধড়ফড় হলে সঙ্গে সঙ্গে হাসপাতালে যান। পিলে না থাকলে খুব জ্বর হলেও তাই।' }
+          cap: 'চোটের পর বাঁ পাঁজরের নিচে ব্যথা, মাথা ঘোরা বা বুক ধড়ফড় হলে সঙ্গে সঙ্গে হাসপাতালে যান। পিলে না থাকলে যেকোনো জ্বরেও তাই।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['sp', 'An enlarged spleen means cancer', 'True?', 'It has many causes, including infections, liver disease and thalassemia. The doctor looks for the cause.'],
             ['knife', 'An enlarged spleen always has to be removed', 'True?', 'Usually the cause is treated and the spleen is watched. It is removed only in some cases.'],
             ['ball', 'Football or kabaddi is fine with a big spleen', 'True?', 'A blow can make an enlarged spleen burst. Avoid contact sports.']],
-          cap: 'Pain behind the left ribs, dizziness or a racing heartbeat after an injury, or a high fever without a spleen, needs a hospital at once.' };
+          cap: 'Pain behind the left ribs, dizziness or a racing heartbeat after an injury, or any fever without a spleen, needs a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
