@@ -10,15 +10,13 @@ She wants to know what a clotting test can and cannot tell. He wants to know why
 
 # What clotting tests measure
 
-When a blood vessel is cut, platelets and a chain of proteins in the blood, called clotting factors, work together to form a clot and stop the bleeding. Clotting tests measure parts of this process on a small sample of blood.
+Clotting tests are blood tests that measure how well and how fast blood forms a clot. The common ones are PT, INR, APTT, fibrinogen and D-dimer. PT and APTT each time how long a small sample of blood takes to clot, through two different groups of proteins called clotting factors. INR is the test used to check the blood thinner warfarin. Fibrinogen is one of the clotting proteins. D-dimer is a substance released when a clot breaks down, and the test can be a first step when a clot in the leg or lungs is suspected. A clotting test does not make a diagnosis on its own. Results within the lab's range do not rule out a bleeding problem, and a D-dimer result does not prove a clot. The doctor reads a clotting report together with the person's bleeding history, medicines and health, and may ask for more tests or a scan. No one should change a medicine because of a number on a clotting report.
 
-- PT (prothrombin time) measures how long the blood takes to clot through one group of clotting factors.
-- INR (international normalised ratio) also measures how quickly the blood clots. It is the test used to check warfarin.
-- APTT (activated partial thromboplastin time, sometimes called PTT) measures clotting through a different group of clotting factors.
-- Fibrinogen is one of the clotting proteins. The test measures it.
-- Clotting factor tests, also called factor assays, measure the level or activity of a single factor, such as factor VIII or factor IX, or von Willebrand factor.
-- A mixing test helps show whether a long clotting time is due to a missing factor or to an antibody that blocks one.
-- D-dimer measures a substance released when a clot breaks down.
+When a blood vessel is cut, platelets and clotting factors work together to form a clot and stop the bleeding. On a report you may also see:
+
+- PT written as prothrombin time, INR as international normalised ratio, and APTT as activated partial thromboplastin time or PTT.
+- Clotting factor tests, also called factor assays. They measure one factor at a time, such as factor VIII, factor IX or von Willebrand factor.
+- A mixing test. It helps show whether a long clotting time is due to a missing factor or to an antibody that blocks one.
 
 A complete blood count is often done at the same time, because it counts the platelets.
 
@@ -27,8 +25,6 @@ A complete blood count is often done at the same time, because it counts the pla
 # Tests before an operation
 
 Before some operations, or before a tooth is pulled or a biopsy is taken, the team may ask for PT, INR and APTT with a blood count, especially when there is a personal or family history of bleeding. Tell the doctor if you or anyone in your family bleeds a lot after cuts, teeth extraction, childbirth or operations, or has very heavy periods. The story of your bleeding often matters as much as the test.
-
-If a result needs a closer look, the surgeon may ask a hematologist to see you before the operation.
 
 # INR on warfarin
 
@@ -52,7 +48,7 @@ Screening tests that come back within the lab's range do not rule out a bleeding
 
 # D-dimer when a clot is suspected
 
-A D-dimer test can be a first step when a clot in a leg vein or the lungs is suspected in someone who is otherwise well. The doctor reads the result together with how you are, and it does not prove a clot on its own. A scan, such as an ultrasound of the leg or a CT scan of the lungs, is usually what shows whether there is a clot.
+A D-dimer test can be a first step when a clot in a leg vein or the lungs is suspected in someone who is otherwise well. A scan, such as an ultrasound of the leg or a CT scan of the lungs, is usually what shows whether there is a clot.
 
 # Getting a good sample
 
