@@ -1,0 +1,112 @@
+> Immunophenotyping by flow cytometry checks the marks on thousands of cells, one cell at a time, in blood, bone marrow or another liquid sample, to show which family the abnormal cells belong to. In leukaemia it helps decide which treatment is needed, and after treatment it can look for the few cells left behind, so ask your hematologist what your result shows and whether the test will be repeated.
+
+The marrow sample left for the laboratory the same evening, and nobody had told them why it was urgent.
+
+She is thirty-three and teaches in a primary school in Malda. After two weeks of fever and bruises, her blood showed young cells that should not be there, and the hematologist said acute leukaemia. Her brother called from Surat that night. If they knew it was leukaemia, why were they sending it for another test?
+
+In Bardhaman, a boy of seven has finished his first month of treatment for acute lymphoblastic leukaemia. His blood counts are coming up, and he has started asking for his bicycle. Now the hospital wants his marrow again, and the form says "MRD by flow". His father read it on the bus home and could not sleep. Has it come back?
+
+The brother wants to know what the test adds. The father wants to know why a boy who looks well needs a needle again.
+
+# What immunophenotyping is
+
+Every blood cell carries marks on its surface and inside it, called markers. Most have a name made of the letters CD and a number, such as CD19 or CD34. The number is only part of the name. It does not show how much there is, or how serious it is.
+
+A B cell carries one set of markers, a T cell another, and the cells of the myeloid family, which make most of the other blood cells, a third. Reading this set is called immunophenotyping. The machine that usually does it is a flow cytometer, so the report may be headed "flow cytometry".
+
+First the laboratory mixes the sample with antibodies. These are proteins that each stick to one marker, and each carries a glowing dye. Then the cells pass through a beam of light one behind another, the way passengers go through a gate at a Kolkata Metro station. The machine notes the glow from each cell as it goes by. In a short time it has read thousands of them.
+
+[figure: flow-beam]
+
+# Why the sample cannot wait
+
+Flow cytometry needs loose cells that are still alive. Cells start to die after they leave the body, and dead cells can spoil the result. So the sample is usually tested within a day or two, and that is why hers left the same evening.
+
+For the same reason, a piece of tissue kept in preserving liquid cannot be used. If the doctor wants flow cytometry from a swollen gland, part of the sample has to be sent fresh. This is planned before the biopsy, so ask about it early.
+
+# What it tells the doctor
+
+In acute leukaemia, the young cells of different families can look alike under the microscope, and the families are treated with different medicines. The National Cancer Institute in the United States calls flow cytometry the main tool for telling them apart. These are some of the names you may see:
+
+- CD34 and TdT: marks of very young cells.
+- CD13, CD33, CD117 and MPO: marks of the myeloid family, as in acute myeloid leukaemia.
+- CD19 and CD79a: marks of B cells, as in B-cell acute lymphoblastic leukaemia.
+- CD3: a mark of T cells, as in T-cell acute lymphoblastic leukaemia.
+- CD5 and CD23 on B cells: the usual pattern in chronic lymphocytic leukaemia. It can often be read from a blood sample.
+- Kappa and lambda: a grown B cell carries one of the two, and healthy B cells are a mixture. When nearly all of them carry the same one, they have probably grown from a single cell, as in many lymphomas.
+
+The report may give a percentage beside each name. That is the share of the tested cells that carry the marker.
+
+The test is not only for cancer. Doctors also use it to look for a blood disease called PNH, paroxysmal nocturnal haemoglobinuria, which is not a cancer.
+
+# The test after treatment
+
+The boy's form asks a different question. After the first phase of treatment, the marrow can look clear under the microscope while a few leukaemia cells are still there. Doctors call this minimal, or measurable, residual disease, and write it as MRD.
+
+Flow cytometry can often find one leukaemia cell among ten thousand healthy ones. The result helps the hematologist decide whether the next treatment should be stronger or can be milder. The test is part of the plan from the beginning. Being asked for it does not mean that the leukaemia has come back.
+
+If the report says MRD negative, the test found no leukaemia cells. A few may still be there, too few for it to see, so the treatment goes on. If it says MRD positive, some cells remain, and the hematologist will explain what changes in the plan. Do not stop treatment after either result.
+
+[figure: flow-ask]
+
+# What it cannot do
+
+Flow cytometry reads loose cells, so it does not show how they were sitting in the tissue. For that, the pathologist stains the biopsy, a test called immunohistochemistry or IHC. In a study of needle samples from people with lymphoma at a hospital in Chandigarh, the two tests together named the type more often than either one alone.
+
+It does not read chromosomes or genes, so a karyotype, FISH, PCR or NGS may be needed too.
+
+Sometimes there are too few living cells in the sample, and the test has to be done again with a fresh one.
+
+# How the stories go on
+
+In Malda, the answer comes quickly. Her cells belong to the B family, so this is acute lymphoblastic leukaemia, and the hematologist can now say which treatment she needs. It begins that week. Her brother books a ticket home, and the first thing he asks her doctor is what the marks on her cells were.
+
+The boy's report says that no leukaemia cells were found. His father asks whether the treatment can stop now. The hematologist says no, and explains that the test cannot see every last cell and the rest of the treatment is there for those. The bicycle has to wait for now.
+
+Whichever story is closer to yours, ask what question the test is meant to answer this time.
+
+# Go to a hospital now if
+
+While you wait for a result, or during treatment, go to a hospital at once if:
+
+- there is a fever, or you feel hot, cold or shivery
+- there is bleeding that will not stop, blood in vomit, urine or stools, or many new bruises or red spots
+- you become very breathless, very pale or very drowsy
+- your face, neck or arms suddenly swell, or the veins in the neck or chest stand out
+- you have chest pain, or you faint
+- there is new confusion, a severe headache or a fit
+
+# Take these questions to your doctor
+
+Do not start, stop or change any medicine because of this report. Show it to your hematologist first.
+
+Ask:
+
+- Which family do the cells belong to, and what is the exact type?
+- What does this result change in my treatment?
+- Do I also need chromosome or gene tests?
+- Will MRD be tested after treatment, when, and on blood or marrow?
+- What will you do if the MRD is positive, and what if it is negative?
+
+# Common questions
+
+## Does immunophenotyping mean I have cancer?
+
+No. The test shows what kind of cells are in the sample. Doctors often ask for it when leukaemia or lymphoma is a possibility, but it is also used for some other blood diseases. Ask your hematologist why it is being done for you.
+
+## What is the difference between flow cytometry and IHC?
+
+Both look for markers with antibodies. Flow cytometry reads loose, living cells one by one, from blood, marrow or a fresh sample. IHC colours a thin slice of preserved tissue, so the pathologist can also see where the cells are. Sometimes both are needed.
+
+## My blood count is normal. Why test for MRD?
+
+A blood count can be normal, and the marrow can look clear under the microscope, while a small number of leukaemia cells remain. MRD looks for those few cells. The result helps your hematologist plan the next part of the treatment.
+
+# Sources
+
+- National Cancer Institute: Chronic lymphocytic leukemia treatment | https://www.cancer.gov/types/leukemia/patient/cll-treatment-pdq
+- National Cancer Institute: Acute myeloid leukemia treatment (health professional version) | https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq
+- American Society of Hematology: Demystifying the bone marrow biopsy, a hematopathology primer | https://www.hematology.org/trainees/hematopoiesis/hematopoiesis-articles/2021/demystifying-the-bone-marrow-biopsy-a-hematopathology-primer
+- Rastogi P, Sachdeva MUS. Flow cytometric minimal residual disease analysis in acute leukemia: current status. Indian J Hematol Blood Transfus. 2020;36(1):3-15. | https://pmc.ncbi.nlm.nih.gov/articles/PMC7042470/
+- Paul T and others. Flow cytometric immunophenotyping and cell block immunocytochemistry in the diagnosis of primary non-Hodgkin's lymphoma by fine-needle aspiration. J Cytol. 2014;31(3):123-30. | https://pmc.ncbi.nlm.nih.gov/articles/PMC4274521/
+- Craig FE, Foon KA. Flow cytometric immunophenotyping for hematologic neoplasms. Blood. 2008;111(8):3941-67. | https://pubmed.ncbi.nlm.nih.gov/18198345/

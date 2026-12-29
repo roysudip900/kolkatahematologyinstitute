@@ -2632,6 +2632,68 @@ const FIG = {
         body),
     };
   },
+  // IHC: the same cells three times. The usual stain leaves them alike; CD20 colours most; CD3 colours the few others.
+  'ihc-stain'(l) {
+    const t = l === 'bn'
+      ? { a: 'একই কোষ, তিন রকম রঙে', c: [['সাধারণ রং', 'সব এক রকম'], ['CD20', 'বেশিরভাগ রঙিন'], ['CD3', 'অল্প কটা রঙিন']],
+          cap: 'সাধারণ রঙে সব কোষ প্রায় এক রকম লাগে। CD20-র রঙে বেশিরভাগ কোষ রঙিন, CD3-র রঙে মাত্র কয়েকটা। বোঝা গেল, এই টুকরোয় বি কোষই বেশি।' }
+      : { a: 'the same cells, stained three ways', c: [['usual stain', 'all look alike'], ['CD20', 'most are coloured'], ['CD3', 'only a few are']],
+          cap: 'With the usual stain the cells look almost alike. The CD20 stain colours most of them, and the CD3 stain only a few. So most of the cells in this piece are B cells.' };
+    const P = '#7A5AD1', BR = '#9A5B21', PALE = '#DCE4F2';
+    const at = [[0, 0], [-19, -8], [19, -9], [-2, -23], [-18, -31], [16, -28], [-31, 8], [-14, 14], [6, 18], [24, 11], [-23, 26], [-4, 33], [16, 32], [-34, -14], [35, -4]];
+    const tcell = [3, 7, 14];
+    let body = T(14, 22, t.a, { a: 'start', size: 12.5, w: 700, fill: C.teal });
+    t.c.forEach(([h, s], i) => {
+      const cx = 62 + i * 118, cy = 90;
+      body += `<circle cx="${cx}" cy="${cy}" r="50" fill="#fff" stroke="${C.mintLine}" stroke-width="2.4"/>`;
+      at.forEach(([dx, dy], k) => {
+        const on = i === 1 ? !tcell.includes(k) : i === 2 ? tcell.includes(k) : false;
+        body += `<circle cx="${cx + dx}" cy="${cy + dy}" r="7.4" fill="${i ? PALE : P}" opacity="${i ? 1 : 0.55}"/>` +
+          (on ? `<circle class="hs hs${i}" cx="${cx + dx}" cy="${cy + dy}" r="7.4" fill="${BR}"/>` : '') +
+          `<circle cx="${cx + dx}" cy="${cy + dy}" r="3" fill="${i ? '#8FA3C8' : P}"/>`;
+      });
+      body += T(cx, 162, h, { size: 13, w: 700, fill: C.teal }) + T(cx, 180, s, { size: 12.5, fill: C.muted });
+    });
+    return {
+      cap: t.cap,
+      svg: svg('hs-g', 360, 192, t.cap,
+        '.hs{animation:hsf 6s ease-in-out infinite}.hs2{animation-delay:1.2s}@keyframes hsf{0%,8%{opacity:0}30%,88%{opacity:1}100%{opacity:0}}' +
+        '@media (prefers-reduced-motion:reduce){.hs{animation:none;opacity:1}}',
+        body),
+    };
+  },
+  // Flow cytometry: cells pass one behind another through a beam of light. Those that carry the marker (green dye) glow
+  // as they cross it. Below, the machine's tally: 3 of the 5 cells drawn carry it.
+  'flow-beam'(l) {
+    const t = l === 'bn'
+      ? { a: 'কোষগুলো একটার পিছনে একটা', beam: 'আলোর রেখা', yes: 'চিহ্ন আছে, জ্বলল', no: 'চিহ্ন নেই',
+          cap: 'সবুজ রং যে কোষে আটকেছে, আলোর রেখা পেরোনোর সময় সেগুলো জ্বলে ওঠে। যন্ত্র প্রতিটা কোষ দেখে আর গোনে, কত কোষে চিহ্নটা আছে।' }
+      : { a: 'cells, one behind another', beam: 'beam of light', yes: 'has the marker, it glowed', no: 'does not have it',
+          cap: 'Cells that the green dye has stuck to glow as they cross the beam of light. The machine looks at every cell and counts how many carry the marker.' };
+    const G = '#3FB27F', PALE = '#B9A7E8', P = '#7A5AD1';
+    const mk = [1, 0, 1, 1, 0], N = mk.length, D = 12.5;
+    const one = (m) => `<circle r="12" fill="${PALE}"/><circle r="5" fill="${P}"/>` +
+      (m ? [[0, -12], [11, -5], [8, 9], [-8, 9], [-11, -5]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.4" fill="${G}"/>`).join('') : '');
+    let body = T(14, 22, t.a, { a: 'start', size: 12.5, w: 700, fill: C.teal }) + T(180, 48, t.beam, { size: 12.5, w: 700, fill: C.amber }) +
+      `<rect x="8" y="78" width="344" height="48" rx="24" fill="${C.mint}" stroke="${C.mintLine}" stroke-width="2"/>` +
+      `<rect class="fb-b" x="173" y="56" width="14" height="92" rx="7" fill="#FFD978"/>`;
+    mk.forEach((m, i) => {
+      const s = `style="--x:${36 + i * 72}px;animation-delay:-${((D / N) * i).toFixed(2)}s"`;
+      body += `<g class="fb-c" ${s}>` +
+        (m ? `<circle class="fb-h" style="animation-delay:-${((D / N) * i).toFixed(2)}s${i === 2 ? ';--o:1' : ''}" cy="102" r="21" fill="${G}"/>` : '') +
+        `<g transform="translate(0,102)">${one(m)}</g></g>`;
+    });
+    const row = (y, m, n, s) => { let g = ''; for (let k = 0; k < n; k++) g += `<g transform="translate(${30 + k * 32},${y}) scale(.8)">${one(m)}</g>`; return g + T(122, y + 5, s, { a: 'start', size: 13, w: 700, fill: m ? C.teal2 : C.muted }); };
+    body += row(178, 1, 3, t.yes) + row(210, 0, 2, t.no);
+    return {
+      cap: t.cap,
+      svg: svg('fb', 360, 230, t.cap,
+        `.fb-c{transform:translateX(var(--x));animation:fbm ${D}s linear infinite}@keyframes fbm{0%{transform:translateX(24px);opacity:0}6%{opacity:1}94%{opacity:1}100%{transform:translateX(336px);opacity:0}}` +
+        `.fb-h{opacity:var(--o,0);animation:fbh ${D}s linear infinite}@keyframes fbh{0%,45%{opacity:0}49%,52%{opacity:.75}58%,100%{opacity:0}}` +
+        '.fb-b{animation:fbb 2.5s ease-in-out infinite}@keyframes fbb{0%,100%{opacity:.6}50%{opacity:.95}}',
+        body),
+    };
+  },
   // FISH: three cell nuclei under the microscope, as glowing dots. Healthy: two red, two green.
   // One piece missing (as in del(17p)): one red, two green. Two genes joined (as in BCR::ABL1): a yellow dot.
   'fish-dots'(l) {
@@ -5049,6 +5111,55 @@ const TRY = {
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
         `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
     return { cap: t.cap, cls: 'flipset', html };
+  },
+  // IHC: four worries; each card turns over to what the chapter says.
+  'ihc-cards'(l) {
+    const ic = {
+      plus: `<circle cx="20" cy="20" r="14" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2.4"/><path d="M20 13v14M13 20h14" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round"/>`,
+      minus: `<circle cx="20" cy="20" r="14" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2.4"/><path d="M13 20h14" stroke="${C.ink}" stroke-width="3" stroke-linecap="round"/>`,
+      block: `<rect x="7" y="13" width="26" height="18" rx="3" fill="#F6E7C8" stroke="${C.amber}" stroke-width="2.4"/><ellipse cx="20" cy="22" rx="7" ry="5" fill="${C.rose}"/>`,
+      report: `<rect x="9" y="5" width="22" height="30" rx="3" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 13h12M14 19h12M14 25h7" stroke="${C.muted}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['plus', 'CD20 পজিটিভ মানে ক্যান্সার', 'সত্যি?', 'এর মানে কোষে এই চিহ্নটা আছে। সুস্থ বি কোষেও থাকে।'],
+            ['minus', 'মাইনাস মানে খারাপ খবর', 'সত্যি?', 'শুধু একটা মাইনাস দেখে কিছু বলা যায় না। প্যাথোলজিস্ট সব মিলিয়ে পড়েন।'],
+            ['block', 'আইএইচসি মানে আবার অপারেশন', 'সত্যি?', 'সাধারণত আগের মোমের ব্লক থেকেই নতুন ফালি কেটে রং করা হয়।'],
+            ['report', 'লিম্ফোমা তো জানাই গেছে, আইএইচসি বাড়তি', 'সত্যি?', 'লিম্ফোমার অনেক ধরন। কোন ধরন জানলে তবেই ঠিক চিকিৎসা বাছা যায়।']],
+          cap: 'পুরো রিপোর্ট কবে আসবে জেনে নিন, আর শেষের সিদ্ধান্তটা হেমাটোলজিস্টের কাছে বুঝে নিন।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['plus', 'CD20 positive means cancer', 'True?', 'It means the cells carry this marker. Healthy B cells carry it too.'],
+            ['minus', 'A minus is bad news', 'True?', 'One minus on its own says little. The pathologist reads them all together.'],
+            ['block', 'IHC means another operation', 'True?', 'Usually new slices are cut from the wax block that is already there.'],
+            ['report', 'They know it is lymphoma, so IHC is extra', 'True?', 'Lymphoma has many types. The type has to be known to choose the treatment.']],
+          cap: 'Ask when the full report will come, and go through the conclusion at the end with your hematologist.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  // Flow cytometry: tap a situation to see what the doctor wants to know and what the reader can ask.
+  'flow-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'আপনার ক্ষেত্রে প্রশ্নটা কী?', sub: 'যেটা আপনার মতো, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['ডাক্তারবাবু কী জানতে চান', 'আপনি কী জিজ্ঞেস করতে পারেন'],
+          p: [['সবে ধরা পড়া অ্যাকিউট লিউকেমিয়া', 'কচি কোষগুলো কোন জাতের, যাতে ঠিক চিকিৎসা বাছা যায়।', 'ঠিক কোন ধরন, আর চিকিৎসা কবে শুরু হবে?'],
+            ['চিকিৎসার প্রথম ধাপের পরে', 'ম্যারোয় লিউকেমিয়ার অল্প কটা কোষ থেকে গেছে কিনা।', 'এই ফল দেখে এর পরের ধাপে কী বদলাবে?'],
+            ['রক্তে লিম্ফোসাইট বেশি', 'এগুলো সুস্থ কোষ, নাকি লিউকেমিয়া বা লিম্ফোমার কোষ।', 'আমার কি আরও পরীক্ষা লাগবে, নাকি নিয়মিত দেখালেই হবে?'],
+            ['ফোলা গ্রন্থি', 'কোষগুলো বি না টি, আর একটাই কোষ থেকে বেড়েছে কিনা।', 'বায়োপসির একটা অংশ কি টাটকা পাঠানো হচ্ছে?']],
+          cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ শুরু, বন্ধ বা বদল করবেন না। আগে হেমাটোলজিস্টকে দেখান।' }
+      : { h: 'What is the question in your case?', sub: 'Tap the one closest to yours.', pick: 'Choose one above.', rows: ['What the doctor wants to know', 'What you can ask'],
+          p: [['Acute leukaemia, just found', 'Which family the young cells belong to, so that the right treatment can be chosen.', 'What is the exact type, and when does treatment start?'],
+            ['After the first phase', 'Whether a few leukaemia cells are still in the marrow.', 'What will this result change in the next phase?'],
+            ['Many lymphocytes in the blood', 'Whether they are healthy cells, or cells of a leukaemia or lymphoma.', 'Do I need more tests, or only regular check-ups?'],
+            ['A swollen gland', 'Whether the cells are B or T, and whether they grew from a single cell.', 'Is part of the biopsy being sent fresh?']],
+          cap: 'Do not start, stop or change any medicine because of the report. Show it to your hematologist first.' };
+    return pickList(t, [
+      `<path d="M26 8c-9 12-14 18-14 24a14 14 0 0 0 28 0c0-6-5-12-14-24z" fill="${C.rose}" stroke="${C.red}" stroke-width="2"/><circle cx="26" cy="32" r="6" fill="#7A5AD1"/>`,
+      `<rect x="10" y="12" width="32" height="30" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M10 21h32M18 8v8M34 8v8" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/><path d="M20 31l5 5 8-9" fill="none" stroke="${C.teal2}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>`,
+      `<rect x="20" y="8" width="12" height="36" rx="6" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><rect x="21.2" y="22" width="9.600" height="20.800" rx="4.800" fill="${C.red}" opacity=".85"/>`,
+      `<circle cx="26" cy="15" r="8" fill="${C.teal}"/><path d="M12 44c0-12 6-18 14-18s14 6 14 18z" fill="${C.teal}"/><circle cx="35" cy="26" r="5" fill="${C.amber}"/>`,
+    ]);
   },
   'fish-cards'(l) {
     const ic = {
