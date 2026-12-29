@@ -37,7 +37,7 @@ Rest matters after an operation, and so does moving. Ask the surgeon how much to
 
 A blood thinner slows down how fast the blood clots, which helps stop the clot growing and makes new ones less likely. It does not turn the blood to water. Only a doctor should decide when to stop it.
 
-But bleeding gums and new bruises need his cancer team to know today. Chemotherapy can lower the platelets, the cells that help the blood to clot, and a blood thinner on top of that makes bleeding easier. The team may check his blood and decide whether anything needs to change.
+But bleeding gums and new bruises need his cancer team to know today. If there are several large bruises without a knock, if one keeps growing, if bleeding will not stop, or if he also has a fever or great tiredness, he should go to a hospital now. Chemotherapy can lower the platelets, the cells that help the blood to clot, and a blood thinner on top of that makes bleeding easier. The team may check his blood and decide whether anything needs to change.
 
 Tell every doctor, dentist and pharmacist that you take a blood thinner, before any operation, test or new medicine, including one from the medicine shop.
 
@@ -66,8 +66,13 @@ Whichever story is closer to yours, the next step is the same. Tell your cancer 
 - You suddenly cannot breathe properly, or your heart beats very fast.
 - You have chest pain or upper back pain, especially when you breathe in.
 - You cough up blood, or vomit blood.
-- On a blood thinner, you have black or bloody stools, blood in your urine, bleeding that will not stop, or a hard knock to the head.
-- On a blood thinner, you get a sudden bad headache, trouble seeing, confusion, or sudden severe back pain.
+- You have black, dark red or bloody stools, blood in your urine, bleeding that will not stop, or a nosebleed that lasts more than ten minutes or is very heavy.
+- You get any knock to the head and you take a blood thinner or bleed easily, for example when your platelets are low, even if you feel well.
+- A large bruise keeps growing, or several large bruises came without a knock.
+- You have new bruises or bleeding, or more than usual for you, together with a fever or great tiredness.
+- You get a sudden bad headache, trouble seeing or confusion, and you take a blood thinner or your platelets are low.
+- On a blood thinner, you get sudden severe back pain.
+- You have much heavier periods than usual, or vaginal bleeding outside a period.
 - You faint.
 - You get a fever or feel hot, cold and shivery during chemotherapy.
 
@@ -96,9 +101,11 @@ Not by itself. Clots can happen during cancer treatment for many reasons. Your c
 
 ## Can I stop my blood thinner during chemotherapy?
 
-Not on your own. If you are bleeding or bruising, tell your cancer team today. They decide whether the blood thinner needs to change.
+Not on your own. If you are bleeding or bruising, tell your cancer team today. Go to a hospital now if the bleeding will not stop, if there are several large bruises without a knock, if one keeps growing, or if you also have a fever or great tiredness. Your cancer team decides whether the blood thinner needs to change.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHLBI: Venous thromboembolism, causes and risk factors | https://www.nhlbi.nih.gov/health/venous-thromboembolism/causes
 - NHS: DVT (deep vein thrombosis) | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/

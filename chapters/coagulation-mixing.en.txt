@@ -1,0 +1,105 @@
+> When the clotting time is long, the laboratory mixes your plasma with ordinary plasma and times it again, to see whether something is missing or something is blocking the clot. The result guides the next test and does not name the disease, so read it with your hematologist.
+
+The boy had already chosen the ice cream he would eat after his tonsils were out.
+
+He is six and lives in Kalyani. Every few weeks he has had a sore throat and a fever, and the surgeon has said that the tonsils should go. Then one blood test, the APTT, came back long. The boy climbs trees and has scabs on both knees, and he has never bled more than any other child in the lane. Now the form for the next test says "mixing study", and his grandmother has asked three times what they are going to mix into him.
+
+In Kharagpur, a retired railwayman of seventy-one noticed a bruise on his thigh the size of a saucer. He had not fallen. By the end of the week there was one on his arm, larger, and another across his back. In all his life he had never bled much, not even when a drill went through his thumb. His APTT is long too.
+
+It is the same line on both reports. The grandmother wants to know if it is safe to operate. The railwayman wants to know how blood that was fine for seventy-one years can change in a week.
+
+# What is mixed, and why
+
+Nothing is mixed into you. The mixing is done in the laboratory, in a small tube, with blood that has already been taken.
+
+A clotting time can be long for two main reasons. Something the clot needs may be missing, or something may be blocking it. The mixing test tells the doctor which of the two is more likely.
+
+The laboratory takes plasma, the yellowish liquid part of blood, and mixes yours with an equal amount of plasma from healthy people. Then it times the mixture. Think of a pot of dal that tastes wrong. If the salt was forgotten, a ladle from the neighbour's pot helps. If something bitter has fallen in, the whole mixture turns bitter.
+
+- If the mixture clots on time, the report may say "corrected". The ordinary plasma has probably supplied what yours was short of, which is one of the clotting factors.
+- If the mixture is still slow, the report may say "not corrected". Something in your plasma, usually an antibody, is probably slowing the ordinary plasma as well.
+
+[figure: mix-tubes]
+
+# Why the tube is kept warm and timed again
+
+Some antibodies act slowly. An antibody against factor VIII may do very little in the first few minutes, so the mixture clots on time and looks fine. After an hour or two at body warmth, it is slow again.
+
+So the laboratory may time the mixture twice, once straight away and once after it has been kept warm. If your report has two results, this is the reason.
+
+# What happens after the result
+
+The mixing test points the way to the next test.
+
+After "corrected", the hematologist usually measures the clotting factors one at a time, to find the one that is low. How factor levels are measured has its own part in this chapter.
+
+After "not corrected", the doctor looks for the antibody. There are two main kinds. One attacks a single clotting factor and can cause serious bleeding. The other is called the lupus anticoagulant. It makes the clotting time long in the tube, but in the body it seldom causes bleeding.
+
+The name confuses many people. A lupus anticoagulant does not mean that you have lupus, and it is not a blood thinner. In some people it stays, and makes clots more likely. In children it often comes after an infection and goes away by itself. The Antiphospholipid syndrome part of the Blood clots chapter explains the kind that stays.
+
+[figure: mix-ask]
+
+# What the test cannot settle
+
+The answer is sometimes unclear. A weak antibody can be hidden by the ordinary plasma, so that the mixture looks corrected, and one person can have a low factor and an antibody together. No single way of reading the test is right every time. That is why the hematologist does not stop at the mixing test, and why it is sometimes done again.
+
+Blood thinners can change the result. Tell the team about every medicine you take, including injections given in hospital, and do not stop any of them on your own before the test.
+
+# How the stories go on
+
+The boy's mixture stays slow. The next tests show a lupus anticoagulant, and his factor levels are good. The hematologist asks about recent infections, and his mother counts four fevers since the Pujas. In most children like him this passes and causes no bleeding, but a few do bleed, so the hematologist and the surgeon check him again before they fix a date. The operation is done some weeks later. He has the ice cream, in the flavour he chose.
+
+The railwayman's mixture clots on time at first. After it has been kept warm it is slow. His factor VIII is very low, and an antibody is blocking it. This is acquired haemophilia, a rare illness in which the body turns against its own clotting factor, and it can start in someone who never had a bleeding problem. He is admitted the same day. The treatment has two parts, one to control the bleeding and one to quieten the antibody, and he will need blood tests for months.
+
+If you or someone at home gets a large bruise for no reason, see a doctor the same day and do not wait for it to fade. If there are several, or one keeps growing, go to a hospital now.
+
+# Go to a hospital now if
+
+Go at once, and do not drive yourself, if there is:
+
+- a large bruise that keeps growing, or several large bruises that came without a knock
+- bruises or bleeding for no reason, together with a fever or great tiredness
+- bleeding that will not stop after pressing firmly on it for some minutes, or a nosebleed that is very heavy or lasts more than ten to fifteen minutes (more than ten if you take a blood thinner)
+- blood in vomit or urine, black, dark red or bloody stools, or coughing up blood
+- a knock to the head in someone who bleeds easily or takes a blood thinner, even if they feel well
+- a sudden severe headache, with or without confusion, vomiting or dislike of light
+- swelling in the neck or throat, or trouble breathing or swallowing
+- a joint or muscle that suddenly becomes very painful and swollen
+- heavy bleeding in pregnancy or after giving birth, a pad soaked every hour, or fainting
+- sudden breathlessness or chest pain, or a painful, swollen leg
+
+# Take these questions to your doctor
+
+Do not start, stop or change any medicine because of this report. Show it to your doctor first, or to a hematologist if you are referred.
+
+Ask:
+
+- Was the mixture corrected or not, and was it timed again after being kept warm?
+- What is the next test, and how soon should it be done?
+- Is an operation or a tooth extraction safe while we wait?
+- Could one of my medicines have changed the result?
+- If an antibody was found, which kind is it, and will the test be repeated?
+
+# Common questions
+
+## The report says "not corrected". Is that bad?
+
+Not by itself. It means that something in the plasma is probably slowing the clot. Some of these antibodies cause no bleeding at all, and some need treatment quickly. If there are several large bruises, one that keeps growing, or bleeding that will not stop, go to a hospital now. Otherwise take the report to your doctor or hematologist and ask which kind is suspected.
+
+## Does a lupus anticoagulant mean I have lupus?
+
+Not by itself. It is only a name, given long ago. Many people who have it do not have lupus. It often needs to be tested again, usually about three months later, so ask when.
+
+## Do I have to give blood again for a mixing test?
+
+Sometimes the laboratory can use the blood it already has, and sometimes it needs a fresh sample. Ask when you hand in the form. It is an ordinary blood sample from the arm.
+
+# Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
+
+- National Heart, Lung, and Blood Institute: Bleeding disorders, diagnosis | https://www.nhlbi.nih.gov/health/bleeding-disorders/diagnosis
+- Matsuda M and others. Performance characteristics of 5 numerical indexes in mixing test interpretation under coexistence of lupus anticoagulant and coagulation factor deficiency. Res Pract Thromb Haemost. 2023;7(2):100065. | https://pmc.ncbi.nlm.nih.gov/articles/PMC9986643/
+- Huth-Kühne A and others. International recommendations on the diagnosis and treatment of patients with acquired hemophilia A. Haematologica. 2009;94(4):566-75. | https://pmc.ncbi.nlm.nih.gov/articles/PMC2663620/
+- Homma T and others. Pitfalls in coagulation testing: a pediatric case of lupus anticoagulant hypoprothrombinemia syndrome. Cureus. 2025. | https://pmc.ncbi.nlm.nih.gov/articles/PMC12535680/
+- Aguilar Franco C, Lucía Cuesta J. Antiphospholipid antibodies in asymptomatic pediatric patients. An Esp Pediatr. 2001;54(5):444-9. | https://pubmed.ncbi.nlm.nih.gov/11333473/

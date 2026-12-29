@@ -2633,6 +2633,157 @@ const FIG = {
     };
   },
   // IHC: the same cells three times. The usual stain leaves them alike; CD20 colours most; CD3 colours the few others.
+  // Blood clotting tests, the five parts. A small test tube: x,y is the middle of the top edge.
+  'pt-threads'(l) {
+    const t = l === 'bn'
+      ? { r: [['প্লেটলেট কাটা জায়গা বন্ধ করে', 'সিবিসি গোনে, কত আছে'], ['ক্লটিং ফ্যাক্টর কাজ এগিয়ে দেয়', 'পিটি আর এপিটিটি সময় মাপে'], ['সুতো জমাটটাকে ধরে রাখে', 'ফাইব্রিনোজেন পরীক্ষা মাপে']],
+          cap: 'কেটে গেলে আগে প্লেটলেট আসে, তারপর ক্লটিং ফ্যাক্টর একটার পর একটা কাজ করে, শেষে ফাইব্রিনোজেন থেকে সুতো তৈরি হয়। তিনটে পরীক্ষা এই কাজের আলাদা আলাদা অংশ দেখে।' }
+      : { r: [['Platelets plug the cut', 'a blood count counts them'], ['Clotting factors pass it on', 'PT and APTT time this'], ['Threads hold the plug', 'the fibrinogen test measures this']],
+          cap: 'After a cut, platelets come first, then the clotting factors work one after another, and at the end fibrinogen is made into threads. The tests look at different parts of this work.' };
+    const P = '#7A5AD1';
+    const wall = (y) => `<rect x="14" y="${y + 6}" width="104" height="56" rx="12" fill="${C.vessel}"/><path d="M14 ${y + 14}h34M84 ${y + 14}h34M14 ${y + 58}h104" stroke="${C.red}" stroke-width="5" stroke-linecap="round" opacity=".75"/>`;
+    const plug = (y) => [[52, 14], [61, 9], [70, 9], [79, 14], [57, 20], [66, 18], [75, 21]].map(([x, d]) => `<ellipse cx="${x}" cy="${y + d + 2}" rx="7" ry="5" fill="${P}"/>`).join('');
+    let body = '';
+    t.r.forEach(([h, s], i) => {
+      const y = 8 + i * 76;
+      body += `<g class="pth-r" style="animation-delay:${i * 2}s">` + wall(y);
+      if (i === 0) body += plug(y);
+      if (i === 1) body += plug(y) + [28, 47, 66, 85, 104].map((x, k) => `<g class="pth-f" style="animation-delay:${(2 + k * 0.35).toFixed(2)}s"><circle cx="${x}" cy="${y + 42}" r="8" fill="${C.amber}"/>` + (k < 4 ? `<path d="M${x + 9} ${y + 42}h1" stroke="${C.ink}" stroke-width="3" stroke-linecap="round"/>` : '') + '</g>').join('');
+      if (i === 2) body += plug(y) + `<path class="pth-t" d="M44 ${y + 6}C56 ${y + 28} 70 ${y + 2} 88 ${y + 24}M44 ${y + 22}C58 ${y + 4} 74 ${y + 32} 88 ${y + 8}M50 ${y + 30}C60 ${y + 12} 72 ${y + 12} 82 ${y + 30}" fill="none" stroke="${C.ink}" stroke-width="2.2" stroke-linecap="round"/>`;
+      body += T(132, y + 30, h, { a: 'start', size: 13.5, w: 700, fill: C.teal }) + T(132, y + 50, s, { a: 'start', size: 12.5, fill: C.muted }) + '</g>';
+    });
+    return {
+      cap: t.cap,
+      svg: svg('pth', 360, 236, t.cap,
+        '.pth-r{animation:pthr 8s ease-in-out infinite}@keyframes pthr{0%,3%{opacity:.4}10%,60%{opacity:1}80%,100%{opacity:.4}}' +
+        '.pth-f{animation:pthf 8s ease-in-out infinite}@keyframes pthf{0%,3%{opacity:.15}10%,80%{opacity:1}100%{opacity:.15}}' +
+        '.pth-t{stroke-dasharray:120;animation:ptht 8s ease-in-out 4s infinite}@keyframes ptht{0%,4%{stroke-dashoffset:120}30%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:120}}' +
+        '@media (prefers-reduced-motion:reduce){.pth-r,.pth-f{opacity:1}.pth-t{stroke-dashoffset:0}}',
+        body),
+    };
+  },
+  'mix-tubes'(l) {
+    const t = l === 'bn'
+      ? { you: 'আপনার', ok: 'সুস্থ', mix: 'মেশানোর পরে', r: [['কিছু কম আছে', 'সময়ে জমল'], ['কিছু বাধা দিচ্ছে', 'এখনো দেরি']],
+          cap: 'উপরে আপনার প্লাজমায় একটা ক্লটিং ফ্যাক্টর (হলুদ) কম, সুস্থ প্লাজমা মেশাতে জমাট বাঁধল। নিচে একটা অ্যান্টিবডি (লাল) বাধা দিচ্ছে, তাই মেশানোর পরেও দেরি হচ্ছে।' }
+      : { you: 'yours', ok: 'ordinary', mix: 'after mixing', r: [['Something is missing', 'clots on time'], ['Something is blocking', 'still slow']],
+          cap: 'At the top, your plasma is short of a clotting factor (yellow), and ordinary plasma supplies it, so the mixture clots. Below, an antibody (red) is blocking, so the mixture is still slow.' };
+    const LIQ = '#F6E3B4';
+    const tube = (x, y, fill) => `<path d="M${x - 19} ${y}v52a19 19 0 0 0 38 0v-52" fill="#fff" stroke="${C.teal2}" stroke-width="2.2"/><path d="M${x - 17} ${y + 14}v38a17 17 0 0 0 34 0v-38z" fill="${fill}"/>`;
+    const dot = (x, y) => `<circle cx="${x}" cy="${y}" r="3.8" fill="${C.amber}" stroke="#B8741B"/>`;
+    const Y = (x, y) => `<path d="M${x} ${y + 6}v-6l-5 -6M${x} ${y}l5 -6" fill="none" stroke="${C.red}" stroke-width="2.6" stroke-linecap="round"/>`;
+    let body = T(66, 18, t.you, { size: 12.5, fill: C.muted }) + T(146, 18, t.ok, { size: 12.5, fill: C.muted }) + T(270, 18, t.mix, { size: 12.5, fill: C.muted });
+    t.r.forEach(([h, out], i) => {
+      const y = 28 + i * 124;
+      body += tube(66, y, LIQ) + tube(146, y, LIQ) + tube(270, y, LIQ);
+      body += T(106, y + 44, '+', { size: 22, w: 700, fill: C.teal2 }) + `<path class="mxt-a" d="M182 ${y + 38}h44m-9 -8l9 8l-9 8" fill="none" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+      body += [[138, 26], [153, 30], [141, 41], [152, 46], [145, 57]].map(([x, d]) => dot(x, y + d)).join('');
+      if (i === 0) {
+        body += `<g class="mxt-c"><path d="M255 ${y + 24}c5 -5 10 2 15 -2s10 -3 15 2v28a15 15 0 0 1 -30 0z" fill="#E3AE55"/><path d="M257 ${y + 30}c9 10 16 -6 26 6M257 ${y + 44}c8 -9 17 8 26 -3M262 ${y + 58}c6 -6 10 4 16 -2" fill="none" stroke="${C.ink}" stroke-width="1.8" opacity=".75"/></g>`;
+      } else {
+        body += Y(59, y + 30) + Y(73, y + 38) + Y(61, y + 52);
+        body += [[260, 26], [280, 31], [262, 46], [277, 53]].map(([x, d]) => dot(x, y + d)).join('') + `<g class="mxt-y">${Y(261, y + 34)}${Y(280, y + 39)}${Y(269, y + 56)}</g>`;
+      }
+      body += T(106, y + 92, h, { size: 13.5, w: 700, fill: C.teal }) + T(270, y + 92, out, { size: 13.5, w: 700, fill: i ? C.red : C.teal2 });
+    });
+    return {
+      cap: t.cap,
+      svg: svg('mxt', 360, 258, t.cap,
+        '.mxt-a{animation:mxta 3s ease-in-out infinite}@keyframes mxta{0%,100%{transform:translateX(-4px)}50%{transform:translateX(4px)}}' +
+        '.mxt-c{animation:mxtc 7s ease-in-out infinite}@keyframes mxtc{0%,12%{opacity:0}40%,90%{opacity:1}100%{opacity:0}}' +
+        '.mxt-y{animation:mxty 3.5s ease-in-out infinite}@keyframes mxty{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}' +
+        '@media (prefers-reduced-motion:reduce){.mxt-c{opacity:1}}',
+        body),
+    };
+  },
+  'plt-light'(l) {
+    const t = l === 'bn'
+      ? { r: [['আগে: ঘোলাটে', 'আলো কম পেরোয়'], ['পরে: জোট বেঁধেছে', 'আলো বেশি পেরোয়']],
+          cap: 'প্লেটলেট (বেগুনি) ভেসে থাকলে তরলটা ঘোলা, আলো কম পেরোয়। জাগানোর জিনিস মেশালে সুস্থ প্লেটলেট জোট বাঁধে, আলো বেশি পেরোয়। যন্ত্র আলোটাই মাপে।' }
+      : { r: [['Before: cloudy', 'little light gets through'], ['After: clumped', 'more light gets through']],
+          cap: 'While the platelets (purple) are floating, the liquid is cloudy and little light gets through. When a substance that wakes them is added, healthy platelets clump and more light passes. The machine measures the light.' };
+    const P = '#7A5AD1', L = '#FFD978';
+    const at = [[-20, -22], [-7, -27], [9, -21], [21, -26], [-23, -7], [-10, -11], [5, -6], [19, -9], [-18, 8], [-3, 6], [12, 9], [24, 5], [-22, 23], [-8, 21], [7, 25], [21, 21]];
+    const to = [[-12, 14], [14, 18]];
+    let body = '';
+    t.r.forEach(([h, s], i) => {
+      const y = 62 + i * 116, cx = 180;
+      body += `<circle cx="34" cy="${y}" r="17" fill="${L}" stroke="${C.amber}" stroke-width="2.4"/><path d="M28 ${y + 21}h12M30 ${y + 26}h8" stroke="${C.muted}" stroke-width="3" stroke-linecap="round"/>` +
+        `<rect x="56" y="${y - 11}" width="82" height="22" fill="${L}" opacity=".95"/>` +
+        `<rect${i ? ' class="plt-b"' : ''} x="222" y="${y - 11}" width="100" height="22" fill="${L}" opacity="${i ? 0.95 : 0.18}"/>` +
+        `<rect x="324" y="${y - 24}" width="16" height="48" rx="5" fill="${C.teal2}"/>` +
+        `<rect x="138" y="${y - 40}" width="84" height="80" rx="12" fill="#FBF3DD" stroke="${C.teal2}" stroke-width="2.4"/>`;
+      at.forEach(([dx, dy], k) => {
+        const [a, b] = to[k % 2], j = [[0, 0], [9, -3], [-9, -2], [3, -9], [-4, 8], [7, 7], [-12, 6], [12, 4]][k >> 1];
+        const x = i ? a + j[0] : dx * 1.35, q = i ? b + j[1] : dy;
+        body += `<ellipse${i ? ` class="plt-p" style="--dx:${(dx * 1.35 - x).toFixed(1)}px;--dy:${(dy - q).toFixed(1)}px"` : ''} cx="${(cx + x).toFixed(1)}" cy="${(y + q).toFixed(1)}" rx="5.4" ry="4.2" fill="${P}"/>`;
+      });
+      body += T(20, y + 58, h, { a: 'start', size: 13.5, w: 700, fill: C.teal }) + T(340, y + 58, s, { a: 'end', size: 12.5, fill: C.muted });
+    });
+    return {
+      cap: t.cap,
+      svg: svg('plt', 360, 244, t.cap,
+        '.plt-p{animation:pltp 8s ease-in-out infinite}@keyframes pltp{0%,12%{transform:translate(var(--dx),var(--dy))}45%,88%{transform:none}100%{transform:translate(var(--dx),var(--dy))}}' +
+        '.plt-b{animation:pltb 8s ease-in-out infinite}@keyframes pltb{0%,12%{opacity:.18}45%,88%{opacity:.95}100%{opacity:.18}}',
+        body),
+    };
+  },
+  'factor-level'(l) {
+    const t = l === 'bn'
+      ? { c: [['সিভিয়ার', 'প্রায় নেই'], ['মডারেট', 'অল্প একটু'], ['মাইল্ড', 'আর একটু বেশি'], ['সাধারণত', 'যথেষ্ট']],
+          cap: 'হিমোফিলিয়ায় রক্তে একটা ক্লটিং ফ্যাক্টর (হলুদ) কম থাকে। যত কম, রক্ত তত সহজে পড়ে। ছবিটা শুধু বোঝানোর জন্য, মাপ মিলিয়ে আঁকা নয়।' }
+      : { c: [['Severe', 'hardly any'], ['Moderate', 'a little'], ['Mild', 'some more'], ['Most people', 'enough']],
+          cap: 'In haemophilia the blood is short of one clotting factor (yellow). The less there is, the more easily a person bleeds. The drawing only shows the idea and is not to scale.' };
+    const fillH = [5, 18, 42, 96];
+    let body = '';
+    t.c.forEach(([h, s], i) => {
+      const x = 48 + i * 88, top = 16, hh = fillH[i];
+      body += `<clipPath id="fcl${l}${i}"><path d="M${x - 19} ${top}v92a19 19 0 0 0 38 0v-92z"/></clipPath>` +
+        `<path d="M${x - 21} ${top}v92a21 21 0 0 0 42 0v-92" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/>` +
+        `<g clip-path="url(#fcl${l}${i})"><rect class="fcl-f" style="animation-delay:${i * 0.4}s" x="${x - 19}" y="${top + 111 - hh}" width="38" height="${hh + 4}" fill="${C.amber}"/></g>` +
+        `<path d="M${x - 26} ${top}h52" stroke="${C.teal2}" stroke-width="3.4" stroke-linecap="round"/>` +
+        T(x, 156, h, { size: 13.5, w: 700, fill: i < 3 ? C.teal : C.muted }) + T(x, 175, s, { size: 12.5, fill: C.muted });
+    });
+    return {
+      cap: t.cap,
+      svg: svg('fcl', 360, 188, t.cap,
+        '.fcl-f{animation:fclf 7s ease-in-out infinite}@keyframes fclf{0%{transform:translateY(112px)}35%,92%{transform:none}100%{transform:translateY(112px)}}',
+        body),
+    };
+  },
+  'inhib-tube'(l) {
+    const t = l === 'bn'
+      ? { a: 'মেশানোর সময়', b: 'দু ঘণ্টা গরম রাখার পরে', r: [['ইনহিবিটর নেই', 'ফ্যাক্টর এখনো কাজ করছে'], ['ইনহিবিটর আছে', 'অল্পই বাকি']],
+          cap: 'বেথেসডা অ্যাসেতে সুস্থ প্লাজমার ফ্যাক্টর (হলুদ) রোগীর প্লাজমার সঙ্গে মিশিয়ে গরম রাখা হয়। ইনহিবিটর (লাল) থাকলে ফ্যাক্টর আটকা পড়ে। যত কম বাকি, ইনহিবিটর তত জোরালো।' }
+      : { a: 'when mixed', b: 'after two warm hours', r: [['No inhibitor', 'the factor still works'], ['With an inhibitor', 'only a little is left']],
+          cap: 'In the Bethesda assay, the factor in ordinary plasma (yellow) is mixed with the patient\'s plasma and kept warm. An inhibitor (red) blocks the factor. The less there is left, the stronger the inhibitor.' };
+    const LIQ = '#FBF3DD';
+    const box = (x, y) => `<rect x="${x - 52}" y="${y}" width="104" height="58" rx="14" fill="${LIQ}" stroke="${C.teal2}" stroke-width="2.2"/>`;
+    const pts = [[-36, 17], [-14, 13], [9, 19], [33, 15], [-30, 40], [-8, 37], [14, 42], [37, 38]];
+    const dot = (x, y, dead) => dead
+      ? `<g><circle cx="${x}" cy="${y}" r="6" fill="#E9E2CF" stroke="${C.muted}" stroke-width="1.4"/><path d="M${x} ${y + 13}v-5l-5 -6M${x} ${y + 8}l5 -6" fill="none" stroke="${C.red}" stroke-width="2.6" stroke-linecap="round"/></g>`
+      : `<circle cx="${x}" cy="${y}" r="6" fill="${C.amber}" stroke="#B8741B"/>`;
+    const Y = (x, y) => `<path d="M${x} ${y + 6}v-6l-5 -6M${x} ${y}l5 -6" fill="none" stroke="${C.red}" stroke-width="2.6" stroke-linecap="round"/>`;
+    let body = T(84, 18, t.a, { size: 12.5, fill: C.muted }) + T(262, 18, t.b, { size: 12.5, fill: C.muted });
+    t.r.forEach(([h, s], i) => {
+      const y = 28 + i * 102;
+      body += box(84, y) + box(262, y) + `<path class="inh-a" d="M152 ${y + 29}h36m-9 -8l9 8l-9 8" fill="none" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+      body += pts.map(([dx, dy]) => dot(84 + dx, y + dy)).join('');
+      if (i) body += [[-25, 28], [-2, 27], [22, 29], [44, 27]].map(([dx, dy]) => Y(84 + dx, y + dy)).join('');
+      body += pts.map(([dx, dy], k) => {
+        const dead = i && k !== 2 && k !== 4;
+        return dead ? `${dot(262 + dx, y + dy - 3, 1)}<g class="inh-d" style="animation-delay:${(k * 0.25).toFixed(2)}s">${dot(262 + dx, y + dy - 3)}</g>` : dot(262 + dx, y + dy);
+      }).join('');
+      body += T(84, y + 78, h, { size: 13.5, w: 700, fill: C.teal }) + T(262, y + 78, s, { size: 12.5, w: 700, fill: i ? C.red : C.teal2 });
+    });
+    return {
+      cap: t.cap,
+      svg: svg('inh', 360, 218, t.cap,
+        '.inh-a{animation:inha 3s ease-in-out infinite}@keyframes inha{0%,100%{transform:translateX(-4px)}50%{transform:translateX(4px)}}' +
+        '.inh-d{opacity:0;animation:inhd 8s ease-in-out infinite}@keyframes inhd{0%,15%{opacity:1}40%,92%{opacity:0}100%{opacity:1}}',
+        body),
+    };
+  },
   'ihc-stain'(l) {
     const t = l === 'bn'
       ? { a: 'একই কোষ, তিন রকম রঙে', c: [['সাধারণ রং', 'সব এক রকম'], ['CD20', 'বেশিরভাগ রঙিন'], ['CD3', 'অল্প কটা রঙিন']],
@@ -3893,12 +4044,12 @@ const TRY = {
           c: [['leg', 'বাচ্চা হওয়ার পর পা ফোলা নিয়ে ভাবার কিছু নেই', 'সত্যি?', 'এক পায়ে ব্যথা আর ফোলা জমাট হতে পারে। এখনই হাসপাতালে যান।'],
             ['pill', 'শরীর ভালো লাগলে রক্ত পাতলা করার ওষুধ বন্ধ করা যায়', 'সত্যি?', 'শুধু ডাক্তারের পরামর্শেই বন্ধ করুন। তাড়াতাড়ি বন্ধ করলে আবার জমাট বাঁধতে পারে।'],
             ['drop', 'রক্ত পাতলা করার ওষুধ রক্তকে জলের মতো করে দেয়', 'সত্যি?', 'এরা রক্ত জমাট বাঁধার গতি কমায়। তাই রক্ত পড়াই প্রধান সাইড এফেক্ট।']],
-          cap: 'অন্য যেকোনো ওষুধ খাওয়ার আগে ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞেস করুন।' }
+          cap: 'অন্য যেকোনো ওষুধ খাওয়ার আগে ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞেস করুন। রক্ত পাতলা করার ওষুধ খেলে, আর তার মধ্যে রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, বা মাথায় যেকোনো চোট লাগলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['leg', 'A swollen leg after a baby is nothing to worry about', 'True?', 'Pain and swelling in one leg can be a clot. Go to a hospital now.'],
             ['pill', 'Feeling well means the blood thinner can stop', 'True?', 'Only stop on your doctor\'s advice. Stopping early can let a clot form again.'],
             ['drop', 'Blood thinners make the blood watery', 'True?', 'They slow down clotting, which is why bleeding is the main side effect.']],
-          cap: 'Ask your doctor or pharmacist before taking any other medicine.' };
+          cap: 'Ask your doctor or pharmacist before taking any other medicine. If you take a blood thinner, go to a hospital now for bleeding that will not stop, several large bruises without a knock, one that keeps growing, or any knock to the head.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -3962,12 +4113,12 @@ const TRY = {
           c: [['drop', 'রক্ত পাতলা করার ওষুধে রক্ত জল হয়ে যায়, কদিন বন্ধ রাখো', 'সত্যি?', 'রক্ত জল হয় না। নিজে বন্ধ করবেন না। রক্ত পড়লে বা কালশিটে হলে আজই ক্যান্সারের টিমকে জানান।'],
             ['leg', 'অপারেশনের পরে পা ফোলা চেক-আপ অবধি রেখে দেওয়া যায়', 'সত্যি?', 'এক পায়ে ফোলা, ব্যথা আর গরম ভাব জমাট রক্ত হতে পারে। এখনই হাসপাতালে যান।'],
             ['bed', 'অপারেশনের পরে শুধু শুয়ে থাকাই বিশ্রাম', 'সত্যি?', 'নড়াচড়াও দরকার। কতটা হাঁটবেন, সার্জেনের কাছে জেনে নিন।']],
-          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা কাশির সঙ্গে রক্ত হলে এখনই হাসপাতালে যান।' }
+          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা কাশির সঙ্গে রক্ত হলে এখনই হাসপাতালে যান। রক্ত পাতলা করার ওষুধ খেলে, আর তার মধ্যে রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, বা মাথায় যেকোনো চোট লাগলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['drop', 'A blood thinner turns the blood to water, so stop it for a few days', 'True?', 'It does not turn the blood to water. Do not stop it yourself. Tell your cancer team today about bleeding or bruises.'],
             ['leg', 'A swollen leg after an operation can wait for the check-up', 'True?', 'Swelling, pain and warmth in one leg can be a clot. Go to a hospital now.'],
             ['bed', 'After an operation, rest means lying in bed all day', 'True?', 'Moving matters too. Ask the surgeon how much to walk.']],
-          cap: 'A painful swollen leg or arm, sudden breathlessness, chest pain or coughing up blood needs a hospital now.' };
+          cap: 'A painful swollen leg or arm, sudden breathlessness, chest pain or coughing up blood needs a hospital now. If you take a blood thinner, also go now for bleeding that will not stop, several large bruises without a knock, one that keeps growing, or any knock to the head.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4789,12 +4940,12 @@ const TRY = {
           c: [['report', 'রিপোর্টে একটা মান দাগানো মানেই রোগ', 'সত্যি?', 'একটা ফল দিয়ে রোগ ধরা যায় না। ডাক্তার রক্ত পড়ার ইতিহাস আর ওষুধ মিলিয়ে দেখেন, দরকারে আবার করান।'],
             ['pill', 'আইএনআর দেখে নিজেই ওয়ারফারিন বাড়ানো-কমানো যায়', 'সত্যি?', 'কতটা খাবেন, ঠিক করেন ডাক্তার বা ওয়ারফারিন ক্লিনিক। পরীক্ষাও বাদ দেবেন না।'],
             ['drop', 'পরীক্ষা সীমার মধ্যে এলে রক্ত পড়ার সমস্যা থাকতেই পারে না', 'সত্যি?', 'কিছু অসুখে স্ক্রিনিং পরীক্ষা সীমার মধ্যে আসে। সহজে রক্ত পড়লে ডাক্তারকে বলুন।']],
-          cap: 'রক্ত না থামলে, বমি বা পায়খানায় রক্ত, হঠাৎ খুব মাথাব্যথা, শ্বাসকষ্ট, বুকে ব্যথা বা একটা পা ফুলে ব্যথা হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে বা একটা বাড়তেই থাকলে, বমি বা পায়খানায় রক্ত, হঠাৎ খুব মাথাব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা একটা পা ফুলে ব্যথা হলে এখনই হাসপাতালে যান। সহজে রক্ত পড়লে বা রক্ত পাতলা করার ওষুধ খেলে মাথায় যেকোনো চোটেও এখনই যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['report', 'A value marked on the report means a disease', 'True?', 'A single result does not make a diagnosis. The doctor reads it with your bleeding history and medicines, and may repeat it.'],
             ['pill', 'You can adjust warfarin yourself from the INR', 'True?', 'The doctor or warfarin clinic decides how much. Do not skip a test either.'],
             ['drop', 'Tests within range mean there can be no bleeding problem', 'True?', 'Screening tests can be within range in some bleeding disorders. Tell the doctor if you bleed easily.']],
-          cap: 'Bleeding that will not stop, blood in vomit or stools, a sudden severe headache, sudden breathlessness, chest pain or a painful swollen leg needs a hospital at once.' };
+          cap: 'Go to a hospital now for bleeding that will not stop, several large bruises without a knock or one that keeps growing, blood in vomit or stools, a sudden severe headache, sudden breathlessness, chest pain or a painful swollen leg. If you bleed easily or take a blood thinner, go now for any knock to the head too.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5043,17 +5194,17 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['ball', 'বাচ্চার সব কালশিটেই খেলতে গিয়ে পড়ে যাওয়ার', 'সত্যি?', 'চোট ছাড়া, পিঠে বা পেটে, বা লাল ফুটকির সঙ্গে কালশিটে হলে ডাক্তার আর রক্ত পরীক্ষা লাগবে।'],
-            ['tube', 'যেকোনো ছোপে মলম লাগিয়ে অপেক্ষা করলেই হবে', 'সত্যি?', 'চোট লেগে হওয়া কালশিটে অপেক্ষা করতে পারে। চোট ছাড়া ছোপ বা লাল ফুটকি থাকলে আগে ডাক্তার দেখান।'],
-            ['dots', 'পায়ের ছোট লাল ফুটকি ঘামাচি', 'সত্যি?', 'প্লেটলেট কম থাকার দাগ হতে পারে। সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে এখনই হাসপাতালে যান।'],
+          c: [['ball', 'বাচ্চার সব কালশিটেই খেলতে গিয়ে পড়ে যাওয়ার', 'সত্যি?', 'চোট ছাড়া, পিঠে বা পেটে, বা লাল ফুটকির সঙ্গে কালশিটে হলে ডাক্তার দেখান, উনি রক্ত পরীক্ষা করতে বলতে পারেন।'],
+            ['tube', 'যেকোনো ছোপে মলম লাগিয়ে অপেক্ষা করলেই হবে', 'সত্যি?', 'চোট লেগে হওয়া কালশিটে অপেক্ষা করতে পারে। চোট ছাড়া ছোপ বা লাল ফুটকি থাকলে আগে ডাক্তার দেখান। চোট ছাড়া কয়েকটা বড় ছোপ হলে এখনই হাসপাতালে যান।'],
+            ['dots', 'পায়ের ছোট লাল ফুটকি ঘামাচি', 'সত্যি?', 'প্লেটলেট কম থাকার দাগ হতে পারে। ডাক্তার দেখান। সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে এখনই হাসপাতালে যান।'],
             ['pill', 'কালশিটের ব্যথায় আইবুপ্রোফেন দেওয়াই যায়', 'সত্যি?', 'প্লেটলেট কম থাকলে এতে রক্তপাত বাড়তে পারে। আগে ডাক্তারকে জিজ্ঞেস করুন।']],
-          cap: 'চোট ছাড়া কালশিটে বা লাল ফুটকির সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে, বাচ্চা ঝিমিয়ে পড়লে, বা রক্ত বন্ধ না হলে এখনই হাসপাতালে যান।' }
+          cap: 'চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, চোট ছাড়া কালশিটে বা লাল ফুটকির সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে, বাচ্চা ঝিমিয়ে পড়লে, বা রক্ত বন্ধ না হলে এখনই হাসপাতালে যান। যে বাচ্চার সহজে রক্ত পড়ে বা যে রক্ত পাতলা করার ওষুধ খায়, তার মাথায় যেকোনো চোট লাগলেও এখনই যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['ball', 'Every bruise on a child is from a fall at play', 'True?', 'Bruises without a knock, on the back or tummy, or with red dots, need a doctor and a blood test.'],
-            ['tube', 'Rub in an ointment and wait for any patch to fade', 'True?', 'A bruise from a clear knock can wait. Patches without a knock, or with red dots, need a doctor first.'],
-            ['dots', 'Tiny red dots on the legs are just a heat rash', 'True?', 'They can be bleeding spots from low platelets. With a fever or great tiredness, go to a hospital now.'],
+          c: [['ball', 'Every bruise on a child is from a fall at play', 'True?', 'Bruises without a knock, on the back or tummy, or with red dots, need a doctor, who may ask for a blood test.'],
+            ['tube', 'Rub in an ointment and wait for any patch to fade', 'True?', 'A bruise from a clear knock can wait. Patches without a knock, or with red dots, need a doctor first. Several large ones need a hospital now.'],
+            ['dots', 'Tiny red dots on the legs are just a heat rash', 'True?', 'They can be bleeding spots from low platelets. Show them to a doctor. With a fever or great tiredness, go to a hospital now.'],
             ['pill', 'Ibuprofen is fine for the pain of a bruise', 'True?', 'With low platelets it can make bleeding worse. Ask the doctor first.']],
-          cap: 'Go to a hospital now if red spots, or bruises without a knock, come with a fever or great tiredness, if the child is drowsy, or if bleeding will not stop.' };
+          cap: 'Go to a hospital now if there are several large bruises without a knock, if one keeps growing, if red spots, or bruises without a knock, come with a fever or great tiredness, if the child is drowsy, or if bleeding will not stop. Go now too for any knock to the head in a child who bleeds easily or takes a blood thinner.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5140,6 +5291,107 @@ const TRY = {
     return { cap: t.cap, cls: 'flipset', html };
   },
   // Flow cytometry: tap a situation to see what the doctor wants to know and what the reader can ask.
+  'pt-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'আপনার রিপোর্টে কোনটা দাগানো?', sub: 'নামটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['এটা কী দেখে', 'আপনি কী জিজ্ঞেস করতে পারেন'],
+          p: [['পিটি', 'এক দল ক্লটিং ফ্যাক্টর দিয়ে রক্ত জমাট বাঁধতে কত সময় লাগে।', 'আবার পরীক্ষা লাগবে কি? আমার কোনো ওষুধের জন্য এমন হচ্ছে না তো?'],
+            ['এপিটিটি', 'ফ্যাক্টরের আর একটা দল দিয়ে কত সময় লাগে।', 'মিক্সিং টেস্ট বা ফ্যাক্টর পরীক্ষা কি লাগবে?'],
+            ['ফাইব্রিনোজেন', 'জমাটের সুতো বানানোর প্রোটিনটা কতটা ভালো কাজ করছে।', 'আবার মাপা হবে কি, আর কবে?'],
+            ['আইএনআর', 'পিটি থেকে বের করা, মূলত ওয়ারফারিন কেমন কাজ করছে দেখতে।', 'ওয়ারফারিন কতটা খাব, আর পরের পরীক্ষা কবে?']],
+          cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ শুরু, বন্ধ বা বদল করবেন না। রক্ত না থামলে, মাথায় চোট লাগলে বা পায়খানা কালো হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+      : { h: 'Which one is marked on your report?', sub: 'Tap the name.', pick: 'Choose one above.', rows: ['What it looks at', 'What you can ask'],
+          p: [['PT', 'How long blood takes to clot through one group of clotting factors.', 'Should it be repeated? Could one of my medicines be the reason?'],
+            ['APTT', 'How long it takes through another group of factors.', 'Do I need a mixing test or factor tests?'],
+            ['Fibrinogen', 'How well the protein that makes the threads of the clot is working.', 'Will it be measured again, and when?'],
+            ['INR', 'Worked out from the PT, mostly to see how warfarin is working.', 'How much warfarin should I take, and when is my next test?']],
+          cap: 'Do not start, stop or change any medicine because of the report. Bleeding that will not stop, a knock to the head or black stools need a hospital at once.' };
+    const w = (s) => `<rect x="8" y="10" width="36" height="32" rx="6" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><text x="26" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="${C.teal2}">${s}</text>`;
+    return pickList(t, [w('PT'), w('aPTT').replace('font-size="13"', 'font-size="12"'),
+      `<path d="M10 14c12 12 20-10 32 6M10 28c10-12 22 12 32-2M12 40c10-8 18 4 28-4" fill="none" stroke="${C.amber}" stroke-width="3.4" stroke-linecap="round"/><circle cx="26" cy="26" r="6" fill="#7A5AD1"/>`, w('INR')]);
+  },
+  'mix-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'আপনার রিপোর্টে কী লেখা?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['ডাক্তার এরপর কী খোঁজেন', 'আপনি কী জিজ্ঞেস করতে পারেন'],
+          p: [['Corrected', 'কোন ক্লটিং ফ্যাক্টরটা কম।', 'কোন ফ্যাক্টর মাপা হবে, আর কবে?'],
+            ['Not corrected', 'কোন অ্যান্টিবডি জমাট বাঁধায় বাধা দিচ্ছে।', 'এটা কি সেই রকম, যাতে রক্ত পড়ে?'],
+            ['দুবার মাপা', 'গরম রাখার পরে সময় বদলায় কিনা। কিছু অ্যান্টিবডি ধীরে কাজ করে।', 'দুবারের ফলে কি তফাত ছিল?'],
+            ['Lupus anticoagulant', 'কয়েক মাস পরেও এটা থেকে গেছে কিনা।', 'আবার পরীক্ষা কবে, আর আমার জন্য এর মানে কী?']],
+          cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ বদলাবেন না। চোট ছাড়া বড় বড় কালশিটে পড়লে বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+      : { h: 'What does your report say?', sub: 'Tap the one that matches.', pick: 'Choose one above.', rows: ['What the doctor looks for next', 'What you can ask'],
+          p: [['Corrected', 'Which clotting factor is low.', 'Which factors will be measured, and when?'],
+            ['Not corrected', 'Which antibody is slowing the clot.', 'Is it the kind that causes bleeding?'],
+            ['Two results', 'Whether the time changes after warming. Some antibodies act slowly.', 'Were the two results different?'],
+            ['Lupus anticoagulant', 'Whether it is still there some months later.', 'When will it be repeated, and what does it mean for me?']],
+          cap: 'Do not change any medicine because of the report. Large bruises that came without a knock, or bleeding that will not stop, need a hospital at once.' };
+    const tb = (f, x = '') => `<path d="M17 8v26a9 9 0 0 0 18 0V8" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M19 18v16a7 7 0 0 0 14 0V18z" fill="${f}"/><path d="M13 8h26" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round"/>${x}`;
+    const yy = `<path d="M26 38v-8l-5-7M26 30l5-7" fill="none" stroke="${C.red}" stroke-width="2.8" stroke-linecap="round"/>`;
+    return pickList(t, [tb('#E3AE55', `<path d="M19 24c5 5 9-4 14 2M20 33c4-4 8 3 12-1" fill="none" stroke="${C.ink}" stroke-width="1.8"/>`), tb('#F6E3B4', yy),
+      `<circle cx="26" cy="27" r="17" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M26 16v11l8 5" fill="none" stroke="${C.red}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`,
+      `<path d="M26 44V29L13 13M26 29l13-16" fill="none" stroke="${C.red}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`]);
+  },
+  'plt-list'(l) {
+    const t = l === 'bn'
+      ? { h: 'পরীক্ষার আগে কী জানাবেন?', sub: 'যেটা আপনার বেলায় খাটে, চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['কেন জানা দরকার', 'কী করবেন'],
+          p: [['হার্ট, স্টেন্ট বা স্ট্রোকের ট্যাবলেট', 'এগুলোর কাজই প্লেটলেটকে জোট বাঁধতে না দেওয়া।', 'বন্ধ করবেন না। যিনি ওষুধ দিয়েছেন আর যিনি পরীক্ষা করতে বলেছেন, দুজনকেই জানান।'],
+            ['ব্যথার ওষুধ', 'কয়েকদিন আগে খেলেও কোনো কোনোটা ফল বদলে দিতে পারে।', 'নাম আর তারিখ লিখে রাখুন। কতদিন অপেক্ষা করবেন, ডাক্তারের কাছে জেনে নিন।'],
+            ['ভেষজ জিনিস, সাপ্লিমেন্ট', 'কিছু কিছু প্লেটলেটের কাজে প্রভাব ফেলতে পারে।', 'কৌটো বা প্যাকেটটা সঙ্গে নিয়ে গিয়ে দেখান।'],
+            ['প্লেটলেটের সংখ্যা কম', 'সংখ্যা কম থাকলে এই পদ্ধতি ভালো কাজ করে না।', 'শেষ সিবিসি রিপোর্ট নিয়ে যান, জেনে নিন অন্য পদ্ধতি লাগবে কিনা।']],
+          cap: 'হার্ট, স্টেন্ট বা স্ট্রোকের ওষুধ নিজে থেকে একদিনও বাদ দেবেন না। বুকে ব্যথা, বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+      : { h: 'What should you tell them before the test?', sub: 'Tap the one that fits you.', pick: 'Choose one above.', rows: ['Why it matters', 'What to do'],
+          p: [['Tablets for the heart, a stent or a stroke', 'Their job is to keep platelets from sticking.', 'Do not stop them. Tell the doctor who prescribed them and the doctor who asked for the test.'],
+            ['Painkillers', 'Some can change the result even days later.', 'Write down the name and the date. Ask the doctor how long to wait.'],
+            ['Herbal products and supplements', 'Some may affect how platelets work.', 'Take the bottle or packet with you and show it.'],
+            ['A low platelet count', 'This method does not work well when the count is low.', 'Take your last blood count and ask whether another method is needed.']],
+          cap: 'Never miss even a day of a heart, stent or stroke medicine on your own. Chest pain, or bleeding that will not stop, needs a hospital at once.' };
+    return pickList(t, [
+      `<path d="M26 43C12 33 7 26 9 18c2-8 13-9 17-1 4-8 15-7 17 1 2 8-3 15-17 25z" fill="${C.red}"/>`,
+      SI.tab, SI.leaf, SI.plt.replace(/<ellipse[^>]*>/g, (m, o, s) => (s.slice(0, o).split('<ellipse').length - 1) % 2 ? m : '')]);
+  },
+  'factor-cards'(l) {
+    const ic = {
+      kid: `<circle cx="20" cy="11" r="6" fill="${C.teal}"/><path d="M10 35c0-10 4-15 10-15s10 5 10 15z" fill="${C.teal}"/>`,
+      girl: `<circle cx="20" cy="10" r="6" fill="${C.red}"/><path d="M20 17l11 18H9z" fill="${C.red}"/>`,
+      drop: `<path d="M20 6c-6 9-10 15-10 20a10 10 0 0 0 20 0c0-5-4-11-10-20z" fill="${C.red}" opacity=".8"/>`,
+      report: `<rect x="9" y="5" width="22" height="30" rx="3" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 13h12M14 19h12M14 25h7" stroke="${C.teal2}" stroke-width="2"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['drop', 'মাইল্ড হিমোফিলিয়ায় ভয়ের কিছু নেই', 'মাথায় চোট লাগলে বা অপারেশনে মাইল্ডেও বিপজ্জনক রক্ত পড়তে পারে। আগেই ডাক্তারকে জানান।'],
+            ['girl', 'মেয়েদের ফ্যাক্টর কম হয় না', 'যে মহিলা জিনটা বহন করেন, তাঁরও কম হতে পারে। অপারেশন বা প্রসবের আগে মাপা যায়।'],
+            ['report', 'এপিটিটি ঠিক থাকলে হিমোফিলিয়া নেই', 'মাইল্ড হিমোফিলিয়ায় এপিটিটি সীমার মধ্যে আসতে পারে। ফ্যাক্টর মাপতে হয়।'],
+            ['kid', 'বাড়িতে কারও না থাকলে বাচ্চারও হবে না', 'মোটামুটি তিনজনে একজনের পরিবারে আর কারও এই অসুখের কথা জানা থাকে না।']],
+          q: 'সত্যি?', cap: 'হিমোফিলিয়া থাকলে মাথায় যেকোনো চোটে সঙ্গে সঙ্গে হাসপাতালে যান, শরীর ভালো লাগলেও।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['drop', 'Mild haemophilia is nothing to worry about', 'Even mild haemophilia can bleed dangerously after a head injury or an operation. Tell the doctor beforehand.'],
+            ['girl', 'Girls and women do not have low factor', 'A woman who carries the gene can have a low level. It can be measured before an operation or a birth.'],
+            ['report', 'If the APTT is fine, it is not haemophilia', 'The APTT can be within the range in mild haemophilia. The factor itself has to be measured.'],
+            ['kid', 'Nobody at home has it, so the child cannot', 'In about one in three people with haemophilia, nobody else in the family is known to have it.']],
+          q: 'True?', cap: 'For someone with haemophilia, any injury to the head needs a hospital at once, even if they feel well.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(t.q)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  'inhib-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'কোন অবস্থাটা আপনার মতো?', sub: 'সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['কেন ইনহিবিটর খোঁজা হয়', 'এখন কী করবেন'],
+          p: [['বাচ্চার ফ্যাক্টর দেওয়া সবে শুরু হয়েছে', 'চিকিৎসার প্রথম দিকেই ইনহিবিটর বেশি হয়।', 'টিমের কাছে জেনে নিন, পরীক্ষাটা কবে কবে হবে।'],
+            ['ফ্যাক্টরে আগের মতো কাজ হচ্ছে না', 'হয়তো কোনো ইনহিবিটর ফ্যাক্টরকে আটকে দিচ্ছে।', 'রক্ত পড়া না কমলে এখনই হাসপাতালে যান, পথেই টিমকে ফোন করুন। শুধু আগের চেয়ে ঘনঘন রক্ত পড়লে আজই টিমকে ফোন করুন। নিজে থেকে ফ্যাক্টর বাড়াবেন না, বন্ধও করবেন না।'],
+            ['সামনে অপারেশন', 'ইনহিবিটর থাকলে রক্ত পড়া আটকানোর পরিকল্পনা বদলে যায়।', 'দিন ঠিক হওয়ার আগেই পরীক্ষার কথা তুলুন।'],
+            ['হিমোফিলিয়া নেই, হঠাৎ বড় কালশিটে', 'শরীর নিজের ফ্যাক্টরের বিরুদ্ধে অ্যান্টিবডি বানিয়ে থাকতে পারে।', 'কয়েকটা পড়লে, একটা বাড়তেই থাকলে বা রক্ত পড়লে এখনই হাসপাতালে যান। একটাই হলে আজই ডাক্তার দেখান।']],
+          cap: 'হিমোফিলিয়া বা ইনহিবিটর থাকলে, মাথায় চোট লাগলে বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান, আর প্রথমেই ইনহিবিটরের কথা বলুন।' }
+      : { h: 'Which is closest to yours?', sub: 'Tap it.', pick: 'Choose one above.', rows: ['Why an inhibitor is looked for', 'What to do now'],
+          p: [['My child has just started factor', 'Inhibitors are more likely in the early part of treatment.', 'Ask the team on which dates the test will be done.'],
+            ['The factor is not working as it used to', 'An inhibitor may be blocking it.', 'If a bleed is not settling, go to a hospital now and call the team on the way. If bleeds are only coming more often, call the team today. Do not give more factor or stop it on your own.'],
+            ['An operation is coming', 'An inhibitor changes the plan for preventing bleeding.', 'Ask about the test before the date is fixed.'],
+            ['No haemophilia, but sudden large bruises', 'The body may have made an antibody against its own factor.', 'If there are several, or one keeps growing, or there is bleeding, go to a hospital now. For a single bruise, see a doctor today.']],
+          cap: 'With haemophilia or an inhibitor, a knock to the head or bleeding that will not stop needs a hospital at once. Say the word inhibitor first.' };
+    return pickList(t, [
+      `<circle cx="26" cy="15" r="8" fill="${C.teal}"/><path d="M12 44c0-12 6-18 14-18s14 6 14 18z" fill="${C.teal}"/><circle cx="37" cy="34" r="6" fill="${C.amber}"/>`,
+      `<circle cx="26" cy="19" r="10" fill="${C.amber}" stroke="#B8741B" stroke-width="2"/><path d="M26 46V35l-9-9M26 35l9-9" fill="none" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
+      SI.op, `<circle cx="26" cy="26" r="17" fill="#8D6BB8" opacity=".35"/><circle cx="26" cy="26" r="10" fill="#6B4796" opacity=".75"/>`]);
+  },
   'flow-ask'(l) {
     const t = l === 'bn'
       ? { h: 'আপনার ক্ষেত্রে প্রশ্নটা কী?', sub: 'যেটা আপনার মতো, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['ডাক্তারবাবু কী জানতে চান', 'আপনি কী জিজ্ঞেস করতে পারেন'],

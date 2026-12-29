@@ -206,7 +206,9 @@ function chapterBody(txt) {
       });
       src.push(...items.filter((i) => i.url));
       const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
-      out += `<section class="srcs"><h2>${esc(s.title)}</h2><ul>` + items.map((i) => i.url
+      // a sentence above the list, such as "Some of the warning signs here come from clinical practice"
+      const note = s.tk.filter((x) => x.t === 'p').map((x) => `<p>${esc(x.lines.join(' '))}</p>`).join('');
+      out += `<section class="srcs"><h2>${esc(s.title)}</h2>${note}<ul>` + items.map((i) => i.url
         ? `<li><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a> <span class="host">${esc(host(i.url))}</span></li>`
         : `<li>${esc(i.title)}</li>`).join('') + '</ul></section>';
       continue;
