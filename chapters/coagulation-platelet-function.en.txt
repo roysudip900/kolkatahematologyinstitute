@@ -41,7 +41,9 @@ Many things change how platelets behave:
 - some other medicines, and some herbal products and supplements
 - smoking, coffee and hard exercise on the day
 
-Write down everything you have taken in the last two weeks, including the tablet from the chemist for a headache and any powder or oil someone at home gave you. Show the list to the doctor when the test is booked. For some medicines the doctor may ask you to wait some days and then come for the test. Do not stop any prescribed medicine on your own before it.
+Write down everything you have taken in the last two weeks, including the tablet from the chemist for a headache or period pain and any powder or oil someone at home gave you. Show the list to the doctor when the test is booked. For some medicines the doctor may ask you to wait some days and then come for the test. Do not stop any prescribed medicine on your own before it.
+
+Some painkillers, such as ibuprofen and aspirin, can also make bleeding worse. Do not give them to a child who bleeds easily without asking the doctor first.
 
 It is different if you take these tablets for your heart, a stent or a stroke. Stopping them early after a stent makes a heart attack much more likely. Do not stop them, and do not miss even a day, unless the doctor who prescribed them tells you to. If they cannot be stopped, the hematologist will find another way to answer the question.
 
@@ -55,11 +57,11 @@ A test within the range does not mean that your bleeding is imagined. Some peopl
 
 # How the stories go on
 
-In Durgapur the first curves are weak. Her mother remembers that she gave her a painkiller for the cramps the evening before, so the test is done again after some weeks without it, and it is weak again. The hematologist tells them that her platelets do not clump as they should, and that she was probably born this way. They are given a letter to carry, which says what to avoid and what to do before a tooth is pulled or an operation. Her iron, which had run very low, is treated too, and her periods are treated together with a gynaecologist. Her class teacher now knows what to do when her nose bleeds.
+In Durgapur the first curves are weak. Her mother remembers that she gave her a painkiller for the cramps the evening before, so the test has to be done again after a month or more, and the doctor tells them what she can take for the cramps until then. The rest of her treatment does not wait. Her iron has run very low and is treated now, and so are her heavy periods, together with a gynaecologist. The second test is weak too. The hematologist tells them that her platelets do not clump as they should, and that she was probably born this way. They are given a letter to carry, which says what to avoid and what to do before a tooth is pulled or an operation. Her class teacher now knows what to do when her nose bleeds.
 
 The man in Asansol asks his heart doctor before doing anything. The answer is firm. The tablets stay. They are meant to stop platelets from sticking, so bruising easily while he takes them is no surprise, and a platelet test now would mostly show that the tablets are working. He is told to see a doctor the same day for one large bruise that came without a knock, and to go to a hospital at once if there are several, if one keeps growing, or if he has any sign on the list below.
 
-If you or your child bleeds easily and everyone has told you it is normal, write down when, for how long and from where, and take the page to a hematologist.
+If you or your child bleeds easily and everyone has told you it is normal, write down when, for how long and from where, and take the page to your doctor, or to a hematologist if you are referred.
 
 # Go to a hospital now if
 
@@ -68,6 +70,7 @@ Go at once, and do not drive yourself, if there is:
 - a nosebleed that lasts more than ten to fifteen minutes, or is very heavy
 - bleeding from a cut, a tooth or an operation that does not stop after pressing firmly on it for some minutes
 - a pad soaked every hour, or fainting
+- heavy bleeding that leaves you too dizzy to stand, very pale, breathless or with a racing heartbeat
 - heavy bleeding in pregnancy or after giving birth
 - blood in vomit or urine, black, dark red or bloody stools, or coughing up blood
 - a knock to the head in someone who bleeds easily or takes medicines like these, even if they feel well
@@ -81,7 +84,7 @@ Go at once, and do not drive yourself, if there is:
 # Take these questions to your doctor
 
 - What do you hope to learn from this test?
-- Have I already been tested for von Willebrand disease?
+- Have I, or has my child, already been tested for von Willebrand disease?
 - Which of my medicines matter for this test, and who will decide about them?
 - Where is the test done, and at what time should I come?
 - If the result is weak, when will it be repeated?
