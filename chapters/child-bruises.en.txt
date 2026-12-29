@@ -73,7 +73,8 @@ Go at once, without waiting for the spots to fade, if:
 - there is a bad headache or vomiting in a child with spots, or with many bruises that came without a knock
 - a child who bleeds easily, takes a blood thinner, or has red spots or many bruises that came without a knock, has any knock to the head, even if the child seems well
 - the neck or throat swells up suddenly, or the child has trouble breathing or swallowing
-- the child is very pale, breathless or has a swollen, painful joint
+- the child is very pale or breathless
+- a joint is swollen and painful without a clear injury, or after any injury if the child bleeds easily
 
 # Take these questions to your doctor
 
