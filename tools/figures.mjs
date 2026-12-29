@@ -3286,7 +3286,7 @@ const TRY = {
           g: [['চামড়ায়', ['ছোট ছোট লাল বিন্দু, প্রায়ই পায়ের সামনে', 'বেগুনি বা বাদামি ছোপ', 'অল্পেই কালশিটে']],
             ['রক্ত পড়া', ['নাক দিয়ে রক্ত', 'মাড়ি থেকে রক্ত', 'কাটা জায়গা থেকে অনেকক্ষণ রক্ত পড়ে', 'মাসিক অনেক বেশি']],
             ['ডাক্তারবাবু যা জিজ্ঞেস করবেন', ['গত কয়েক সপ্তাহে জ্বর', 'নতুন কোনো ওষুধ বা ব্যথার ওষুধ', 'প্রায় রোজ মদ']]],
-          red: ['আজ এর কোনোটা হচ্ছে?', ['চেপে ধরলেও রক্ত পড়া থামছে না', 'বমি, প্রস্রাব বা পায়খানায় রক্ত, বা কালো পায়খানা', 'হঠাৎ খুব মাথাব্যথা, ঝিমুনি বা সব গুলিয়ে যাওয়া', 'জ্বরের মধ্যে বা পরে পেটে খুব ব্যথা বা বারবার বমি', 'জ্বরের মধ্যে বা পরে মাড়ি বা নাক দিয়ে রক্ত, অস্থির লাগা, বা ঠান্ডা ফ্যাকাশে চামড়া']],
+          red: ['আজ এর কোনোটা হচ্ছে?', ['চেপে ধরলেও রক্ত পড়া থামছে না', 'বমি, প্রস্রাব বা পায়খানায় রক্ত, বা কালো পায়খানা', 'অকারণে কালশিটে বা রক্ত পড়া, সঙ্গে জ্বর বা খুব ক্লান্তি', 'হঠাৎ খুব মাথাব্যথা, ঝিমুনি বা সব গুলিয়ে যাওয়া', 'জ্বরের মধ্যে বা পরে পেটে খুব ব্যথা বা বারবার বমি', 'জ্বরের মধ্যে বা পরে মাড়ি বা নাক দিয়ে রক্ত, অস্থির লাগা, বা ঠান্ডা ফ্যাকাশে চামড়া']],
           none: 'এখনও কিছু বাছেননি।',
           many: 'আপনি {n}টা বেছেছেন। এই তালিকা দেখে প্লেটলেট কেন কম, বলা যায় না। রিপোর্টের সঙ্গে তালিকাটা ডাক্তারবাবুকে দেখান।',
           warn: 'এখনই হাসপাতালে যান। অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না।',
@@ -3297,7 +3297,7 @@ const TRY = {
           g: [['On the skin', ['Tiny red dots, often on the shins', 'Purple or brown patches', 'Bruises that come easily']],
             ['Bleeding', ['Nosebleeds', 'Bleeding gums', 'A cut that keeps bleeding', 'Periods much heavier than usual']],
             ['The doctor will also ask', ['A fever in the last few weeks', 'A new medicine or painkiller', 'Alcohol most days']]],
-          red: ['Any of these today?', ['Bleeding that will not stop with pressure', 'Blood in vomit, urine or stool, or black stool', 'A sudden severe headache, drowsiness or confusion', 'Severe stomach pain or vomiting again and again, during or after a fever', 'Bleeding gums or nose, restlessness, or cold pale skin, during or after a fever']],
+          red: ['Any of these today?', ['Bleeding that will not stop with pressure', 'Blood in vomit, urine or stool, or black stool', 'Bruises or bleeding for no reason, with a fever or great tiredness', 'A sudden severe headache, drowsiness or confusion', 'Severe stomach pain or vomiting again and again, during or after a fever', 'Bleeding gums or nose, restlessness, or cold pale skin, during or after a fever']],
           none: 'Nothing ticked yet.',
           many: 'You have ticked {n}. A list like this cannot tell you why the count is low. Show it to your doctor with the report.',
           warn: 'Go to a hospital now. Do not wait for an appointment.',
@@ -3350,7 +3350,7 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['plt', 'আইটিপি একরকমের ব্লাড ক্যান্সার', 'সত্যি?', 'আইটিপিতে রোগ প্রতিরোধ ক্ষমতা ভুল করে প্লেটলেট নষ্ট করে। এটা ক্যান্সার নয়।'],
-            ['up', 'প্লেটলেট বেড়ে গেছে, এবার ওষুধ বন্ধ করা যায়', 'সত্যি?', 'ওষুধ বন্ধ করলে কারও কারও আবার বেড়ে যায়। কমানো বা বন্ধ করা ডাক্তারবাবুই ঠিক করবেন।'],
+            ['up', 'প্লেটলেট বেড়ে গেছে, এবার ওষুধ বন্ধ করা যায়', 'সত্যি?', 'ওষুধ বন্ধ করলে কারও কারও অসুখটা আবার বেড়ে যায়। কমানো বা বন্ধ করা ডাক্তারবাবুই ঠিক করবেন।'],
             ['steroid', 'প্লেটলেট বাড়াতে দোকান থেকে স্টেরয়েড কিনে খাওয়াই যায়', 'সত্যি?', 'ডাক্তারের নজর ছাড়া স্টেরয়েডে সংক্রমণ, ডায়াবেটিস, হাই প্রেশার আর হাড় দুর্বল হতে পারে, আর হঠাৎ ছাড়াও বিপজ্জনক। আগে হেমাটোলজিস্টকে জিজ্ঞেস করুন।'],
             ['pill', 'জ্বর-ব্যথায় যেকোনো ওষুধ চলে', 'সত্যি?', 'অ্যাসপিরিন আর আইবুপ্রোফেনে রক্ত পড়া বাড়তে পারে। কোনটা নিরাপদ, ডাক্তারবাবুকে জিজ্ঞেস করুন।']],
           cap: 'প্রত্যেকের আইটিপি আলাদা। যে ডাক্তারবাবু দেখছেন, তাঁকে জিজ্ঞেস করুন।' }
@@ -3429,7 +3429,7 @@ const TRY = {
           g: [['শরীর', ['ক্লান্তি আর ফ্যাকাশে ভাব, বিশ্রামেও যায় না', 'অকারণে কালশিটে বা রক্ত পড়া', 'বারবার ফিরে আসা জ্বর আর সংক্রমণ']],
             ['ফোলা আর ওজন', ['গলা, বগল বা কুঁচকিতে ব্যথাহীন ফোলা', 'রাতে ভিজে যাওয়ার মতো ঘাম', 'চেষ্টা ছাড়াই ওজন কমে যাওয়া']],
             ['হাড়', ['হাড় বা কোমরের ব্যথা, যা বেড়েই চলেছে', 'খুব জলতেষ্টা, ঘন ঘন প্রস্রাব']]],
-          red: ['আজ এর কোনোটা হচ্ছে?', ['রক্ত পড়া থামছে না', 'কালশিটে বা রক্ত পড়া, সঙ্গে জ্বর বা খুব ক্লান্তি', 'হঠাৎ পা দুর্বল, হাঁটতে পারছেন না', 'হঠাৎ সব গুলিয়ে যাওয়া', 'হঠাৎ মুখ বা গলা ফুলে লাল']],
+          red: ['আজ এর কোনোটা হচ্ছে?', ['রক্ত পড়া থামছে না', 'অকারণে কালশিটে বা রক্ত পড়া, সঙ্গে জ্বর বা খুব ক্লান্তি', 'হঠাৎ পা দুর্বল, হাঁটতে পারছেন না', 'হঠাৎ সব গুলিয়ে যাওয়া', 'হঠাৎ মুখ বা গলা ফুলে লাল']],
           none: 'এখনও কিছু বাছেননি।',
           many: 'আপনি {n}টা লক্ষণ টের পেয়েছেন। এই তালিকা দেখে রক্তের ক্যান্সার কিনা বলা যায় না, আর বেশিরভাগ সময় কারণটা অন্য কিছু। প্রথম ধাপ একটা রক্ত পরীক্ষা। তালিকাটা ডাক্তারবাবুকে দেখান।',
           warn: 'এখনই হাসপাতালে যান। অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না।',
@@ -3440,7 +3440,7 @@ const TRY = {
           g: [['Body', ['Tired and pale, and rest does not help', 'Bruises or bleeding for no reason', 'Fevers and infections that keep coming back']],
             ['Lumps and weight', ['A painless lump in the neck, armpit or groin', 'Drenching sweats at night', 'Losing weight without trying']],
             ['Bones', ['Bone or back pain that keeps getting worse', 'Very thirsty, passing urine often']]],
-          red: ['Any of these today?', ['Bleeding that will not stop', 'Bruises or bleeding, with a fever or great tiredness', 'Sudden weakness of the legs, cannot walk', 'Sudden confusion', 'Face or neck suddenly swollen and red']],
+          red: ['Any of these today?', ['Bleeding that will not stop', 'Bruises or bleeding for no reason, with a fever or great tiredness', 'Sudden weakness of the legs, cannot walk', 'Sudden confusion', 'Face or neck suddenly swollen and red']],
           none: 'Nothing ticked yet.',
           many: 'You have noticed {n}. A list like this cannot tell you whether you have a blood cancer, and most of the time the cause is something else. A blood count is the first step. Show this list to your doctor.',
           warn: 'Go to a hospital now. Do not wait for an appointment.',
@@ -3512,12 +3512,12 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['leg', 'কিশোরের পায়ে ব্যথা মানেই বাড়ন্ত বয়সের ব্যথা', 'সত্যি?', 'বেশিরভাগ সময় তাই। কিন্তু সঙ্গে ফ্যাকাশে ভাব, ক্লান্তি আর অকারণ কালশিটে থাকলে সেই সপ্তাহেই রক্ত পরীক্ষা।'],
+          c: [['leg', 'কিশোরের পায়ে ব্যথা মানেই বাড়ন্ত বয়সের ব্যথা', 'সত্যি?', 'বেশিরভাগ সময় তাই। কিন্তু সঙ্গে ফ্যাকাশে ভাব, ক্লান্তি আর অকারণ কালশিটে থাকলে সেই সপ্তাহেই রক্ত পরীক্ষা। সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে এখনই হাসপাতালে যান।'],
             ['cal', 'বিয়ে বা পুজোর পরে চিকিৎসা শুরু করলেও চলবে', 'সত্যি?', 'অ্যাকিউট লিউকেমিয়া কয়েক সপ্তাহে বাড়ে। চিকিৎসা সাধারণত সঙ্গে সঙ্গে শুরু করতে হয়।'],
             ['therm', 'চিকিৎসার মধ্যে জ্বর এলে বাড়িতে দেখা যায়', 'সত্যি?', 'চিকিৎসার সময় শরীর সংক্রমণ সামলাতে পারে না। জ্বর এলেই সঙ্গে সঙ্গে হাসপাতালে ফোন করুন।']],
           cap: 'যা-ই হোক, হেমাটোলজিস্টের দলকে জিজ্ঞেস করুন, আর হাসপাতালের নম্বর হাতের কাছে রাখুন।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['leg', 'Leg pain in a teenager is always growing pains', 'True?', 'Usually it is. But with paleness, tiredness and unexplained bruises, it needs a blood count the same week.'],
+          c: [['leg', 'Leg pain in a teenager is always growing pains', 'True?', 'Usually it is. But with paleness, tiredness and unexplained bruises, it needs a blood count the same week. With a fever or great tiredness too, go to a hospital now.'],
             ['cal', 'Treatment can wait until after the wedding or the puja', 'True?', 'Acute leukaemia grows over weeks. Treatment usually needs to start straight away.'],
             ['therm', 'A fever during treatment can be watched at home', 'True?', 'During treatment the body fights infection poorly. Call the hospital as soon as a fever comes.']],
           cap: 'Whatever it is, ask the hematology team, and keep the hospital number close.' };
@@ -4144,12 +4144,12 @@ const TRY = {
           c: [['boy', 'আইটিপি হলে বাচ্চার সব খেলা বন্ধ', 'সত্যি?', 'কোন খেলা নিরাপদ, ডাক্তারকে জিজ্ঞেস করুন। গায়ে গায়ে লাগা খেলা এড়ানোই ভালো। নিজে ঠিক করে সব বন্ধ করবেন না।'],
             ['form', 'দোকানের যেকোনো ব্যথার ওষুধ চলবে', 'সত্যি?', 'কিছু ব্যথার ওষুধ রক্তপাত বাড়াতে পারে। কোনোটা খাওয়ার আগে ডাক্তারকে জিজ্ঞেস করুন।'],
             ['kin', 'প্রতিটা রিপোর্ট নিয়ে চিন্তা করা মানে দুর্বলতা', 'সত্যি?', 'দীর্ঘ অসুখে দুশ্চিন্তা হওয়া স্বাভাবিক। ডাক্তারকে বললে সাহায্য মিলতে পারে। চাইলে টেলি-মানসেও কথা বলা যায়: 14416।']],
-          cap: 'রক্ত পড়া না থামলে, বমি বা পায়খানায় রক্ত হলে, বা আঘাতের পর হঠাৎ খুব মাথাব্যথা হলে এখনই হাসপাতালে যান।' }
+          cap: 'রক্ত পড়া না থামলে, বমি বা পায়খানায় রক্ত হলে, নতুন কালশিটে বা রক্ত পড়ার সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে, বা আঘাতের পর হঠাৎ খুব মাথাব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'With ITP a child must stop all play', 'True?', 'Ask the doctor which activities are safe. Contact sports are best avoided. Do not decide on your own to stop all play.'],
             ['form', 'Any painkiller from the shop is fine', 'True?', 'Some painkillers can make bleeding worse. Ask your doctor before taking any.'],
             ['kin', 'Worrying about every report means I am weak', 'True?', 'Worry is common in a long illness. Telling the doctor can bring support. Tele-MANAS on 14416 can also listen.']],
-          cap: 'Bleeding that will not stop, blood in vomit or stool, or a sudden severe headache after a knock needs a hospital now.' };
+          cap: 'Bleeding that will not stop, blood in vomit or stool, new bruises or bleeding with a fever or great tiredness, or a sudden severe headache after a knock needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4859,15 +4859,15 @@ const TRY = {
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['ball', 'বাচ্চার সব কালশিটেই খেলতে গিয়ে পড়ে যাওয়ার', 'সত্যি?', 'চোট ছাড়া, পিঠে বা পেটে, বা লাল ফুটকির সঙ্গে কালশিটে হলে ডাক্তার আর রক্ত পরীক্ষা লাগবে।'],
             ['tube', 'যেকোনো ছোপে মলম লাগিয়ে অপেক্ষা করলেই হবে', 'সত্যি?', 'চোট লেগে হওয়া কালশিটে অপেক্ষা করতে পারে। চোট ছাড়া ছোপ বা লাল ফুটকি থাকলে আগে ডাক্তার দেখান।'],
-            ['dots', 'পায়ের ছোট লাল ফুটকি ঘামাচি', 'সত্যি?', 'প্লেটলেট কম থাকার দাগ হতে পারে। সঙ্গে জ্বর থাকলে সঙ্গে সঙ্গে হাসপাতালে যান।'],
+            ['dots', 'পায়ের ছোট লাল ফুটকি ঘামাচি', 'সত্যি?', 'প্লেটলেট কম থাকার দাগ হতে পারে। সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে এখনই হাসপাতালে যান।'],
             ['pill', 'কালশিটের ব্যথায় আইবুপ্রোফেন দেওয়াই যায়', 'সত্যি?', 'প্লেটলেট কম থাকলে এতে রক্তপাত বাড়তে পারে। আগে ডাক্তারকে জিজ্ঞেস করুন।']],
-          cap: 'লাল ফুটকির সঙ্গে জ্বর, বাচ্চা ঝিমিয়ে পড়া, বা রক্ত বন্ধ না হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'চোট ছাড়া কালশিটে বা লাল ফুটকির সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে, বাচ্চা ঝিমিয়ে পড়লে, বা রক্ত বন্ধ না হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['ball', 'Every bruise on a child is from a fall at play', 'True?', 'Bruises without a knock, on the back or tummy, or with red dots, need a doctor and a blood test.'],
             ['tube', 'Rub in an ointment and wait for any patch to fade', 'True?', 'A bruise from a clear knock can wait. Patches without a knock, or with red dots, need a doctor first.'],
-            ['dots', 'Tiny red dots on the legs are just a heat rash', 'True?', 'They can be bleeding spots from low platelets. With a fever, go to a hospital at once.'],
+            ['dots', 'Tiny red dots on the legs are just a heat rash', 'True?', 'They can be bleeding spots from low platelets. With a fever or great tiredness, go to a hospital now.'],
             ['pill', 'Ibuprofen is fine for the pain of a bruise', 'True?', 'With low platelets it can make bleeding worse. Ask the doctor first.']],
-          cap: 'Red spots with a fever, a drowsy child, or bleeding that will not stop needs a hospital at once.' };
+          cap: 'Go to a hospital now if red spots, or bruises without a knock, come with a fever or great tiredness, if the child is drowsy, or if bleeding will not stop.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
