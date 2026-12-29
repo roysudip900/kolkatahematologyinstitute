@@ -4044,12 +4044,12 @@ const TRY = {
           c: [['leg', 'বাচ্চা হওয়ার পর পা ফোলা নিয়ে ভাবার কিছু নেই', 'সত্যি?', 'এক পায়ে ব্যথা আর ফোলা জমাট হতে পারে। এখনই হাসপাতালে যান।'],
             ['pill', 'শরীর ভালো লাগলে রক্ত পাতলা করার ওষুধ বন্ধ করা যায়', 'সত্যি?', 'শুধু ডাক্তারের পরামর্শেই বন্ধ করুন। তাড়াতাড়ি বন্ধ করলে আবার জমাট বাঁধতে পারে।'],
             ['drop', 'রক্ত পাতলা করার ওষুধ রক্তকে জলের মতো করে দেয়', 'সত্যি?', 'এরা রক্ত জমাট বাঁধার গতি কমায়। তাই রক্ত পড়াই প্রধান সাইড এফেক্ট।']],
-          cap: 'অন্য যেকোনো ওষুধ খাওয়ার আগে ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞেস করুন। যাঁরা রক্ত পাতলা করার ওষুধ খান, তাঁদের রক্ত না থামলে, কয়েকটা বড় কালশিটে পড়লে বা মাথায় যেকোনো চোট লাগলে এখনই হাসপাতালে যান।' }
+          cap: 'অন্য যেকোনো ওষুধ খাওয়ার আগে ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞেস করুন। রক্ত পাতলা করার ওষুধ খেলে, আর তার মধ্যে রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, বা মাথায় যেকোনো চোট লাগলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['leg', 'A swollen leg after a baby is nothing to worry about', 'True?', 'Pain and swelling in one leg can be a clot. Go to a hospital now.'],
             ['pill', 'Feeling well means the blood thinner can stop', 'True?', 'Only stop on your doctor\'s advice. Stopping early can let a clot form again.'],
             ['drop', 'Blood thinners make the blood watery', 'True?', 'They slow down clotting, which is why bleeding is the main side effect.']],
-          cap: 'Ask your doctor or pharmacist before taking any other medicine. On a blood thinner, bleeding that will not stop, several large bruises or any knock to the head needs a hospital now.' };
+          cap: 'Ask your doctor or pharmacist before taking any other medicine. If you take a blood thinner, go to a hospital now for bleeding that will not stop, several large bruises without a knock, one that keeps growing, or any knock to the head.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4113,12 +4113,12 @@ const TRY = {
           c: [['drop', 'রক্ত পাতলা করার ওষুধে রক্ত জল হয়ে যায়, কদিন বন্ধ রাখো', 'সত্যি?', 'রক্ত জল হয় না। নিজে বন্ধ করবেন না। রক্ত পড়লে বা কালশিটে হলে আজই ক্যান্সারের টিমকে জানান।'],
             ['leg', 'অপারেশনের পরে পা ফোলা চেক-আপ অবধি রেখে দেওয়া যায়', 'সত্যি?', 'এক পায়ে ফোলা, ব্যথা আর গরম ভাব জমাট রক্ত হতে পারে। এখনই হাসপাতালে যান।'],
             ['bed', 'অপারেশনের পরে শুধু শুয়ে থাকাই বিশ্রাম', 'সত্যি?', 'নড়াচড়াও দরকার। কতটা হাঁটবেন, সার্জেনের কাছে জেনে নিন।']],
-          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা কাশির সঙ্গে রক্ত হলে এখনই হাসপাতালে যান। যাঁরা রক্ত পাতলা করার ওষুধ খান, তাঁদের রক্ত না থামলে, কয়েকটা বড় কালশিটে পড়লে বা মাথায় যেকোনো চোট লাগলেও।' }
+          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা কাশির সঙ্গে রক্ত হলে এখনই হাসপাতালে যান। রক্ত পাতলা করার ওষুধ খেলে, আর তার মধ্যে রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, বা মাথায় যেকোনো চোট লাগলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['drop', 'A blood thinner turns the blood to water, so stop it for a few days', 'True?', 'It does not turn the blood to water. Do not stop it yourself. Tell your cancer team today about bleeding or bruises.'],
             ['leg', 'A swollen leg after an operation can wait for the check-up', 'True?', 'Swelling, pain and warmth in one leg can be a clot. Go to a hospital now.'],
             ['bed', 'After an operation, rest means lying in bed all day', 'True?', 'Moving matters too. Ask the surgeon how much to walk.']],
-          cap: 'A painful swollen leg or arm, sudden breathlessness, chest pain or coughing up blood needs a hospital now. On a blood thinner, so does bleeding that will not stop, several large bruises or any knock to the head.' };
+          cap: 'A painful swollen leg or arm, sudden breathlessness, chest pain or coughing up blood needs a hospital now. If you take a blood thinner, also go now for bleeding that will not stop, several large bruises without a knock, one that keeps growing, or any knock to the head.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4940,12 +4940,12 @@ const TRY = {
           c: [['report', 'রিপোর্টে একটা মান দাগানো মানেই রোগ', 'সত্যি?', 'একটা ফল দিয়ে রোগ ধরা যায় না। ডাক্তার রক্ত পড়ার ইতিহাস আর ওষুধ মিলিয়ে দেখেন, দরকারে আবার করান।'],
             ['pill', 'আইএনআর দেখে নিজেই ওয়ারফারিন বাড়ানো-কমানো যায়', 'সত্যি?', 'কতটা খাবেন, ঠিক করেন ডাক্তার বা ওয়ারফারিন ক্লিনিক। পরীক্ষাও বাদ দেবেন না।'],
             ['drop', 'পরীক্ষা সীমার মধ্যে এলে রক্ত পড়ার সমস্যা থাকতেই পারে না', 'সত্যি?', 'কিছু অসুখে স্ক্রিনিং পরীক্ষা সীমার মধ্যে আসে। সহজে রক্ত পড়লে ডাক্তারকে বলুন।']],
-          cap: 'রক্ত না থামলে, না লেগেও কয়েকটা বড় কালশিটে পড়লে, বমি বা পায়খানায় রক্ত, হঠাৎ খুব মাথাব্যথা, রক্ত পাতলা করার ওষুধ খেলে বা সহজে রক্ত পড়লে মাথায় চোট, শ্বাসকষ্ট, বুকে ব্যথা বা একটা পা ফুলে ব্যথা হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে বা একটা বাড়তেই থাকলে, বমি বা পায়খানায় রক্ত, হঠাৎ খুব মাথাব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা একটা পা ফুলে ব্যথা হলে এখনই হাসপাতালে যান। সহজে রক্ত পড়লে বা রক্ত পাতলা করার ওষুধ খেলে মাথায় যেকোনো চোটেও এখনই যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['report', 'A value marked on the report means a disease', 'True?', 'A single result does not make a diagnosis. The doctor reads it with your bleeding history and medicines, and may repeat it.'],
             ['pill', 'You can adjust warfarin yourself from the INR', 'True?', 'The doctor or warfarin clinic decides how much. Do not skip a test either.'],
             ['drop', 'Tests within range mean there can be no bleeding problem', 'True?', 'Screening tests can be within range in some bleeding disorders. Tell the doctor if you bleed easily.']],
-          cap: 'Bleeding that will not stop, several large bruises without a knock, blood in vomit or stools, a sudden severe headache, a knock to the head if you take a blood thinner or bleed easily, sudden breathlessness, chest pain or a painful swollen leg needs a hospital at once.' };
+          cap: 'Go to a hospital now for bleeding that will not stop, several large bruises without a knock or one that keeps growing, blood in vomit or stools, a sudden severe headache, sudden breathlessness, chest pain or a painful swollen leg. If you bleed easily or take a blood thinner, go now for any knock to the head too.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5195,16 +5195,16 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['ball', 'বাচ্চার সব কালশিটেই খেলতে গিয়ে পড়ে যাওয়ার', 'সত্যি?', 'চোট ছাড়া, পিঠে বা পেটে, বা লাল ফুটকির সঙ্গে কালশিটে হলে ডাক্তার আর রক্ত পরীক্ষা লাগবে।'],
-            ['tube', 'যেকোনো ছোপে মলম লাগিয়ে অপেক্ষা করলেই হবে', 'সত্যি?', 'চোট লেগে হওয়া কালশিটে অপেক্ষা করতে পারে। চোট ছাড়া ছোপ বা লাল ফুটকি থাকলে আগে ডাক্তার দেখান। বড় ছোপ কয়েকটা হলে এখনই হাসপাতাল।'],
+            ['tube', 'যেকোনো ছোপে মলম লাগিয়ে অপেক্ষা করলেই হবে', 'সত্যি?', 'চোট লেগে হওয়া কালশিটে অপেক্ষা করতে পারে। চোট ছাড়া ছোপ বা লাল ফুটকি থাকলে আগে ডাক্তার দেখান। চোট ছাড়া কয়েকটা বড় ছোপ হলে এখনই হাসপাতালে যান।'],
             ['dots', 'পায়ের ছোট লাল ফুটকি ঘামাচি', 'সত্যি?', 'প্লেটলেট কম থাকার দাগ হতে পারে। সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে এখনই হাসপাতালে যান।'],
             ['pill', 'কালশিটের ব্যথায় আইবুপ্রোফেন দেওয়াই যায়', 'সত্যি?', 'প্লেটলেট কম থাকলে এতে রক্তপাত বাড়তে পারে। আগে ডাক্তারকে জিজ্ঞেস করুন।']],
-          cap: 'চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, চোট ছাড়া কালশিটে বা লাল ফুটকির সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে, বাচ্চা ঝিমিয়ে পড়লে, বা রক্ত বন্ধ না হলে এখনই হাসপাতালে যান।' }
+          cap: 'চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, চোট ছাড়া কালশিটে বা লাল ফুটকির সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে, বাচ্চা ঝিমিয়ে পড়লে, বা রক্ত বন্ধ না হলে এখনই হাসপাতালে যান। যে বাচ্চার সহজে রক্ত পড়ে বা যে রক্ত পাতলা করার ওষুধ খায়, তার মাথায় যেকোনো চোট লাগলেও এখনই যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['ball', 'Every bruise on a child is from a fall at play', 'True?', 'Bruises without a knock, on the back or tummy, or with red dots, need a doctor and a blood test.'],
             ['tube', 'Rub in an ointment and wait for any patch to fade', 'True?', 'A bruise from a clear knock can wait. Patches without a knock, or with red dots, need a doctor first. Several large ones need a hospital now.'],
             ['dots', 'Tiny red dots on the legs are just a heat rash', 'True?', 'They can be bleeding spots from low platelets. With a fever or great tiredness, go to a hospital now.'],
             ['pill', 'Ibuprofen is fine for the pain of a bruise', 'True?', 'With low platelets it can make bleeding worse. Ask the doctor first.']],
-          cap: 'Go to a hospital now if there are several large bruises without a knock, if one keeps growing, if red spots, or bruises without a knock, come with a fever or great tiredness, if the child is drowsy, or if bleeding will not stop.' };
+          cap: 'Go to a hospital now if there are several large bruises without a knock, if one keeps growing, if red spots, or bruises without a knock, come with a fever or great tiredness, if the child is drowsy, or if bleeding will not stop. Go now too for any knock to the head in a child who bleeds easily or takes a blood thinner.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5316,7 +5316,7 @@ const TRY = {
             ['Not corrected', 'কোন অ্যান্টিবডি জমাট বাঁধায় বাধা দিচ্ছে।', 'এটা কি সেই রকম, যাতে রক্ত পড়ে?'],
             ['দুবার মাপা', 'গরম রাখার পরে সময় বদলায় কিনা। কিছু অ্যান্টিবডি ধীরে কাজ করে।', 'দুবারের ফলে কি তফাত ছিল?'],
             ['Lupus anticoagulant', 'কয়েক মাস পরেও এটা থেকে গেছে কিনা।', 'আবার পরীক্ষা কবে, আর আমার জন্য এর মানে কী?']],
-          cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ বদলাবেন না। না লেগেও বড় বড় কালশিটে পড়লে বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ বদলাবেন না। চোট ছাড়া বড় বড় কালশিটে পড়লে বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
       : { h: 'What does your report say?', sub: 'Tap the one that matches.', pick: 'Choose one above.', rows: ['What the doctor looks for next', 'What you can ask'],
           p: [['Corrected', 'Which clotting factor is low.', 'Which factors will be measured, and when?'],
             ['Not corrected', 'Which antibody is slowing the clot.', 'Is it the kind that causes bleeding?'],
