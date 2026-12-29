@@ -113,6 +113,8 @@ Go to a hospital now if the bleeding lasts more than ten to fifteen minutes, see
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - National Heart, Lung, and Blood Institute: Immune thrombocytopenia (ITP) | https://www.nhlbi.nih.gov/health/immune-thrombocytopenia
 - National Heart, Lung, and Blood Institute: Bleeding disorders, symptoms | https://www.nhlbi.nih.gov/health/bleeding-disorders/symptoms
 - NHS: Symptoms of acute lymphoblastic leukaemia | https://www.nhs.uk/conditions/acute-lymphoblastic-leukaemia/symptoms/

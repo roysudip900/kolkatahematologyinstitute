@@ -148,6 +148,8 @@
 
 # তথ্যসূত্র
 
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
+
 - NHS: DVT (deep vein thrombosis) | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
 - NHS: Pulmonary embolism | https://www.nhs.uk/conditions/pulmonary-embolism/
 - NHS: Anticoagulant medicines | https://www.nhs.uk/medicines/anticoagulants/

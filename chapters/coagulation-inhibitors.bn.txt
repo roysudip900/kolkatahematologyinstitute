@@ -119,6 +119,8 @@
 
 # তথ্যসূত্র
 
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
+
 - Miller CH. Laboratory testing for factor VIII and IX inhibitors in haemophilia: a review. Haemophilia. 2018;24(2):186-97. | https://pmc.ncbi.nlm.nih.gov/articles/PMC6033270/
 - Pinto P and others. The epidemiology of FVIII inhibitors in Indian haemophilia A patients. Indian J Hematol Blood Transfus. 2014;30(4):356. | https://pmc.ncbi.nlm.nih.gov/articles/PMC4243412/
 - Peyvandi F and others. Management of haemophilia A with inhibitors: a regional cross-talk. Haemophilia. 2022;28(6):950-61. | https://pmc.ncbi.nlm.nih.gov/articles/PMC9796719/

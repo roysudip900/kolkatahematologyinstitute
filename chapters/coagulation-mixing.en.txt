@@ -96,6 +96,8 @@ Sometimes the laboratory can use the blood it already has, and sometimes it need
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - National Heart, Lung, and Blood Institute: Bleeding disorders, diagnosis | https://www.nhlbi.nih.gov/health/bleeding-disorders/diagnosis
 - Matsuda M and others. Performance characteristics of 5 numerical indexes in mixing test interpretation under coexistence of lupus anticoagulant and coagulation factor deficiency. Res Pract Thromb Haemost. 2023;7(2):100065. | https://pmc.ncbi.nlm.nih.gov/articles/PMC9986643/
 - Huth-Kühne A and others. International recommendations on the diagnosis and treatment of patients with acquired hemophilia A. Haematologica. 2009;94(4):566-75. | https://pmc.ncbi.nlm.nih.gov/articles/PMC2663620/

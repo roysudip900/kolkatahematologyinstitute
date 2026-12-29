@@ -110,6 +110,8 @@
 
 # তথ্যসূত্র
 
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
+
 - National Heart, Lung, and Blood Institute: Bleeding disorders, diagnosis | https://www.nhlbi.nih.gov/health/bleeding-disorders/diagnosis
 - National Heart, Lung, and Blood Institute: Venous thromboembolism, diagnosis | https://www.nhlbi.nih.gov/health/venous-thromboembolism/diagnosis
 - NHS: Warfarin | https://www.nhs.uk/medicines/warfarin/

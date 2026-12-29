@@ -110,6 +110,8 @@ Yes. Screening tests can be within range even in some bleeding disorders. If you
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - National Heart, Lung, and Blood Institute: Bleeding disorders, diagnosis | https://www.nhlbi.nih.gov/health/bleeding-disorders/diagnosis
 - National Heart, Lung, and Blood Institute: Venous thromboembolism, diagnosis | https://www.nhlbi.nih.gov/health/venous-thromboembolism/diagnosis
 - NHS: Warfarin | https://www.nhs.uk/medicines/warfarin/

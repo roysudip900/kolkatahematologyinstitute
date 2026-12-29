@@ -105,6 +105,8 @@ Not on your own. If you are bleeding or bruising, tell your cancer team today. G
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - NHLBI: Venous thromboembolism, causes and risk factors | https://www.nhlbi.nih.gov/health/venous-thromboembolism/causes
 - NHS: DVT (deep vein thrombosis) | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
 - NHS: Pulmonary embolism | https://www.nhs.uk/conditions/pulmonary-embolism/

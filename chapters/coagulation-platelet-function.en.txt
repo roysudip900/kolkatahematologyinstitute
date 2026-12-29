@@ -103,6 +103,8 @@ Not by itself. Some painkillers, such as aspirin, can give the same result even 
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - Le Blanc J and others. Advances in platelet function testing: light transmission aggregometry and beyond. J Clin Med. 2020;9(8):2636. | https://pmc.ncbi.nlm.nih.gov/articles/PMC7464122/
 - Mehic D and others. How I investigate bleeding disorders of unknown cause: current diagnostic pathways and gaps in laboratory investigation. Int J Lab Hematol. 2026;48(6):1289. | https://pmc.ncbi.nlm.nih.gov/articles/PMC13729924/
 - Sharma P and others. A comparative study between light transmission aggregometry and flow cytometric platelet aggregation test for the identification of platelet function defects in patients with bleeding. Blood Res. 2021;56(2):109. | https://pmc.ncbi.nlm.nih.gov/articles/PMC8246037/

@@ -148,6 +148,8 @@ Ask your doctor before you book. A long journey is itself a risk for a clot, so 
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - NHS: DVT (deep vein thrombosis) | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
 - NHS: Pulmonary embolism | https://www.nhs.uk/conditions/pulmonary-embolism/
 - NHS: Anticoagulant medicines | https://www.nhs.uk/medicines/anticoagulants/

@@ -96,6 +96,8 @@
 
 # তথ্যসূত্র
 
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
+
 - National Heart, Lung, and Blood Institute: Bleeding disorders, diagnosis | https://www.nhlbi.nih.gov/health/bleeding-disorders/diagnosis
 - Mehic D and others. How I investigate bleeding disorders of unknown cause: current diagnostic pathways and gaps in laboratory investigation. Int J Lab Hematol. 2026;48(6):1289. | https://pmc.ncbi.nlm.nih.gov/articles/PMC13729924/
 - Castaman G, Linari S. Diagnosis and treatment of von Willebrand disease and rare bleeding disorders. J Clin Med. 2017;6(4):45. | https://pmc.ncbi.nlm.nih.gov/articles/PMC5406777/

@@ -113,6 +113,8 @@
 
 # তথ্যসূত্র
 
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
+
 - National Heart, Lung, and Blood Institute: Immune thrombocytopenia (ITP) | https://www.nhlbi.nih.gov/health/immune-thrombocytopenia
 - National Heart, Lung, and Blood Institute: Bleeding disorders, symptoms | https://www.nhlbi.nih.gov/health/bleeding-disorders/symptoms
 - NHS: Symptoms of acute lymphoblastic leukaemia | https://www.nhs.uk/conditions/acute-lymphoblastic-leukaemia/symptoms/

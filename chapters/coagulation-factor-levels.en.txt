@@ -101,6 +101,8 @@ Yes. Tell every doctor and dentist before any procedure, and keep the number of 
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - NHS: Haemophilia | https://www.nhs.uk/conditions/haemophilia/
 - National Heart, Lung, and Blood Institute: Bleeding disorders, diagnosis | https://www.nhlbi.nih.gov/health/bleeding-disorders/diagnosis
 - Müller J and others. An update on laboratory diagnostics in haemophilia A and B. Hamostaseologie. 2022;42(4):248. | https://pmc.ncbi.nlm.nih.gov/articles/PMC9388220/
