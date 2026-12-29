@@ -4044,12 +4044,12 @@ const TRY = {
           c: [['leg', 'বাচ্চা হওয়ার পর পা ফোলা নিয়ে ভাবার কিছু নেই', 'সত্যি?', 'এক পায়ে ব্যথা আর ফোলা জমাট হতে পারে। এখনই হাসপাতালে যান।'],
             ['pill', 'শরীর ভালো লাগলে রক্ত পাতলা করার ওষুধ বন্ধ করা যায়', 'সত্যি?', 'শুধু ডাক্তারের পরামর্শেই বন্ধ করুন। তাড়াতাড়ি বন্ধ করলে আবার জমাট বাঁধতে পারে।'],
             ['drop', 'রক্ত পাতলা করার ওষুধ রক্তকে জলের মতো করে দেয়', 'সত্যি?', 'এরা রক্ত জমাট বাঁধার গতি কমায়। তাই রক্ত পড়াই প্রধান সাইড এফেক্ট।']],
-          cap: 'অন্য যেকোনো ওষুধ খাওয়ার আগে ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞেস করুন।' }
+          cap: 'অন্য যেকোনো ওষুধ খাওয়ার আগে ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞেস করুন। যাঁরা রক্ত পাতলা করার ওষুধ খান, তাঁদের রক্ত না থামলে, কয়েকটা বড় কালশিটে পড়লে বা মাথায় যেকোনো চোট লাগলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['leg', 'A swollen leg after a baby is nothing to worry about', 'True?', 'Pain and swelling in one leg can be a clot. Go to a hospital now.'],
             ['pill', 'Feeling well means the blood thinner can stop', 'True?', 'Only stop on your doctor\'s advice. Stopping early can let a clot form again.'],
             ['drop', 'Blood thinners make the blood watery', 'True?', 'They slow down clotting, which is why bleeding is the main side effect.']],
-          cap: 'Ask your doctor or pharmacist before taking any other medicine.' };
+          cap: 'Ask your doctor or pharmacist before taking any other medicine. On a blood thinner, bleeding that will not stop, several large bruises or any knock to the head needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4113,12 +4113,12 @@ const TRY = {
           c: [['drop', 'রক্ত পাতলা করার ওষুধে রক্ত জল হয়ে যায়, কদিন বন্ধ রাখো', 'সত্যি?', 'রক্ত জল হয় না। নিজে বন্ধ করবেন না। রক্ত পড়লে বা কালশিটে হলে আজই ক্যান্সারের টিমকে জানান।'],
             ['leg', 'অপারেশনের পরে পা ফোলা চেক-আপ অবধি রেখে দেওয়া যায়', 'সত্যি?', 'এক পায়ে ফোলা, ব্যথা আর গরম ভাব জমাট রক্ত হতে পারে। এখনই হাসপাতালে যান।'],
             ['bed', 'অপারেশনের পরে শুধু শুয়ে থাকাই বিশ্রাম', 'সত্যি?', 'নড়াচড়াও দরকার। কতটা হাঁটবেন, সার্জেনের কাছে জেনে নিন।']],
-          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা কাশির সঙ্গে রক্ত হলে এখনই হাসপাতালে যান।' }
+          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা কাশির সঙ্গে রক্ত হলে এখনই হাসপাতালে যান। যাঁরা রক্ত পাতলা করার ওষুধ খান, তাঁদের রক্ত না থামলে, কয়েকটা বড় কালশিটে পড়লে বা মাথায় যেকোনো চোট লাগলেও।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['drop', 'A blood thinner turns the blood to water, so stop it for a few days', 'True?', 'It does not turn the blood to water. Do not stop it yourself. Tell your cancer team today about bleeding or bruises.'],
             ['leg', 'A swollen leg after an operation can wait for the check-up', 'True?', 'Swelling, pain and warmth in one leg can be a clot. Go to a hospital now.'],
             ['bed', 'After an operation, rest means lying in bed all day', 'True?', 'Moving matters too. Ask the surgeon how much to walk.']],
-          cap: 'A painful swollen leg or arm, sudden breathlessness, chest pain or coughing up blood needs a hospital now.' };
+          cap: 'A painful swollen leg or arm, sudden breathlessness, chest pain or coughing up blood needs a hospital now. On a blood thinner, so does bleeding that will not stop, several large bruises or any knock to the head.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
