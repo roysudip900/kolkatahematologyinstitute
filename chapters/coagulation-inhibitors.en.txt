@@ -1,0 +1,121 @@
+> An inhibitor is an antibody that blocks a clotting factor. A screening test looks for it and the Bethesda assay measures how strong it is, so if a bleed is not settling as it used to, or a large bruise appears for no reason, see a hematologist or go to a hospital the same day.
+
+The same injection that used to stop a bleed by evening had done nothing by the next morning.
+
+He is nine, has severe haemophilia A, and lives near Purulia. He can tell a bleed in his ankle before anybody can see it, because it tingles first. His mother gives him the factor and he goes back to his comics, and by evening he is limping about the yard. This time the ankle is tighter the next day, and the day after. His father thinks that the medicine from the new box is bad. His mother keeps the ice on and says nothing, but she has counted the vials that are left.
+
+A woman of twenty-nine in Chandannagar has never had a bleeding problem. Her baby is seven weeks old. Ten days ago she found a bruise on her hip, and then one on her arm as wide as her palm, and she cannot remember knocking either. Her mother-in-law says that new mothers bruise. Yesterday her calf became hard and painful.
+
+The boy's parents want to know why the factor has stopped working. The young woman wants to know what she has done to herself without noticing.
+
+# What an inhibitor is
+
+The body makes antibodies to fight germs. Sometimes it makes one against a clotting factor, and the factor is blocked before it can do its work. Such an antibody is called an inhibitor. It happens in two quite different ways.
+
+In haemophilia, the body may never have seen much of the missing factor. When the factor is given as treatment, the body may take it for a stranger and make antibodies against it. This is nobody's fault, and it does not mean that the family gave the injections wrongly. It is most likely in the early part of factor treatment, and in people with severe haemophilia. In one study from several Indian cities, about 6 in every 100 people with haemophilia A had an inhibitor. Some other studies in India found more.
+
+Much more rarely, a person who never had haemophilia begins to make an antibody against their own factor VIII. This is acquired haemophilia. It is seen mostly in older people, and sometimes in women in the months after a birth. In about half of the people who get it, doctors find no other illness behind it.
+
+[figure: inhib-tube]
+
+# The screening test
+
+The first step is usually a mixing test. The patient's plasma is mixed with ordinary plasma, kept warm for an hour or two, and timed. If there is an inhibitor, it blocks the factor in the ordinary plasma too, and the mixture clots slowly. The mixing test has its own part in this chapter.
+
+The screening test says that an inhibitor is probably there. It does not say how strong it is.
+
+# The Bethesda assay
+
+The Bethesda assay measures the strength. It is named after a town in the United States where a group of doctors met in 1975 and agreed on one way to do it. Many laboratories now use an improved form, called the Nijmegen method.
+
+The laboratory takes ordinary plasma, in which it knows how much factor there is, and mixes it with the patient's plasma. The mixture is kept at body warmth for two hours. Then they measure how much of the factor still works. The less there is left, the stronger the inhibitor.
+
+The answer is given in Bethesda units, written BU. One unit is the strength that knocks out half of the factor in the test. If the inhibitor is strong, the plasma has to be thinned again and again until it can be measured, so the result can take longer.
+
+The report may say "low titre" or "high titre". Titre only means strength. It helps the hematologist choose the treatment. The number can go up after factor is given, and can fall over time, so one report does not settle everything. A very low result may need to be repeated, because it is sometimes a false alarm.
+
+[figure: inhib-ask]
+
+# When it should be tested
+
+In haemophilia, hematologists ask for it:
+
+- several times in the early period of factor treatment, and then from time to time
+- when a bleed does not settle with treatment that used to work
+- when bleeds start to come more often
+- before an operation
+
+If your child has haemophilia and has never had this test, ask about it at the next visit. Do not wait for a bleed that will not stop.
+
+Tell the team when the last factor was given. Factor that is still in the blood can hide a weak inhibitor.
+
+Someone who does not have haemophilia needs the test when large bruises or bleeding begin suddenly, and the APTT is long with no other reason.
+
+# If an inhibitor is found
+
+There is treatment, though it is different from before, and it needs a centre that knows haemophilia well.
+
+- To stop a bleed when the inhibitor is strong, doctors use medicines that get round the blocked factor. They are called bypassing agents.
+- To prevent bleeds in haemophilia A, there is an injection under the skin, emicizumab, which does the work of factor VIII and is not blocked by the inhibitor. It does not stop a bleed that has already begun.
+- In some people with haemophilia, the factor is given regularly for a long time so that the body learns to accept it. This is called immune tolerance. It works in many people but not in everyone, and it can take months or longer.
+- In acquired haemophilia, medicines are given to quieten the antibody as well.
+
+These treatments are costly, and not every hospital has them, so ask early where they are given and what help there is with the cost. Some inhibitors are weak, or go away by themselves.
+
+Do not stop the factor, and do not give extra factor, on your own. Call the team.
+
+# How the stories go on
+
+The boy's report shows an inhibitor, and it is a strong one. The new box was not bad. His ankle is treated with a bypassing medicine in the hospital, and he misses two weeks of school. The hematologist talks to his parents about preventing bleeds in a different way, and about trying to make the inhibitor go away. It will take a long time and many journeys. His mother writes the word on the front of his file in large letters, so that no emergency doctor can miss it.
+
+The young woman is admitted the same afternoon. Her factor VIII is very low and the Bethesda assay finds an inhibitor. The hard calf was bleeding inside the muscle. The bleeding is treated and she is started on medicines to quieten the antibody. After some months her factor VIII has come back, and she goes on having blood tests, because it can return. She did nothing to cause it, and neither did the baby.
+
+If bleeding behaves differently from before, in you or in your child, tell the hematologist that day.
+
+# Go to a hospital now if
+
+For someone who has haemophilia or an inhibitor, or who has large bruises for no reason, go at once, and do not drive yourself:
+
+- any injury to the head
+- a serious injury, such as a deep cut
+- bleeding that does not stop, or does not settle with the usual treatment
+- a joint or muscle that becomes more and more painful, tight or swollen, or goes numb
+- a large bruise that keeps growing, or several large bruises that came without a knock
+- blood in the urine or stools, or stools that are dark red or black
+- vomiting blood or coughing up blood
+- swelling in the neck or throat, or trouble breathing or swallowing
+- a sudden bad headache with confusion, dislike of light, or vomiting, which may be bleeding in the brain
+- heavy bleeding after giving birth
+
+Tell the first doctor you meet that there is, or may be, an inhibitor. If you have a haemophilia team, call them on the way. Treat the bleed first with the medicine the team has given for this, if you can. Please do not have an injection into a muscle, or a swelling cut open or drained, until a hematologist has been asked.
+
+# Take these questions to your doctor
+
+- Has an inhibitor been looked for, and when was the last test?
+- Is it low titre or high titre, and will it be tested again?
+- What should we use now if there is a bleed, and where is it kept?
+- Which hospital near us can treat a bleed when there is an inhibitor?
+- Can the inhibitor be made to go away?
+- Is an operation, a tooth extraction or an injection into a muscle safe at the moment?
+
+# Common questions
+
+## Did the factor injections cause the inhibitor?
+
+The body made it in answer to the factor, but the injections were needed, and going without treatment is dangerous. Nobody can say for certain who will get an inhibitor. Do not stop the factor on your own. Tell the team if it is working less well.
+
+## Can an inhibitor go away?
+
+Yes, in many people. Some weak ones disappear without treatment. Others go with immune tolerance treatment, or in acquired haemophilia with medicines that quieten the antibody. It can come back, so blood tests go on for a time.
+
+## What is the difference between a mixing test and a Bethesda assay?
+
+The mixing test shows whether something is probably blocking the clot. The Bethesda assay measures how strong the inhibitor is, in Bethesda units. Many hospitals do the mixing test first and the Bethesda assay if it is needed.
+
+# Sources
+
+- Miller CH. Laboratory testing for factor VIII and IX inhibitors in haemophilia: a review. Haemophilia. 2018;24(2):186-97. | https://pmc.ncbi.nlm.nih.gov/articles/PMC6033270/
+- Pinto P and others. The epidemiology of FVIII inhibitors in Indian haemophilia A patients. Indian J Hematol Blood Transfus. 2014;30(4):356. | https://pmc.ncbi.nlm.nih.gov/articles/PMC4243412/
+- Peyvandi F and others. Management of haemophilia A with inhibitors: a regional cross-talk. Haemophilia. 2022;28(6):950-61. | https://pmc.ncbi.nlm.nih.gov/articles/PMC9796719/
+- Huth-Kühne A and others. International recommendations on the diagnosis and treatment of patients with acquired hemophilia A. Haematologica. 2009;94(4):566-75. | https://pmc.ncbi.nlm.nih.gov/articles/PMC2663620/
+- National Heart, Lung, and Blood Institute: Bleeding disorders, diagnosis | https://www.nhlbi.nih.gov/health/bleeding-disorders/diagnosis

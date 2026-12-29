@@ -845,6 +845,77 @@
   "group": "tests"
  },
  {
+  "id": "coagulation-pt-aptt",
+  "related": [
+   "low-platelets"
+  ],
+  "parent": "coagulation",
+  "bn": "রক্ত জমাট বাঁধার পরীক্ষা: পিটি, এপিটিটি আর ফাইব্রিনোজেন",
+  "en": "Blood clotting tests: PT, APTT and fibrinogen",
+  "desc_bn": "পিটি, এপিটিটি আর ফাইব্রিনোজেন কী মাপে, সময় বেশি এলে কী বোঝায় আর কী বোঝায় না, আর প্রসবের পরে ফাইব্রিনোজেন বারবার দেখা হয় কেন।",
+  "desc_en": "What PT, APTT and fibrinogen measure, what a long clotting time does and does not tell, and why fibrinogen is repeated after a birth.",
+  "card_bn": "এপিটিটি বেশি বলে অপারেশন পিছিয়ে গেল? রক্ত কি সত্যিই পাতলা?",
+  "card_en": "Operation put off because the APTT is long? Is the blood really too thin?",
+  "coauthor": "mridha"
+ },
+ {
+  "id": "coagulation-mixing",
+  "related": [
+   "clots-antiphospholipid"
+  ],
+  "parent": "coagulation",
+  "bn": "রক্ত জমাট বাঁধার পরীক্ষা: মিক্সিং টেস্ট",
+  "en": "Blood clotting tests: the mixing test",
+  "desc_bn": "মিক্সিং টেস্টে কী মেশানো হয়, corrected আর not corrected মানে কী, লুপাস অ্যান্টিকোয়াগুল্যান্ট মানে কি লুপাস, আর হঠাৎ বড় কালশিটে পড়লে কী করবেন।",
+  "desc_en": "What is mixed in a mixing test, what corrected and not corrected mean, whether a lupus anticoagulant means lupus, and what to do about sudden large bruises.",
+  "card_bn": "ফর্মে মিক্সিং স্টাডি লেখা? রিপোর্টে not corrected?",
+  "card_en": "The form says mixing study? The report says not corrected?",
+  "coauthor": "mridha"
+ },
+ {
+  "id": "coagulation-platelet-function",
+  "related": [
+   "heavy-periods",
+   "haemophilia-vwd"
+  ],
+  "parent": "coagulation",
+  "bn": "রক্ত জমাট বাঁধার পরীক্ষা: প্লেটলেট ফাংশন টেস্ট",
+  "en": "Blood clotting tests: the platelet function test",
+  "desc_bn": "প্লেটলেটের সংখ্যা ঠিক, তবু রক্ত পড়ে? প্লেটলেট অ্যাগ্রিগেশন পরীক্ষা কীভাবে হয়, কোন ওষুধে ফল বদলায়, আর হার্টের ওষুধ কেন নিজে বন্ধ করবেন না।",
+  "desc_en": "A good platelet count and still bleeding? How the platelet aggregation test works, which medicines change it, and why not to stop heart tablets for it.",
+  "card_bn": "প্লেটলেট গুনতিতে ঠিক, তবু সহজে রক্ত পড়ে?",
+  "card_en": "The platelet count is fine, and you still bleed easily?",
+  "coauthor": "mridha"
+ },
+ {
+  "id": "coagulation-factor-levels",
+  "related": [
+   "haemophilia"
+  ],
+  "parent": "coagulation",
+  "bn": "রক্ত জমাট বাঁধার পরীক্ষা: হিমোফিলিয়ায় ফ্যাক্টর মাপা",
+  "en": "Blood clotting tests: factor levels in haemophilia",
+  "desc_bn": "ফ্যাক্টর এইট আর নাইন কীভাবে মাপা হয়, সিভিয়ার, মডারেট, মাইল্ড মানে কী, পরীক্ষা আবার হয় কেন, আর মেয়েদেরও কেন মাপা দরকার হতে পারে।",
+  "desc_en": "How factor VIII and factor IX are measured, what severe, moderate and mild haemophilia mean, why the test is repeated, and why women may need it too.",
+  "card_bn": "ফ্যাক্টর এইট কত শতাংশ? মাইল্ড মানে কি চিন্তা নেই?",
+  "card_en": "Factor VIII in per cent? Does mild mean nothing to worry about?",
+  "coauthor": "mridha"
+ },
+ {
+  "id": "coagulation-inhibitors",
+  "related": [
+   "haemophilia"
+  ],
+  "parent": "coagulation",
+  "bn": "রক্ত জমাট বাঁধার পরীক্ষা: ইনহিবিটর আর বেথেসডা অ্যাসে",
+  "en": "Blood clotting tests: inhibitors and the Bethesda assay",
+  "desc_bn": "ফ্যাক্টর আগের মতো কাজ করছে না কেন, ইনহিবিটর কী, স্ক্রিনিং আর বেথেসডা অ্যাসে কীভাবে হয়, low আর high titre মানে কী, আর কী চিকিৎসা আছে।",
+  "desc_en": "Why factor may stop working, what an inhibitor is, how screening and the Bethesda assay are done, what low and high titre mean, and what treatment there is.",
+  "card_bn": "ফ্যাক্টর দিয়েও রক্ত থামছে না? হঠাৎ বড় বড় কালশিটে?",
+  "card_en": "Factor given and the bleed goes on? Sudden large bruises?",
+  "coauthor": "mridha"
+ },
+ {
   "id": "m-band",
   "coauthor": "mridha",
   "group": "tests",
