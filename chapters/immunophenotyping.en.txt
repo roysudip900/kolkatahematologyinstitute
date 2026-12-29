@@ -35,7 +35,7 @@ In acute leukaemia, the young cells of different families can look alike under t
 - CD5 and CD23 on B cells: the usual pattern in chronic lymphocytic leukaemia. It can often be read from a blood sample.
 - Kappa and lambda: a grown B cell carries one of the two, and healthy B cells are a mixture. When nearly all of them carry the same one, they have probably grown from a single cell, as in many lymphomas.
 
-The report may give a percentage beside each name. That is the share of the tested cells that carry the marker.
+The report may give a percentage beside each name. That is the share of the tested cells that carry the marker. It is often counted within one chosen group of cells, so it is not the share of all your blood.
 
 The test is not only for cancer. Doctors also use it to look for a blood disease called PNH, paroxysmal nocturnal haemoglobinuria, which is not a cancer.
 
@@ -45,7 +45,7 @@ The boy's form asks a different question. After the first phase of treatment, th
 
 Flow cytometry can often find one leukaemia cell among ten thousand healthy ones. The result helps the hematologist decide whether the next treatment should be stronger or can be milder. The test is part of the plan from the beginning. Being asked for it does not mean that the leukaemia has come back.
 
-If the report says MRD negative, the test found no leukaemia cells. A few may still be there, too few for it to see, so the treatment goes on. If it says MRD positive, some cells remain, and the hematologist will explain what changes in the plan. Do not stop treatment after either result.
+If the report says MRD negative, the test found no leukaemia cells. A few may still be there, too few for it to see, so the treatment goes on. If it says MRD positive, the test found cells that look like leukaemia cells, and the hematologist will explain what this means and what changes in the plan. Whatever the result, do not stop treatment on your own.
 
 [figure: flow-ask]
 
@@ -71,10 +71,14 @@ While you wait for a result, or during treatment, go to a hospital at once if:
 
 - there is a fever, or you feel hot, cold or shivery
 - there is bleeding that will not stop, blood in vomit, urine or stools, or many new bruises or red spots
+- there are bruises or bleeding for no reason, such as from the gums or nose, with a fever or great tiredness
 - you become very breathless, very pale or very drowsy
+- breathing or swallowing becomes difficult
 - your face, neck or arms suddenly swell, or the veins in the neck or chest stand out
 - you have chest pain, or you faint
 - there is new confusion, a severe headache or a fit
+- your legs suddenly become weak or numb, or you lose control of urine or stools
+- after a marrow test, the spot keeps bleeding after you press on it, or the hip, buttock or thigh swells or bruises more and more, or the pain there builds up quickly
 
 # Take these questions to your doctor
 
@@ -92,7 +96,7 @@ Ask:
 
 ## Does immunophenotyping mean I have cancer?
 
-No. The test shows what kind of cells are in the sample. Doctors often ask for it when leukaemia or lymphoma is a possibility, but it is also used for some other blood diseases. Ask your hematologist why it is being done for you.
+Not by itself. The test shows what kind of cells are in the sample. Doctors often ask for it when leukaemia or lymphoma is a possibility, but it is also used for some other blood diseases. Ask your hematologist why it is being done for you.
 
 ## What is the difference between flow cytometry and IHC?
 

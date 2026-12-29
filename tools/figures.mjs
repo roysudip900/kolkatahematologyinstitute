@@ -5122,13 +5122,13 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['plus', 'CD20 পজিটিভ মানে ক্যান্সার', 'সত্যি?', 'এর মানে কোষে এই চিহ্নটা আছে। সুস্থ বি কোষেও থাকে।'],
+          c: [['plus', 'CD20 পজিটিভ মানে ক্যান্সার', 'সত্যি?', 'এর মানে কোষে এই চিহ্নটা আছে। সুস্থ বি কোষে থাকে, লিম্ফোমার কোষেও থাকতে পারে।'],
             ['minus', 'মাইনাস মানে খারাপ খবর', 'সত্যি?', 'শুধু একটা মাইনাস দেখে কিছু বলা যায় না। প্যাথোলজিস্ট সব মিলিয়ে পড়েন।'],
             ['block', 'আইএইচসি মানে আবার অপারেশন', 'সত্যি?', 'সাধারণত আগের মোমের ব্লক থেকেই নতুন ফালি কেটে রং করা হয়।'],
             ['report', 'লিম্ফোমা তো জানাই গেছে, আইএইচসি বাড়তি', 'সত্যি?', 'লিম্ফোমার অনেক ধরন। কোন ধরন জানলে তবেই ঠিক চিকিৎসা বাছা যায়।']],
           cap: 'পুরো রিপোর্ট কবে আসবে জেনে নিন, আর শেষের সিদ্ধান্তটা হেমাটোলজিস্টের কাছে বুঝে নিন।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['plus', 'CD20 positive means cancer', 'True?', 'It means the cells carry this marker. Healthy B cells carry it too.'],
+          c: [['plus', 'CD20 positive means cancer', 'True?', 'It means the cells carry this marker. Healthy B cells do, and lymphoma cells can too.'],
             ['minus', 'A minus is bad news', 'True?', 'One minus on its own says little. The pathologist reads them all together.'],
             ['block', 'IHC means another operation', 'True?', 'Usually new slices are cut from the wax block that is already there.'],
             ['report', 'They know it is lymphoma, so IHC is extra', 'True?', 'Lymphoma has many types. The type has to be known to choose the treatment.']],
