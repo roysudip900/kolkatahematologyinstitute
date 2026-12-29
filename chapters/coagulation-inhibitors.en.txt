@@ -1,4 +1,4 @@
-> An inhibitor is an antibody that blocks a clotting factor. A screening test looks for it and the Bethesda assay measures how strong it is, so if a bleed is not settling as it used to, or a large bruise appears for no reason, see a hematologist or go to a hospital the same day.
+> An inhibitor is an antibody that blocks a clotting factor. A screening test looks for it and the Bethesda assay measures how strong it is, so if a bleed is not settling as it used to, go to a hospital now, and if a large bruise appears for no reason, see a doctor the same day.
 
 The same injection that used to stop a bleed by evening had done nothing by the next morning.
 
@@ -26,7 +26,7 @@ The screening test says that an inhibitor is probably there. It does not say how
 
 # The Bethesda assay
 
-The Bethesda assay measures the strength. It is named after a town in the United States where a group of doctors met in 1975 and agreed on one way to do it. Many laboratories now use an improved form, called the Nijmegen method.
+The Bethesda assay measures the strength. It is named after a town in the United States where a group of researchers met in 1975 and agreed on one way to do it. Many laboratories now use an improved form, called the Nijmegen method.
 
 The laboratory takes ordinary plasma, in which it knows how much factor there is, and mixes it with the patient's plasma. The mixture is kept at body warmth for two hours. Then they measure how much of the factor still works. The less there is left, the stronger the inhibitor.
 
@@ -60,6 +60,8 @@ There is treatment, though it is different from before, and it needs a centre th
 - In some people with haemophilia, the factor is given regularly for a long time so that the body learns to accept it. This is called immune tolerance. It works in many people but not in everyone, and it can take months or longer.
 - In acquired haemophilia, medicines are given to quieten the antibody as well.
 
+Acquired haemophilia can be dangerous, so treatment starts quickly. The medicines that quieten the antibody can make infections more likely, so ask what to do if you get a fever. Bypassing agents can occasionally cause a clot, so the team watches for that. In haemophilia B, an inhibitor can sometimes come with a serious allergic reaction to the factor, so ask the team where the injections should be given.
+
 These treatments are costly, and not every hospital has them, so ask early where they are given and what help there is with the cost. Some inhibitors are weak, or go away by themselves.
 
 Do not stop the factor, and do not give extra factor, on your own. Call the team.
@@ -70,24 +72,27 @@ The boy's report shows an inhibitor, and it is a strong one. The new box was not
 
 The young woman is admitted the same afternoon. Her factor VIII is very low and the Bethesda assay finds an inhibitor. The hard calf was bleeding inside the muscle. The bleeding is treated and she is started on medicines to quieten the antibody. After some months her factor VIII has come back, and she goes on having blood tests, because it can return. She did nothing to cause it, and neither did the baby.
 
-If bleeding behaves differently from before, in you or in your child, tell the hematologist that day.
+If bleeding behaves differently from before, in you or in your child, tell the hematologist that day. If a bleed is not settling, go to a hospital now.
 
 # Go to a hospital now if
 
 For someone who has haemophilia or an inhibitor, or who has large bruises for no reason, go at once, and do not drive yourself:
 
 - any injury to the head
-- a serious injury, such as a deep cut
+- a bad injury, for example a deep cut
 - bleeding that does not stop, or does not settle with the usual treatment
 - a joint or muscle that becomes more and more painful, tight or swollen, or goes numb
 - a large bruise that keeps growing, or several large bruises that came without a knock
+- bruises or bleeding for no reason, together with a fever or great tiredness
 - blood in the urine or stools, or stools that are dark red or black
 - vomiting blood or coughing up blood
 - swelling in the neck or throat, or trouble breathing or swallowing
 - a sudden bad headache with confusion, dislike of light, or vomiting, which may be bleeding in the brain
-- heavy bleeding after giving birth
+- trouble breathing, swelling of the face or a rash all over soon after a factor injection
+- heavy bleeding in pregnancy or after giving birth
+- sudden breathlessness or chest pain, or a painful, swollen leg
 
-Tell the first doctor you meet that there is, or may be, an inhibitor. If you have a haemophilia team, call them on the way. Treat the bleed first with the medicine the team has given for this, if you can. Please do not have an injection into a muscle, or a swelling cut open or drained, until a hematologist has been asked.
+Tell the first doctor you meet that there is, or may be, an inhibitor, and name every medicine you take for it, including emicizumab. If you have a haemophilia team, call them on the way. Treat the bleed first with the medicine the team has given for this, if you can. Before any injection into a muscle, or before a swelling is cut open or drained, ask the doctor to call a hematologist.
 
 # Take these questions to your doctor
 
@@ -106,7 +111,7 @@ The body made it in answer to the factor, but the injections were needed, and go
 
 ## Can an inhibitor go away?
 
-Yes, in many people. Some weak ones disappear without treatment. Others go with immune tolerance treatment, or in acquired haemophilia with medicines that quieten the antibody. It can come back, so blood tests go on for a time.
+Yes, in many people. Some weak ones disappear without treatment. Others can go with immune tolerance treatment, or in acquired haemophilia with medicines that quieten the antibody. It can come back, so blood tests go on for a time.
 
 ## What is the difference between a mixing test and a Bethesda assay?
 

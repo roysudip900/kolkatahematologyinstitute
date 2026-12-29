@@ -1,4 +1,4 @@
-> PT and APTT measure how many seconds your blood takes to clot, and the fibrinogen test measures the protein that forms the threads of the clot. A long time on the report does not name a disease, so show it to a hematologist with the story of your bleeding and a list of your medicines.
+> PT and APTT measure how many seconds your blood takes to clot, and the fibrinogen test measures the protein that forms the threads of the clot. A long time on the report does not name a disease, so show it to your doctor, or a hematologist if you are referred, with the story of your bleeding and a list of your medicines.
 
 His operation was fixed for Monday, and on Friday evening the hospital rang to say it would have to wait.
 
@@ -16,7 +16,7 @@ The laboratory copies the second part of this in a tube.
 
 - PT, prothrombin time. A starter is added to the liquid part of your blood, and a machine notes how long it takes to clot. This tests one group of clotting factors.
 - APTT, sometimes written aPTT or PTT. It is the same idea with a different starter, and it tests another group.
-- Fibrinogen. This measures how much of the thread-making protein there is and how well it works. The liver makes it.
+- Fibrinogen. This shows how well the thread-making protein in your blood forms a clot. The liver makes this protein.
 
 PT and APTT are given in seconds. Beside your time there is usually a range or a "control", which is how long ordinary blood took in the same laboratory. Laboratories use different starters, so compare your time only with the range printed on your own report. INR is worked out from the PT and is used mostly for people who take warfarin. There is more on it in the main Blood clotting tests chapter.
 
@@ -50,7 +50,7 @@ The usual test shows how well your fibrinogen forms a clot. By itself it cannot 
 
 # How the stories go on
 
-The van driver's second sample gives a long APTT again. The hematologist asks him about his teeth, and he remembers that in his twenties he went back to the dentist twice because the bleeding would not stop. A mixing test and factor tests are done. His operation is planned again, this time by the surgeon and the hematologist together, and they decide what will be kept ready on the day.
+The van driver's second sample gives a long APTT again. The hematologist asks him about his teeth, and he remembers that some twenty-five years ago he went back to the dentist twice because the bleeding would not stop. A mixing test and factor tests are done. His operation is planned again, this time by the surgeon and the hematologist together, and they decide what will be kept ready on the day.
 
 In Bolpur the second result shows that her fibrinogen has dropped. She is given it through a drip, and the doctors stop the bleeding. She stays in hospital a few days longer than they had planned. When her husband carries the baby in, the first thing she asks is whether he has eaten anything.
 
@@ -67,6 +67,8 @@ Go at once, and do not drive yourself, if there is:
 - swelling in the neck or throat, or trouble breathing or swallowing
 - heavy bleeding in pregnancy or after giving birth, a pad soaked every hour, or fainting
 - a newborn whose cord stump keeps bleeding
+- a large bruise that keeps growing, or several large bruises that came without a knock
+- bruises or bleeding for no reason, together with a fever or great tiredness
 - a joint or muscle that suddenly becomes very painful and swollen
 - sudden breathlessness or chest pain, or a painful, swollen leg
 

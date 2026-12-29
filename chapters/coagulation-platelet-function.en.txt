@@ -4,7 +4,7 @@ Every report she had was good, and she still kept a spare kurta in her office dr
 
 She is twenty-four and works at a bank in Durgapur. Her periods have been very heavy since she was twelve. At school her nose bled in the summer, and when a wisdom tooth came out she was spitting blood until the next evening. Her platelet count is within the range. So are PT and APTT. Her aunt says that some girls are like this. The hematologist did not say that, and has written a new test on the slip, platelet aggregation.
 
-A man of sixty in Asansol bruises when his grandson grabs his arm. A stent was put into his heart eight months ago, and he takes two tablets every day so that it does not block. A nephew who has read about platelet tests has a plan. Stop both tablets for a week, get the test done, and see whether the platelets are the problem.
+A man of sixty in Asansol bruises when his grandson grabs his arm. A stent was put into his heart eight months ago, and he takes tablets so that it does not block. A nephew who has read about platelet tests has a plan. Stop the tablets for a week, get the test done, and see whether the platelets are the problem.
 
 She wants to know what this test can find that the others did not. He is wondering whether to skip tomorrow's tablets.
 
@@ -41,9 +41,9 @@ Many things change how platelets behave:
 - some other medicines, and some herbal products and supplements
 - smoking, coffee and hard exercise on the day
 
-Write down everything you have taken in the last two weeks, including the tablet from the chemist for a headache and any powder or oil someone at home gave you. Show the list to the doctor when the test is booked. For some medicines the doctor may ask you to wait some days and then come for the test.
+Write down everything you have taken in the last two weeks, including the tablet from the chemist for a headache and any powder or oil someone at home gave you. Show the list to the doctor when the test is booked. For some medicines the doctor may ask you to wait some days and then come for the test. Do not stop any prescribed medicine on your own before it.
 
-It is different if you take these tablets for your heart, a stent or a stroke. The NHS in Britain says that stopping them early after a stent greatly increases the risk of a heart attack. Do not stop them, and do not miss even a day, unless the doctor who prescribed them tells you to. If they cannot be stopped, the hematologist will find another way to answer the question.
+It is different if you take these tablets for your heart, a stent or a stroke. Stopping them early after a stent makes a heart attack much more likely. Do not stop them, and do not miss even a day, unless the doctor who prescribed them tells you to. If they cannot be stopped, the hematologist will find another way to answer the question.
 
 [figure: plt-list]
 
@@ -55,9 +55,9 @@ A test within the range does not mean that your bleeding is imagined. Some peopl
 
 # How the stories go on
 
-In Durgapur the first curves are weak. She remembers that she had taken a painkiller for her period two days before, so the test is done again after some weeks without it, and it is weak again. The hematologist tells her that her platelets do not clump as they should, and that she was probably born this way. She is given a letter to carry, which says what to avoid and what to do before a tooth is pulled or an operation. Her iron, which had run very low, is treated too, and her periods are treated together with a gynaecologist. She empties the drawer.
+In Durgapur the first curves are weak. She remembers that she had taken a painkiller for her period the evening before, so the test is done again after some weeks without it, and it is weak again. The hematologist tells her that her platelets do not clump as they should, and that she was probably born this way. She is given a letter to carry, which says what to avoid and what to do before a tooth is pulled or an operation. Her iron, which had run very low, is treated too, and her periods are treated together with a gynaecologist. She empties the drawer.
 
-The man in Asansol asks his heart doctor before doing anything. The answer is firm. The tablets stay. They are meant to stop platelets from sticking, so bruising easily while he takes them is no surprise, and a platelet test now would mostly show that the tablets are working. He is asked to come back if the bruises become large or come without a knock, or if there is any bleeding.
+The man in Asansol asks his heart doctor before doing anything. The answer is firm. The tablets stay. They are meant to stop platelets from sticking, so bruising easily while he takes them is no surprise, and a platelet test now would mostly show that the tablets are working. He is told to see a doctor the same day for one large bruise that came without a knock, and to go to a hospital at once if there are several, if one keeps growing, or if he has any sign on the list below.
 
 If you bleed easily and everyone has told you it is normal, write down when, for how long and from where, and take the page to a hematologist.
 
@@ -73,8 +73,10 @@ Go at once, and do not drive yourself, if there is:
 - a knock to the head in someone who bleeds easily or takes medicines like these, even if they feel well
 - a sudden severe headache, with or without confusion, vomiting or dislike of light
 - swelling in the neck or throat, or trouble breathing or swallowing
+- a large bruise that keeps growing, or several large bruises that came without a knock
+- bruises or bleeding for no reason, together with a fever or great tiredness
 - a joint or muscle that suddenly becomes very painful and swollen
-- chest pain or sudden breathlessness, or sudden weakness of the face, an arm or a leg, above all in someone with a stent or an earlier stroke
+- chest pain or sudden breathlessness, or sudden weakness of the face, an arm or a leg, or slurred speech, above all in someone with a stent or an earlier stroke
 
 # Take these questions to your doctor
 
@@ -97,7 +99,7 @@ Do not stop it on your own. If you take it for your heart, a stent or a stroke, 
 
 ## Does a weak result mean a serious disease?
 
-Not by itself. A painkiller taken days earlier can give the same result, which is why the test is repeated. Some platelet problems are mild and only need care before operations, teeth and births. A few are severe. Your hematologist can tell you which yours is.
+Not by itself. Some painkillers, such as aspirin, can give the same result even when they were taken days earlier, which is one reason the test is repeated. Some platelet problems are mild and only need care before operations, teeth and births. A few are severe. Your hematologist can tell you which yours is.
 
 # Sources
 

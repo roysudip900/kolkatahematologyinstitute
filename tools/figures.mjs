@@ -2664,9 +2664,9 @@ const FIG = {
   },
   'mix-tubes'(l) {
     const t = l === 'bn'
-      ? { you: 'আপনার', ok: 'সুস্থ', mix: 'মেশানোর পরে', r: [['কিছু কম আছে', 'জমাট বাঁধল'], ['কিছু বাধা দিচ্ছে', 'এখনো তরল']],
+      ? { you: 'আপনার', ok: 'সুস্থ', mix: 'মেশানোর পরে', r: [['কিছু কম আছে', 'সময়ে জমল'], ['কিছু বাধা দিচ্ছে', 'এখনো দেরি']],
           cap: 'উপরে আপনার প্লাজমায় একটা ক্লটিং ফ্যাক্টর (হলুদ) কম, সুস্থ প্লাজমা মেশাতে জমাট বাঁধল। নিচে একটা অ্যান্টিবডি (লাল) বাধা দিচ্ছে, তাই মেশানোর পরেও দেরি হচ্ছে।' }
-      : { you: 'yours', ok: 'ordinary', mix: 'after mixing', r: [['Something is missing', 'it clots'], ['Something is blocking', 'still liquid']],
+      : { you: 'yours', ok: 'ordinary', mix: 'after mixing', r: [['Something is missing', 'clots on time'], ['Something is blocking', 'still slow']],
           cap: 'At the top, your plasma is short of a clotting factor (yellow), and ordinary plasma supplies it, so the mixture clots. Below, an antibody (red) is blocking, so the mixture is still slow.' };
     const LIQ = '#F6E3B4';
     const tube = (x, y, fill) => `<path d="M${x - 19} ${y}v52a19 19 0 0 0 38 0v-52" fill="#fff" stroke="${C.teal2}" stroke-width="2.2"/><path d="M${x - 17} ${y + 14}v38a17 17 0 0 0 34 0v-38z" fill="${fill}"/>`;
@@ -5315,13 +5315,13 @@ const TRY = {
           p: [['Corrected', 'কোন ক্লটিং ফ্যাক্টরটা কম।', 'কোন ফ্যাক্টর মাপা হবে, আর কবে?'],
             ['Not corrected', 'কোন অ্যান্টিবডি জমাট বাঁধায় বাধা দিচ্ছে।', 'এটা কি সেই রকম, যাতে রক্ত পড়ে?'],
             ['দুবার মাপা', 'গরম রাখার পরে সময় বদলায় কিনা। কিছু অ্যান্টিবডি ধীরে কাজ করে।', 'দুবারের ফলে কি তফাত ছিল?'],
-            ['Lupus anticoagulant', 'কয়েক সপ্তাহ পরেও এটা থেকে গেছে কিনা।', 'আবার পরীক্ষা কবে, আর আমার জন্য এর মানে কী?']],
+            ['Lupus anticoagulant', 'কয়েক মাস পরেও এটা থেকে গেছে কিনা।', 'আবার পরীক্ষা কবে, আর আমার জন্য এর মানে কী?']],
           cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ বদলাবেন না। না লেগেও বড় বড় কালশিটে পড়লে বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
       : { h: 'What does your report say?', sub: 'Tap the one that matches.', pick: 'Choose one above.', rows: ['What the doctor looks for next', 'What you can ask'],
           p: [['Corrected', 'Which clotting factor is low.', 'Which factors will be measured, and when?'],
             ['Not corrected', 'Which antibody is slowing the clot.', 'Is it the kind that causes bleeding?'],
             ['Two results', 'Whether the time changes after warming. Some antibodies act slowly.', 'Were the two results different?'],
-            ['Lupus anticoagulant', 'Whether it is still there some weeks later.', 'When will it be repeated, and what does it mean for me?']],
+            ['Lupus anticoagulant', 'Whether it is still there some months later.', 'When will it be repeated, and what does it mean for me?']],
           cap: 'Do not change any medicine because of the report. Large bruises that came without a knock, or bleeding that will not stop, need a hospital at once.' };
     const tb = (f, x = '') => `<path d="M17 8v26a9 9 0 0 0 18 0V8" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M19 18v16a7 7 0 0 0 14 0V18z" fill="${f}"/><path d="M13 8h26" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round"/>${x}`;
     const yy = `<path d="M26 38v-8l-5-7M26 30l5-7" fill="none" stroke="${C.red}" stroke-width="2.8" stroke-linecap="round"/>`;
@@ -5377,13 +5377,13 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'কোন অবস্থাটা আপনার মতো?', sub: 'সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['কেন ইনহিবিটর খোঁজা হয়', 'এখন কী করবেন'],
           p: [['বাচ্চার ফ্যাক্টর দেওয়া সবে শুরু হয়েছে', 'চিকিৎসার প্রথম দিকেই ইনহিবিটর বেশি হয়।', 'টিমের কাছে জেনে নিন, পরীক্ষাটা কবে কবে হবে।'],
-            ['ফ্যাক্টরে আগের মতো কাজ হচ্ছে না', 'হয়তো কোনো ইনহিবিটর ফ্যাক্টরকে আটকে দিচ্ছে।', 'আজই টিমকে ফোন করুন। নিজে থেকে ফ্যাক্টর বাড়াবেন না, বন্ধও করবেন না।'],
+            ['ফ্যাক্টরে আগের মতো কাজ হচ্ছে না', 'হয়তো কোনো ইনহিবিটর ফ্যাক্টরকে আটকে দিচ্ছে।', 'রক্ত পড়া না কমলে এখনই হাসপাতালে যান, পথেই টিমকে ফোন করুন। শুধু আগের চেয়ে ঘনঘন রক্ত পড়লে আজই টিমকে ফোন করুন। নিজে থেকে ফ্যাক্টর বাড়াবেন না, বন্ধও করবেন না।'],
             ['সামনে অপারেশন', 'ইনহিবিটর থাকলে রক্ত পড়া আটকানোর পরিকল্পনা বদলে যায়।', 'দিন ঠিক হওয়ার আগেই পরীক্ষার কথা তুলুন।'],
             ['হিমোফিলিয়া নেই, হঠাৎ বড় কালশিটে', 'শরীর নিজের ফ্যাক্টরের বিরুদ্ধে অ্যান্টিবডি বানিয়ে থাকতে পারে।', 'কয়েকটা পড়লে, একটা বাড়তেই থাকলে বা রক্ত পড়লে এখনই হাসপাতালে যান। একটাই হলে আজই ডাক্তার দেখান।']],
           cap: 'হিমোফিলিয়া বা ইনহিবিটর থাকলে, মাথায় চোট লাগলে বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান, আর প্রথমেই ইনহিবিটরের কথা বলুন।' }
       : { h: 'Which is closest to yours?', sub: 'Tap it.', pick: 'Choose one above.', rows: ['Why an inhibitor is looked for', 'What to do now'],
           p: [['My child has just started factor', 'Inhibitors are more likely in the early part of treatment.', 'Ask the team on which dates the test will be done.'],
-            ['The factor is not working as it used to', 'An inhibitor may be blocking it.', 'Call the team today. Do not give more factor or stop it on your own.'],
+            ['The factor is not working as it used to', 'An inhibitor may be blocking it.', 'If a bleed is not settling, go to a hospital now and call the team on the way. If bleeds are only coming more often, call the team today. Do not give more factor or stop it on your own.'],
             ['An operation is coming', 'An inhibitor changes the plan for preventing bleeding.', 'Ask about the test before the date is fixed.'],
             ['No haemophilia, but sudden large bruises', 'The body may have made an antibody against its own factor.', 'If there are several, or one keeps growing, or there is bleeding, go to a hospital now. For a single bruise, see a doctor today.']],
           cap: 'With haemophilia or an inhibitor, a knock to the head or bleeding that will not stop needs a hospital at once. Say the word inhibitor first.' };
