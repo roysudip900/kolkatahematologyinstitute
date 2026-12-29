@@ -1,4 +1,4 @@
-> The Coombs test looks for antibodies that stick to red blood cells, either already on your cells (direct) or loose in your blood (indirect). A positive result has to be read together with your blood count and how you feel, so show it to a doctor soon, and go to a hospital at once if you are breathless, very pale and exhausted, or passing dark urine.
+> The Coombs test looks for antibodies that stick to red blood cells, either already on your cells (direct) or loose in your blood (indirect). A positive result has to be read together with your blood count and how you feel, so see a doctor today or tomorrow, and go to a hospital at once if you are breathless, very pale and exhausted, or passing dark urine.
 
 The liver tests came back fine, and her eyes were still yellow.
 
@@ -31,9 +31,9 @@ A doctor asks for the direct test when red cells seem to be breaking down too ea
 
 A positive direct test with anaemia and jaundice usually means that the body's own defences are breaking down its red cells. Doctors call this autoimmune haemolytic anaemia. It can come on over a few days or creep up over weeks. Sometimes an infection, another illness or a medicine has set it off, so take the names of everything you have taken in the last months, and do not stop a prescribed medicine until the doctor has seen the list.
 
-The blood count and a few other tests show how fast the cells are being lost. The laboratory may also report which kind of antibody it is, warm or cold, because the treatment is different. Many people with the warm kind are given steroid medicine first. Some need a transfusion, and for them the blood bank may take longer to find suitable blood. Tell them about every earlier transfusion and pregnancy.
+The blood count and a few other tests show how fast the cells are being lost. The laboratory may also report which kind of antibody it is, warm or cold, because the treatment is different. Many people with the warm kind are given steroid medicine first. Some need a transfusion in an emergency, when the anaemia is severe. A transfusion does not treat the cause, which still has to be treated. The blood bank may take longer to find suitable blood, so tell them about every earlier transfusion and pregnancy, including any that were lost.
 
-This anaemia can become dangerous quickly. Do not wait at home on a special diet for the yellow to go.
+This anaemia can become dangerous quickly. If the eyes are yellow or the count is low, and the direct test is positive, see a doctor the same day, even without the signs in the hospital list below. Do not wait at home on a special diet for the yellow to go.
 
 # When the test and the person do not match
 
@@ -69,11 +69,11 @@ Go at once, and do not drive yourself, if someone with yellow eyes, a falling bl
 - a high fever, confusion or fits
 - bleeding for no reason
 
-During a blood transfusion or in the days after it, go at once, or call the nurse if you are still in the ward, for fever, shivering, back or chest pain, breathlessness, a rash, or dark urine.
+During a blood transfusion or in the days after it, go at once, or call the nurse if you are still in the ward, for fever, shivering, back or chest pain, breathlessness, a rash, swelling of the mouth or throat, dark urine or very little urine, or yellow eyes.
 
-For a baby: jaundice in the first day of life, or jaundice with a baby who is very sleepy or hard to wake, not feeding, floppy or stiff, jerking, has a fever or feels cold, has no wet nappies, or is breathing fast or with difficulty.
+For a baby: jaundice in the first day of life, or jaundice with a baby who is very sleepy or hard to wake, looks pale, is not feeding, is floppy or stiff, is jerking, has a fever or feels cold, has no wet nappies, or is breathing fast or with difficulty.
 
-If you are pregnant: any bleeding from the vagina, a blow to the belly, or a baby that moves less than usual.
+If you are pregnant: any bleeding from the vagina, a blow to the belly, fluid leaking, or a baby that moves less than usual or that you cannot feel moving. If your blood group is negative, say so as soon as you arrive, because you may need the anti-D injection.
 
 # Take these questions to your doctor
 
@@ -87,7 +87,7 @@ If you are pregnant: any bleeding from the vagina, a blow to the belly, or a bab
 
 ## Is a positive Coombs test an infection? Can my family catch it?
 
-No. The test looks for antibodies on your own red cells. It does not look for a germ, and nobody can catch it from you.
+No. The test looks for antibodies on your own red cells. It does not look for a germ, and the antibodies do not spread to the people you live with. If an infection set it off, ask your doctor about that infection.
 
 ## My Coombs test is still positive, but my count is back to usual. Do I need more treatment?
 

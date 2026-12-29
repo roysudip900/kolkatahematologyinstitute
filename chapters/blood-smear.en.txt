@@ -42,7 +42,7 @@ Smear reports are full of long words. Most of them only describe size, shape and
 - Hypochromic means pale. Normochromic means that the colour is as expected.
 - Anisocytosis means that the red cells are of unequal size. Poikilocytosis means that they are of different shapes.
 - Platelets adequate means that when the slide was looked at, there seemed to be enough of them.
-- Atypical, immature or blast cells are cells that look unusual or very young, and the doctor will want to find out why they are in the blood.
+- Atypical cells look unusual, and immature or blast cells are very young. The doctor will want to find out why they are in the blood.
 
 None of these words is the name of an illness. Small pale red cells, for instance, have more than one cause, and the treatments are not the same, so please do not start iron tablets because of a smear.
 
@@ -59,12 +59,16 @@ The farmer's daughter does what the voice on the phone tells her, and takes him 
 # Go to a hospital now if
 
 - bruises or bleeding for no reason, such as from the gums or nose, together with a fever or great tiredness
+- new purple spots on the skin, with a low platelet count
 - a large bruise that keeps growing, or several large bruises that came without a knock
 - bleeding that will not stop after pressing firmly on it, or a nosebleed that lasts more than ten to fifteen minutes
 - blood in vomit or urine, or black, dark red or bloody stools
-- a sudden severe headache, unusual drowsiness or confusion, or any knock to the head when the platelets are low
+- a sudden severe headache, unusual drowsiness or confusion
+- any knock to the head, even if you feel well, if your platelets are low, you bleed easily or you take a blood thinner
 - very pale skin with breathlessness, chest pain or fainting
-- a high fever with shivering, above all if you have been told that your white cells are low or that malaria was seen
+- any fever, if you have been told that your white cells are very low
+- a high fever with shivering, or any fever if malaria was seen on the smear
+- during or just after a fever: severe stomach pain, vomiting again and again, bleeding gums or nose, restlessness, or cold pale skin. These can come as the fever goes down.
 - the doctor or the laboratory calls you about the smear and asks you to come at once
 
 # Take these questions to your doctor

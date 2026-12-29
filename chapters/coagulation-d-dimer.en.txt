@@ -1,4 +1,4 @@
-> D-dimer is a small piece left behind when a blood clot breaks up, so the test helps a doctor decide whether a clot in the leg or lung is unlikely or has to be looked for with a scan. Many other things raise it, so show the report to a doctor before you take any medicine or book any scan.
+> D-dimer is a small piece left behind when a blood clot breaks up, so the test helps a doctor decide whether a clot in the leg or lung is unlikely or has to be looked for with a scan. Many other things raise it, so show the report to a doctor before you take any medicine or book any scan. If one leg or arm is swollen and painful, or you are suddenly breathless or have chest pain, go to a hospital now, whatever the report says.
 
 The health check had forty tests in it, and one of them came back in red.
 
@@ -26,7 +26,7 @@ The result can also be low when a clot is there. This can happen when the troubl
 
 # So many things can raise it
 
-After an operation or an injury the D-dimer goes up. It rises through pregnancy, and it rises as we get older. An infection or a swelling inside the body can raise it, and so can hard exercise. Most people who are lying in a hospital bed, for whatever reason, have a raised D-dimer.
+After an operation or an injury the D-dimer goes up. It rises through pregnancy, and it rises as we get older. An infection or inflammation inside the body can raise it, and so can hard exercise. Most people who are lying in a hospital bed, for whatever reason, have a raised D-dimer.
 
 That is why a high result cannot show that there is a clot. If the doctor suspects one, a scan has to find it, usually an ultrasound of the leg or a CT scan of the chest.
 
@@ -34,7 +34,7 @@ Reports from two laboratories may not match either. They use different kits, and
 
 # Marked high, and you feel well
 
-D-dimer was never meant for testing healthy people. A group of Italian experts has written that such testing is not justified and mostly brings worry. When a person has no symptoms and no known reason to be at risk of clots, and a high D-dimer turns up by chance, they advise against starting a blood thinner because of it, and against leg scans, CT scans and further clotting tests done only to explain the number. Seeing a doctor is enough.
+D-dimer was never meant for testing healthy people. A group of Italian experts has written that such testing is not justified and can bring worry. When a person has no symptoms and no known reason to be at risk of clots, and a high D-dimer turns up by chance, they advise against starting a blood thinner because of it, and against leg scans, CT scans and further clotting tests done only to explain the number. Show the report to a doctor. If your doctor does ask for a scan, there may be a reason. Ask what it is, and do not skip it on your own.
 
 The doctor will ask how you are, whether a leg is swollen, whether you get breathless, and whether you were ill or had an operation in the past weeks. That conversation decides more than the number does.
 
@@ -44,7 +44,7 @@ Please do not buy a blood thinner because of a report. These medicines can cause
 
 # How the stories go on
 
-The young doctor in Asansol comes back after an hour. The D-dimer is below the laboratory's limit, and after examining the leg he had not thought a clot likely, so she does not need a scan tonight. He thinks she has strained a muscle lifting luggage. He writes down what should bring her back at once, and her sister sticks the paper on the fridge.
+The young doctor in Asansol comes back after an hour. The D-dimer is below the laboratory's limit, and when he examined her he had measured both calves, found no real difference and thought a clot unlikely, so she does not need a scan tonight. He thinks she has strained a muscle lifting luggage. He writes down what should bring her back at once, and her sister sticks the paper on the fridge.
 
 The shopkeeper in Howrah takes his report to his own doctor, who looks at both his legs, listens to his chest and asks about the last month. He had had a bad chest infection three weeks before the health check and had forgotten to mention it. The doctor does not order a scan or a blood thinner, and asks him to come back if anything on the list below happens. His brother-in-law still thinks he should have had the CT.
 
@@ -63,6 +63,7 @@ If you take a blood thinner, also go at once for:
 - blood in vomit or urine, or black, dark red or bloody stools
 - a nosebleed that lasts more than ten minutes or is very heavy, or any bleeding that will not stop
 - heavy bleeding that leaves you too dizzy to stand, very pale, breathless or with a racing heartbeat
+- much heavier periods than usual, or vaginal bleeding outside a period
 - a large bruise that keeps growing, or several large bruises that came without a knock
 - new bruises or bleeding, or more than usual for you, together with a fever or great tiredness
 - any knock to the head, even if you feel well, or a serious accident

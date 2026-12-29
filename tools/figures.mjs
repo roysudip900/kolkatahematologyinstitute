@@ -5522,7 +5522,7 @@ const TRY = {
   'dd-ask'(l) {
     const t = l === 'bn'
       ? { h: 'কোনটা আপনার মতো?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['ডি-ডাইমার এখানে কতটা কাজে লাগে', 'এখন কী করবেন'],
-          p: [['এক পা ফুলে ব্যথা, বা হঠাৎ হাঁফ', 'ডাক্তারবাবু দেখার পরে জমাট না থাকার কথা বলতে সাহায্য করে। সন্দেহ জোরালো হলে স্ক্যানই করতে হয়।', 'রিপোর্টের জন্য বসে থাকবেন না। এখনই হাসপাতালে যান।'],
+          p: [['এক পা ফুলে ব্যথা, বা হঠাৎ হাঁফ', 'ডাক্তারবাবু দেখার পরে জমাট নেই কিনা বুঝতে সাহায্য করে। সন্দেহ জোরালো হলে স্ক্যানই করতে হয়।', 'রিপোর্টের জন্য বসে থাকবেন না। এখনই হাসপাতালে যান।'],
             ['হেলথ চেকআপে বেশি এসেছে, শরীর ভালো', 'কাজে লাগে না বললেই চলে। নানা কারণে বাড়ে।', 'কয়েকদিনের মধ্যে ডাক্তারবাবুকে রিপোর্টটা দেখান। নিজে থেকে ওষুধ বা স্ক্যান নয়।'],
             ['মা হতে চলেছি', 'গর্ভাবস্থায় এমনিতেই বাড়ে, তাই মানে বোঝা শক্ত।', 'পা ফুলে ব্যথা, হাঁফ বা বুকে ব্যথা হলে এখনই হাসপাতালে। কষ্ট না থাকলে যিনি দেখছেন তাঁকে রিপোর্টটা দেখান।'],
             ['রক্ত পাতলা করার ওষুধ খাই', 'ওষুধের জন্য জমাট থাকলেও কম আসতে পারে।', 'ওষুধের নাম আগে বলুন। রিপোর্ট দেখে ওষুধ বন্ধ করবেন না।']],
@@ -5544,14 +5544,14 @@ const TRY = {
           p: [['কদিন আগে জমাট বেঁধেছে', 'ব্রেকের কাজ করা প্রোটিনগুলো খরচ হয়ে কম দেখাতে পারে।', 'কোন পরীক্ষা এখন, কোনটা কয়েক মাস পরে, ডাক্তারবাবুর কাছে জেনে নিন।'],
             ['রক্ত পাতলা করার ওষুধ খাই', 'ওয়ারফারিন, নতুন ট্যাবলেট আর হেপারিনে কোনো কোনো পরীক্ষা গোলমেলে হয়।', 'ওষুধ বন্ধ করবেন না। নামটা ফর্মে লিখে দিন।'],
             ['গর্ভাবস্থা, বা এই সবে বাচ্চা হয়েছে', 'প্রোটিন এস এই সময় এমনিতেই কমে।', 'কত সপ্তাহ চলছে বা কবে প্রসব হয়েছে, জানান। পরে আবার করাতে হতে পারে।'],
-            ['জন্মনিয়ন্ত্রণের বড়ি বা হরমোন', 'এতেও প্রোটিন এস কমতে পারে, আবার জমাটের ঝুঁকিও বাড়তে পারে।', 'ওষুধটা দেখান, আর জেনে নিন এটা আপনার জন্য ঠিক কিনা।']],
-          cap: 'পরিষ্কার রিপোর্টের জন্য রক্ত পাতলা করার ওষুধ একদিনও বাদ দেবেন না। এক পা ফুলে ব্যথা, হঠাৎ হাঁফ বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+            ['জন্মনিয়ন্ত্রণের বড়ি বা হরমোন', 'এতেও প্রোটিন এস কমতে পারে, আবার জমাটের ঝুঁকিও বাড়তে পারে।', 'ওষুধটা দেখান, নিজে থেকে বন্ধ করবেন না, আর জেনে নিন এটা আপনার জন্য ঠিক কিনা।']],
+          cap: 'পরিষ্কার রিপোর্টের জন্য রক্ত পাতলা করার ওষুধ নিজে থেকে একদিনও বাদ দেবেন না। এক পা ফুলে ব্যথা, হঠাৎ হাঁফ বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'What should you tell them before the test?', sub: 'Tap the one that fits you.', pick: 'Choose one above.', rows: ['Why it matters', 'What to do'],
           p: [['I had a clot recently', 'The proteins that work as brakes may be used up and look low.', 'Ask which tests can be done now and which should wait for some months.'],
             ['I take a blood thinner', 'Warfarin, the newer tablets and heparin disturb some of the tests.', 'Do not stop the medicine. Write its name on the form.'],
             ['I am pregnant, or have just had a baby', 'Protein S is low at this time anyway.', 'Say how many weeks it is, or when the baby was born. The test may have to be repeated later.'],
-            ['I take the contraceptive pill or hormones', 'These can lower protein S too, and they can also raise the risk of a clot.', 'Show the medicine, and ask whether it is right for you.']],
-          cap: 'Never miss even a day of a blood thinner to get a cleaner report. A painful swollen leg, sudden breathlessness or chest pain needs a hospital now.' };
+            ['I take the contraceptive pill or hormones', 'These can lower protein S too, and they can also raise the risk of a clot.', 'Show the medicine, do not stop it on your own, and ask whether it is right for you.']],
+          cap: 'Never miss even a day of a blood thinner on your own to get a cleaner report. A painful swollen leg, sudden breathlessness or chest pain needs a hospital now.' };
     return pickList(t, [
       `<rect x="10" y="12" width="32" height="30" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M10 21h32M18 8v8M34 8v8" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/><circle cx="26" cy="32" r="6" fill="${C.red}"/>`,
       SI.tab, SI.preg,
@@ -5560,14 +5560,14 @@ const TRY = {
   'coombs-ask'(l) {
     const t = l === 'bn'
       ? { h: 'আপনার রিপোর্টে কী লেখা?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['এর মানে', 'এখন কী করবেন'],
-          p: [['DCT positive', 'লোহিত কণিকার গায়ে অ্যান্টিবডি পাওয়া গেছে। কণিকা ভাঙছে কিনা, তা অন্য পরীক্ষায় দেখতে হয়।', 'আজকালের মধ্যেই ডাক্তার দেখান, সিবিসি আর সব ওষুধের নাম নিয়ে। চোখ হলুদ হয়ে হাঁফ ধরলে বা প্রস্রাব গাঢ় হলে এখনই হাসপাতালে।'],
-            ['DCT negative', 'লোহিত কণিকার গায়ে অ্যান্টিবডি পাওয়া যায়নি। অল্প কয়েকজনের অসুখ থাকলেও এমন আসে।', 'চোখ হলুদ বা কাউন্ট কমতে থাকলে কারণ খোঁজা চালিয়ে যেতে হবে।'],
+          p: [['DCT positive', 'লোহিত কণিকার গায়ে অ্যান্টিবডি পাওয়া গেছে। কণিকা ভাঙছে কিনা, তা অন্য পরীক্ষায় দেখতে হয়।', 'আজ বা কালকের মধ্যেই ডাক্তার দেখান, সিবিসি আর সব ওষুধের নাম নিয়ে। চোখ হলুদ হয়ে হাঁফ ধরলে বা প্রস্রাব গাঢ় হলে এখনই হাসপাতালে।'],
+            ['DCT negative', 'লোহিত কণিকার গায়ে অ্যান্টিবডি পাওয়া যায়নি। অল্প কয়েকজনের অসুখ থাকলেও এমন আসে।', 'চোখ হলুদ বা কাউন্ট কমতে থাকলে সেদিনই ডাক্তার দেখান, কারণ খোঁজা চালিয়ে যেতে হবে।'],
             ['ICT negative, গর্ভাবস্থায়', 'মায়ের রক্তে বাচ্চার ক্ষতি করার মতো অ্যান্টিবডি পাওয়া যায়নি। ভালো খবর।', 'ডি নেগেটিভ হলে জেনে নিন অ্যান্টি-ডি ইঞ্জেকশন কবে, পরের পরীক্ষা কবে।'],
             ['ICT positive, গর্ভাবস্থায়', 'মায়ের রক্তে একটা অ্যান্টিবডি আছে। সব অ্যান্টিবডি বাচ্চার ক্ষতি করে না।', 'কদিনের মধ্যেই বিশেষজ্ঞ দেখান, জেনে নিন অ্যান্টিবডিটা কোনটা। বাচ্চা কম নড়লে এখনই হাসপাতালে।']],
           cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ শুরু, বন্ধ বা বদল করবেন না।' }
       : { h: 'What does your report say?', sub: 'Tap the one that matches.', pick: 'Choose one above.', rows: ['What it means', 'What to do now'],
           p: [['DCT positive', 'Antibodies were found on the red cells. Other tests show whether the cells are being broken down.', 'See a doctor today or tomorrow, with your blood count and the names of all your medicines. Yellow eyes with breathlessness or dark urine means a hospital now.'],
-            ['DCT negative', 'No antibodies were found on the red cells. A few people who have the illness get this result too.', 'If the eyes are yellow or the count is falling, the search for the cause has to go on.'],
+            ['DCT negative', 'No antibodies were found on the red cells. A few people who have the illness get this result too.', 'If the eyes are yellow or the count is falling, see the doctor the same day. The search for the cause has to go on.'],
             ['ICT negative, in pregnancy', 'No antibodies that could harm the baby were found in the mother\'s blood. This is good news.', 'If you are D negative, ask when the anti-D injection is due and when the next test is.'],
             ['ICT positive, in pregnancy', 'There is an antibody in the mother\'s blood. Not every antibody harms a baby.', 'See a specialist within days and ask which antibody it is. If the baby moves less than usual, go to a hospital now.']],
           cap: 'Do not start, stop or change any medicine because of the report.' };
@@ -5583,13 +5583,13 @@ const TRY = {
           p: [['Microcytic, hypochromic', 'লোহিত কণিকা ছোট আর ফ্যাকাশে।', 'কারণটা কী, আর কোন পরীক্ষায় জানা যাবে? ততদিন নিজে থেকে আয়রন নয়।'],
             ['Anisocytosis', 'লোহিত কণিকাগুলো সমান মাপের নয়।', 'সিবিসির সঙ্গে মিলিয়ে দেখলে কি আর কিছু খোঁজার দরকার আছে?'],
             ['Platelet clumps', 'প্লেটলেট দলা পাকিয়ে আছে, যন্ত্র তাই কম গুনে থাকতে পারে।', 'অন্যরকম টিউবে আবার গোনা যায় কি? ঠিক সংখ্যাটা কত?'],
-            ['Blast বা atypical cells', 'দেখতে অন্যরকম বা খুব কচি কণিকা পাওয়া গেছে।', 'আজই কোন হেমাটোলজিস্টকে দেখাব?']],
+            ['Blast বা atypical cells', 'Blast খুব কচি কণিকা। Atypical মানে দেখতে অন্যরকম।', 'Blast লেখা থাকলে: ডাক্তারবাবু কি আজই দেখে দেবেন? Atypical হলে: কারণ কী হতে পারে, কত তাড়াতাড়ি দেখাতে হবে?']],
           cap: 'কালশিটে বা রক্ত পড়ার সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে রিপোর্টে যাই লেখা থাক, এখনই হাসপাতালে যান।' }
       : { h: 'Which words are on your report?', sub: 'Tap them.', pick: 'Choose one above.', rows: ['What was seen', 'What you can ask'],
           p: [['Microcytic, hypochromic', 'The red cells are small and pale.', 'What is the cause, and which test will show it? Until then, no iron on your own.'],
             ['Anisocytosis', 'The red cells are of unequal size.', 'Seen together with my blood count, does anything more need to be looked for?'],
             ['Platelet clumps', 'The platelets are stuck together, so the machine may have counted too few.', 'Can they be counted again in a different tube? What is the real number?'],
-            ['Blast or atypical cells', 'Some cells look unusual or very young.', 'Which hematologist can see me today?']],
+            ['Blast or atypical cells', 'Blasts are very young cells. Atypical cells look unusual.', 'For blasts: can my doctor look at this today? For atypical cells: what could the cause be, and how soon should I be seen?']],
           cap: 'Bruises or bleeding together with a fever or great tiredness need a hospital now, whatever the report says.' };
     const P = '#7A5AD1', b = `<circle cx="26" cy="26" r="21" fill="#FFFBF4" stroke="${C.teal2}" stroke-width="2.4"/>`;
     const r = (x, y, q, k = 0.4) => `<circle cx="${x}" cy="${y}" r="${q}" fill="#E8808A"/><circle cx="${x}" cy="${y}" r="${(q * k).toFixed(1)}" fill="#FBE4E6"/>`;
@@ -5600,14 +5600,14 @@ const TRY = {
   'hplc-ask'(l) {
     const t = l === 'bn'
       ? { h: 'আপনার রিপোর্টে কী লেখা?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['এর মানে', 'এরপর কী করবেন'],
-          p: [['Beta thalassemia trait', 'আপনি বাহক। সাধারণত শরীর সুস্থই থাকে।', 'স্বামী বা স্ত্রীর এইচপিএলসি করান, দুটো রিপোর্ট একসঙ্গে দেখান।'],
-            ['HbE trait', 'আপনি হিমোগ্লোবিন ই-র বাহক। সাধারণত শরীর সুস্থই থাকে।', 'স্বামী বা স্ত্রী বিটা থ্যালাসেমিয়ার বাহক কিনা, জানা দরকার। ওঁর পরীক্ষাটা করান।'],
+          p: [['Beta thalassemia trait', 'আপনি বাহক। সাধারণত শরীর সুস্থই থাকে।', 'স্বামী বা স্ত্রীকে এইচপিএলসি করানোর কথা বলুন, দুটো রিপোর্ট একসঙ্গে দেখান।'],
+            ['HbE trait', 'আপনি হিমোগ্লোবিন ই-র বাহক। সাধারণত শরীর সুস্থই থাকে।', 'স্বামী বা স্ত্রী বিটা থ্যালাসেমিয়ার বাহক কিনা, জানা দরকার। ওঁকে পরীক্ষাটা করানোর কথা বলুন।'],
             ['Borderline HbA2', 'বাহক কিনা, এই রিপোর্ট দেখে বলা যাচ্ছে না।', 'জেনে নিন আয়রনের পরীক্ষা, আবার এইচপিএলসি, না ডিএনএ পরীক্ষা লাগবে।'],
             ['কদিন আগে রক্ত নিয়েছি', 'রিপোর্টে দাতার হিমোগ্লোবিন মিশে আছে।', 'রক্ত নেওয়ার তারিখ জানান। কবে আবার করাবেন, বা ডিএনএ পরীক্ষা লাগবে কিনা, জেনে নিন।']],
           cap: 'রিপোর্ট দেখে নিজে থেকে আয়রন শুরু বা বন্ধ করবেন না। বাচ্চা পেটে এসে গিয়ে থাকলে এই সপ্তাহেই ডাক্তার দেখান।' }
       : { h: 'What does your report say?', sub: 'Tap the one that matches.', pick: 'Choose one above.', rows: ['What it means', 'What to do next'],
-          p: [['Beta thalassemia trait', 'You are a carrier. Carriers are usually well.', 'Have your partner\'s HPLC done, and show the two reports together.'],
-            ['HbE trait', 'You carry hemoglobin E. Carriers are usually well.', 'You need to know whether your partner carries beta thalassemia. Have your partner tested.'],
+          p: [['Beta thalassemia trait', 'You are a carrier. Carriers are usually well.', 'Ask your partner to have an HPLC test, and show the two reports together.'],
+            ['HbE trait', 'You carry hemoglobin E. Carriers are usually well.', 'You need to know whether your partner carries beta thalassemia. Ask your partner to have the test.'],
             ['Borderline HbA2', 'This report cannot say whether you are a carrier.', 'Ask whether you need iron tests, another HPLC or a DNA test.'],
             ['I had a transfusion recently', 'The donor\'s hemoglobin is mixed into the report.', 'Give the date of the transfusion. Ask when to repeat the test, or whether a DNA test is needed.']],
           cap: 'Do not start or stop iron on your own because of the report. If a baby is already on the way, see a doctor this week.' };
