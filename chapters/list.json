@@ -1058,6 +1058,40 @@
   "group": "bleed"
  },
  {
+  "id": "immunohistochemistry",
+  "coauthor": "mridha",
+  "group": "tests",
+  "related": [
+   "immunophenotyping",
+   "swollen-glands",
+   "marrow"
+  ],
+  "bn": "ইমিউনোহিস্টোকেমিস্ট্রি (আইএইচসি)",
+  "en": "Immunohistochemistry (IHC)",
+  "desc_bn": "বায়োপসি রিপোর্টে IHC লেখা মানে কী? CD20, CD3, CD30, Ki-67-র মতো নামের মানে, পজিটিভ মানেই ক্যান্সার কিনা, আর মোমের ব্লক কেন চাওয়া হয়।",
+  "desc_en": "What IHC on a biopsy report means, what names such as CD20, CD3, CD30 and Ki-67 show, whether positive means cancer, and why hospitals ask for wax blocks.",
+  "card_bn": "বায়োপসি রিপোর্টে IHC করাতে লিখেছে? CD20 পজিটিভ মানে কী?",
+  "card_en": "Biopsy report says IHC advised? What does CD20 positive mean?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FFF1DC\"/><rect x=\"9\" y=\"17\" width=\"34\" height=\"19\" rx=\"3\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"19\" cy=\"24\" r=\"3.5\" fill=\"#9A5B21\"/><circle cx=\"27\" cy=\"30\" r=\"3.5\" fill=\"#9A5B21\"/><circle cx=\"29\" cy=\"22\" r=\"3.5\" fill=\"#B9A7E8\"/><circle cx=\"36\" cy=\"27\" r=\"3.5\" fill=\"#9A5B21\"/><circle cx=\"17\" cy=\"31.500\" r=\"2.500\" fill=\"#B9A7E8\"/>"
+ },
+ {
+  "id": "immunophenotyping",
+  "coauthor": "mridha",
+  "group": "tests",
+  "related": [
+   "immunohistochemistry",
+   "blood-cancers",
+   "marrow"
+  ],
+  "bn": "ইমিউনোফেনোটাইপিং (ফ্লো সাইটোমেট্রি)",
+  "en": "Immunophenotyping (flow cytometry)",
+  "desc_bn": "ফ্লো সাইটোমেট্রি কী, লিউকেমিয়া জানার পরেও কেন লাগে, CD34, CD19, CD33 মানে কী, নমুনা ফেলে রাখা যায় না কেন, আর চিকিৎসার পরে MRD কী খোঁজে।",
+  "desc_en": "What flow cytometry is, why it is needed after leukaemia is found, what CD34, CD19 and CD33 mean, why the sample is urgent, and what MRD looks for after treatment.",
+  "card_bn": "লিউকেমিয়া জানা গেছে, তবু ফ্লো সাইটোমেট্রি কেন? ফর্মে MRD লেখা?",
+  "card_en": "Leukaemia is known, so why flow cytometry? The form says MRD?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EEE9FB\"/><rect x=\"23.500\" y=\"9\" width=\"5\" height=\"34\" rx=\"2.500\" fill=\"#E39A2D\" opacity=\".7\"/><circle cx=\"11\" cy=\"26\" r=\"5\" fill=\"#7A5AD1\"/><circle cx=\"26\" cy=\"26\" r=\"6\" fill=\"#3FB27F\"/><circle cx=\"41\" cy=\"26\" r=\"5\" fill=\"#7A5AD1\"/>"
+ },
+ {
   "id": "genetic-tests",
   "bn": "রক্ত আর ম্যারোর জেনেটিক পরীক্ষা",
   "en": "Genetic tests of blood and marrow",

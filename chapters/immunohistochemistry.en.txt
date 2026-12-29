@@ -1,0 +1,123 @@
+> Immunohistochemistry, written IHC on most reports, colours chosen marks on the cells in a preserved piece of tissue, such as a lymph node or a bone marrow core, so that the pathologist can tell which kind of cell it is and name the exact type of lymphoma or other cancer. Take the finished report to your doctor, or a hematologist if you are referred, and ask what the names on it mean for your treatment.
+
+The report said lymphoma, and below it was one more line: IHC advised.
+
+She is forty-four and sells saris from her home in Krishnanagar. A swollen gland in her neck was taken out last week. Her husband read the report twice, standing in the corridor. If the doctors had already found it, what was left to test?
+
+A retired bus conductor of sixty-seven from Uluberia had his biopsy at one hospital and has come to another for treatment. The new doctor has asked him to bring the wax blocks from the first one. He has never heard of them, and he thinks the operation has to be done again.
+
+The husband wants to know why the word lymphoma is not enough. The conductor wants to know what a block is.
+
+# Why the first report is not the last
+
+Lymphoma is a family of many diseases. Some grow fast and some grow slowly, and the treatments differ. With the usual stain, two of them can look almost the same under the microscope.
+
+But the cells also carry marks, on their surface or inside them. Doctors call them markers. Each kind of cell has its own set.
+
+Think of a crowded platform at Sealdah, seen from the footbridge. Everyone looks alike. If someone calls out for the porters to raise a hand, you see at once where they are and how many. IHC asks the cells in the same way. The laboratory puts an antibody on a thin slice of the tissue. An antibody is a protein made to stick to one marker only, and a colour is added to show where it has stuck. Cells that carry the marker are coloured. The others stay pale.
+
+[figure: ihc-stain]
+
+One marker is seldom enough, so the laboratory tests several together, called a panel. The pathologist looks at which markers are there, which are missing, and which cells carry them.
+
+# What a wax block is
+
+After a biopsy, the tissue is kept in a liquid that preserves it, and then set in a small block of wax. Thin slices are cut from the block and put on glass slides. The block that remains can be stored.
+
+So IHC usually needs no new operation. The laboratory cuts more slices from the same block.
+
+This is also why a second hospital may ask for the blocks and slides. The National Cancer Institute in the United States advises that when a lymphoma biopsy was done elsewhere, a pathologist with experience in lymphoma should look at it again, because the treatment depends on the type. Ask the first hospital how to collect them. If someone else will collect them, ask what letter or papers they need. Keep them away from heat, and note who has taken them.
+
+Sometimes the piece is too small, or too few cells in it are in good condition. Then the hematologist may ask for another biopsy.
+
+# Names you may see on the report
+
+The panel is chosen to fit what the pathologist has already seen, so your report will have some of these names and not others.
+
+- CD20, CD19 and CD79a: marks of B cells, one family of lymphocytes. Some lymphoma medicines, such as rituximab, work by sticking to CD20, so this result can also help choose the treatment.
+- CD3 and CD5: marks of T cells, the other large family of lymphocytes. CD5 is also found on the B cells of chronic lymphocytic leukaemia and mantle cell lymphoma.
+- CD30 and CD15: the large cells of classical Hodgkin lymphoma usually carry both. CD30 is also found in some other lymphomas, and there are medicines aimed at it.
+- Cyclin D1: helps confirm mantle cell lymphoma.
+- BCL2 and MYC: checked in large B-cell lymphoma. When the cells make a lot of both, the disease tends to be harder to treat, and the hematologist takes this into account in the plan. The two are read together.
+- Ki-67: shows what share of the cells are dividing. It gives an idea of how fast the disease is growing.
+- CD138, kappa and lambda: CD138 finds and counts plasma cells, the cells that grow in myeloma, on the bone marrow core. Kappa and lambda help show whether they grew from a single cell.
+- CD34 and TdT: marks of very young blood cells, looked for when leukaemia is a possibility.
+- CD45: a mark of white blood cells. It helps show whether a cancer began in the blood and lymph cells or in another part of the body.
+
+# What plus and minus mean
+
+Beside each name there is a plus or a minus, or the word positive or negative. Positive means that the cells carry that marker, and nothing more. Healthy B cells carry CD20 too. A minus, on its own, is neither good news nor bad.
+
+The same marker turns up in several diseases, so looking up one name on a phone can frighten you for no reason. The pathologist reads the whole pattern, together with how the cells look, and writes the conclusion at the end of the report. Start with that part when you sit down with your doctor.
+
+# What IHC cannot tell
+
+It does not show how far the disease has spread. Scans and other tests do that. It does not read the chromosomes or genes either, so FISH or a gene test may be needed as well.
+
+Sometimes even the full panel does not settle the type. At a hospital in Chandigarh, doctors compared this kind of staining with flow cytometry, which tests loose cells, on needle samples from people with non-Hodgkin lymphoma. Each test alone found the type in about two thirds to three quarters of them, and the two together in nearly nine out of ten. So your doctor may ask for both.
+
+The stains are often done in steps, because the first answers decide what to look for next. Ask when the report will be complete.
+
+[figure: ihc-cards]
+
+# How the stories go on
+
+The wait feels long in Krishnanagar. Then the panel comes back. The large cells in her gland carry CD20, and the pathologist writes diffuse large B-cell lymphoma, a fast-growing type. Now the hematologist can choose the treatment, and it starts soon after. Her husband keeps both reports in one folder, the first and the final.
+
+The conductor's son collects a small packet from the first hospital, with two blocks and some slides. Nobody operates again. The second pathologist agrees that it is a lymphoma, adds a few more stains from the same block, and gives it an exact name.
+
+Whichever story is closer to yours, ask whether the IHC is complete before the treatment is decided, and what happens if the treatment cannot wait. If your hematologist advises starting before the full report is back, do not delay it on your own.
+
+# Go to a hospital now if
+
+While you wait for the report, go to a hospital at once if:
+
+- breathing or swallowing becomes difficult
+- your face, neck or arms suddenly swell, or the veins in the neck or chest stand out
+- you have chest pain, or you faint
+- you have a high fever, or feel hot, cold or shivery, or have any fever once treatment has started
+- a gland grows fast
+- your legs suddenly become weak or numb, or you lose control of urine or stools
+- there is bleeding that will not stop, or many new bruises or red spots
+- the biopsy wound keeps bleeding after you press on it, or swells quickly
+- the wound becomes red, hot or more painful, and you have a fever or feel unwell
+
+If the wound is red, hot or more painful, but you have no fever and feel well, call the doctor the same day. If you cannot reach the doctor, go to a hospital.
+
+If you have been told your white cells are low, or you are on chemotherapy, do not wait for a fever. Go to a hospital now for any of these changes at the wound.
+
+# Take these questions to your doctor
+
+Do not start, stop or change any medicine because of a line in an IHC report. Show it to your hematologist first.
+
+Ask:
+
+- What is the exact type, and which markers showed it?
+- Is this report final, or are more stains awaited?
+- Does any of these results help choose my medicines?
+- Do I also need flow cytometry, FISH or a gene test?
+- Was there enough tissue, or is another biopsy needed?
+- Should another pathologist look at the slides, and how do I get the blocks?
+
+# Common questions
+
+## What does IHC mean on a biopsy report?
+
+IHC is short for immunohistochemistry. The laboratory colours chosen markers on the cells of the biopsy, to find out what kind of cells they are. "IHC advised" means the pathologist needs this step to give the exact type.
+
+## Does CD20 positive mean I have cancer?
+
+No, not by itself. CD20 is a mark of B cells. Healthy B cells carry it, and so do the cells of many lymphomas. The diagnosis comes from how the cells look and the whole set of markers together. Ask your hematologist to go through the conclusion with you.
+
+## Do I need another biopsy for IHC?
+
+Usually not. The stains are done on slices from the wax block that was made from your first biopsy. Another biopsy may be needed if the piece was too small or the cells in it were not in good condition.
+
+# Sources
+
+- Magaki S and others. An introduction to the performance of immunohistochemistry. Methods Mol Biol. 2019;1897:289-98. | https://pmc.ncbi.nlm.nih.gov/articles/PMC6749998/
+- National Cancer Institute: Aggressive B-cell non-Hodgkin lymphoma treatment (health professional version) | https://www.cancer.gov/types/lymphoma/hp/aggressive-b-cell-lymphoma-treatment-pdq
+- National Cancer Institute: Mantle cell lymphoma treatment (health professional version) | https://www.cancer.gov/types/lymphoma/hp/mantle-cell-lymphoma-treatment
+- National Cancer Institute: Hodgkin lymphoma treatment (health professional version) | https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq
+- Paul T and others. Flow cytometric immunophenotyping and cell block immunocytochemistry in the diagnosis of primary non-Hodgkin's lymphoma by fine-needle aspiration. J Cytol. 2014;31(3):123-30. | https://pmc.ncbi.nlm.nih.gov/articles/PMC4274521/
+- Dass J and others. Role of CD138, CD56, and light chain immunohistochemistry in suspected and diagnosed plasma cell myeloma. South Asian J Cancer. 2019;8(1):60-4. | https://pmc.ncbi.nlm.nih.gov/articles/PMC6348785/
