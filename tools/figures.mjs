@@ -1590,6 +1590,79 @@ const FIG = {
         body),
     };
   },
+  // The bone marrow test, aspiration: left, liquid marrow moves up into the syringe; right, a dry tap, where the
+  // marrow is packed or scarred and stays put. A plain tube, no faces, no blood, no numbers.
+  'marrow-pull'(l) {
+    const P = '#7A5AD1';
+    const t = l === 'bn'
+      ? { a: 'মজ্জা আসছে', b: 'ড্রাই ট্যাপ', bone: 'হাড়ের ভেতর', a2: 'তরল, তাই উঠে আসে', b2: 'ঠাসা বা আঁশে ভরা, তাই আসে না',
+          cap: 'বাঁ দিকে মজ্জা তরল, সিরিঞ্জে উঠে আসছে। ডান দিকে মজ্জা কোষে ঠাসা বা ক্ষতচিহ্নের মতো আঁশে ভরা, তাই সিরিঞ্জ খালি। কারণ খুঁজতে তখন সরু টুকরোটা কাজে লাগে।' }
+      : { a: 'marrow comes', b: 'dry tap', bone: 'inside the bone', a2: 'liquid, so it rises', b2: 'packed or scarred, so it stays',
+          cap: 'On the left the marrow is liquid and rises into the syringe. On the right it is packed with cells or scarred, so the syringe stays empty, and the thin core helps to find out why.' };
+    const side = (x, dry) => {
+      let b = `<rect x="${x - 70}" y="142" width="140" height="66" rx="14" fill="${C.mint}" stroke="#b8b8c4" stroke-width="6"/>`;
+      b += `<rect x="${x - 17}" y="34" width="34" height="62" rx="5" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/>` +
+        `<path d="M${x - 4} 96v74M${x + 4} 96v74" stroke="${C.teal2}" stroke-width="2"/>`;
+      if (dry) {
+        b += `<path d="M${x - 15} 90h30" stroke="${C.teal2}" stroke-width="3"/>`;
+        for (let r = 0; r < 3; r++) for (let c = 0; c < 9; c++) {
+          const cx = x - 56 + c * 14, cy = 160 + r * 15;
+          if (Math.abs(cx - x) < 9 && r === 0) continue;
+          b += `<circle cx="${cx}" cy="${cy}" r="6" fill="${P}" opacity=".75"/>`;
+        }
+        b += `<path d="M${x - 62} 168c30-10 60 12 122-2M${x - 62} 186c40 10 80-12 122 2" fill="none" stroke="${C.amber}" stroke-width="2"/>`;
+      } else {
+        b += `<rect x="${x - 15}" y="66" width="30" height="28" rx="3" fill="${C.rose}" opacity=".85"/><path d="M${x - 15} 64h30" stroke="${C.teal2}" stroke-width="3"/>`;
+        [[-48, 162], [-30, 184], [-52, 192], [-14, 192], [18, 188], [32, 164], [50, 186], [-28, 160], [54, 164]].forEach(([dx, y]) => { b += `<circle cx="${x + dx}" cy="${y}" r="5" fill="${P}" opacity=".7"/>`; });
+        for (let i = 0; i < 3; i++) b += `<circle class="mp-d" style="animation-delay:${i}s" cx="${x}" cy="166" r="3" fill="${C.red}"/>`;
+      }
+      return b;
+    };
+    const body = side(92, false) + side(268, true) +
+      T(92, 22, t.a, { size: 14, fill: C.teal2, w: 700 }) + T(268, 22, t.b, { size: 14, fill: C.teal2, w: 700 }) +
+      T(92, 230, t.a2, { size: 12.5, fill: C.muted, w: 600 }) + T(268, 230, t.b2, { size: 12.5, fill: C.muted, w: 600 }) +
+      T(180, 132, t.bone, { size: 12.5, fill: C.muted, w: 600 });
+    return {
+      cap: t.cap,
+      svg: svg('mp', 360, 242, t.cap,
+        '.mp-d{animation:mpd 3s linear infinite}@keyframes mpd{0%{transform:translateY(0)}80%,100%{transform:translateY(-74px)}}' +
+        '@media (prefers-reduced-motion:reduce){.mp-d{animation:none}}',
+        body),
+    };
+  },
+  // The bone marrow test, biopsy: the liquid sample as loose cells on a slide, the core with everything in its place
+  // (bone, fat spaces, cells, one patch). No faces, no blood, no numbers.
+  'marrow-core'(l) {
+    const P = '#7A5AD1';
+    const t = l === 'bn'
+      ? { liq: 'তরল নমুনা', core: 'সরু টুকরো', l2: 'আলাদা আলাদা কোষ', patch: 'দল বেঁধে থাকা কোষ', space: 'চর্বি', bone: 'হাড়',
+          cap: 'তরল নমুনায় কোষগুলো আলাদা আলাদা দেখা যায়। সরু টুকরোয় হাড়, চর্বি আর কোষ যে যার জায়গায় থাকে, তাই এক কোণে দল বেঁধে থাকা কোষও চোখে পড়ে।' }
+      : { liq: 'liquid sample', core: 'thin core', l2: 'single cells', patch: 'cells in a patch', space: 'fat', bone: 'bone',
+          cap: 'The liquid sample shows cells one by one. In the thin core the bone, the fat and the cells all stay in their places, so a patch of cells in one corner can be seen.' };
+    let b = T(180, 22, t.liq, { size: 14, fill: C.teal2, w: 700 }) +
+      `<rect x="50" y="32" width="260" height="58" rx="8" fill="#fff" stroke="${C.mintLine}" stroke-width="2.4"/><ellipse cx="180" cy="61" rx="100" ry="22" fill="${C.roseBg}"/>`;
+    [[100, 60], [122, 50], [138, 70], [158, 56], [178, 72], [196, 52], [214, 66], [236, 54], [252, 66]].forEach(([x, y], i) => {
+      b += `<circle class="mc-f" style="animation-delay:${(i % 3) * 0.6}s" cx="${x}" cy="${y}" r="5.5" fill="${i % 4 === 1 ? C.red : P}" opacity=".8"/>`;
+    });
+    b += T(180, 108, t.l2, { size: 12.5, fill: C.muted, w: 600 }) + T(180, 144, t.core, { size: 14, fill: C.teal2, w: 700 });
+    b += `<rect x="24" y="156" width="312" height="52" rx="22" fill="${C.roseBg}" stroke="${C.teal2}" stroke-width="2"/>` +
+      `<path d="M44 160c14 14 6 30 16 44M150 158c-8 16 10 28 0 48" fill="none" stroke="#b8b8c4" stroke-width="9" stroke-linecap="round"/>`;
+    [[84, 172], [106, 190], [126, 172], [186, 194], [206, 172], [180, 172]].forEach(([x, y]) => { b += `<circle cx="${x}" cy="${y}" r="9" fill="#fff" stroke="${C.mintLine}" stroke-width="1.5"/>`; });
+    [[74, 192], [94, 188], [106, 170], [120, 194], [136, 188], [168, 184], [196, 186], [222, 190], [222, 170]].forEach(([x, y], i) => { b += `<circle cx="${x}" cy="${y}" r="4.6" fill="${i % 3 === 1 ? C.red : P}" opacity=".75"/>`; });
+    b += '<g class="mc-p">';
+    [[268, 172], [280, 168], [292, 174], [272, 184], [284, 181], [296, 186], [278, 194], [290, 197]].forEach(([x, y]) => { b += `<circle cx="${x}" cy="${y}" r="6" fill="${C.amber}"/>`; });
+    b += '</g>';
+    b += `<path d="M52 208v12M126 184v36M283 202v18" stroke="${C.muted}" stroke-width="1.2"/>` +
+      T(48, 235, t.bone, { size: 12.5, fill: C.muted, w: 600 }) + T(136, 235, t.space, { size: 12.5, fill: C.muted, w: 600 }) + T(277, 235, t.patch, { size: 12.5, fill: C.muted, w: 600 });
+    return {
+      cap: t.cap,
+      svg: svg('mc', 360, 246, t.cap,
+        '.mc-f{animation:mcf 4s ease-in-out infinite}@keyframes mcf{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-4px)}}' +
+        '.mc-p{animation:mcp 3s ease-in-out infinite}@keyframes mcp{0%,100%{opacity:1}50%{opacity:.55}}' +
+        '@media (prefers-reduced-motion:reduce){.mc-f,.mc-p{animation:none}}',
+        b),
+    };
+  },
   // Blood cancers, MDS: the marrow as a box of young cells on the left, a blood vessel on the right. Young cells move
   // towards the blood; most fade before they get there, so the blood side stays thin. No faces, no numbers.
   'mds-marrow'(l) {
@@ -3569,6 +3642,57 @@ const TRY = {
             ['bolt', 'After the test a person stays weak for life', 'True?', 'The sample is small, and the body keeps making new marrow.'],
             ['drop', 'The blood report tells everything, the marrow test is extra', 'True?', 'The report shows which counts are low or high. The marrow test often shows why.']],
           cap: 'Ask the hematologist anything you want to know before the test.' };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
+  // Bone marrow aspiration: tap a moment of the test to see what it may feel like and what the reader can do.
+  'asp-moments'(l) {
+    const t = l === 'bn'
+      ? { h: 'কোন সময়টায় কেমন লাগে?', sub: 'একটা মুহূর্তে চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['কেমন লাগতে পারে', 'আপনি কী করতে পারেন'],
+          p: [['অবশ করা', 'ইনজেকশনের সময় একটু জ্বালা করতে পারে। তারপর চামড়া আর হাড়ের ওপরটা অবশ হয়ে আসে।', 'আগে কখনো অবশ করার ইনজেকশনে অসুবিধা হয়ে থাকলে ডাক্তারবাবুকে জানান।'],
+            ['সুচ ঢোকা', 'চাপ লাগে। কারও কারও একবার তীক্ষ্ণ ব্যথা হয়।', 'স্থির হয়ে থাকুন। বেশি ব্যথা লাগলে মুখে বলুন।'],
+            ['মজ্জা টানা', 'কোমরে হঠাৎ জোরে টান ধরতে বা কনকন করতে পারে। তাড়াতাড়ি কেটে যায়।', 'টানার ঠিক আগে জানিয়ে দিতে বলুন, আর আস্তে আস্তে শ্বাস নিন।'],
+            ['হয়ে যাওয়ার পরে', 'জায়গাটায় কয়েক দিন ব্যথা থাকতে পারে।', 'বাড়ি যাওয়ার আগে জেনে নিন ব্যথা হলে কী করবেন, আর কাকে ফোন করবেন।']],
+          cap: 'ভয় করলে পরীক্ষার আগেই ডাক্তারবাবুকে বলুন। রক্ত না থামলে, জ্বর এলে, কোমর, পাছা বা উরু ক্রমশ ফুললে বা ব্যথা তাড়াতাড়ি বাড়লে, বা মাথা ঘুরে পড়ে যাওয়ার মতো বা হঠাৎ খুব দুর্বল লাগলে এখনই হাসপাতালে যান। পুরো তালিকা নিচে আছে।' }
+      : { h: 'What does each moment feel like?', sub: 'Tap a moment of the test.', pick: 'Choose one above.', rows: ['What you may feel', 'What you can do'],
+          p: [['Numbing', 'The injection can sting a little. Then the skin and the surface of the bone go numb.', 'Tell the doctor if a numbing injection has ever caused you trouble.'],
+            ['The needle', 'Pressure. Some people feel one sharp pain.', 'Stay still. If it hurts a lot, say so aloud.'],
+            ['The pull', 'A sudden, strong pull or ache in the hip. It passes quickly.', 'Ask to be told just before the pull, and breathe slowly.'],
+            ['Afterwards', 'The spot may be sore for a few days.', 'Before you go home, ask what to do for pain and whom to call.']],
+          cap: 'If you are afraid, tell the doctor before the test. Go to a hospital now if bleeding does not stop, a fever comes, the hip, buttock or thigh keeps swelling, the pain builds up quickly, or you feel faint or suddenly very weak. The full list is below.' };
+    const icon = [
+      `<path d="M26 10c-8 11-12 17-12 23a12 12 0 0 0 24 0c0-6-4-12-12-23z" fill="${C.lung}" stroke="${C.teal2}" stroke-width="2"/>`,
+      `<path d="M26 8v22M17 22l9 9 9-9" fill="none" stroke="${C.teal2}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 40h28" stroke="#b8b8c4" stroke-width="6" stroke-linecap="round"/>`,
+      `<path d="M26 32V10M17 18l9-9 9 9" fill="none" stroke="${C.red}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 40h28" stroke="#b8b8c4" stroke-width="6" stroke-linecap="round"/>`,
+      `<path d="M10 27L26 12l16 15" fill="none" stroke="${C.teal2}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M15 25v16h22V25" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2.4" stroke-linejoin="round"/>`,
+    ];
+    const tabs = t.p.map((x, i) => `<button type="button" class="tr-b" aria-pressed="false" data-i="${i}"><svg viewBox="0 0 52 52" aria-hidden="true">${icon[i]}</svg><span>${esc(x[0])}</span></button>`).join('');
+    const panels = t.p.map((x, i) => `<div class="tr-p" data-i="${i}" hidden><dl><dt>${esc(t.rows[0])}</dt><dd>${esc(x[1])}</dd><dt>${esc(t.rows[1])}</dt><dd>${esc(x[2])}</dd></dl></div>`).join('');
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="tr-tabs">${tabs}</div>` +
+      `<div class="tr-out" aria-live="polite"><p class="tr-pick">${esc(t.pick)}</p>${panels}</div>`;
+    return { cap: t.cap, cls: 'tr wg', html };
+  },
+  // Bone marrow biopsy: three worries; each card turns over to what the chapter says.
+  'biopsy-cards'(l) {
+    const ic = {
+      form: `<rect x="9" y="5" width="22" height="30" rx="3" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 13h12M14 19h12M14 25h7" stroke="${C.muted}" stroke-width="2" stroke-linecap="round"/>`,
+      clock: `<circle cx="20" cy="20" r="14" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2.4"/><path d="M20 12v8l6 4" fill="none" stroke="${C.ink}" stroke-width="2.2" stroke-linecap="round"/>`,
+      two: `<path d="M12 8c-5 7-8 11-8 15a8 8 0 0 0 16 0c0-4-3-8-8-15z" fill="${C.red}" opacity=".8"/><rect x="25" y="8" width="8" height="24" rx="4" fill="#7A5AD1" opacity=".8"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [['form', 'বায়োপসি মানেই ক্যান্সার', 'সত্যি?', 'বায়োপসি হল নমুনা নেওয়ার একটা উপায়। ক্যান্সার ধরা পড়তে পারে, আবার অন্য অনেক কারণও।'],
+            ['clock', 'রিপোর্ট আসতে দেরি মানেই খারাপ খবর', 'সত্যি?', 'হাড় নরম করে, কেটে, রং করতে সময় লাগে। আরও কয়েক রকম রং করতে হলে আরও বেশি।'],
+            ['two', 'তরল মজ্জা নিয়েছে, তাহলে টুকরোটা বাড়তি', 'সত্যি?', 'একটায় যা বাদ পড়ে, অন্যটায় তা ধরা পড়তে পারে। কোনটা লাগবে, হেমাটোলজিস্ট ঠিক করেন।']],
+          cap: 'আপনার বায়োপসি কেন করা হচ্ছে আর রিপোর্ট কবে আসবে, হেমাটোলজিস্টকে জিজ্ঞেস করে নিন।' }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [['form', 'Biopsy means cancer', 'True?', 'A biopsy is a way of taking a sample. It can find a cancer, or many other causes.'],
+            ['clock', 'A late report means bad news', 'True?', 'The bone has to be softened, cut and stained first. Extra stains take longer.'],
+            ['two', 'They took the liquid, so the core is extra', 'True?', 'Each can show what the other misses. The hematologist decides which you need.']],
+          cap: 'Ask the hematologist why you need the biopsy and when the report will come.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
