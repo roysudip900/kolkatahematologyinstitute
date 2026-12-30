@@ -5783,7 +5783,7 @@ const TRY = {
             ['জ্বর এসেছে', 'সংক্রমণ থেকেই রক্ত ভাঙতে পারে, ওষুধ না খেলেও।', 'ডাক্তার দেখান, কার্ডটা সঙ্গে নিন। প্রস্রাব গাঢ় বা চোখ হলুদ হলে এখনই হাসপাতালে যান।'],
             ['বাচ্চা ন্যাপথলিন গিলেছে', 'রক্ত ভাঙা শুরু হতে একটু সময় লাগতে পারে।', 'ভালো দেখালেও এখনই হাসপাতালে যান। প্যাকেটটা সঙ্গে নিন।'],
             ['বাকলা বা মেশানো নোনতা খাবার', 'বাকলায় হঠাৎ অনেক রক্ত ভাঙতে পারে। বাজারের চ্যাপ্টা শিম আলাদা।', 'বাকলা খাবেন না। খেয়ে শরীর খারাপ লাগলে এখনই হাসপাতালে যান।'],
-            ['ভিটামিন ড্রিপ নিতে বলছে', 'বেশি মাত্রার ভিটামিন সি-তে রক্ত ভাঙার ঘটনা আছে, কয়েকজনের মুখে খেয়েও। ফল, সবজিতে অসুবিধা নেই।', 'ডাক্তারবাবু রাজি না হলে নেবেন না।']],
+            ['ভিটামিন ড্রিপ নিতে বলছে', 'বেশি মাত্রার ভিটামিন সি-তে রক্ত ভাঙার ঘটনা আছে, মুখে খেয়েও অনেকের হয়েছে। ফল, সবজিতে অসুবিধা নেই।', 'ডাক্তারবাবু রাজি না হলে নেবেন না।']],
           cap: 'প্রস্রাব চায়ের মতো গাঢ়, চোখ হলুদ, হঠাৎ খুব ফ্যাকাশে ভাব বা হাঁফ ধরলে এখনই হাসপাতালে যান।' }
       : { h: 'What has happened?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['Good to know', 'What to do'],
           p: [['I was given malaria tablets', 'Primaquine and tafenoquine can make red cells break. Untreated malaria is dangerous too.', 'Show the doctor your G6PD report before you take them. The doctor decides which one, and how.'],
@@ -5791,7 +5791,7 @@ const TRY = {
             ['I have a fever', 'An infection alone can break red cells, even without any medicine.', 'See a doctor and take your card. If the urine is dark or the eyes are yellow, go to a hospital now.'],
             ['A child swallowed a naphthalene ball', 'It can take some time before red cells start to break.', 'Go to a hospital now, even if the child looks well. Take the packet with you.'],
             ['Fava beans or a mixed snack', 'Fava beans can break many red cells at once. The common flat shim is a different plant.', 'Do not eat fava beans. If you feel ill after eating them, go to a hospital now.'],
-            ['Someone offers a vitamin drip', 'Large amounts of vitamin C have caused attacks, a few of them by mouth. Fruit and vegetables are fine.', 'Say no unless your doctor agrees.']],
+            ['Someone offers a vitamin drip', 'Large amounts of vitamin C have caused attacks, many of them by mouth. Fruit and vegetables are fine.', 'Say no unless your doctor agrees.']],
           cap: 'Urine dark like tea, yellow eyes, sudden paleness or breathlessness needs a hospital now.' };
     return pickList(t, [SI.tab, SI.cap,
       `<rect x="21" y="6" width="10" height="28" rx="5" fill="#fff" stroke="${C.red}" stroke-width="2.4"/><circle cx="26" cy="39" r="8" fill="${C.red}"/><path d="M26 18v18" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
