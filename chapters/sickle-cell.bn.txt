@@ -140,7 +140,8 @@
 - খুব ব্যথা যা বাড়ির পরিকল্পনায় কমছে না, বা ব্যথার সঙ্গে বমি
 - বুকে ব্যথা, কাশি বা শ্বাস নিতে কষ্ট
 - হঠাৎ পেট ফুলে যাওয়া, বিশেষ করে বাচ্চার, বা বাচ্চা খুব ফ্যাকাশে আর দুর্বল হয়ে পড়লে
-- হঠাৎ মুখ, হাত বা পা দুর্বল হয়ে যাওয়া, কথা জড়িয়ে যাওয়া, বা খিঁচুনি
+- হঠাৎ মুখ, হাত বা পা দুর্বল বা অবশ হয়ে যাওয়া, বা কথা জড়িয়ে যাওয়া, একটু পরে ঠিক হয়ে গেলেও
+- খিঁচুনি
 - পুরুষাঙ্গের উত্থান, যাতে ব্যথা হচ্ছে বা যা থামছে না
 
 # এই প্রশ্নগুলো নিয়ে ডাক্তারবাবুর কাছে যান
@@ -168,8 +169,11 @@
 
 # তথ্যসূত্র
 
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
+
 - NHS: Sickle cell disease | https://www.nhs.uk/conditions/sickle-cell-disease/
 - National Heart, Lung, and Blood Institute: What is sickle cell disease? | https://www.nhlbi.nih.gov/health/sickle-cell-disease
 - National Heart, Lung, and Blood Institute: Sickle cell disease, treatment | https://www.nhlbi.nih.gov/health/sickle-cell-disease/treatment
 - National Heart, Lung, and Blood Institute: Living with sickle cell disease | https://www.nhlbi.nih.gov/health/sickle-cell-disease/living-with
 - American Society of Hematology: 2020 guidelines for sickle cell disease, management of acute and chronic pain | https://doi.org/10.1182/bloodadvances.2020001851
+- NHS: Symptoms of a stroke | https://www.nhs.uk/conditions/stroke/symptoms/

@@ -58,7 +58,7 @@ The van driver puts both bottles on the doctor's table. The doctor finds B6 on e
 - you have chest pain, or you are breathless even at rest, or your heart races and will not settle, or you faint
 - you vomit blood, or your stool is black and sticky or has blood in it
 - a period soaks a pad every hour, hour after hour
-- an arm or leg suddenly turns weak or numb, the face droops or speech is slurred
+- an arm or leg suddenly turns weak or numb, the face droops or speech is slurred, even if it passes
 
 # Take these questions to your doctor
 
@@ -84,6 +84,8 @@ That depends on why you are tired. Iron can run low before hemoglobin falls, so 
 Please keep taking the health centre tablets, and show the doctor any other capsule first. Some supplements contain vitamin A, and too much of it can harm the baby.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: B vitamins and folic acid | https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/
 - NHS: Iron | https://www.nhs.uk/conditions/vitamins-and-minerals/iron/

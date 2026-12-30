@@ -57,7 +57,7 @@ That night, in Raiganj, her husband sees in the kitchen light that her eyes are 
 - bleeding does not stop, or large bruises appear for no reason
 - you vomit blood, or your stool is black like tar, or bloody
 - you take a blood thinner and have had a blow to the head
-- one side of the face, an arm or a leg turns weak, or speech is slurred
+- one side of the face, an arm or a leg suddenly turns weak or numb, or speech is slurred, even if it passes
 - you have chest pain, or you are breathless even at rest, or your heart races and will not settle, or you faint
 
 # Take these questions to your doctor
@@ -88,6 +88,8 @@ Call your doctor today and read out the label. Ask whether to stop the capsule, 
 Many people take them for this. We found no good study showing that they do. The liver and kidneys do that work every day.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NCCIH, NIH: Turmeric | https://www.nccih.nih.gov/health/turmeric
 - Baylor University Medical Center Proceedings (2022): supplements and bleeding | https://pubmed.ncbi.nlm.nih.gov/36304597/

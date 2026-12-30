@@ -56,8 +56,8 @@ The grandmother's grandson takes her to a doctor, who asks what she eats and whi
 
 - chest pain, or breathlessness while sitting or lying still
 - fainting, or a racing heartbeat that will not settle
-- sudden weakness or numbness of the face, an arm or one side of the body, or slurred speech
-- sudden confusion, or sudden trouble walking
+- sudden weakness or numbness of the face, an arm or one side of the body, or slurred speech, even if it passes
+- sudden confusion, or sudden trouble walking, even if it passes
 
 # Take these questions to your doctor
 
@@ -84,6 +84,8 @@ Yes. Low vitamin B12 can cause pins and needles, numbness and unsteadiness, ofte
 It is better to have a blood test first. Your doctor needs to know whether B12 is really low and why, and then decides on the treatment. A tonic can delay finding the real cause.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Iron deficiency anaemia | https://www.nhs.uk/conditions/iron-deficiency-anaemia/
 - NHS: Vitamin B12 or folate deficiency anaemia, symptoms | https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/symptoms/

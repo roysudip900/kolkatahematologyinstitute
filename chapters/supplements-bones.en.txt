@@ -50,7 +50,8 @@ He rings his doctor the same day. His INR is too high. The doctor changes his tr
 
 - you take a blood thinner and bleeding does not stop, you vomit or cough up blood, or your stool or urine is bloody or your stool is black
 - you take a blood thinner and have had a blow to the head, even if you feel well
-- you have a sudden, very bad headache, or an arm or leg turns weak, the face droops or speech is slurred
+- you have a sudden, very bad headache
+- an arm or leg suddenly turns weak or numb, the face droops or speech is slurred, even if it passes
 - a leg or arm becomes swollen, warm and painful
 - you have chest pain or trouble breathing
 - you become confused or very drowsy, or you are very thirsty and keep vomiting, above all if you have myeloma
@@ -79,6 +80,8 @@ Yes. Keep the amount about the same each week, and tell the clinic if your food 
 Many people worry about this. We found no good study showing that a calcium tablet makes healthy blood thick. If you have had a clot, or kidney disease, ask your doctor before you take it.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - Journal of Thrombosis and Haemostasis (2013): vitamin K2 and blood thinners | https://pubmed.ncbi.nlm.nih.gov/23530987/
 - NHS: Warfarin | https://www.nhs.uk/medicines/warfarin/

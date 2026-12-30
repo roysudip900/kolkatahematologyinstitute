@@ -140,7 +140,8 @@ Go at once, and do not drive yourself, if a person with sickle cell disease has:
 - severe pain that does not settle with the home plan, or pain with vomiting
 - chest pain, a cough or difficulty breathing
 - a tummy that suddenly swells, especially in a child, or a child who becomes very pale and weak
-- sudden weakness of the face, an arm or a leg, trouble speaking, or a fit
+- sudden weakness or numbness of the face, an arm or a leg, or trouble speaking, even if it passes
+- a fit
 - an erection that is painful or does not go away
 
 # Take these questions to your doctor
@@ -168,8 +169,11 @@ Yes. A partner can have a blood test to see if they are a carrier, and the team 
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - NHS: Sickle cell disease | https://www.nhs.uk/conditions/sickle-cell-disease/
 - National Heart, Lung, and Blood Institute: What is sickle cell disease? | https://www.nhlbi.nih.gov/health/sickle-cell-disease
 - National Heart, Lung, and Blood Institute: Sickle cell disease, treatment | https://www.nhlbi.nih.gov/health/sickle-cell-disease/treatment
 - National Heart, Lung, and Blood Institute: Living with sickle cell disease | https://www.nhlbi.nih.gov/health/sickle-cell-disease/living-with
 - American Society of Hematology: 2020 guidelines for sickle cell disease, management of acute and chronic pain | https://doi.org/10.1182/bloodadvances.2020001851
+- NHS: Symptoms of a stroke | https://www.nhs.uk/conditions/stroke/symptoms/

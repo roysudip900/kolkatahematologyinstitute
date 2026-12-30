@@ -60,8 +60,8 @@ His doctor gives him B12, keeps his diabetes under control, and reviews whether 
 
 - chest pain, or breathlessness while sitting or lying still
 - fainting, or a racing heartbeat that will not settle
-- sudden confusion, or sudden trouble walking, speaking or seeing
-- sudden weakness or numbness of the face, an arm or one side of the body
+- sudden confusion, or sudden trouble walking, speaking or seeing, even if it passes
+- sudden weakness or numbness of the face, an arm or one side of the body, even if it passes
 
 # Take these questions to your doctor
 
@@ -89,6 +89,8 @@ It could be. People who eat little or no fish, meat, eggs or milk can run short 
 Folic acid is often advised before and in early pregnancy, so ask your doctor. Otherwise, take it only if your doctor advises it after a blood test, because it can hide a B12 shortage.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Vitamin B12 or folate deficiency anaemia | https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/
 - NHS: Vitamin B12 or folate deficiency anaemia, causes | https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/causes/

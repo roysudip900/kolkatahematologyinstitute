@@ -68,14 +68,14 @@ The conductor's daughter finds the old report in the drawer, sees the new one, a
 
 # Go to a hospital now if
 
-- there is sudden confusion or slurred speech, even without a fever
+- there is sudden confusion or slurred speech, even without a fever, and even if it passes
 - a high fever comes with hard shivering
 - breathing is difficult or very fast
 - the skin, lips or tongue look blue, grey, pale or blotchy
 - no urine is passed all day, or very little
 - bleeding does not stop
 - bruises or bleeding come with a fever or great tiredness
-- the face droops, an arm goes weak, or sight is suddenly blurred or lost
+- the face droops, an arm goes weak, or sight is suddenly blurred or lost, even if it passes
 
 # Take these questions to your doctor
 
