@@ -4072,12 +4072,12 @@ const TRY = {
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['clock', 'লিউকেমিয়া মানেই সঙ্গে সঙ্গে চিকিৎসা', 'সত্যি?', 'সিএলএল সাধারণত খুব ধীরে বাড়ে। অনেকের প্রথমে নিয়মিত চেকআপ হয়, দরকার হলে চিকিৎসা।'],
             ['eye', 'চিকিৎসা হচ্ছে না, মানে ডাক্তার হাল ছেড়ে দিয়েছেন', 'সত্যি?', 'নজরে রেখে অপেক্ষা একটা পরিকল্পনা। নিয়মিত পরীক্ষা হয়, আর দরকার বোঝা গেলেই চিকিৎসা শুরু হয়।'],
-            ['therm', 'সিএলএল-এ বারবার জ্বর এমনিই হয়, ডাক্তারকে বলার কিছু নেই', 'সত্যি?', 'সিএলএল-এ সংক্রমণ বেশি হয়। জ্বর হলে হেমাটোলজিস্টকে জানান, খুব জ্বর বা কাঁপুনি হলে এখনই হাসপাতালে যান।']],
+            ['therm', 'সিএলএল-এ বারবার জ্বর এমনিই হয়, ডাক্তারকে বলার কিছু নেই', 'সত্যি?', 'সিএলএল-এ সংক্রমণ বেশি হয়। জ্বর হলেই হেমাটোলজিস্টকে জানান। চিকিৎসা চলার সময় যেকোনো জ্বরে, আর অন্য সময় খুব জ্বর বা কাঁপুনিতে এখনই হাসপাতালে যান।']],
           cap: 'নতুন কোনো লক্ষণ হলে পরের চেকআপের জন্য বসে থাকবেন না।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['clock', 'Leukaemia always needs treatment at once', 'True?', 'CLL usually grows very slowly. Many people first have regular check-ups, and treatment when needed.'],
             ['eye', 'No treatment means the doctor has given up', 'True?', 'Watch and wait is a plan. Regular tests are done, and treatment starts as soon as it is needed.'],
-            ['therm', 'Fevers just happen with CLL, no need to tell the doctor', 'True?', 'Infections are more common with CLL. Tell the hematologist about a fever, and go to a hospital now for a high fever or shivering.']],
+            ['therm', 'Fevers just happen with CLL, no need to tell the doctor', 'True?', 'Infections are more common with CLL. Tell the hematologist about any fever. During treatment any fever needs a hospital now, and so does a high fever or shivering at any time.']],
           cap: 'New signs do not need to wait for the next check-up.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
@@ -4953,10 +4953,10 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [["form", "মায়েলোমা ধরা পড়া মানে ডাক্তারের কাছে সব চেপে রাখা", "সত্যি?", "দলকে বলুন আপনি কেমন বোধ করছেন, শারীরিক আর মনের কথাও। তারা পার্শ্বপ্রতিক্রিয়া সামলাতে সাহায্য করে।"], ["boy", "ফিরে এলে আর কিছু করার থাকে না", "সত্যি?", "মায়েলোমা ফিরে আসতে পারে, আর সাধারণত আবার চিকিৎসা দেওয়া যায়। চেক-আপ ওই বদল ধরতে সাহায্য করে।"], ["kin", "ভয় পেলে একা সামলাতে হয়", "সত্যি?", "ভয় স্বাভাবিক। দল, পরিবার আর টেলি-মানস (14416) সাহায্য করতে পারে।"]],
-          cap: "জ্বর আর কাঁপুনি, হঠাৎ গুলিয়ে যাওয়া, বা পায়ে সাড় চলে গেলে এখনই হাসপাতালে যান।" }
+          cap: "চিকিৎসা চলার সময় যেকোনো জ্বর, অন্য সময় কাঁপুনি দিয়ে খুব জ্বর, হঠাৎ গুলিয়ে যাওয়া, বা পায়ে সাড় চলে গেলে এখনই হাসপাতালে যান। পুরো তালিকা নিচে আছে।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [["form", "With myeloma you should hide how you feel from the team", "True?", "Tell the team how you feel, in body and in mind. They help you manage side effects."], ["boy", "If it comes back, nothing more can be done", "True?", "Myeloma can come back, and treatment can usually be offered again. Check-ups help catch a change."], ["kin", "Being afraid means you must cope alone", "True?", "Fear is normal. Your team, your family and Tele-MANAS (14416) can help."]],
-          cap: "Fever with shivering, sudden confusion, or sudden loss of feeling in the legs needs a hospital now." };
+          cap: "Any fever during treatment, a high fever with shivering at any time, sudden confusion, or sudden loss of feeling in the legs needs a hospital now. See the full list below." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +

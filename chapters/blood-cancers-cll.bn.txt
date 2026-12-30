@@ -60,7 +60,7 @@
 
 # এগুলো হলে এখনই হাসপাতালে যান
 
-- খুব জ্বর বা কাঁপুনি
+- চিকিৎসা চলার সময় যেকোনো জ্বর, বা অন্য সময় খুব জ্বর বা কাঁপুনি
 - রক্তপাত যা থামছে না, বা ছোট ছোট কালশিটের মতো র‍্যাশ যা গ্লাস চেপে ধরলেও মিলিয়ে যায় না
 - খুব ফ্যাকাশে, বা বসে থেকেও হাঁফ ধরা
 - গ্রন্থি ফোলা, সঙ্গে শ্বাস নিতে বা গিলতে কষ্ট
@@ -91,6 +91,8 @@
 না। অ্যাকিউট লিউকেমিয়া সাধারণত তাড়াতাড়ি বাড়ে, আর সঙ্গে সঙ্গে চিকিৎসা লাগে। সিএলএল সাধারণত খুব ধীরে বাড়ে।
 
 # তথ্যসূত্র
+
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
 
 - NHS: What is chronic lymphocytic leukaemia? | https://www.nhs.uk/conditions/chronic-lymphocytic-leukaemia/what-is-chronic-lymphocytic-leukaemia/
 - NHS: Symptoms of chronic lymphocytic leukaemia | https://www.nhs.uk/conditions/chronic-lymphocytic-leukaemia/symptoms/

@@ -42,7 +42,7 @@ The man's son takes him to a hospital instead of waiting. The blood tests are do
 - passing very little urine
 - sudden numbness or weakness in the legs, being unable to walk or stand, or losing control of urine or stools
 - difficulty breathing
-- a high fever with shivering, in anyone with myeloma
+- in anyone with myeloma, any fever during treatment, or a high fever with shivering at any time
 
 # Take these questions to your doctor
 
@@ -67,6 +67,8 @@ Yes. The protein the myeloma cells make can build up and harm the kidneys, and h
 Sudden confusion is not something to put down to age. It can come from many causes, and high calcium is one of them. It needs a hospital now.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - National Cancer Institute: Plasma cell neoplasms (including multiple myeloma) treatment (patient version) | https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq
 - NHS: What is myeloma? | https://www.nhs.uk/conditions/myeloma/what-is-myeloma/

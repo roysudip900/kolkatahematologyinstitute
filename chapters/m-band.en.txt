@@ -62,7 +62,7 @@ The woman in Kalna has anaemia, and a scan shows damage in the bones of her back
 - you are suddenly confused or very drowsy
 - you have trouble breathing or chest pain
 - a sudden, severe pain starts in your back or another bone
-- you have been told you have myeloma, and you have a high fever with shivering
+- you have been told you have myeloma, and you have any fever during treatment, or a high fever with shivering at any time
 
 Do not drive yourself. Take the report with you and say that it shows an M band.
 
@@ -93,6 +93,8 @@ No treatment has been proven to remove MGUS or to stop it from changing. Myeloma
 People without any signs are not usually tested. If someone in your family has had myeloma, tell the hematologist and ask.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - National Cancer Institute: Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ), patient version | https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq
 - Liu Y, Parks AL: Diagnosis and management of monoclonal gammopathy of undetermined significance, a review (JAMA Internal Medicine, 2025) | https://pmc.ncbi.nlm.nih.gov/articles/PMC11975479/

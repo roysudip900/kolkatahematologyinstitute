@@ -60,7 +60,7 @@ The widow's tests show CLL that needs treatment. Her hematologist starts targete
 
 # Go to a hospital now if
 
-- a high fever or shivering
+- any fever during treatment, or a high fever or shivering at any time
 - bleeding that does not stop, or a rash like small bruises that does not fade under a glass
 - very pale, or breathless at rest
 - swollen glands with difficulty breathing or swallowing
@@ -91,6 +91,8 @@ CLL usually grows very slowly, and many people have no signs for a long time. Th
 No. Acute leukaemia usually develops quickly and needs treatment straight away. CLL usually grows very slowly.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: What is chronic lymphocytic leukaemia? | https://www.nhs.uk/conditions/chronic-lymphocytic-leukaemia/what-is-chronic-lymphocytic-leukaemia/
 - NHS: Symptoms of chronic lymphocytic leukaemia | https://www.nhs.uk/conditions/chronic-lymphocytic-leukaemia/symptoms/

@@ -62,7 +62,7 @@
 - হঠাৎ সব গুলিয়ে গেলে, বা খুব ঝিমিয়ে পড়লে
 - শ্বাসকষ্ট বা বুকে ব্যথা হলে
 - পিঠে বা অন্য কোনো হাড়ে হঠাৎ খুব জোরে ব্যথা শুরু হলে
-- আপনার মায়েলোমা আছে বলা হয়েছে, আর কাঁপুনি দিয়ে খুব জ্বর এলে
+- আপনার মায়েলোমা আছে বলা হয়েছে, আর চিকিৎসা চলার সময় যেকোনো জ্বর, বা অন্য সময় কাঁপুনি দিয়ে খুব জ্বর এলে
 
 নিজে গাড়ি চালিয়ে যাবেন না। রিপোর্টটা সঙ্গে নিন, আর বলুন যে তাতে M band আছে।
 
@@ -93,6 +93,8 @@
 কোনো লক্ষণ না থাকলে সাধারণত এই পরীক্ষা করানো হয় না। বাড়ির কারও মায়েলোমা হয়ে থাকলে হেমাটোলজিস্টকে জানান, আর জিজ্ঞেস করে নিন।
 
 # তথ্যসূত্র
+
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
 
 - National Cancer Institute: Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ), patient version | https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq
 - Liu Y, Parks AL: Diagnosis and management of monoclonal gammopathy of undetermined significance, a review (JAMA Internal Medicine, 2025) | https://pmc.ncbi.nlm.nih.gov/articles/PMC11975479/

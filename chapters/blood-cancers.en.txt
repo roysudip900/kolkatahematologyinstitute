@@ -69,7 +69,7 @@ The clerk's blood test leads to more tests, and he is found to have myeloma. It 
 
 - bleeding that does not stop, or a child who is very pale, drowsy or breathless
 - bruises or bleeding for no reason, such as from the gums or nose, together with a fever or great tiredness
-- a high fever with shivering in anyone being treated for a blood cancer
+- in anyone with a blood cancer, any fever during treatment, or a high fever with shivering at any time
 - sudden numbness or weakness in the legs, being unable to walk or stand, or losing control of urine or stools
 - sudden confusion
 - a face, neck or arms that suddenly swell and turn red, or swollen veins in the neck or chest
@@ -100,6 +100,8 @@ Usually not. Many common, often minor, things change the blood count. The doctor
 A blood count is the first step and often shows that something is wrong. Confirming the type usually needs more tests, such as a bone marrow test or a lump biopsy.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - National Cancer Institute: Leukemia | https://www.cancer.gov/types/leukemia
 - National Cancer Institute: Cancer in children and adolescents | https://www.cancer.gov/types/childhood-cancers/child-adolescent-cancers-fact-sheet
