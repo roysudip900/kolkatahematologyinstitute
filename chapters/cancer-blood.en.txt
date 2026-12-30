@@ -60,7 +60,8 @@ His daughter does not wait for the morning. She takes him to the hospital that e
 # Go to a hospital now if
 
 - There is a fever during treatment, or feeling hot, cold, sweaty or shivery.
-- One leg or arm is painful, swollen or warm.
+- One leg is painful, swollen or warm.
+- One arm is painful and swollen.
 - Breathlessness comes on suddenly, there is sharp chest pain, or someone coughs up blood.
 - Bleeding does not stop after a few minutes, stools are black, or urine is red.
 - Someone faints or is too dizzy to stand.

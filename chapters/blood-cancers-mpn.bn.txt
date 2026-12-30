@@ -65,10 +65,13 @@
 
 # এগুলো হলে এখনই হাসপাতালে যান
 
-- এক পায়ে বা এক হাতে ব্যথা, ফোলা, লাল ভাব বা গরম ভাব
+- এক পায়ে ব্যথা, ফোলা, লাল ভাব বা গরম ভাব
+- একটা হাত ফুলে ব্যথা হওয়া
 - হঠাৎ হাঁফ ধরা, বুকে ব্যথা, বা কাশির সঙ্গে রক্ত
-- মুখ বেঁকে যাওয়া, হাত বা পা দুর্বল হয়ে যাওয়া, বা কথা জড়িয়ে যাওয়া, যা স্ট্রোক হতে পারে
-- রক্তপাত যা থামছে না
+- স্ট্রোকের লক্ষণ: মুখ একদিকে বেঁকে যাওয়া, হঠাৎ এক হাত বা পা অবশ হয়ে যাওয়া বা তাতে জোর না পাওয়া, বা কথা জড়িয়ে যাওয়া, একটু পরে ঠিক হয়ে গেলেও
+- হঠাৎ মাথা গুলিয়ে যাওয়া, বা হঠাৎ চোখে ঝাপসা দেখা বা দেখতে না পাওয়া, একটু পরে ঠিক হয়ে গেলেও
+- খুব মাথাব্যথা বা খিঁচুনি
+- রক্ত পড়া থামছে না, বমিতে রক্ত, বা পায়খানা আলকাতরার মতো কালো বা রক্তমাখা
 
 # এই প্রশ্নগুলো নিয়ে ডাক্তারবাবুর কাছে যান
 
@@ -97,8 +100,11 @@
 
 # তথ্যসূত্র
 
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
+
 - NHS: Erythrocytosis (polycythaemia) | https://www.nhs.uk/conditions/erythrocytosis/
 - National Cancer Institute: Chronic myeloproliferative neoplasms treatment | https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq
 - National Cancer Institute: Drugs approved for myeloproliferative neoplasms or myelodysplastic syndromes | https://www.cancer.gov/about-cancer/treatment/drugs/myeloproliferative-neoplasms
 - NHS: Complications of a stem cell or bone marrow transplant | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/complications/
 - NHS: DVT (deep vein thrombosis) | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
+- NHS: Symptoms of a stroke | https://www.nhs.uk/conditions/stroke/symptoms/
