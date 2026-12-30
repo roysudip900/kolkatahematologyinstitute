@@ -3377,11 +3377,11 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [["form", "ওয়াচ অ্যান্ড ওয়েট মানে কিছুই করা হচ্ছে না", "সত্যি?", "এটা দলের পরিকল্পনা। নিয়মিত পরীক্ষা চলে, আর কখন চিকিৎসা শুরু হবে তা আপনার ডাক্তার ঠিক করেন।"], ["boy", "চিকিৎসা শেষ হলে আর চেক-আপ লাগে না", "সত্যি?", "NCI বলে, লেট এফেক্ট দেখতে নিয়মিত ফলো-আপ জরুরি। তারিখগুলো রাখুন।"], ["kin", "মন খারাপ হলে একা সামলাতে হয়", "সত্যি?", "দল, পরিবার আর টেলি-মানস (14416) সাহায্য করতে পারে। কয়েক সপ্তাহ থাকলে ডাক্তারকে বলুন।"]],
-          cap: "কাঁপুনি দিয়ে জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা গ্রন্থি দ্রুত বাড়লে এখনই হাসপাতালে যান।" }
+          c: [["form", "ওয়াচ অ্যান্ড ওয়েট মানে কিছুই করা হচ্ছে না", "সত্যি?", "এটা দলের পরিকল্পনা। নিয়মিত পরীক্ষা চলে, আর কখন চিকিৎসা শুরু হবে তা আপনার ডাক্তার ঠিক করেন।"], ["boy", "চিকিৎসা শেষ হলে আর চেক-আপ লাগে না", "সত্যি?", "চেক-আপে দেখা হয় লিম্ফোমা ফিরল কি না, আর দেরিতে কোনো পার্শ্বপ্রতিক্রিয়া দেখা দিল কি না। চেক-আপের তারিখ রাখুন।"], ["kin", "মন খারাপ হলে একা সামলাতে হয়", "সত্যি?", "দল, পরিবার আর টেলি-মানস (14416) সাহায্য করতে পারে। কয়েক সপ্তাহ থাকলে ডাক্তারকে বলুন।"]],
+          cap: "চিকিৎসার সময় যেকোনো জ্বর, অন্য সময় কাঁপুনি দিয়ে খুব জ্বর, শ্বাস নিতে বা গিলতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা গ্রন্থি দ্রুত বাড়লে এখনই হাসপাতালে যান। পুরো তালিকা নিচে আছে।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [["form", "Watch and wait means nothing is being done", "True?", "It is the team's plan. You have regular tests, and your doctor decides when treatment starts."], ["boy", "Once treatment ends, check-ups are not needed", "True?", "NCI says regular follow-up matters, to look for late effects. Keep your dates."], ["kin", "Feeling low means you must cope alone", "True?", "Your team, your family and Tele-MANAS (14416) can help. If it lasts for weeks, tell your doctor."]],
-          cap: "A fever with shivering, trouble breathing, sudden swelling of the face or neck, or a gland that grows fast needs a hospital now." };
+          c: [["form", "Watch and wait means nothing is being done", "True?", "It is the team's plan. You have regular tests, and your doctor decides when treatment starts."], ["boy", "Once treatment ends, check-ups are not needed", "True?", "Check-ups look for lymphoma coming back, and for side effects that show up later. Keep your check-up dates."], ["kin", "Feeling low means you must cope alone", "True?", "Your team, your family and Tele-MANAS (14416) can help. If it lasts for weeks, tell your doctor."]],
+          cap: "Any fever during treatment, a high fever with shivering at any time, trouble breathing or swallowing, sudden swelling of the face or neck, or a gland that grows fast needs a hospital now. See the full list below." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4991,10 +4991,10 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [["boy", "হজকিন লিম্ফোমার কোনো চিকিৎসা নেই", "সত্যি?", "NHS বলে, বেশির ভাগ মানুষের চিকিৎসায় তা পুরোপুরি সেরে যায়। ফিরে আসতে পারে, আর এলে আবার চিকিৎসা হয়।"], ["form", "ব্যথা না থাকলে ফোলাটা ক্ষতিকর নয়", "সত্যি?", "ব্যথাহীন ফোলাই হজকিন লিম্ফোমার সবচেয়ে সাধারণ লক্ষণ। বায়োপসিতেই নিশ্চিত হয়।"], ["kin", "চিকিৎসা মানেই আর সন্তান হবে না", "সত্যি?", "কিছু চিকিৎসা সন্তান নেওয়ার ক্ষমতায় প্রভাব ফেলতে পারে। চিকিৎসা শুরুর আগে দলকে বলুন।"]],
-          cap: "শ্বাস নিতে বা গিলতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা চিকিৎসার সময় কাঁপুনি দিয়ে জ্বর হলে এখনই হাসপাতালে যান।" }
+          cap: "শ্বাস নিতে বা গিলতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, চিকিৎসার সময় যেকোনো জ্বর, বা অন্য সময় কাঁপুনি দিয়ে খুব জ্বর হলে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [["boy", "Hodgkin lymphoma cannot be treated", "True?", "The NHS says that for most people treatment gets rid of it completely. It can come back, and then it is treated again."], ["form", "A lump that does not hurt is harmless", "True?", "A painless lump is the most common sign of Hodgkin lymphoma. A biopsy is what confirms it."], ["kin", "Treatment means no children later", "True?", "Some treatment can affect the ability to have children. Tell the team before treatment starts."]],
-          cap: "Trouble breathing or swallowing, sudden swelling of the face or neck, or a fever with shivering during treatment needs a hospital now." };
+          cap: "Trouble breathing or swallowing, sudden swelling of the face or neck, any fever during treatment, or a high fever with shivering at any time needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5010,10 +5010,10 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [["form", "হাই গ্রেড লিম্ফোমায় কয়েক সপ্তাহ অপেক্ষা করা যায়", "সত্যি?", "NHS বলে, হাই গ্রেড নন-হজকিন লিম্ফোমায় সঙ্গে সঙ্গে চিকিৎসা লাগে।"], ["boy", "DLBCL-এর চিকিৎসা নেই", "সত্যি?", "NHS বলে, চিকিৎসায় প্রায়ই তা পুরোপুরি সেরে যায়, যদিও কখনো আরও চিকিৎসা লাগে।"], ["kin", "ফিরে এলে আর কিছু করার নেই", "সত্যি?", "NCI-তে CAR টি-সেল থেরাপি, অন্য অ্যান্টিবডি ওষুধ আর ট্রান্সপ্লান্টের নাম আছে। কোনটা আপনার জন্য, হেমাটোলজিস্ট বলবেন।"]],
-          cap: "কাঁপুনি দিয়ে জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা CAR টি-সেল থেরাপির পর মাথাব্যথা আর মাথা গুলিয়ে গেলে এখনই হাসপাতালে যান।" }
+          cap: "চিকিৎসার সময় যেকোনো জ্বর, অন্য সময় কাঁপুনি দিয়ে খুব জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা CAR টি-সেল থেরাপির পর মাথাব্যথা আর মাথা গুলিয়ে গেলে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [["form", "A fast-growing lymphoma can wait a few weeks", "True?", "The NHS says fast-growing non-Hodgkin lymphoma needs to be treated straight away."], ["boy", "DLBCL cannot be treated", "True?", "The NHS says treatment can often get rid of it completely, though sometimes more treatment is needed."], ["kin", "If it comes back, nothing more can be done", "True?", "NCI lists CAR T-cell therapy, other antibody medicines and transplant. Your hematologist explains which may suit you."]],
-          cap: "A fever with shivering, trouble breathing, sudden swelling of the face or neck, or a bad headache and confusion after CAR T-cell therapy needs a hospital now." };
+          cap: "Any fever during treatment, a high fever with shivering at any time, trouble breathing, sudden swelling of the face or neck, or a bad headache and confusion after CAR T-cell therapy needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5029,10 +5029,10 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [["form", "ওয়াচ অ্যান্ড ওয়েট মানে ডাক্তার অবহেলা করছেন", "সত্যি?", "NHS বলে, নিয়মিত পরীক্ষা চলে, আর পরীক্ষায় দরকার দেখা দিলে চিকিৎসা শুরু হয়। এটা দলের পরিকল্পনা।"], ["boy", "লো গ্রেড লিম্ফোমা কখনো বদলায় না", "সত্যি?", "NCI বলে, কখনো ফলিকুলার লিম্ফোমা হাই গ্রেড ধরনে বদলে যেতে পারে। গ্রন্থি তাড়াতাড়ি বাড়লে এখনই হাসপাতালে যান।"], ["kin", "চিকিৎসায় এটা চিরতরে সেরে যায়", "সত্যি?", "NHS বলে, চিকিৎসায় তা পুরোপুরি সারে না, কিন্তু অনেক বছর নিয়ন্ত্রণে রাখা যায়।"]],
-          cap: "কাঁপুনি দিয়ে জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা গ্রন্থি দ্রুত বাড়লে এখনই হাসপাতালে যান।" }
+          cap: "চিকিৎসার সময় যেকোনো জ্বর, অন্য সময় কাঁপুনি দিয়ে খুব জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা গ্রন্থি দ্রুত বাড়লে এখনই হাসপাতালে যান।" }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [["form", "Watch and wait means the doctor is ignoring it", "True?", "The NHS says you have regular tests, and treatment starts when tests show you need it. It is the team's plan."], ["boy", "Slow-growing lymphoma never changes", "True?", "NCI says follicular lymphoma can sometimes become a faster-growing type. If a gland grows quickly, go to a hospital now."], ["kin", "Treatment clears it for good", "True?", "The NHS says treatment does not get rid of it, but can keep it under control for many years."]],
-          cap: "A fever with shivering, trouble breathing, sudden swelling of the face or neck, or a gland that grows fast needs a hospital now." };
+          cap: "Any fever during treatment, a high fever with shivering at any time, trouble breathing, sudden swelling of the face or neck, or a gland that grows fast needs a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
