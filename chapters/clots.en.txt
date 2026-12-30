@@ -1,4 +1,4 @@
-> A blood clot in a deep vein, usually in the leg, is called a DVT, and if a piece travels to the lungs it becomes a pulmonary embolism, which can be life-threatening. Both are treated with blood-thinning medicines that help stop the clot growing, so a swollen painful leg, sudden breathlessness or chest pain needs a hospital now, and a blood thinner should never be stopped without the doctor.
+> A blood clot in a deep vein, usually in the leg, is called a DVT, and if a piece travels to the lungs it becomes a pulmonary embolism, which can be life-threatening. Both are treated with blood-thinning medicines that help stop the clot growing, so a swollen painful leg or arm, sudden breathlessness or chest pain needs a hospital now, and a blood thinner should never be stopped without the doctor.
 
 She thought the swelling came from standing in the kitchen.
 
@@ -39,6 +39,8 @@ In the leg (DVT):
 - swelling in one leg
 - red, blue or darker skin over the painful area
 - swollen veins
+
+The same signs can come in an arm, if that is where the clot is.
 
 In the lungs (PE):
 
@@ -107,7 +109,7 @@ Go at once, and do not drive yourself, if you have:
 - chest pain or upper back pain
 - coughing up blood
 - a very fast heartbeat, or fainting
-- pain and swelling in one leg
+- pain and swelling in one leg or arm
 
 If you take a blood thinner, also go at once for:
 
