@@ -58,6 +58,18 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><rect x=\"13\" y=\"15\" width=\"26\" height=\"22\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M18 24h16M18 30h10\" stroke=\"#D8323F\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>"
  },
  {
+  "id": "anaemia-iron-drip",
+  "related": ["anaemia-iron", "pregnancy-blood", "heavy-periods"],
+  "parent": "anaemia",
+  "bn": "অ্যানিমিয়া: স্যালাইনের মতো শিরায় আয়রন",
+  "en": "Anaemia: iron through a drip",
+  "desc_bn": "আয়রন ট্যাবলেট সহ্য হচ্ছে না? শিরায় আয়রন কাদের লাগে, কখন নয়, ড্রিপ চলার সময় কী খেয়াল রাখবেন, আর গর্ভাবস্থার কথা।",
+  "desc_en": "Iron tablets not suiting you? Who needs iron through a drip, when it should wait, what to watch for during and after it, and what is known in pregnancy.",
+  "card_bn": "আয়রন ট্যাবলেটে বমি হচ্ছে? ডাক্তার শিরায় আয়রন লিখেছেন, ভয় করছে?",
+  "card_en": "Iron tablets make you vomit? Told to have an iron drip, and nervous?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><rect x=\"17\" y=\"9\" width=\"18\" height=\"21\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M18 17h16v8a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4z\" fill=\"#A8642F\"/><path d=\"M26 30v5c0 5 8 3 8 9\" fill=\"none\" stroke=\"#126158\" stroke-width=\"2.200\" stroke-linecap=\"round\"/>"
+ },
+ {
   "id": "anaemia-school-test",
   "parent": "anaemia",
   "bn": "অ্যানিমিয়া: স্কুল আর অঙ্গনওয়াড়ির রক্ত পরীক্ষা",
@@ -70,6 +82,7 @@
  },
  {
   "id": "anaemia-b12",
+  "related": ["pancytopenia"],
   "parent": "anaemia",
   "bn": "অ্যানিমিয়া: ভিটামিন বি১২ ও ফোলেট",
   "en": "Anaemia: vitamin B12 and folate",
@@ -92,6 +105,7 @@
  },
  {
   "id": "anaemia-aplastic",
+  "related": ["pancytopenia"],
   "parent": "anaemia",
   "bn": "অ্যানিমিয়া: অ্যাপ্লাস্টিক অ্যানিমিয়া",
   "en": "Anaemia: aplastic anaemia",
@@ -235,6 +249,18 @@
   "card_bn": "জ্বরের পরে গায়ে লাল ফুটকি, কালশিটে? বারবার প্লেটলেট কম আসছে? সন্তান নেওয়ার কথা ভাবছেন?",
   "card_en": "Spots and bruises after a fever? Platelets low again and again? Hoping for a baby?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><circle cx=\"18\" cy=\"20\" r=\"4\" fill=\"#7A5AD1\"/><circle cx=\"33\" cy=\"17\" r=\"3\" fill=\"#7A5AD1\"/><circle cx=\"30\" cy=\"33\" r=\"4.5\" fill=\"#7A5AD1\"/><circle cx=\"17\" cy=\"35\" r=\"2.5\" fill=\"#7A5AD1\"/>"
+ },
+ {
+  "id": "low-platelets-ttp",
+  "related": ["low-platelets-itp", "blood-smear", "coombs-test"],
+  "parent": "low-platelets",
+  "bn": "প্লেটলেট কম: টিটিপি",
+  "en": "Low platelets: TTP",
+  "desc_bn": "প্লেটলেট কম, সঙ্গে মাথা গুলিয়ে যাচ্ছে বা চোখ হলুদ? টিটিপি কী, কেন দেরি করা যায় না, প্লাজমা এক্সচেঞ্জ কী, আর সেরে ওঠার পরে কী পরীক্ষা লাগে।",
+  "desc_en": "Low platelets with confusion or yellow eyes? What TTP is, why it cannot wait, what plasma exchange does, and which test to keep doing after recovery.",
+  "card_bn": "প্লেটলেট কম, গায়ে ফুটকি, আর কথাবার্তা গুলিয়ে যাচ্ছে?",
+  "card_en": "Low platelets, red dots, and suddenly mixing up words?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><path d=\"M8 36h36\" stroke=\"#D8323F\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M20 35c-5-8 5-12 0-22M31 35c5-8-5-12 0-22\" fill=\"none\" stroke=\"#8A5A12\" stroke-width=\"2.400\" stroke-linecap=\"round\"/><circle cx=\"19\" cy=\"27\" r=\"3.600\" fill=\"#7A5AD1\"/><circle cx=\"21\" cy=\"17\" r=\"3.600\" fill=\"#7A5AD1\"/><circle cx=\"32\" cy=\"26\" r=\"3.600\" fill=\"#7A5AD1\"/><circle cx=\"30\" cy=\"16\" r=\"3.600\" fill=\"#7A5AD1\"/>"
  },
  {
   "id": "high-platelets",
@@ -832,6 +858,18 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FBE4E6\"/><path d=\"M8 18h36M8 36h36\" stroke=\"#D8323F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"29\" r=\"4.500\" fill=\"#7A5AD1\"/><circle cx=\"28\" cy=\"30\" r=\"4.500\" fill=\"#7A5AD1\"/><circle cx=\"24\" cy=\"23.500\" r=\"4.500\" fill=\"#7A5AD1\"/><path d=\"M36 31v-4M36 27l-4-4M36 27l4-4\" fill=\"none\" stroke=\"#C77800\" stroke-width=\"2.600\" stroke-linecap=\"round\"/>"
  },
  {
+  "id": "clots-blood-thinners",
+  "related": ["clots-antiphospholipid", "coagulation-pt-aptt"],
+  "parent": "clots",
+  "bn": "রক্ত জমাট বাঁধা: রক্ত পাতলা করার ওষুধ নিয়ে রোজকার জীবন",
+  "en": "Blood clots: living with a blood thinner",
+  "desc_bn": "রক্ত পাতলা করার ওষুধ খেতে ভুলে গেলে কী করবেন? শাক, ব্যথার ওষুধ, দাঁত তোলা, আইএনআর আর বাচ্চা নেওয়ার কথা, সহজ ভাষায়।",
+  "desc_en": "Missed a blood thinner tablet? A tooth to be removed? Greens, painkillers, the INR test, the dentist and planning a baby, in plain words.",
+  "card_bn": "ট্যাবলেট খেতে ভুলে গেছেন? দাঁত তুলতে হবে? শাক খাওয়া কি বারণ?",
+  "card_en": "Forgot a tablet? A tooth has to come out? Are greens really forbidden?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E3EEF9\"/><rect x=\"11\" y=\"14\" width=\"20\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"17\" cy=\"21\" r=\"2.5\" fill=\"#D7263D\"/><circle cx=\"25\" cy=\"21\" r=\"2.5\" fill=\"#D7263D\"/><circle cx=\"17\" cy=\"30\" r=\"2.5\" fill=\"#D7263D\"/><circle cx=\"25\" cy=\"30\" r=\"2.5\" fill=\"none\" stroke=\"#2D6E8E\" stroke-width=\"1.5\"/><circle cx=\"36\" cy=\"33\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#C77800\" stroke-width=\"2\"/><path d=\"M36 28.500v5l3 2\" fill=\"none\" stroke=\"#C77800\" stroke-width=\"2\" stroke-linecap=\"round\"/>"
+ },
+ {
   "id": "sickle-cell",
   "bn": "সিকল সেল ডিজিজ",
   "en": "Sickle cell disease",
@@ -1017,6 +1055,7 @@
  },
  {
   "id": "low-white-cells",
+  "related": ["pancytopenia"],
   "bn": "শ্বেতকণিকা কম",
   "en": "Low white cell count",
   "desc_bn": "শ্বেতকণিকা কী করে, কম হওয়ার কারণ, লক্ষণ, চিকিৎসা, সংক্রমণের ঝুঁকি কমানো, আর কখন সঙ্গে সঙ্গে হাসপাতালে যাবেন।",
@@ -1024,6 +1063,18 @@
   "card_bn": "রিপোর্টে শ্বেতকণিকা কম? ওষুধ চলার মধ্যে গলা ব্যথা আর জ্বর?",
   "card_en": "A low white cell count on the report? Sore throat and fever while on a medicine?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E3EEF9\"/><circle cx=\"20\" cy=\"24\" r=\"7\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"24\" r=\"2.5\" fill=\"#2D6E8E\"/><circle cx=\"34\" cy=\"30\" r=\"3.5\" fill=\"#E0A23B\"/><path d=\"M29 30h10M34 25v10\" stroke=\"#E0A23B\" stroke-width=\"1.5\"/>",
+  "group": "white"
+ },
+ {
+  "id": "pancytopenia",
+  "related": ["anaemia-b12", "anaemia-aplastic", "marrow"],
+  "bn": "রক্তের তিন কণিকাই কম (প্যানসাইটোপেনিয়া)",
+  "en": "All three counts low (pancytopenia)",
+  "desc_bn": "রিপোর্টে হিমোগ্লোবিন, শ্বেতকণিকা, প্লেটলেট তিনটেই কম? কী কী কারণে হয়, কোন পরীক্ষায় ধরা পড়ে, আর কখন সঙ্গে সঙ্গে হাসপাতাল।",
+  "desc_en": "Haemoglobin, white cells and platelets all low on one report? The common causes in India, the tests that find them, and when to go to a hospital at once.",
+  "card_bn": "রিপোর্টে তিনটেই কম? ফোনে খুঁজে ক্যান্সার দেখাচ্ছে?",
+  "card_en": "Three L's on one report? Did the phone say cancer?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E3EEF9\"/><circle cx=\"15\" cy=\"20\" r=\"6\" fill=\"#D8323F\"/><circle cx=\"15\" cy=\"20\" r=\"2.6\" fill=\"#F08A93\"/><circle cx=\"27\" cy=\"20\" r=\"5.500\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"20\" r=\"2\" fill=\"#2D6E8E\"/><ellipse cx=\"38\" cy=\"20\" rx=\"4.500\" ry=\"3.200\" fill=\"#7A5AD1\"/><path d=\"M15 30v9M11.500 35.500l3.500 3.500 3.500-3.500M27 30v9M23.500 35.500l3.500 3.500 3.500-3.500M38 30v9M34.500 35.500l3.500 3.500 3.500-3.500\" fill=\"none\" stroke=\"#0B3F3D\" stroke-width=\"2.200\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
   "group": "white"
  },
  {

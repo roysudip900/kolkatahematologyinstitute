@@ -1,0 +1,122 @@
+> TTP is a rare emergency in which tiny clots form in the smallest blood vessels and use up the platelets. Low platelets together with confusion, a bad headache, weakness on one side or yellow eyes need a hospital now. With quick treatment, mainly plasma exchange, most people survive.
+
+She had salted the dal twice that morning, and could not say why.
+
+She is thirty-five and works at a tailor's shop in Behala. For a week she has been very tired, her eyes look yellow, and purple marks have come up on her legs. By the afternoon she is losing common words in the middle of a sentence. Her report shows very low platelets. Everyone at home says it must be dengue, and her brother is phoning friends to find a platelet donor.
+
+In Raiganj, a man of fifty had this same illness two years ago and spent three weeks in a hospital. He feels well now. His next blood test is due, the trip to Kolkata costs him a day's earnings, and he is thinking of leaving it out this time.
+
+Her brother wants to know where to get platelets. He wants to know whether a man who feels well needs a test.
+
+# What goes wrong
+
+TTP is short for thrombotic thrombocytopenic purpura, which means small clots, low platelets and purple marks on the skin.
+
+The walls of the blood vessels let out long, sticky strands that catch platelets when there is a cut. A protein called ADAMTS13 trims these strands, like a pair of scissors, so that platelets do not stick where they are not needed. In TTP the scissors are missing or blocked. The strands stay long, platelets stick to them, and tiny clots form in the small vessels of the brain, heart, kidneys and bowel.
+
+The clots use up the platelets, so spots and bruises appear. Red cells tear as they squeeze past the clots, so the person turns pale and the eyes turn yellow.
+
+[figure: ttp-scissors]
+
+# Who gets it
+
+It is rare, only a few people in a million each year. In most, the immune system makes a mistake and attacks the ADAMTS13 protein. This kind is seen mostly in adults, and more often in women. A small number are born with it, when both parents pass on a faulty copy.
+
+Pregnancy, an infection such as HIV, lupus, cancer, and some medicines, for example clopidogrel, quinine or ciclosporin, can raise the risk. Do not stop such a medicine on your own. Tell the doctor that you take it.
+
+# The signs
+
+They often come suddenly, and a person may have only some of them:
+
+- small red dots or purple marks on the skin
+- great tiredness, looking pale, or yellow eyes
+- headache, confusion, trouble finding words, or a fit
+- weakness or numbness on one side
+- pain in the belly, vomiting or diarrhoea
+- fever
+- a racing heart, breathlessness or chest pain
+- blood in the urine, or very little urine
+
+# How doctors recognise it
+
+Many illnesses lower the platelets. What makes a doctor think of TTP is low platelets together with anaemia, and torn red cells under the microscope. Other blood tests show that red cells are breaking, and the Coombs test is usually negative.
+
+The test that settles it measures ADAMTS13. Few laboratories do it, and the result can take days. If TTP is likely, doctors take the sample and begin treatment without waiting for the result.
+
+# What treatment can do
+
+TTP is treated in a hospital, often in intensive care.
+
+- Plasma exchange is the main treatment. A machine draws the blood, removes the plasma, which is the yellow liquid part, and gives back the blood cells with plasma from donors. This takes out the harmful antibodies and brings in fresh ADAMTS13. It is done every day until the platelets are steady.
+- Steroids, and often rituximab, calm the immune system.
+- Caplacizumab stops platelets sticking to the strands. It can cause bleeding. Ask whether it is needed and whether it can be had.
+
+Not every hospital has plasma exchange. If yours does not, ask at once where you should be moved. Plasma through a drip may be given in the meantime.
+
+Platelets from a donor are usually held back in TTP and kept for serious bleeding or an urgent procedure. So if the doctors say no to platelets, they have a reason. Ask them what it is.
+
+Without treatment TTP is usually fatal. In recent studies, more than nine in ten people treated early were alive a month later. It can still be fatal, above all when treatment starts late.
+
+People born with TTP are given plasma, or the missing protein itself where it is available.
+
+# After you are home
+
+TTP can come back, sometimes years later. The ADAMTS13 level often falls first, while you still feel well. That is why the test is repeated at set times. If the level is very low, the doctor can give medicine that makes a return less likely.
+
+Some people notice low mood or poor memory after TTP, or their blood pressure goes up. Tell the doctor about these too.
+
+Tell every doctor, dentist and medicine shop that you have had TTP. If you want a baby, see your hematologist before you start trying, because pregnancy can bring TTP back.
+
+[figure: ttp-ask]
+
+# How the stories go on
+
+The doctor in the emergency room looks at her blood under the microscope and sees torn red cells. She is moved that evening to a hospital with plasma exchange, and it begins the same night. Her brother's friends are told that platelets are not what she needs now. After some days her words come back. She goes home after about three weeks, with tablets and a list of test dates.
+
+The man in Raiganj takes the train. His platelets are normal but his ADAMTS13 has fallen very low. His hematologist gives him rituximab, and the next test is better. He now has the sample taken near home and sent on, which saves him the fare.
+
+# Go to a hospital now if
+
+- there are red dots, purple marks or a report of low platelets, together with a headache, confusion, unusual sleepiness or a fit
+- one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
+- the eyes turn yellow or the urine turns dark, together with bruises or red dots
+- there are bruises or bleeding for no reason, together with a fever or great tiredness
+- there is chest pain, breathlessness or fainting
+- there is severe pain in the belly, or very little urine
+- bleeding does not stop
+- someone with low platelets has any knock to the head, even if they feel well
+
+If you have had TTP before, go now for any one of these, or for new bruises or red dots alone. Say it first: "I have had TTP."
+
+# Take these questions to your doctor
+
+- Could this be TTP? Has someone looked at the blood under a microscope?
+- Has the ADAMTS13 sample been taken before treatment?
+- Is there plasma exchange here, or should we move, and how soon?
+- What brought it on in my case?
+- How often do I need the ADAMTS13 test after I go home?
+- Which medicines should I stay away from?
+
+# Common questions
+
+## Is TTP the same as ITP?
+
+No. In ITP the body destroys its own platelets, and the main danger is bleeding. In TTP the platelets are used up in small clots, and the organs are in danger. The treatments differ, so the doctor has to know which one it is.
+
+## Is TTP a cancer?
+
+No. Cancer is one of the things that can bring it on, so the doctor may look for it.
+
+## Can my children get it from me?
+
+The common kind, where the immune system is at fault, is not passed on like that. The rare kind that a person is born with comes from both parents. A hematologist can tell you which one you have.
+
+# Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
+
+- National Heart, Lung, and Blood Institute: Thrombotic thrombocytopenic purpura (TTP) | https://www.nhlbi.nih.gov/health/thrombotic-thrombocytopenic-purpura
+- Pishko and others 2025: Immune thrombotic thrombocytopenic purpura, a review, JAMA | https://doi.org/10.1001/jama.2025.3807
+- Zheng and others 2025: Update of the ISTH guidelines for TTP, Journal of Thrombosis and Haemostasis | https://doi.org/10.1016/j.jtha.2025.06.002
+- Zheng and others 2020: ISTH guidelines for the diagnosis of TTP, Journal of Thrombosis and Haemostasis | https://doi.org/10.1111/jth.15006
+- Trisolini and others 2024: Immune TTP, diagnosis and treatment, Mediterranean Journal of Hematology and Infectious Diseases | https://doi.org/10.4084/MJHID.2024.060
