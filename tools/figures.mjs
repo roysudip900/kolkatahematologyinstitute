@@ -2731,7 +2731,7 @@ const FIG = {
   'factor-level'(l) {
     const t = l === 'bn'
       ? { c: [['সিভিয়ার', 'প্রায় নেই'], ['মডারেট', 'অল্প একটু'], ['মাইল্ড', 'আর একটু বেশি'], ['সাধারণত', 'যথেষ্ট']],
-          cap: 'হিমোফিলিয়ায় রক্তে একটা ক্লটিং ফ্যাক্টর (হলুদ) কম থাকে। যত কম, রক্ত তত সহজে পড়ে। ছবিটা শুধু বোঝানোর জন্য, মাপ মিলিয়ে আঁকা নয়।' }
+          cap: 'হিমোফিলিয়ায় রক্তে একটা ক্লটিং ফ্যাক্টর (হলুদ) কম থাকে। যত কম, তত সহজে রক্তক্ষরণ হয়। ছবিটা শুধু বোঝানোর জন্য, মাপ মিলিয়ে আঁকা নয়।' }
       : { c: [['Severe', 'hardly any'], ['Moderate', 'a little'], ['Mild', 'some more'], ['Most people', 'enough']],
           cap: 'In haemophilia the blood is short of one clotting factor (yellow). The less there is, the more easily a person bleeds. The drawing only shows the idea and is not to scale.' };
     const fillH = [5, 18, 42, 96];
