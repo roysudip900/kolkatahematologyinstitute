@@ -1,10 +1,10 @@
-> TTP is a rare emergency in which tiny clots form in the smallest blood vessels and use up the platelets. Low platelets together with confusion, a bad headache, weakness on one side or yellow eyes need a hospital now. With quick treatment, mainly plasma exchange, most people survive.
+> TTP is a rare emergency in which tiny clots form in the smallest blood vessels and use up the platelets. Low platelets together with confusion, a bad headache, yellow eyes, or sudden weakness or numbness on one side, even if it passes, need a hospital now. With quick treatment, mainly plasma exchange, most people survive.
 
 She had salted the dal twice that morning, and could not say why.
 
 She is thirty-five and works at a tailor's shop in Behala. For a week she has been very tired, her eyes look yellow, and purple marks have come up on her legs. By the afternoon she is losing common words in the middle of a sentence. Her report shows very low platelets. Everyone at home says it must be dengue, and her brother is phoning friends to find a platelet donor.
 
-In Raiganj, a man of fifty had this same illness two years ago and spent three weeks in a hospital. He feels well now. His next blood test is due, the trip to Kolkata costs him a day's earnings, and he is thinking of leaving it out this time.
+In Raiganj, a man of fifty had this same illness two years ago and spent three weeks in a hospital. He feels well now. His next blood test is due, the trip to the city costs him a day's earnings, and he is thinking of leaving it out this time.
 
 Her brother wants to know where to get platelets. He wants to know whether a man who feels well needs a test.
 
@@ -31,7 +31,7 @@ They often come suddenly, and a person may have only some of them:
 - small red dots or purple marks on the skin
 - great tiredness, looking pale, or yellow eyes
 - headache, confusion, trouble finding words, or a fit
-- weakness or numbness on one side
+- sudden weakness or numbness on one side, even if it passes
 - pain in the belly, vomiting or diarrhoea
 - fever
 - a racing heart, breathlessness or chest pain
@@ -48,14 +48,14 @@ The test that settles it measures ADAMTS13. Few laboratories do it, and the resu
 TTP is treated in a hospital, often in intensive care.
 
 - Plasma exchange is the main treatment. A machine draws the blood, removes the plasma, which is the yellow liquid part, and gives back the blood cells with plasma from donors. This takes out the harmful antibodies and brings in fresh ADAMTS13. It is done every day until the platelets are steady.
-- Steroids, and often rituximab, calm the immune system.
+- Steroids, and often rituximab, calm the immune system. They can make infections more likely, so report a fever at once.
 - Caplacizumab stops platelets sticking to the strands. It can cause bleeding. Ask whether it is needed and whether it can be had.
 
 Not every hospital has plasma exchange. If yours does not, ask at once where you should be moved. Plasma through a drip may be given in the meantime.
 
 Platelets from a donor are usually held back in TTP and kept for serious bleeding or an urgent procedure. So if the doctors say no to platelets, they have a reason. Ask them what it is.
 
-Without treatment TTP is usually fatal. In recent studies, more than nine in ten people treated early were alive a month later. It can still be fatal, above all when treatment starts late.
+Without treatment TTP is usually fatal. In recent studies from other countries, more than nine in ten people who got plasma exchange, steroids and rituximab early were alive a month later. Fewer survive where treatment starts late or cannot be had.
 
 People born with TTP are given plasma, or the missing protein itself where it is available.
 
@@ -65,7 +65,7 @@ TTP can come back, sometimes years later. The ADAMTS13 level often falls first, 
 
 Some people notice low mood or poor memory after TTP, or their blood pressure goes up. Tell the doctor about these too.
 
-Tell every doctor, dentist and medicine shop that you have had TTP. If you want a baby, see your hematologist before you start trying, because pregnancy can bring TTP back.
+Tell every doctor, dentist and medicine shop that you have had TTP. If you want a baby, see your hematologist before you start trying, because pregnancy can bring TTP back. If you are already pregnant, call your hematologist today.
 
 [figure: ttp-ask]
 
@@ -77,16 +77,19 @@ The man in Raiganj takes the train. His platelets are normal but his ADAMTS13 ha
 
 # Go to a hospital now if
 
+Go at once, and do not drive yourself, if:
+
 - there are red dots, purple marks or a report of low platelets, together with a headache, confusion, unusual sleepiness or a fit
+- there is sudden confusion, trouble finding words, or a fit, even without spots
 - one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
 - the eyes turn yellow or the urine turns dark, together with bruises or red dots
 - there are bruises or bleeding for no reason, together with a fever or great tiredness
 - there is chest pain, breathlessness or fainting
 - there is severe pain in the belly, or very little urine
-- bleeding does not stop
+- there is blood in vomit or urine, or black or bloody stools, or bleeding does not stop
 - someone with low platelets has any knock to the head, even if they feel well
 
-If you have had TTP before, go now for any one of these, or for new bruises or red dots alone. Say it first: "I have had TTP."
+If you have had TTP before, go now for any single sign here, even on its own: a bad headache, confusion, a fever, yellow eyes, dark urine, or new bruises or red dots. Say it first: "I have had TTP."
 
 # Take these questions to your doctor
 

@@ -1,4 +1,4 @@
-> The effect of a blood thinner can start to wear off within a day, so it is taken at the same time every day and never stopped without the doctor. Never take two doses together to make up for a missed one, ask before any new medicine or dental work, and go to a hospital now after any knock to the head or if bleeding will not stop.
+> A blood thinner can begin to fade within a day, so it is taken at the same time every day and never stopped without the doctor. Never take two doses together to make up for a missed one, ask before any new medicine or dental work, and go to a hospital now after any knock to the head or if bleeding will not stop.
 
 The tooth had to come out on Thursday, so on Monday he stopped his tablets.
 
@@ -10,19 +10,21 @@ He wants the tooth out without trouble. She wants to know what to do about last 
 
 # The same time every day
 
-A blood thinner slows down clotting. With some of them the effect starts to wear off within a day, so the time matters as much as the tablet. Keep it beside something you do every day, like your toothbrush or your evening tea. Rivaroxaban is usually taken with food. Ask your doctor whether yours needs food too.
+A blood thinner slows down clotting. Some of them begin to fade within a day, so the time matters as much as the tablet. Keep it beside something you do every day, like your toothbrush or your evening tea. Rivaroxaban is usually taken with food. Ask your doctor whether yours needs food too.
 
 # If you miss a tablet
 
 - Warfarin: if you remember the same day, take it then. If it is already the next day, leave the missed one and take that day's tablet as usual.
-- The newer tablets (apixaban, rivaroxaban, dabigatran, edoxaban): usually take it as soon as you remember. If the next one is nearly due, leave the missed one and take the next at its usual time. How close is too close differs from one tablet to another, so ask your doctor before it happens and write the answer on the box.
+- The newer tablets (apixaban, rivaroxaban, dabigatran, edoxaban): usually take it as soon as you remember. If the next one is nearly due, leave the missed one and take the next at its usual time. How close is too close differs from one tablet to another, so ask your doctor before it happens and write the answer on the box. Edoxaban is different: if it is already the next day, leave the missed one and take that day's tablet as usual.
 - Never take two doses together to make up.
-- If you have taken an extra dose by mistake, call your doctor at once, even if you feel well.
+- If you have taken an extra dose by mistake, call your doctor at once, even if you feel well. If you cannot reach your doctor, go to a hospital now.
 - If you have missed more than one in a row, or often forget, tell your doctor.
 
 # Warfarin and the INR test
 
 People who take warfarin need a blood test called INR. It shows how quickly the blood clots, and the doctor changes the amount of warfarin by the result. The test is frequent at first and less so once the result is steady. Keep all the results in one notebook and take it to every visit.
+
+Acenocoumarol is a medicine of the same kind. It needs the INR test too, and greens affect it in the same way. Ask your doctor what to do if you miss one.
 
 The newer tablets do not need the INR test. They still need a check-up every few months, because the doctor has to know how you are taking them and whether you bleed more than usual.
 
@@ -52,7 +54,7 @@ Keep a small card or paper in your wallet: the name of your blood thinner, why y
 
 # If you want a baby
 
-Warfarin can harm an unborn baby, and the newer tablets are not recommended in pregnancy either. Use contraception while you take them, and see your doctor before you start trying, so that the medicine can be changed. If your period is late, call your doctor that same day and do not stop the tablets on your own. Heparin injections can be used in pregnancy.
+Warfarin can harm an unborn baby, and the newer tablets are not recommended in pregnancy either. Use contraception while you take them, and ask the doctor which kind, because pills with oestrogen can raise the chance of a clot. See your doctor before you start trying for a baby, so that the medicine can be changed. If your period is late, call your doctor that same day and do not stop the tablets on your own. If you cannot reach your doctor, go to the hospital that day. Heparin injections can be used in pregnancy.
 
 While breastfeeding, warfarin and heparin can usually be used. The newer tablets are usually avoided.
 
@@ -105,7 +107,7 @@ Warfarin and apixaban do not usually affect driving. Rivaroxaban makes some peop
 
 ## Are the newer tablets better because they need no INR?
 
-They are easier for many people, and doctors often prefer them. They do not suit everyone, for example in some kidney or liver diseases or with a mechanical heart valve. The doctor chooses.
+They are easier for many people. They do not suit everyone, for example in some kidney or liver diseases, with a mechanical heart valve or with antiphospholipid syndrome. The doctor chooses.
 
 # Sources
 

@@ -65,8 +65,8 @@
   "en": "Anaemia: iron through a drip",
   "desc_bn": "আয়রন ট্যাবলেট সহ্য হচ্ছে না? শিরায় আয়রন কাদের লাগে, কখন নয়, ড্রিপ চলার সময় কী খেয়াল রাখবেন, আর গর্ভাবস্থার কথা।",
   "desc_en": "Iron tablets not suiting you? Who needs iron through a drip, when it should wait, what to watch for during and after it, and what is known in pregnancy.",
-  "card_bn": "আয়রন ট্যাবলেটে বমি হচ্ছে? ডাক্তার শিরায় আয়রন লিখেছেন, ভয় করছে?",
-  "card_en": "Iron tablets make you vomit? Told to have an iron drip, and nervous?",
+  "card_bn": "আয়রন ট্যাবলেটে বমি হচ্ছে? শিরায় আয়রন নেওয়া নিরাপদ কিনা ভাবছেন?",
+  "card_en": "Iron tablets make you vomit? Wondering if an iron drip is safe?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><rect x=\"17\" y=\"9\" width=\"18\" height=\"21\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M18 17h16v8a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4z\" fill=\"#A8642F\"/><path d=\"M26 30v5c0 5 8 3 8 9\" fill=\"none\" stroke=\"#126158\" stroke-width=\"2.200\" stroke-linecap=\"round\"/>"
  },
  {
@@ -1071,9 +1071,9 @@
   "bn": "রক্তের তিন কণিকাই কম (প্যানসাইটোপেনিয়া)",
   "en": "All three counts low (pancytopenia)",
   "desc_bn": "রিপোর্টে হিমোগ্লোবিন, শ্বেতকণিকা, প্লেটলেট তিনটেই কম? কী কী কারণে হয়, কোন পরীক্ষায় ধরা পড়ে, আর কখন সঙ্গে সঙ্গে হাসপাতাল।",
-  "desc_en": "Haemoglobin, white cells and platelets all low on one report? The common causes in India, the tests that find them, and when to go to a hospital at once.",
-  "card_bn": "রিপোর্টে তিনটেই কম? ফোনে খুঁজে ক্যান্সার দেখাচ্ছে?",
-  "card_en": "Three L's on one report? Did the phone say cancer?",
+  "desc_en": "Haemoglobin, white cells and platelets all low on one report? The possible causes, the tests that find them, and when to go to a hospital at once.",
+  "card_bn": "রিপোর্টে তিনটেই কম? এর মানে কী, ভাবছেন?",
+  "card_en": "Three L's on one report? Wondering what it means?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E3EEF9\"/><circle cx=\"15\" cy=\"20\" r=\"6\" fill=\"#D8323F\"/><circle cx=\"15\" cy=\"20\" r=\"2.6\" fill=\"#F08A93\"/><circle cx=\"27\" cy=\"20\" r=\"5.500\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"20\" r=\"2\" fill=\"#2D6E8E\"/><ellipse cx=\"38\" cy=\"20\" rx=\"4.500\" ry=\"3.200\" fill=\"#7A5AD1\"/><path d=\"M15 30v9M11.500 35.500l3.500 3.500 3.500-3.500M27 30v9M23.500 35.500l3.500 3.500 3.500-3.500M38 30v9M34.500 35.500l3.500 3.500 3.500-3.500\" fill=\"none\" stroke=\"#0B3F3D\" stroke-width=\"2.200\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
   "group": "white"
  },

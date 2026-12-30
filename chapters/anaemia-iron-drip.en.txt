@@ -1,4 +1,4 @@
-> Iron can be given slowly through a drip into a vein when iron tablets cannot be taken, do not work, or the iron is needed quickly. Serious reactions are rare, but it is given where one can be treated at once, so speak up immediately if you feel unwell during the drip, and ask your doctor why your iron ran low.
+> Iron can be given slowly through a drip into a vein when iron tablets cannot be taken, do not work, or the iron is needed quickly. Serious reactions are rare but can threaten life, so it is given where one can be treated at once. Speak up immediately if you feel unwell during the drip, and ask your doctor why your iron ran low.
 
 The third strip of iron tablets had gone into the dustbin too.
 
@@ -10,7 +10,7 @@ She wants to know whether the drip is safe. The husband wants an answer about th
 
 # What the drip is
 
-It is a brown liquid. Each tiny grain of iron is wrapped in a coat of sugar, so that the iron comes out slowly. It is mixed with saline and runs into a vein in the arm. The body stores the iron, and the bone marrow uses it to make red cells, so the count climbs over weeks, not overnight.
+It is a brown liquid. Each tiny grain of iron is wrapped in a coat made of a kind of carbohydrate, so that the iron comes out slowly. It is mixed with saline and runs into a vein in the arm. The body stores the iron, and the bone marrow uses it to make red cells, so the count climbs over weeks, not overnight.
 
 The names you may hear are iron sucrose, ferric carboxymaltose (FCM) and ferric derisomaltose. Some kinds need several visits. Others need one or two.
 
@@ -40,7 +40,7 @@ Tell the doctor or nurse if you have:
 - ever felt unwell during an iron drip
 - an allergy to any medicine
 - asthma or eczema
-- a joint disease or another illness of the immune system
+- rheumatoid arthritis, lupus or another illness of the immune system
 - a fever, or antibiotics in use
 - a chance of being pregnant
 
@@ -50,7 +50,7 @@ Have it only in a hospital or clinic that can treat a serious reaction at once. 
 
 The drip starts slowly, with someone watching you closely. Tell them straight away about itching, a hot face, a tight chest or back, breathlessness, dizziness, or burning or swelling where the drip goes in.
 
-About one person in a hundred gets a brief reaction, with a hot face, a tight chest or an aching back. It usually passes within minutes once the drip is stopped, and the drip can often be started again more slowly. Serious allergic reactions are rare.
+About one person in a hundred gets a brief reaction, with a hot face, a tight chest or an aching back. It usually passes within minutes once the drip is stopped, and the drip can often be started again more slowly. Serious allergic reactions are rare, but they can threaten life, and so the staff watch you.
 
 If the liquid leaks under the skin it can leave a brown stain, which may last for months or stay for good. That is why burning or swelling in the arm should be mentioned at once.
 
@@ -58,13 +58,15 @@ If the liquid leaks under the skin it can leave a brown stain, which may last fo
 
 A headache or an upset stomach is common on the first day or two. A fever, a rash or aching joints can also come later, so call your doctor if they do.
 
-After ferric carboxymaltose in particular, the phosphate in the blood can fall for some weeks, more so after repeated drips. If you become more tired instead of less, with weak muscles or aching bones, tell the doctor and ask about a phosphate test.
+After ferric carboxymaltose in particular, the phosphate in the blood can fall for some weeks, sometimes for months, and more so after repeated drips. If you become more tired instead of less, with weak muscles or aching bones, tell the doctor and ask about a phosphate test.
 
 Your blood will be checked again after some weeks. Ask whether to go on with tablets. The doctor will also look for the reason the iron ran low, because without that it can run low again.
 
 # In pregnancy
 
-A large trial in India gave more than four thousand women with moderate anaemia either iron tablets or a single drip, from the fourth month. About seven in ten on tablets were no longer anaemic by late pregnancy or birth, and with the drip it was nearly the same. Fewer of the women who had the drip needed extra iron or blood along the way. So tablets are a good treatment for a woman who can take them, and the drip is there for one who cannot, or whose blood does not respond.
+The drip is not used in the first three months, because its safety then has not been shown. After that, doctors use it when tablets do not work or cannot be taken, and they watch the mother closely while it runs.
+
+A large trial in India gave more than four thousand women with moderate anaemia either iron tablets or a single drip, from the fourth month. About seven in ten on tablets were no longer anaemic by late pregnancy or birth, and with the drip it was nearly the same. Fewer of the women who had the drip needed extra iron or blood along the way. Their babies were small at birth no more often than the babies of women on tablets, and with one of the two kinds of drip a little less often. The authors think the drip could be offered as a first treatment too. For now, doctors usually begin with tablets.
 
 India's national anaemia programme uses the drip for moderate anaemia in pregnancy when the doctor advises it. Severe anaemia is treated in a hospital.
 
@@ -90,6 +92,7 @@ With anaemia, also go at once for:
 - stools that are black and tar-like, or red, or have blood in them, or vomiting blood
 - very heavy bleeding from anywhere
 - a pregnant woman with anaemia who becomes breathless, dizzy or very weak
+- in pregnancy, bleeding from the vagina, fluid leaking, or a baby that moves less than usual
 
 Call or see the doctor the same day for a fever after the drip, or an arm that stays swollen and painful where the drip went in.
 

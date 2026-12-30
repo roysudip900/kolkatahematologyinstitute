@@ -2809,9 +2809,9 @@ const FIG = {
   'inr-dial'(l) {
     const t = l === 'bn'
       ? { a: 'সহজে জমাট', b: 'আপনার ঠিক জায়গা', c: 'সহজে রক্ত পড়া',
-          cap: 'আইএনআর দেখায় কাঁটা কোথায় আছে। শাক কমবেশি হলে, নতুন ওষুধ খেলে বা ট্যাবলেট বাদ গেলে কাঁটা সরে যেতে পারে। তখন ডাক্তারবাবু ওয়ারফারিন বদলে কাঁটা মাঝখানে ফেরান।' }
+          cap: 'আইএনআর দেখায় কাঁটা কোথায় আছে। শাক কমবেশি হলে, নতুন ওষুধ খেলে বা ট্যাবলেট বাদ গেলে কাঁটা সরে যেতে পারে। তখন দরকার হলে ডাক্তারবাবু ওয়ারফারিন বদলে কাঁটা মাঝখানে ফেরান।' }
       : { a: 'clots easily', b: 'right for you', c: 'bleeds easily',
-          cap: 'INR shows where the needle stands. A change in greens, a new medicine or a missed tablet can move it. The doctor then changes the warfarin to bring it back to the middle.' };
+          cap: 'INR shows where the needle stands. A change in greens, a new medicine or a missed tablet can move it. The doctor may then change the warfarin to bring it back to the middle.' };
     const P = (d, r) => `${(180 + r * Math.cos(d * Math.PI / 180)).toFixed(1)} ${(152 - r * Math.sin(d * Math.PI / 180)).toFixed(1)}`;
     const arc = (d1, d2, col) => `<path d="M${P(d1, 104)}A104 104 0 0 1 ${P(d2, 104)}" fill="none" stroke="${col}" stroke-width="26"/>`;
     const body = arc(178, 124, C.rose) + arc(121, 59, C.teal2) + arc(56, 2, C.amber) +
@@ -5653,18 +5653,18 @@ const TRY = {
   'thinner-ask'(l) {
     const t = l === 'bn'
       ? { h: 'আজ কোনটা হল?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['জেনে রাখুন', 'কী করবেন'],
-          p: [['ট্যাবলেট খেতে ভুলে গেছি', 'ওয়ারফারিন সেদিনই মনে পড়লে খাওয়া যায়। নতুন ট্যাবলেটে দেখতে হয় পরেরটার কত দেরি।', 'একসঙ্গে দুবারের ওষুধ নয়। বুঝতে না পারলে ডাক্তারবাবুকে ফোন করুন।'],
+          p: [['ট্যাবলেট খেতে ভুলে গেছি', 'ওয়ারফারিন সেদিনই মনে পড়লে খাওয়া যায়। নতুন ট্যাবলেটে দেখতে হয় পরেরটার কত দেরি। এডোক্সাবান পরের দিন হয়ে গেলে বাদ।', 'একসঙ্গে দুবারের ওষুধ নয়। বুঝতে না পারলে ডাক্তারবাবুকে ফোন করুন।'],
             ['দাঁত তুলতে হবে', 'ওষুধ বন্ধ না-ও করতে হতে পারে। আগে রক্ত পরীক্ষা লাগতে পারে।', 'সময় নেওয়ার সময়েই দাঁতের ডাক্তারকে বলুন। নিজে থেকে বন্ধ করবেন না।'],
             ['ব্যথা বা জ্বর', 'আইবুপ্রোফেন আর অ্যাসপিরিনে রক্ত পড়া বাড়ে।', 'সাধারণত প্যারাসিটামল দেওয়া হয়, তবু আগে জিজ্ঞেস করুন।'],
             ['নতুন ওষুধ বা সাপ্লিমেন্ট', 'কিছু অ্যান্টিবায়োটিক আর জড়িবুটিতেও কাজ বদলে যায়।', 'কেনার আগে রক্ত পাতলা করার ওষুধের নামটা বলুন।'],
-            ['মাসিকের তারিখ পেরিয়েছে', 'বেশিরভাগ রক্ত পাতলা করার ওষুধ গর্ভাবস্থায় চলে না।', 'সেদিনই ডাক্তারবাবুকে ফোন করুন। ট্যাবলেট নিজে থেকে বন্ধ করবেন না।']],
+            ['মাসিকের তারিখ পেরিয়েছে', 'বেশিরভাগ রক্ত পাতলা করার ওষুধ গর্ভাবস্থায় চলে না।', 'সেদিনই ডাক্তারবাবুকে ফোন করুন। ট্যাবলেট নিজে থেকে বন্ধ করবেন না। ওঁকে না পেলে সেদিনই হাসপাতালে যান।']],
           cap: 'মাথায় যেকোনো চোট, রক্ত পড়া না থামা, হঠাৎ খুব মাথা ব্যথা, বা হঠাৎ মুখ বেঁকে যাওয়া বা হাত-পা দুর্বল বা অবশ হওয়া, একটু পরে ঠিক হয়ে গেলেও, এখনই হাসপাতাল।' }
       : { h: 'What happened today?', sub: 'Tap the one that matches.', pick: 'Choose one above.', rows: ['Good to know', 'What to do'],
-          p: [['I forgot a tablet', 'Warfarin can be taken if you remember the same day. With the newer tablets it depends on how near the next one is.', 'Never two doses together. If you are not sure, call your doctor.'],
+          p: [['I forgot a tablet', 'Warfarin can be taken if you remember the same day. With the newer tablets it depends on how near the next one is. Leave out a missed edoxaban once it is the next day.', 'Never two doses together. If you are not sure, call your doctor.'],
             ['A tooth has to come out', 'You may not need to stop the tablets. You may need a blood test first.', 'Tell the dentist when you make the appointment. Do not stop on your own.'],
             ['I have pain or a fever', 'Ibuprofen and aspirin make bleeding easier.', 'Paracetamol is the usual choice, but ask first.'],
             ['A new medicine or supplement', 'Some antibiotics and herbal remedies change how a blood thinner works.', 'Say the name of your blood thinner before you buy.'],
-            ['My period is late', 'Most blood thinners are not used in pregnancy.', 'Call your doctor the same day. Do not stop the tablets on your own.']],
+            ['My period is late', 'Most blood thinners are not used in pregnancy.', 'Call your doctor the same day. Do not stop the tablets on your own. If you cannot reach the doctor, go to the hospital that day.']],
           cap: 'Any knock to the head, bleeding that will not stop, a sudden severe headache, or a face that droops or an arm or leg that suddenly turns weak or numb, even if it passes, needs a hospital now.' };
     return pickList(t, [SI.tab,
       `<path d="M16 9c-7 0-9 7-7 14 2 6 3 20 8 20 4 0 4-12 9-12s5 12 9 12c5 0 6-14 8-20 2-7 0-14-7-14-5 0-7 3-10 3s-5-3-10-3z" fill="#fff" stroke="${C.teal2}" stroke-width="2.4" stroke-linejoin="round"/>`,
@@ -5677,15 +5677,15 @@ const TRY = {
           p: [['জ্বর, বা রক্ত পড়ছে', 'কারণ যা-ই হোক, আগে জ্বর আর রক্ত পড়া সামলাতে হয়।', 'কোনো ডাক্তারের তারিখের জন্য বসে থাকবেন না। এখনই হাসপাতালে যান।'],
             ['পায়ে ঝিনঝিন, জিভে জ্বালা', 'ভিটামিন বি১২ বা ফোলেট কম হতে পারে।', 'টনিক বা ইনজেকশনের আগে কদিনের মধ্যেই ডাক্তার দেখিয়ে রক্ত পরীক্ষা করান।'],
             ['কেমো বা অন্য ওষুধ চলছে', 'কোনো কোনো ওষুধ ম্যারোর কাজ কমিয়ে দেয়।', 'যিনি ওষুধ দিয়েছেন তাঁকে আজই জানান। নিজে থেকে বন্ধ করবেন না।'],
-            ['লিভারের অসুখ আছে', 'প্লীহা বড় হয়ে কণিকা আটকে রাখতে পারে।', 'আলট্রাসাউন্ডের কথা জিজ্ঞেস করুন, আর পেটে চোট থেকে সাবধান।'],
-            ['শরীর ভালোই আছে', 'রিপোর্টটা আবার দেখে নিতে হতে পারে, তবে কারণ খোঁজা দরকার।', 'কদিনের মধ্যেই হেমাটোলজিস্ট দেখান, আর বিপদের লক্ষণগুলো চিনে রাখুন।']],
+            ['লিভারের অসুখ আছে', 'প্লীহা বড় হয়ে কণিকা আটকে রাখতে পারে।', 'কদিনের মধ্যেই ডাক্তার দেখান, আলট্রাসাউন্ডের কথা জিজ্ঞেস করুন। পেটে চোটের পর বাঁ পাঁজরের নিচে ব্যথা, মাথা ঘোরা বা বুক ধড়ফড়, এর যেকোনো একটা হলে এখনই হাসপাতালে যান।'],
+            ['শরীর ভালোই আছে', 'রিপোর্টটা আবার দেখে নিতে হতে পারে, তবে কারণ খোঁজা দরকার।', 'কদিনের মধ্যেই ডাক্তার দেখান, আর বিপদের লক্ষণগুলো চিনে রাখুন।']],
           cap: 'তিনটেই কম থাকলে জ্বর, রক্ত পড়া না থামা, হঠাৎ খুব মাথা ব্যথা বা মাথায় যেকোনো চোট, এর যেকোনো একটাতেই এখনই হাসপাতালে যান।' }
       : { h: 'What comes with your three low counts?', sub: 'Tap the one closest to you.', pick: 'Choose one above.', rows: ['What the doctor may think of', 'What to do now'],
           p: [['A fever, or bleeding', 'Whatever the cause, the fever and the bleeding have to be treated first.', 'Do not wait for an appointment. Go to a hospital now.'],
             ['Tingling feet, a sore tongue', 'Vitamin B12 or folate may be low.', 'See a doctor within a few days for blood tests, before any tonic or injection.'],
             ['Chemo or another medicine', 'Some medicines slow the bone marrow.', 'Tell the doctor who prescribed it today. Do not stop it on your own.'],
-            ['A liver disease', 'A large spleen may be holding the cells back.', 'Ask about an ultrasound, and guard your belly from knocks.'],
-            ['I feel well', 'The count may have to be repeated, but the cause still has to be found.', 'See a hematologist within a few days, and learn the warning signs.']],
+            ['A liver disease', 'A large spleen may be holding the cells back.', 'See your doctor within a few days and ask about an ultrasound. After a blow to the belly, any one of pain behind the left ribs, dizziness or a racing heartbeat means a hospital now.'],
+            ['I feel well', 'The count may have to be repeated, but the cause still has to be found.', 'See your doctor within a few days, and learn the warning signs.']],
           cap: 'With all three counts low, a fever, bleeding that will not stop, a sudden severe headache or any knock to the head means a hospital now.' };
     return pickList(t, [
       `<rect x="22" y="6" width="8" height="28" rx="4" fill="#fff" stroke="${C.red}" stroke-width="2.4"/><circle cx="26" cy="39" r="8" fill="${C.red}"/><rect x="24.500" y="16" width="3" height="20" fill="${C.red}"/>`,
@@ -5719,17 +5719,17 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'কোনটা আপনার মতো?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['কী মনে রাখবেন', 'এখন কী করবেন'],
           p: [['ফুটকি, আর মাথা গুলিয়ে যাচ্ছে', 'প্লেটলেট কমের সঙ্গে মাথার লক্ষণ থাকলে টিটিপি হতে পারে।', 'এখনই হাসপাতালে যান। জিজ্ঞেস করুন, মাইক্রোস্কোপে রক্তটা দেখা হয়েছে কিনা।'],
-            ['ফুটকি, আর চোখ হলুদ', 'প্লেটলেটের সঙ্গে লোহিত কণিকাও ভাঙছে, এমন হতে পারে।', 'এখনই হাসপাতালে যান, সব রিপোর্ট সঙ্গে নিন।'],
+            ['ফুটকি, আর চোখ হলুদ', 'প্লেটলেট কমছে, সঙ্গে লোহিত কণিকাও ভাঙছে, এমন হতে পারে।', 'এখনই হাসপাতালে যান, সব রিপোর্ট সঙ্গে নিন।'],
             ['প্লেটলেট কম, আর কিছু নেই', 'বেশিরভাগ সময় কারণ অন্য কিছু। টিটিপি বিরল।', 'দু-এক দিনের মধ্যে ডাক্তার দেখান, আর বিপদের লক্ষণগুলো চিনে রাখুন।'],
-            ['আগে টিটিপি হয়েছিল, এখন ভালো', 'শরীর ভালো থাকতেই ADAMTS13 কমতে পারে।', 'পরীক্ষার তারিখ বাদ দেবেন না। নতুন ফুটকি বা কালশিটে দেখলেই হাসপাতাল।'],
-            ['টিটিপি হয়েছিল, বাচ্চা চাই', 'গর্ভাবস্থায় টিটিপি ফিরে আসতে পারে।', 'চেষ্টা শুরুর আগেই হেমাটোলজিস্ট দেখান।']],
+            ['আগে টিটিপি হয়েছিল, এখন ভালো', 'শরীর ভালো থাকতেই ADAMTS13 কমতে পারে।', 'পরীক্ষার তারিখ বাদ দেবেন না। নতুন ফুটকি বা কালশিটে দেখলে এখনই হাসপাতালে যান।'],
+            ['টিটিপি হয়েছিল, বাচ্চা চাই', 'গর্ভাবস্থায় টিটিপি ফিরে আসতে পারে।', 'চেষ্টা শুরুর আগেই হেমাটোলজিস্ট দেখান। গর্ভবতী হয়ে গিয়ে থাকলে আজই ফোন করুন।']],
           cap: 'হঠাৎ মুখ বেঁকে যাওয়া, হাত-পা দুর্বল বা অবশ হওয়া, বা কথা জড়িয়ে যাওয়া, একটু পরে ঠিক হয়ে গেলেও, এখনই হাসপাতাল। আগে টিটিপি হয়ে থাকলে গিয়েই সেটা বলুন।' }
       : { h: 'Which one is closest to you?', sub: 'Tap the one that matches.', pick: 'Choose one above.', rows: ['What to remember', 'What to do now'],
           p: [['Red dots and confusion', 'Low platelets with signs from the brain can be TTP.', 'Go to a hospital now. Ask whether the blood has been looked at under a microscope.'],
             ['Red dots and yellow eyes', 'Red cells may be breaking as well as platelets falling.', 'Go to a hospital now and take every report.'],
             ['Low platelets, nothing else', 'Most of the time the cause is something else. TTP is rare.', 'See a doctor in the next day or two, and learn the warning signs.'],
             ['I had TTP and feel well', 'ADAMTS13 can fall while you still feel well.', 'Do not miss the test date. New red dots or bruises mean a hospital now.'],
-            ['I had TTP and want a baby', 'Pregnancy can bring TTP back.', 'See your hematologist before you start trying.']],
+            ['I had TTP and want a baby', 'Pregnancy can bring TTP back.', 'See your hematologist before you start trying. If you are already pregnant, call today.']],
           cap: 'A face that droops, an arm or leg that suddenly turns weak or numb, or slurred speech, even if it passes, needs a hospital now. If you have had TTP before, say so first.' };
     return pickList(t, [
       `<path d="M13 44V33C6 22 12 8 26 8s19 11 16 22l3 5-4 2v6h-9v3" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 22c2-6 11-5 10 1-1 3-5 3-5 7" fill="none" stroke="${C.red}" stroke-width="3" stroke-linecap="round"/><circle cx="25" cy="34.500" r="2" fill="${C.red}"/>`,

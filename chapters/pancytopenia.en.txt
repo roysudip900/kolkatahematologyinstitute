@@ -1,4 +1,4 @@
-> Pancytopenia means that red cells, white cells and platelets are all low on the same report. The cause can be a shortage of vitamin B12, an infection, a large spleen or a marrow that is not working, so a hematologist has to find which one. With such a report, a fever or bleeding that will not stop needs a hospital now.
+> Pancytopenia means that red cells, white cells and platelets are all low on the same report. The cause can be a shortage of vitamin B12, an infection, a large spleen or a marrow that is not working, so the doctor has to find which one, sometimes with a hematologist's help. With such a report, a fever or bleeding that will not stop needs a hospital now.
 
 There were three L's on one report, and he counted them twice.
 
@@ -27,7 +27,7 @@ The marrow is making too few:
 - there is not enough vitamin B12 or folate to make cells with
 - chemotherapy, radiotherapy or some other medicines have slowed the marrow
 - the marrow itself has stopped working, as in aplastic anaemia
-- a cancer of the blood, such as leukaemia, lymphoma or MDS, has taken up the marrow
+- a cancer of the blood, such as leukaemia, lymphoma or MDS, has taken up the marrow or spoiled its work
 
 The cells are being destroyed or held back:
 
@@ -38,7 +38,7 @@ An infection, such as malaria, kala-azar, dengue or HIV, can do both.
 
 # Which cause is common here
 
-It differs from place to place. In one hospital in Karnataka, about three in four people with all three counts low had megaloblastic anaemia, the kind that usually comes from too little vitamin B12 or folate. In a hospital in Patna, aplastic anaemia came first and a shortage of vitamin B12 second. About one in seven there had a blood cancer or a closely related disease.
+It differs from place to place. In one hospital in Karnataka, about three in four people with all three counts low had megaloblastic anaemia, the kind that usually comes from too little vitamin B12 or folate. In a hospital in Patna, aplastic anaemia came first and a shortage of vitamin B12 second. About one in seven there had a blood cancer or a closely related disease. The Patna study left out people who were on chemotherapy or radiotherapy.
 
 So the shopkeeper's phone named one possible cause out of many. His diet, his sore tongue and his tingling feet point the doctor to vitamin B12 first.
 
@@ -48,7 +48,7 @@ The doctor asks what you eat, whether you drink alcohol, which medicines you tak
 
 - The count may be repeated, and the blood is looked at under a microscope.
 - Vitamin B12 and folate are measured.
-- Tests for the liver, for infections such as malaria, HIV and hepatitis, and an ultrasound of the belly may follow.
+- Tests for the liver, for infections such as malaria, hepatitis and, with your agreement, HIV, and an ultrasound of the belly may follow.
 - A bone marrow test is done when these do not give the answer, or when unusual cells are seen. In the Patna study about one person in three did not need it.
 
 Show the report to a doctor before you take a tonic, a vitamin injection or a steroid. Taken first, they can make the cause harder to find.
@@ -59,7 +59,7 @@ Treatment goes to the cause. A shortage of B12 or folate is treated with injecti
 
 Red cells or platelets may be given through a drip to carry you through a dangerous time. They do not treat the cause.
 
-Until the counts recover, ask before taking aspirin or ibuprofen, because they make bleeding easier. Wash your hands often, eat freshly cooked food and leave out rough games.
+Until the counts recover, ask before buying aspirin or ibuprofen, because they make bleeding easier. If a doctor gave you aspirin for the heart, do not stop it on your own. Tell that doctor about the report today. Do not take paracetamol and wait for a fever to pass. Wash your hands often, eat freshly cooked food and leave out rough games.
 
 [figure: three-low-ask]
 
@@ -73,11 +73,14 @@ The brother does not wait for Saturday. At the hospital that night the young man
 
 If your report shows all three counts low, go at once, and do not drive yourself, for:
 
-- a fever, or feeling hot, cold or shivery
+- a fever, with or without a sore throat, or feeling hot, cold or shivery
 - bleeding that does not stop, or a nosebleed that lasts more than ten to fifteen minutes
 - blood in vomit or urine, or black or bloody stools
 - new bruises or bleeding together with a fever or great tiredness
-- a sudden severe headache, vomiting, confusion or unusual sleepiness
+- a sudden severe headache, vomiting, confusion or unusual sleepiness, or a fit
+- one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
+- blue, pale, grey or blotchy skin, lips or tongue, or very little urine
+- mouth sores so bad that you cannot swallow
 - any knock to the head, even if you feel well
 - chest pain, breathlessness at rest, or fainting
 - a period so heavy that you feel faint or dizzy
