@@ -60,7 +60,7 @@ The widow's tests show CLL that needs treatment. Her hematologist starts targete
 
 # Go to a hospital now if
 
-- any fever or shivering, whether you are on treatment or not
+- if you have CLL, any fever or shivering, whether you are on treatment or not
 - bleeding that does not stop, or a rash like small bruises that does not fade under a glass
 - very pale, or breathless at rest
 - swollen glands with difficulty breathing or swallowing
