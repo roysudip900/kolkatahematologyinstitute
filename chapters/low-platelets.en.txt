@@ -32,11 +32,13 @@ The common reasons a doctor thinks of first:
 
 Less often, the cause is in the bone marrow itself, as in aplastic anaemia, leukaemia or lymphoma. So a low count always needs a doctor's look, even when you feel well.
 
+Rarely, tiny clots in the small blood vessels use up the platelets. This is TTP. It is an emergency, and it has its own part.
+
 Now and then the count is falsely low because the platelets clump together in the tube. A repeat test, or a look at the blood under the microscope, sorts this out.
 
 # Spots, bruises and bleeding
 
-Many people with a low count notice nothing. When there are signs, they come from bleeding:
+Many people with a low count notice nothing. When there are signs, they usually come from bleeding:
 
 - tiny flat red dots under the skin, often on the shins, that look like a rash
 - purple or brownish patches, or bruises that come easily
@@ -54,7 +56,7 @@ Usually the count is repeated, and a drop of blood is looked at under the micros
 
 # ITP, in a few lines
 
-In ITP the defence system attacks the body's own platelets. In children it often goes away by itself within a few weeks or months. In adults it more often lasts. Many people with mild ITP need no treatment, only regular checks. Others need medicines that calm the defence system or help the body make more platelets, and sometimes an operation to remove the spleen. The doctor decides, and ITP will have its own part.
+In ITP the defence system attacks the body's own platelets. In children it often goes away by itself within a few weeks or months. In adults it more often lasts. Many people with mild ITP need no treatment, only regular checks. Others need medicines that calm the defence system or help the body make more platelets, and sometimes an operation to remove the spleen. The doctor decides, and ITP has its own part.
 
 # While the count is low
 
@@ -70,13 +72,17 @@ The boy's count is very low, and the doctor thinks it is ITP after his cold. He 
 
 # Go to a hospital now if
 
-- bleeding that does not stop after pressing on it firmly
+- any knock to the head, even if you feel well, or a serious accident
+- bleeding that does not stop after pressing on it firmly, or a nosebleed that lasts more than ten to fifteen minutes
 - blood in vomit, black or bloody stool, or blood in urine
+- a large bruise that keeps growing, or several large bruises that came without a knock
 - bruises or bleeding for no reason, such as from the gums or nose, together with a fever or great tiredness
 - a sudden severe headache, or unusual drowsiness or confusion
 - one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
-- yellow eyes or dark urine, together with a low count, bruises or red dots
+- yellow eyes, or dark urine like tea or cola, together with a low count, bruises or red dots
 - during or just after a fever: severe stomach pain, vomiting again and again, bleeding gums or nose, restlessness, or cold pale skin. These can come as the fever goes down.
+
+See a doctor the same day for one large bruise that came without a knock.
 
 # Take these questions to your doctor
 
