@@ -538,6 +538,96 @@ const FIG = {
       '.ndl-b{transform-origin:314px 168px;animation:ndlb 6s ease-out infinite}@keyframes ndlb{0%,26%{transform:scale(.2);opacity:0}34%{opacity:1}75%,92%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}',
       body) };
   },
+  'steroid-gap'(l) {
+    const t = l === 'bn'
+      ? { a: 'একদিনে বন্ধ করলে', b: 'ধাপে ধাপে কমালে', m: 'ট্যাবলেট', o: 'শরীরের নিজের হরমোন', g: ['টান', 'পড়ে'], n: ['নিজের হরমোন', 'ফেরার সময় পায়'], w: 'সময়',
+          cap: 'রোজ ট্যাবলেট খেলে শরীরের নিজের হরমোন কমে যায়। একদিনে বন্ধ করলে মাঝে টান পড়ে। ধাপে ধাপে কমালে শরীর ফিরতে সময় পায়।' }
+      : { a: 'Stopped in one day', b: 'Brought down in steps', m: 'tablets', o: 'the body\'s own hormone', g: ['too', 'little'], n: ['its own hormone', 'has time to return'], w: 'time',
+          cap: 'While the tablets come every day, the body makes less of its own hormone. Stop in one day and there is a gap. Bring them down in steps and the body has time to return.' };
+    const chart = (y, h, tab, own, extra) => T(12, y, h[0], { a: 'start', size: 14, w: 700, fill: h[1] }) +
+      `<rect x="10" y="${y + 10}" width="340" height="96" rx="10" fill="#fff" stroke="${C.mintLine}"/>` + extra +
+      `<path d="${tab} V${y + 104} H12 Z" fill="${C.amberBg}"/><path d="${tab}" fill="none" stroke="${C.amber}" stroke-width="3" stroke-linejoin="round"/>` +
+      `<path d="${own}" fill="none" stroke="${C.teal2}" stroke-width="3.4" stroke-linecap="round"/>`;
+    const body =
+      `<circle cx="18" cy="14" r="6" fill="${C.amber}"/>` + T(29, 18.5, t.m, { a: 'start', size: 13, w: 600 }) +
+      `<circle cx="130" cy="14" r="6" fill="${C.teal2}"/>` + T(141, 18.5, t.o, { a: 'start', size: 13, w: 600 }) +
+      chart(46, [t.a, C.red], 'M12 72H170', 'M14 92C50 94 60 134 100 138H190C240 138 280 126 346 94', `<rect class="stg-g" x="172" y="58" width="92" height="93" fill="${C.roseBg}"/>`) +
+      `<g class="stg-g">` + T(218, 88, t.g[0], { size: 14, w: 700, fill: C.red }) + T(218, 105, t.g[1], { size: 14, w: 700, fill: C.red }) + '</g>' +
+      chart(180, [t.b, C.teal], 'M12 206H130V222H180V238H230V254H280V284', 'M14 226C50 228 60 268 100 272H140C200 270 250 252 346 226', '') +
+      T(262, 210, t.n[0], { size: 12.5, w: 600, fill: C.teal }) + T(262, 225, t.n[1], { size: 12.5, w: 600, fill: C.teal }) +
+      `<g class="stg-m"><path d="M12 58V150M12 192V284" stroke="${C.muted}" stroke-width="1.6" stroke-dasharray="3 4"/></g>` +
+      T(334, 304, t.w, { a: 'end', size: 12.5, fill: C.muted }) + `<path d="M338 300h12m-4-4l4 4-4 4" fill="none" stroke="${C.muted}" stroke-width="1.6"/>`;
+    return { cap: t.cap, svg: svg('stg', 360, 312, t.cap,
+      '.stg-m{animation:stgm 9s linear infinite}@keyframes stgm{0%{transform:translateX(0)}88%,100%{transform:translateX(334px)}}.stg-g{animation:stgg 9s linear infinite}@keyframes stgg{0%,40%{opacity:.25}46%,70%{opacity:1}80%,100%{opacity:.6}}',
+      body) };
+  },
+  'aiha-spleen'(l) {
+    const t = l === 'bn'
+      ? { m: ['অস্থিমজ্জা', 'নতুন কণিকা বানায়'], a: ['অ্যান্টিবডি', 'গায়ে সেঁটে যায়'], s: ['প্লীহা', 'সরিয়ে দেয়'], b: 'হলুদ জিনিস বেরোয়, চোখ হলুদ হয়',
+          cap: 'অ্যান্টিবডি নিজের লোহিত কণিকার গায়ে সেঁটে যায়। প্লীহা সেগুলো সরিয়ে দেয়। অস্থিমজ্জা তাড়াতাড়ি নতুন বানায়, কিন্তু সব সময় পেরে ওঠে না।' }
+      : { m: ['Bone marrow', 'makes new cells'], a: ['An antibody', 'holds on to a cell'], s: ['The spleen', 'removes it'], b: 'a yellow substance is left, and the eyes turn yellow',
+          cap: 'Antibodies hold on to the person\'s own red cells. The spleen removes the marked cells. The marrow makes new ones faster, but cannot always keep up.' };
+    const Y = (r) => `<g transform="rotate(${r}) translate(0,-13)"><path d="M0 4V-3M0-3l-5-6M0-3l5-6" fill="none" stroke="#6A4BA3" stroke-width="2.6" stroke-linecap="round"/></g>`;
+    const body =
+      `<rect x="76" y="92" width="196" height="56" fill="${C.vessel}"/>` +
+      `<g transform="translate(8,66)"><path d="M12 14a13 13 0 0 1 22-10 13 13 0 0 1 24 10c0 7-6 10-6 18v44c0 8 6 11 6 18a13 13 0 0 1-24 10 13 13 0 0 1-22-10c0-7 6-10 6-18V32c0-8-6-11-6-18z" fill="#fff" stroke="${C.muted}" stroke-width="2"/><path d="M24 30h22v48H24z" fill="${C.rose}" opacity=".7"/></g>` +
+      [0, 1, 2, 3].map((i) => `<g transform="translate(66,120)"><g class="aih-c" style="animation-delay:${-i * 2}s;transform:translateX(${30 + i * 52}px)"><g>${cell(11, false)}</g><g class="aih-y" style="animation-delay:${-i * 2}s;opacity:${i > 1 ? 1 : 0}">${Y(-40)}${Y(35)}${Y(150)}</g></g></g>`).join('') +
+      `<path d="M284 66c40-6 58 22 54 56s-26 62-50 54c-16-6-6-28-10-48s-14-58 6-62z" fill="#A64757"/>` +
+      T(44, 24, t.m[0], { size: 13, w: 700, fill: C.teal, a: 'middle' }).replace('x="44"', 'x="52"') + T(56, 42, t.m[1], { size: 12.5, w: 500, a: 'middle' }) +
+      T(184, 58, t.a[0], { size: 13, w: 700, fill: '#6A4BA3' }) + T(184, 76, t.a[1], { size: 12.5 }) +
+      T(306, 24, t.s[0], { size: 13, w: 700, fill: '#A64757' }) + T(306, 42, t.s[1], { size: 12.5 }) +
+      `<g class="aih-b"><path d="M308 184v14" stroke="${C.amber}" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 6"/></g><rect x="8" y="202" width="344" height="30" rx="15" fill="${C.amberBg}"/>` + T(180, 222, t.b, { size: 12.5, w: 600, fill: '#8A5A12' });
+    return { cap: t.cap, svg: svg('aih', 360, 240, t.cap,
+      '.aih-c{animation:aihc 8s linear infinite}@keyframes aihc{0%{transform:translateX(0);opacity:0}5%{opacity:1}80%{transform:translateX(212px);opacity:1}92%{transform:translateX(238px);opacity:.2}100%{transform:translateX(240px);opacity:0}}.aih-y{animation:aihy 8s linear infinite}@keyframes aihy{0%,34%{opacity:0}42%,100%{opacity:1}}.aih-b{animation:aihb 2s ease-in-out infinite}@keyframes aihb{50%{opacity:.35}}',
+      body) };
+  },
+  'liver-gate'(l) {
+    const t = l === 'bn'
+      ? { a: 'সুস্থ লিভার', b: 'দাগ পড়া লিভার', v: 'লিভার', p: 'পিলে', g: 'পেট-অন্ত্র', x: ['রক্ত সহজে', 'বয়ে যায়'], y: ['রক্ত পিছোয়,', 'পিলে ফোলে'], k: 'বেগুনি: প্লেটলেট',
+          cap: 'দাগ পড়া লিভার দিয়ে রক্ত সহজে বয়ে যেতে পারে না। পিছিয়ে এসে পিলে ফুলিয়ে দেয়, আর বড় পিলে প্লেটলেট আটকে রাখে।' }
+      : { a: 'A healthy liver', b: 'A scarred liver', v: 'liver', p: 'spleen', g: 'bowels', x: ['blood passes', 'easily'], y: ['blood backs up,', 'the spleen swells'], k: 'purple: platelets',
+          cap: 'Blood cannot pass easily through a scarred liver. It backs up and swells the spleen, and a large spleen holds platelets back.' };
+    const P = '#7A5AD1';
+    const panel = (x, sick) => {
+      const liver = sick ? 'M10 74c0-20 14-30 30-28 8-6 18-2 24 2 10-4 20 0 22 10 0 10-10 12-16 20-8 2-10 12-20 12-8 6-18 4-24-2-10 0-16-6-16-14z' : 'M8 72c2-24 26-34 52-30 18 2 30 8 28 18-2 12-18 14-30 24-14 10-30 14-40 8-8-4-11-11-10-20z';
+      const sp = sick ? `<path d="M124 40c22-6 36 14 34 42s-14 46-30 42c-14-4-8-24-12-40s-8-40 8-44z" fill="#A64757"/>` + [[128, 58], [142, 66], [130, 80], [146, 88], [134, 102], [144, 108]].map(([a, b], i) => `<ellipse class="lvg-h" style="animation-delay:${i * 0.5}s" cx="${a}" cy="${b}" rx="4.500" ry="3.200" fill="#D9CCF7"/>`).join('')
+        : `<path d="M134 56c12-3 19 8 18 22s-8 24-16 22c-8-2-5-12-7-21s-4-21 5-23z" fill="#A64757"/><ellipse cx="141" cy="76" rx="4" ry="3" fill="#D9CCF7"/>`;
+      const flow = 'M84 166V128C84 112 70 104 58 90', side = 'M84 128C96 118 108 108 126 94';
+      return `<g transform="translate(${x},34)"><rect x="0" y="0" width="172" height="222" rx="14" fill="${sick ? C.roseBg : C.mint}"/>` +
+        T(86, 22, sick ? t.b : t.a, { size: 13.5, w: 700, fill: sick ? C.red : C.teal }) +
+        `<path d="${flow}" fill="none" stroke="${C.vessel}" stroke-width="${sick ? 15 : 11}" stroke-linecap="round"/><path d="${side}" fill="none" stroke="${C.vessel}" stroke-width="${sick ? 13 : 8}" stroke-linecap="round"/>` +
+        `<path d="${liver}" fill="${sick ? '#B7806A' : '#A9553F'}"/>` + (sick ? `<path d="M22 62c10 6 16-4 26 4M34 82c8-6 16 4 26-6M54 56c6 4 12 0 18 6" fill="none" stroke="#F6E3D8" stroke-width="2.4" stroke-linecap="round"/>` : '') + sp +
+        `<path class="${sick ? 'lvg-s' : 'lvg-f'}" d="${flow}" fill="none" stroke="${C.red}" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 11"/>` +
+        (sick ? `<path class="lvg-f" d="${side}" fill="none" stroke="${C.red}" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 11"/>` : `<path class="lvg-r" d="${side}" fill="none" stroke="${C.red}" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 14"/>`) +
+        `<path d="M66 172c0-8 36-8 36 0s-36 4-36 11 36 3 36 10" fill="none" stroke="#D59A7C" stroke-width="7" stroke-linecap="round"/>` +
+        T(31, 112, t.v, { size: 12.5, w: 600 }) + T(sick ? 138 : 140, sick ? 140 : 116, t.p, { size: 12.5, w: 600 }) + T(60, 186, t.g, { size: 12.5, w: 600, a: 'end' }) +
+        '</g>' + T(x + 86, 276, (sick ? t.y : t.x)[0], { size: 13, w: 700, fill: sick ? C.red : C.teal }) + T(x + 86, 293, (sick ? t.y : t.x)[1], { size: 13, w: 700, fill: sick ? C.red : C.teal });
+    };
+    return { cap: t.cap, svg: svg('lvg', 360, 302, t.cap,
+      '.lvg-f{animation:lvgf 1.2s linear infinite}@keyframes lvgf{to{stroke-dashoffset:-24}}.lvg-s{animation:lvgf 6s linear infinite}.lvg-r{animation:lvgr 1.6s linear infinite}@keyframes lvgr{to{stroke-dashoffset:30}}.lvg-h{animation:lvgh 3s ease-in-out infinite}@keyframes lvgh{50%{transform:translate(2px,-3px)}}',
+      `<ellipse cx="112" cy="17" rx="6" ry="4.200" fill="#D9CCF7" stroke="${P}" stroke-width="1"/>` + T(124, 21.5, t.k, { a: 'start', size: 12.5, fill: '#5A3FAE', w: 600 }) + panel(4, false) + panel(184, true)) };
+  },
+  'tooth-socket'(l) {
+    const t = l === 'bn'
+      ? { h: ['১. চাপ', '২. ছিপি', '৩. সেরে ওঠা'], n: [['গজ কামড়ে', 'অন্তত দশ মিনিট'], ['গর্তে রক্তের', 'ছিপি জমে'], ['মাড়ি ঢেকে', 'আসে']],
+          cap: 'দাঁত তোলার পরে গর্তে জমা ছিপিটাই রক্ত আটকে রাখে। তাই প্রথম দিন কুলকুচি, স্ট্র বা জোরে থুতু নয়।' }
+      : { h: ['1. Press', '2. Plug', '3. Heal'], n: [['bite on gauze,', '10 min or more'], ['a clot plugs', 'the socket'], ['the gum closes', 'over it']],
+          cap: 'After a tooth is out, the clot in the socket is what holds the blood back. So no rinsing, straws or hard spitting on the first day.' };
+    const tooth = (x) => `<path d="M${x} 74c0-14 6-18 13-16 4 2 6 2 10 0 7-2 13 2 13 16 0 10-3 14-5 22l-4 34c-1 8-7 8-8 0l-2-22c0-4-4-4-4 0l-2 22c-1 8-7 8-8 0l-3-34c-1-8 0-12 0-22z" transform="scale(.62)" transform-origin="${x + 18} 74" fill="#fff" stroke="${C.muted}" stroke-width="2.4"/>`;
+    const p = (i) => {
+      const x = 4 + i * 120;
+      return `<g transform="translate(${x},0)">` + T(56, 18, t.h[i], { size: 14, w: 700, fill: C.teal }) +
+        `<path d="M4 80C16 72 28 76 40 80V${i === 2 ? '78C46 74 66 74 72 78V80' : '116C44 126 68 126 72 116V80'}C84 76 96 72 108 80V146H4z" fill="${C.rose}" opacity=".75"/><path d="M4 146h104v-22H4z" fill="${C.amberBg}"/>` +
+        tooth(3) + tooth(73) +
+        (i === 0 ? `<g class="tsk-g"><rect x="36" y="60" width="40" height="18" rx="5" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M42 66h28M42 72h28" stroke="${C.mintLine}" stroke-width="2"/><path d="M56 34v18m-6-6l6 6 6-6" fill="none" stroke="${C.teal2}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>` : '') +
+        (i === 1 ? `<path class="tsk-p" d="M41 86C50 81 62 81 71 86V115C67 124 45 124 41 115z" fill="${C.amber}" stroke="#B4692F" stroke-width="1.600"/><g class="tsk-p"><path d="M46 94l20 14M66 94l-20 14M56 88v28" stroke="#fff" stroke-width="1.6" opacity=".8"/></g>` : '') +
+        (i === 2 ? `<path class="tsk-h" d="M40 82C48 76 64 76 72 82" fill="none" stroke="${C.red}" stroke-width="3" stroke-linecap="round" opacity=".7"/>` : '') +
+        T(56, 166, t.n[i][0], { size: 12.5, w: 600 }) + T(56, 182, t.n[i][1], { size: 12.5, w: 600 }) + '</g>';
+    };
+    return { cap: t.cap, svg: svg('tsk', 360, 192, t.cap,
+      '.tsk-g{animation:tskg 2.4s ease-in-out infinite}@keyframes tskg{50%{transform:translateY(5px)}}.tsk-p{transform-origin:56px 118px;animation:tskp 5s ease-out infinite}@keyframes tskp{0%{transform:scaleY(.1);opacity:.3}45%,100%{transform:none;opacity:1}}.tsk-h{stroke-dasharray:40;animation:tskh 5s ease-in-out infinite}@keyframes tskh{0%,30%{stroke-dashoffset:40}75%,100%{stroke-dashoffset:0}}',
+      p(0) + p(1) + p(2)) };
+  },
   'g6pd-shield'(l) {
     const t = l === 'bn'
       ? { s: ['সাধারণ দিন', 'ধাক্কা', 'কণিকা ভাঙে'], a: ['এনজাইম কম,', 'তবু কাজ', 'চলে'], b: ['সংক্রমণ,', 'কিছু ওষুধ, বাকলা,', 'ন্যাপথলিন'], c: ['প্রস্রাব গাঢ়,', 'চোখ হলুদ', ''],
@@ -3462,6 +3552,98 @@ const SI = {
 };
 
 const TRY = {
+  'steroid-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'আজ কী হয়েছে?', sub: 'স্টেরয়েড চলার সময়ের ছ\'টা চেনা দিন', pick: 'একটা বেছে নিন।', rows: ['কী জানা দরকার', 'কী করবেন'],
+          p: [['একটা ট্যাবলেট ভুলেছি', 'একটা বাদ গেলে সাধারণত সামলানো যায়।', 'মনে পড়লেই খান। পরেরটার সময় হয়ে এলে ওটা বাদ দিন। দুটো একসঙ্গে নয়। এক দিনের বেশি বাদ পড়লে সেদিনই ডাক্তারবাবুকে ফোন করুন।'],
+            ['বমি হচ্ছে', 'শরীর হয়তো ওষুধ একেবারেই পাচ্ছে না।', 'এখনই হাসপাতালে যান। বলুন স্টেরয়েড চলছে।'],
+            ['জ্বর এসেছে', 'স্টেরয়েডে সংক্রমণ সহজে হয়, জ্বর চাপাও থাকতে পারে।', 'স্টেরয়েড চালিয়ে যান, সেদিনই ডাক্তারবাবুকে ফোন করুন। কাঁপুনি দিয়ে খুব জ্বর হলে এখনই হাসপাতালে যান। এইচএলএইচ (আগে হয়ে থাকলেও), সিএলএল, ট্রান্সপ্লান্ট, ব্লাড ক্যান্সারের চিকিৎসা, কম শ্বেত কণিকা, বা পিলে (প্লীহা) না থাকলে যেকোনো জ্বরেই এখনই যান।'],
+            ['মুখ গোল হয়ে গেছে', 'এটা ওষুধের জন্য। সাধারণত পরে কমে যায়।', 'নিজে থেকে বন্ধ করবেন না। কতটা কষ্ট হচ্ছে, ডাক্তারবাবুকে বলুন।'],
+            ['পাতা শেষ হয়ে এসেছে', 'কোর্স শেষ হয়েছে, নাকি আরও চলবে, পাতা দেখে বোঝা যায় না।', 'শেষ ট্যাবলেটের আগেই ফোন করুন। পুরোনো প্রেসক্রিপশনে কিনবেন না।'],
+            ['সামনে অপারেশন', 'তখন শরীরের বেশি স্টেরয়েড লাগে।', 'সময় নেওয়ার দিনেই সার্জেন বা দাঁতের ডাক্তারকে বলুন।']],
+          cap: 'যেটা আপনার সঙ্গে মিলছে, সেটায় আঙুল দিন।' }
+      : { h: 'What happened today?', sub: 'Six ordinary days while taking a steroid', pick: 'Choose one.', rows: ['What to know', 'What to do'],
+          p: [['I forgot a tablet', 'One missed tablet can usually be put right.', 'Take it when you remember. If the next one is nearly due, skip it. Never two together. Missed more than one day? Call your doctor the same day.'],
+            ['I am vomiting', 'The body may be getting no medicine at all.', 'Go to a hospital now. Say that you take a steroid.'],
+            ['I have a fever', 'Infections come more easily on a steroid, and it can hide a fever.', 'Go on with the steroid and call your doctor the same day. For a high fever with shivering, go to a hospital now. Go now for any fever if you have or had HLH, have CLL, a past transplant, blood cancer treatment or low white cells, or have no spleen.'],
+            ['My face is round', 'The medicine does this. It usually settles later.', 'Do not stop on your own. Tell your doctor how much it troubles you.'],
+            ['The strip is ending', 'The strip cannot tell you if the course is over.', 'Call before the last tablet. Do not buy more on an old prescription.'],
+            ['An operation is due', 'The body needs more steroid then.', 'Tell the surgeon or dentist on the day you book.']],
+          cap: 'Tap the one that is like your day.' };
+    const therm = `<path d="M22 11a4 4 0 0 1 8 0v18a8 8 0 1 1-8 0z" fill="#fff" stroke="${C.red}" stroke-width="2.2"/><path d="M26 18v16" stroke="${C.red}" stroke-width="3" stroke-linecap="round"/><circle cx="26" cy="36" r="4.500" fill="${C.red}"/>`;
+    const face = `<circle cx="26" cy="26" r="17" fill="#F6D9C4" stroke="${C.muted}" stroke-width="2"/><path d="M9 24c2-14 32-14 34 0-8-2-10-6-17-6s-9 4-17 6z" fill="${C.ink}"/><circle cx="20" cy="27" r="1.800" fill="${C.ink}"/><circle cx="32" cy="27" r="1.800" fill="${C.ink}"/><path d="M21 34h10" stroke="${C.ink}" stroke-width="2" stroke-linecap="round"/>`;
+    const strip = `<rect x="9" y="12" width="34" height="28" rx="4" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/>` + [[18, 21], [26, 21], [34, 21], [18, 32], [26, 32]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3" fill="none" stroke="${C.mintLine}" stroke-width="2"/>`).join('') + `<circle cx="34" cy="32" r="3.400" fill="${C.red}"/>`;
+    const bowl = `<path d="M10 24h32c0 11-7 17-16 17s-16-6-16-17z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2.2" stroke-linejoin="round"/><path d="M19 9c-3 4 3 5 0 10M27 9c-3 4 3 5 0 10M35 9c-3 4 3 5 0 10" fill="none" stroke="${C.muted}" stroke-width="2" stroke-linecap="round"/>`;
+    return pickList(t, [SI.tab, bowl, therm, face, strip, SI.op]);
+  },
+  'aiha-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'এমন হলে কী করবেন?', sub: 'অটোইমিউন হিমোলাইটিক অ্যানিমিয়া নিয়ে রোজকার ছ\'টা অবস্থা', pick: 'একটা বেছে নিন।', rows: ['কী জানা দরকার', 'কী করবেন'],
+          p: [['শরীর এখন ভালো', 'টের পাওয়ার আগেই রক্ত কমতে শুরু করতে পারে।', 'রক্ত পরীক্ষাগুলো বাদ দেবেন না। স্টেরয়েড নিজে থেকে বন্ধ করবেন না।'],
+            ['চোখ আবার হলুদ', 'হতে পারে কণিকা আবার ভাঙছে।', 'সেদিনই ডাক্তার দেখান। হাঁফ, বুকে ব্যথা বা কোলার মতো প্রস্রাব থাকলে এখনই হাসপাতালে যান।'],
+            ['জ্বর এসেছে', 'সংক্রমণে অসুখটা আবার বাড়তে পারে।', 'সেদিনই জানান। খুব জ্বর বা কাঁপুনি দিয়ে জ্বর হলে এখনই হাসপাতালে যান। প্লীহা না থাকলে, শ্বেত কণিকা কম থাকলে, সিএলএল থাকলে বা ব্লাড ক্যান্সারের চিকিৎসা চললে যেকোনো জ্বরেই এখনই যান।'],
+            ['খুব ঠান্ডা পড়েছে', 'কোল্ড ধরনে ঠান্ডা লাগলে কণিকা ভাঙে।', 'দস্তানা, মোজা, কান ঢাকা টুপি পরুন। গরম জল ব্যবহার করুন। গরম করার পরেও হাত বা পায়ের আঙুল নীল, অসাড় বা ব্যথা হয়ে থাকলে এখনই হাসপাতালে যান।'],
+            ['রক্ত নিতে হবে', 'ব্যাগ মেলাতে বেশি সময় লাগতে পারে।', 'অসুখের নাম, আগের রক্ত নেওয়া আর গর্ভধারণের কথা ব্লাড ব্যাঙ্ককে জানান।'],
+            ['নতুন ওষুধ দিয়েছে', 'কিছু ওষুধ থেকে এই অসুখ শুরু হতে পারে।', 'যিনি ওষুধ দিচ্ছেন, তাঁকে অসুখের নামটা বলুন। হেমাটোলজিস্টকেও জানান।']],
+          cap: 'যেটা আপনার সামনে, সেটায় আঙুল দিন।' }
+      : { h: 'What if this happens?', sub: 'Six ordinary situations with autoimmune haemolytic anaemia', pick: 'Choose one.', rows: ['What to know', 'What to do'],
+          p: [['I feel well now', 'The count can begin to fall before you feel it.', 'Keep going for the blood tests. Do not stop a steroid on your own.'],
+            ['Yellow eyes again', 'The red cells may be breaking again.', 'See a doctor the same day. With breathlessness, chest pain or cola-coloured urine, go to a hospital now.'],
+            ['I have a fever', 'An infection can set the illness off again.', 'Tell your doctor the same day. For a high fever, or a fever with shivering, go to a hospital now. Go now for any fever if you have no spleen, low white cells, CLL or blood cancer treatment.'],
+            ['It is very cold', 'In the cold kind, a chill makes red cells break.', 'Wear gloves, socks and a cap over the ears. Use warm water. If fingers or toes stay blue, numb or painful after warming, go to a hospital now.'],
+            ['I need blood', 'It can take longer to find a bag that suits you.', 'Give the blood bank the name of your illness, past transfusions and pregnancies.'],
+            ['A new medicine', 'Some medicines can start this illness.', 'Tell the doctor who prescribes it what you have, and tell your hematologist too.']],
+          cap: 'Tap the one that is in front of you.' };
+    const therm = `<path d="M22 11a4 4 0 0 1 8 0v18a8 8 0 1 1-8 0z" fill="#fff" stroke="${C.red}" stroke-width="2.2"/><path d="M26 18v16" stroke="${C.red}" stroke-width="3" stroke-linecap="round"/><circle cx="26" cy="36" r="4.500" fill="${C.red}"/>`;
+    const eye = `<path d="M6 26c10-15 30-15 40 0-10 15-30 15-40 0z" fill="#F3D56B" stroke="${C.ink}" stroke-width="2.2"/><circle cx="26" cy="26" r="6" fill="${C.ink}"/>`;
+    const ok = `<circle cx="26" cy="26" r="17" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2.4"/><path d="M18 27l6 6 11-13" fill="none" stroke="${C.teal2}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+    const snow = [0, 60, 120].map((a) => `<path d="M26 8v36M20 12l6 5 6-5M20 40l6-5 6 5" fill="none" stroke="${C.o2}" stroke-width="2.4" stroke-linecap="round" transform="rotate(${a} 26 26)"/>`).join('');
+    const bag = `<path d="M15 9h22a4 4 0 0 1 4 4v18c0 7-7 10-15 10s-15-3-15-10V13a4 4 0 0 1 4-4z" fill="#fff" stroke="${C.red}" stroke-width="2.2"/><path d="M12 22h28v9c0 6-6 9-14 9s-14-3-14-9z" fill="${C.red}"/><path d="M26 41v6" stroke="${C.red}" stroke-width="2.6" stroke-linecap="round"/>`;
+    return pickList(t, [ok, eye, therm, snow, bag, SI.med]);
+  },
+  'liver-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'খাওয়ার আগে একবার দেখে নিন', sub: 'লিভারের অসুখ থাকলে কোনটা নিয়ে সাবধান', pick: 'একটা বেছে নিন।', rows: ['কী জানা দরকার', 'কী করবেন'],
+          p: [['ব্যথার ওষুধ', 'আইবুপ্রোফেন জাতের ওষুধে রক্তপাত আর কিডনির ক্ষতি হতে পারে।', 'নিজে থেকে কিনবেন না। কোনটা, কতটা চলবে, ডাক্তারবাবুকে জিজ্ঞেস করুন।'],
+            ['ঘুমের ওষুধ', 'দাগ পড়া লিভার এগুলো আস্তে সরায়, সব গুলিয়ে যেতে পারে।', 'আগে জিজ্ঞেস করুন। খুব ঝিমুনি বা ভুল বকা শুরু হলে এখনই হাসপাতাল।'],
+            ['জড়িবুটি, লিভার টনিক', 'কিছু কিছু জড়িবুটিতে লিভারের ক্ষতি হয়েছে।', 'প্রথম ডোজের আগে প্যাকেটটা ডাক্তারবাবুকে দেখান।'],
+            ['আয়রন', 'কিছু লিভারের অসুখে শরীরে আগেই বাড়তি আয়রন থাকে।', 'আগে রক্ত পরীক্ষা, তারপর ডাক্তারবাবু বললে তবেই।'],
+            ['উপোস', 'অনেকক্ষণ পেট খালি থাকলে ওজন আর পেশি কমে।', 'অল্প অল্প করে বারবার খান। উপোসের আগে ডাক্তারবাবুর সঙ্গে কথা বলুন।'],
+            ['মদ', 'এতে লিভারের আরও ক্ষতি হয়।', 'রোজ অনেকটা খেয়ে থাকলে ছাড়ার আগে ডাক্তার দেখান, একদিনে ছাড়লে খিঁচুনি হতে পারে। বাকিরা একেবারে ছেড়ে দিন।']],
+          cap: 'যেটার কথা ভাবছেন, সেটায় আঙুল দিন।' }
+      : { h: 'Check before you take it', sub: 'What needs care when the liver is ill', pick: 'Choose one.', rows: ['What to know', 'What to do'],
+          p: [['A painkiller', 'Ibuprofen and similar ones can cause bleeding and harm the kidneys.', 'Do not buy one on your own. Ask which one, and how much, is safe for you.'],
+            ['A sleeping tablet', 'A scarred liver clears it slowly, and it can bring confusion.', 'Ask first. For heavy drowsiness or confusion, go to a hospital now.'],
+            ['Herbs, liver tonic', 'Some herbal medicines have harmed the liver.', 'Show the packet to your doctor before the first dose.'],
+            ['Iron', 'In some liver diseases the body already holds too much iron.', 'A blood test first, and then only if your doctor says so.'],
+            ['A fast', 'Long gaps without food cost weight and muscle.', 'Eat small meals often. Talk to your doctor before a fast.'],
+            ['Alcohol', 'It harms the liver further.', 'If you drink heavily every day, see a doctor before you stop, because stopping in one day can bring fits. Everyone else: stop completely.']],
+          cap: 'Tap the one you are thinking of.' };
+    const glass = `<path d="M15 9h22l-3 32a3 3 0 0 1-3 3H21a3 3 0 0 1-3-3z" fill="#fff" stroke="${C.teal2}" stroke-width="2.2"/><path d="M17 22h18l-2 18H19z" fill="${C.amber}"/>`;
+    const plate = `<circle cx="26" cy="26" r="17" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><circle cx="26" cy="26" r="10" fill="none" stroke="${C.mintLine}" stroke-width="2.400"/>`;
+    return pickList(t, [SI.cap, SI.moon, SI.leaf, SI.tab, plate, glass]);
+  },
+  'dental-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'আপনার বেলায় কোনটা?', sub: 'দাঁত তোলা বা অপারেশনের আগে একটা কাজ', pick: 'একটা বেছে নিন।', rows: ['কেন আগে বলতে হবে', 'এখন কী করবেন'],
+          p: [['প্লেটলেট কম', 'কাটা জায়গা থেকে রক্ত থামতে দেরি হতে পারে।', 'দিনটার কাছাকাছি রক্ত পরীক্ষা করান, হেমাটোলজিস্টকে তারিখ জানান।'],
+            ['হিমোফিলিয়া, ভন উইলিব্র্যান্ড', 'অবশ করার ইঞ্জেকশনের আগেও ওষুধ লাগতে পারে।', 'তারিখ ঠিক করার আগেই চিকিৎসা কেন্দ্রে ফোন করুন।'],
+            ['রক্ত পাতলা করার ওষুধ', 'নিজে বন্ধ করলে রক্ত জমাট বাঁধতে পারে।', 'নিজে থেকে বন্ধ করবেন না। যিনি ওষুধটা দিয়েছেন তাঁকে জিজ্ঞেস করুন, কী করবেন লিখিয়ে নিন।'],
+            ['সামনে কেমো', 'খারাপ দাঁত থেকে সংক্রমণ হতে পারে।', 'এখনই দাঁত দেখান, পারলে চিকিৎসার এক মাস আগে।'],
+            ['হাড়ের ওষুধ', 'দাঁত তোলার পরে চোয়ালের হাড় না-ও সারতে পারে।', 'দাঁত তোলার আগে দাঁতের ডাক্তারকে ওষুধটার কথা বলুন।'],
+            ['স্টেরয়েড', 'সেদিন শরীরের বেশি স্টেরয়েড লাগতে পারে।', 'সবাইকে জানান। ডাক্তারবাবু বাদ দিতে না বললে সকালের ট্যাবলেটটা খান।']],
+          cap: 'যেটা আপনার সঙ্গে মেলে, সেটায় আঙুল দিন।' }
+      : { h: 'Which one is you?', sub: 'One thing to do before a tooth or an operation', pick: 'Choose one.', rows: ['Why say it early', 'What to do now'],
+          p: [['Low platelets', 'The wound may take longer to stop bleeding.', 'Have a count close to the day, and give your hematologist the date.'],
+            ['A bleeding disease', 'In haemophilia or von Willebrand disease you may need medicine even before the numbing injection.', 'Call your treatment centre before the date is fixed.'],
+            ['A blood thinner', 'Stopping it on your own can let a clot form.', 'Do not stop it on your own. Ask the doctor who prescribed it, and get the plan in writing.'],
+            ['Chemo ahead', 'A bad tooth can start an infection.', 'See a dentist now, a month before treatment if you can.'],
+            ['A bone medicine', 'The jaw bone may not heal after a tooth is pulled.', 'Tell the dentist about it before any tooth comes out.'],
+            ['A steroid', 'The body may need more steroid that day.', 'Tell everyone. Do not miss the morning tablet unless told to.']],
+          cap: 'Tap the one that fits you.' };
+    const pen = `<rect x="11" y="17" width="30" height="18" rx="9" fill="${C.o2}"/><path d="M26 17v18" stroke="#fff" stroke-width="2"/>`;
+    return pickList(t, [SI.plt, SI.drop, pen, SI.drip, SI.bone, SI.tab]);
+  },
   'injection-ask'(l) {
     const t = l === 'bn'
       ? { h: 'কোন ইঞ্জেকশন?', sub: 'প্লেটলেট কম থাকলে কী জানবেন, কী করবেন', pick: 'একটা বেছে নিন।', rows: ['কী জানা দরকার', 'কী করবেন'],
