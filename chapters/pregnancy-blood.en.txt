@@ -96,6 +96,7 @@ Go at once, and do not drive yourself, if you are pregnant or have had a baby in
 - pain and swelling in one leg or arm
 - a severe headache that does not go away, blurred vision or flashing lights, pain below the ribs, or sudden swelling of the face, hands or feet
 - bleeding from the gums or nose that does not stop, or many bruises without injury
+- stools that are black and tar-like, or red, or have blood in them, or vomiting blood
 - feeling very weak, faint, or a racing heartbeat
 - a baby that moves less than usual, or fluid leaking
 - thoughts of harming yourself or the baby
@@ -117,13 +118,15 @@ Some tiredness is common, but tiredness with breathlessness, a fast heartbeat or
 
 ## I feel fine. Do I have to keep taking the iron tablets in pregnancy?
 
-Yes, keep taking them unless your doctor tells you otherwise. The health centre gives them to women who feel well too, because the need for iron grows as the baby grows, and the tablets are there to keep anaemia away.
+Yes, keep taking them unless your doctor tells you otherwise. From the second three months of pregnancy the health centre gives them to women who feel well too, because the need for iron grows as the baby grows, and the tablets help prevent anaemia.
 
-Nausea, tummy cramps or constipation usually get better in a few weeks. Taking the tablet after food or at bedtime can help. If you stop and start again, the same trouble may come back, so tell the ASHA, the nurse or the doctor instead. Vomiting that will not settle or tummy pain that stays needs a doctor the same day. A rash or swelling with trouble breathing needs a hospital now.
+Nausea, tummy cramps or constipation usually get better in a few weeks. Taking the tablet after food or at bedtime can help. If you stop and start again, the same trouble may come back, so do not just stop. Tell the ASHA, the nurse or the doctor.
+
+Vomiting that will not settle, tummy pain that stays, or a rash needs a doctor the same day. Go to a hospital now for trouble breathing, swelling of the lips, face or tongue, sudden swelling of the hands or feet, an itchy rash all over, pain below the ribs, or vomiting blood.
 
 Stools often turn dark with iron, and that is usually harmless. Stools that are black and tar-like, or red, or have blood in them need a hospital now.
 
-Ask your doctor before you take iron if you have thalassemia or are a carrier, if you have had many blood transfusions, or if you are ill with a fever or loose stools.
+Tell your doctor if you have thalassemia or sickle cell disease, if you are a carrier of thalassemia or hemoglobin E, if you have had many blood transfusions, or if you are ill with a fever or loose stools. The doctor will decide about iron for you.
 
 ## Will a low platelet count harm my baby?
 
@@ -134,6 +137,8 @@ A slightly low count in pregnancy is common and usually harmless for mother and 
 Each pregnancy has a chance of a baby with thalassemia major. A test during pregnancy can show whether the baby has it. The test has a small chance of causing a miscarriage, and the team explains this first. Talk to your doctor early.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - Ministry of Health and Family Welfare: Anemia Mukt Bharat Abhiyaan operational guidelines (June 2026) | https://nhm.gov.in/New-Update-2025-26/Nutrition/AMB-guidelines/AMB-Abhiyaan-Guidelines.pdf
 - National Heart, Lung, and Blood Institute: Anemia in pregnancy | https://www.nhlbi.nih.gov/health/anemia/pregnancy
