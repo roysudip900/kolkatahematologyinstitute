@@ -33,19 +33,19 @@ ITP on its own is not usually a reason to give up vaccines. Skipping one leaves 
 
 Her doctor may want the platelets counted first. Some vaccines can be given just under the skin instead of into the muscle, and some cannot. Guidelines from different countries do not agree on which way is better, so this is the doctor's choice, vaccine by vaccine. The doctor may also ask the family to wait a while.
 
-Can the vaccine itself bring the count down? In some people with ITP it falls for a time afterwards. An infection can bring it down too. Most of what is known comes from studies of the COVID vaccine. The measles, mumps and rubella vaccine can also, rarely, set off ITP in a child who never had it, but those illnesses do so more often, and measles can be dangerous. If a child has ITP, the doctor decides when to give this vaccine. Do not skip it on your own. If the ITP began soon after any vaccine, tell the doctor before the next one.
+Can the vaccine itself bring the count down? In some people with ITP it falls afterwards. This has been seen after the COVID vaccine, for example. An infection can bring it down too. The measles, mumps and rubella vaccine can also, rarely, set off ITP in a child who never had it, but those illnesses do so more often, and measles can be dangerous. If a child has ITP, the doctor decides when to give this vaccine. Do not skip it on your own. If the ITP began soon after any vaccine, tell the doctor before the next one.
 
 # The man and the injection in the hip
 
 A fever with low platelets needs a doctor the same day, because the first job is to find out why the platelets are low. In Bengal, dengue is one of the first things to think of. An injection from the medicine shop does not answer that question.
 
-It can also do harm. Some of the common injections for fever and pain belong to the same family as ibuprofen, which makes bleeding more likely, and they go into the muscle. With dengue, WHO says to avoid ibuprofen and aspirin and to use paracetamol for pain. A recent paper for emergency doctors gives people with ITP the same kind of advice: avoid these painkillers, and avoid injections into a muscle. A vaccine that your doctor decides you need is another matter. Ask the doctor which fever medicine is right for you.
+It can also do harm. Some of the common injections for fever and pain belong to the same family as ibuprofen, which makes bleeding more likely, and they go into the muscle. With dengue, WHO says to avoid ibuprofen and aspirin and to use paracetamol for pain. A recent paper for emergency doctors gives adults with ITP the same kind of advice: avoid these painkillers, and avoid injections into a muscle. A vaccine that your doctor decides you need is another matter. Ask the doctor which fever medicine is right for you.
 
 # A bite cannot wait
 
-A dog, cat or monkey bite or scratch is different. Rabies kills almost everyone who falls ill with it, and the vaccine works only if it is given in time. Wash the wound with soap and running water for at least fifteen minutes, then go to a hospital now. Say there that your platelets are low. The rabies vaccine can be given into the skin instead of the muscle, and the doctor will decide. You may also need an injection into the wound itself. Low platelets are not a reason to refuse either.
+A dog, cat or monkey bite or scratch is different. So is a lick on broken skin, in the eyes or in the mouth. Rabies kills almost everyone who falls ill with it, and the vaccine works only if it is given in time. Wash the wound with soap and running water for at least fifteen minutes. For the eyes or the inside of the mouth, rinse well with clean water only, no soap. Then go to a hospital now. Say there that your platelets are low. The rabies vaccine can be given into the skin instead of the muscle, and the doctor will decide. You may also need an injection into the wound itself. Low platelets are not a reason to refuse either.
 
-A deep or dirty cut also needs a hospital now, for the wound and for the tetanus injection.
+A deep or dirty cut also needs a hospital now, for the wound and for the tetanus injection. Say there that your platelets are low, but do not refuse the injection because of it.
 
 # Before the needle, and after
 
@@ -77,8 +77,8 @@ The man puts his wallet back, because his wife has already called a doctor. He i
 # Go to a hospital now if
 
 - the injected place keeps swelling, becomes very painful or hard, or the arm or leg feels numb
-- your face or lips swell, you cannot breathe easily, or you feel faint soon after an injection
-- an animal has bitten or scratched you, or you have a deep or dirty cut
+- soon after an injection, your face, lips, tongue or throat swell, or you cannot breathe easily, or you feel faint, even without an itchy rash
+- an animal has bitten or scratched you, or licked broken skin, your eyes or the inside of your mouth, or you have a deep or dirty cut
 - bleeding does not stop after pressing on it firmly, or a nosebleed lasts more than ten to fifteen minutes, or more than ten if you take a blood thinner
 - a large bruise keeps growing, or several large bruises have come without a knock
 - there are new bruises or bleeding together with a fever or great tiredness
@@ -88,7 +88,10 @@ The man puts his wallet back, because his wife has already called a doctor. He i
 - one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
 - there are yellow eyes, or dark urine like tea or cola, together with a low count, bruises or red dots
 - during or just after a fever: severe stomach pain, vomiting again and again, bleeding gums or nose, restlessness, or cold pale skin. These can come as the fever goes down.
-- there is any fever, if your spleen has been removed, you are having cancer treatment or have had a transplant, or you take a complement-blocking medicine for PNH
+- there is any fever, if you have no spleen, you have CLL, you have or had HLH, your white cells are low, you are having cancer treatment or have had a transplant, or you take a complement-blocking medicine for PNH
+- you take a complement-blocking medicine for PNH and have a bad headache, a stiff neck or a rash, even if you have just had a vaccine
+- there is vomiting, severe weakness, dizziness or fainting, or a high fever with shivering, while you take a steroid or in the months after stopping one
+- a period is so heavy that you feel faint or dizzy
 
 See a doctor the same day for new red dots, bruises or bleeding in the days or weeks after a vaccine, or for one large bruise.
 
@@ -111,7 +114,7 @@ Often yes, but ask your doctor first. The choice of vaccine, the timing or the w
 
 ## Can a vaccine lower my platelets?
 
-In some people with ITP the count falls for a time. The measles, mumps and rubella vaccine can, rarely, set off ITP, but those illnesses do so more often. New red dots, bruises or bleeding in the days or weeks after a vaccine need a doctor the same day.
+In some people with ITP the count falls afterwards. The measles, mumps and rubella vaccine can, rarely, set off ITP, but those illnesses do so more often. New red dots, bruises or bleeding in the days or weeks after a vaccine need a doctor the same day.
 
 ## Can I take an injection for fever or pain?
 
@@ -123,7 +126,7 @@ It is usually not a problem. Tell the person that your platelets are low, press 
 
 ## I take insulin and my platelets are low. What should I do?
 
-Go on with your insulin as your doctor has told you. It goes under the skin, and you can press on the place. Tell the doctor who looks after your diabetes about the low count, and show them any large bruise.
+Go on with your insulin as your doctor has told you. It goes under the skin, and you can press on the place. Tell the doctor who looks after your diabetes about the low count. For a large bruise, see a doctor the same day.
 
 # Sources
 
