@@ -28,7 +28,7 @@ You do not have to wait for an appointment to talk to someone. Tele-MANAS, the g
 
 # Infections, and what to ask about
 
-CLL can make it harder for the body to fight infection. Care may include medicines to prevent infections and vaccines, such as the flu, pneumonia and COVID-19 vaccines. Ask your doctor which are right for you, and what to do the moment you feel feverish. If something worries you, talk to your specialists, and do not wait for your next check-up.
+CLL can make it harder for the body to fight infection. Care may include medicines to prevent infections and vaccines, such as the flu, pneumonia and COVID-19 vaccines. Ask your doctor which are right for you. Any fever means going to a hospital now. If something worries you, talk to your specialists, and do not wait for your next check-up.
 
 [figure: lcll-cards]
 
@@ -48,7 +48,7 @@ In Burdwan, the man tells his son how tired he is. The son comes to the next vis
 
 # Go to a hospital now if
 
-- you have any fever during treatment, or at any time a high fever, or feel hot, cold and shivery
+- you have any fever, or feel hot, cold and shivery, whether you are on treatment or not
 - bleeding does not stop after a few minutes, or you have a rash like small bruises that does not fade when you press a glass on it
 - you look very pale and are breathless even at rest
 - you have chest pain, or you faint
@@ -62,7 +62,7 @@ Your doctor, or a hematologist if you are referred, can answer these.
 
 - What stage is my CLL, and does it need treatment now?
 - How often will I need check-ups and blood tests?
-- Which vaccines are right for me, and what should I do if I have a fever?
+- Which vaccines are right for me, and which hospital do I go to if I have a fever?
 - What changes would mean it is time to start treatment?
 - I have felt low or afraid for weeks. Can we talk about it?
 - Who can help with the cost and with getting to the clinic?

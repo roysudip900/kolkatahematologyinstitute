@@ -20,6 +20,15 @@ It is rare. The estimate is one or a little more new cases a year in a million p
 
 [figure: pnh-shield]
 
+# Two problems in one illness
+
+PNH can trouble the blood in two ways, and one person can have both.
+
+- Red cells break too fast. The report may call it hemolysis. It brings dark urine, yellow eyes, tiredness and belly pain, and most of the clots come with it.
+- The marrow makes too few cells. When red cells, white cells and platelets are all low, the report says pancytopenia. It brings tiredness, infections and bleeding.
+
+The doctor finds out which of the two is stronger in you, because the treatment is different. The balance can change over the years.
+
 # The signs
 
 When red cells break inside the vessels, haemoglobin spills into the blood and some of it passes into the urine. It also makes the muscles inside the body tighten. That explains signs which seem to have nothing to do with each other:
@@ -42,6 +51,10 @@ PNH can make blood clot, and a clot is what most often threatens life. It may co
 
 Clots are reported less often from Asian countries than from the West, where up to three in ten people with PNH get one. Of sixteen people at AIIMS with the typical form, four had a clot.
 
+The more cells there are without a shield, the higher the risk, but a clot can form with a small number too. The report calls these cells the PNH clone. Sometimes a clot is the very first sign of PNH. Before the complement-blocking medicines came, clots caused almost half of the deaths from PNH.
+
+After one clot, a blood thinner alone is often not enough to stop the next. Doctors add a complement-blocking medicine as early as possible, if it can be had. You still need the blood thinner. Never stop it on your own, even if you feel well.
+
 # PNH and a weak marrow
 
 PNH and aplastic anaemia often go together. In aplastic anaemia the body's own defence cells attack the marrow, and marrow cells without the shield sometimes survive better. So a few PNH cells are often found in people with aplastic anaemia.
@@ -60,14 +73,29 @@ It depends on what PNH is doing in you.
 
 - Blood transfusion helps when the anaemia is severe. It eases the emergency and does not treat the cause.
 - Folic acid, a vitamin, is needed because the marrow is working hard. Iron may be needed too, because iron is lost in the urine.
-- A clot is treated with a blood thinner at once. Blood thinners alone often do not keep new clots away in PNH.
-- Complement-blocking medicines hold back the attack on the red cells. Eculizumab was the first. It goes in by drip at regular hospital visits, for as long as it is needed, which can mean for life. With it, clots and transfusions usually become fewer and many people feel much better, though some still need blood. A newer one, iptacopan, is a capsule. In two trials published in 2024 it raised the blood count in many of the people who took it.
+- A clot is treated with a blood thinner at once.
+- Steroids are sometimes tried. They help some people, though often not enough.
+- Complement-blocking medicines hold back the attack on the red cells. Eculizumab was the first, and it goes in by drip. A newer one, iptacopan, is a capsule. In two trials published in 2024 it raised the blood count in many of the people who took it. These medicines do not cure PNH, and they make some serious infections more likely.
 - For a failing marrow, the treatment is that of aplastic anaemia.
-- A bone marrow transplant is the only treatment that can cure PNH. It carries serious risks, so it is kept for people with a badly failing marrow, or when other treatment is not possible or does not work.
+- A bone marrow transplant is the only treatment that can cure PNH, but it carries serious risks.
 
 The complement-blocking medicines cost a great deal. Ask which of them you can get, what they cost, and whether any scheme or programme can help. Many people are cared for without them, and then watching for clots matters even more.
 
 [figure: pnh-ask]
+
+# Why steroids are not always enough
+
+In some illnesses the body makes antibodies against its own red cells, and steroids calm that down. In PNH there is usually no such antibody, so the Coombs test, which looks for it, is usually negative. The red cells break because their shield is missing, and a steroid cannot put the shield back.
+
+In some people steroids do slow the breaking for a while, and the blood count rises. But they do not cure PNH. Taken for months, they can weaken the bones, raise the sugar and the blood pressure, harm the eyes and make infections easier. When the marrow is weak, a steroid may be given for a short time along with other medicines that calm the body's defence cells, as in aplastic anaemia.
+
+So if you are given a steroid, ask what comes after it. Do not stop a steroid or cut it down on your own. Stopping suddenly can be dangerous.
+
+# What eculizumab does, and what it does not
+
+Eculizumab blocks complement, so far fewer red cells break inside the vessels. Clots and transfusions usually become fewer, and many people feel much better. It goes in at regular hospital visits, for as long as it is needed, which can mean for life.
+
+It does not mend a weak marrow, and it does not remove the PNH cells, so it does not cure. Many people stay somewhat anaemic on it, and some still need blood. If that happens to you, ask the doctor why. There can be more than one reason. It also makes meningitis more likely. The next part says what to watch for.
 
 # If you take a complement-blocking medicine
 
@@ -75,13 +103,23 @@ This is for the drip and the capsule alike. Complement also protects you from so
 
 Do not miss or delay a dose, and do not stop on your own, because the red cells can then break again quickly.
 
+# Why a transplant is not simple
+
+A transplant replaces the whole marrow, so the PNH cells can go for good. But it can also cost a life. The donor's cells can attack the body, which is called graft-versus-host disease. Infections can be serious. Sometimes the new marrow does not take.
+
+A clot in the past often makes the result worse. So a clot alone is usually not a reason for a transplant when the medicines can be had. Many transfusions before it, and older age, may make the result worse too.
+
+In an older European record, from 1978 to 2007, 211 people with PNH had a transplant. About 68 in 100 were alive five years later. It depended on why they needed it: about 86 in 100 when it was only for red cells breaking, 69 in 100 for a failing marrow, and 54 in 100 for clots. Some later groups have done better. Many of them had gentler medicines before the transplant, but it is not certain that this was the reason. These numbers cannot tell you your own chance. Your doctor knows more about that.
+
+So a transplant is mostly for people with a badly failing marrow, or when the medicines do not work or cannot be had. If you may need one, ask early about a donor.
+
 # Pregnancy
 
 PNH makes pregnancy more dangerous for the mother and the baby, mostly because of clots. Some women with PNH do have healthy babies, with a hematologist and an obstetrician looking after them together, but the risk does not go away fully. Please see both before you try. If you are already pregnant, call them now, and do not change any medicine on your own. Ask the hematologist before you take contraceptive pills too, because some of them make clots more likely.
 
 # How the stories go on
 
-In Malda, the man's sister sees the photo when she borrows his phone. She takes him to the medical college with a bottle of the morning urine. The young doctor there holds it up to the window and calls her senior. There is haemoglobin in it and no blood cells. The flow test shows that more than half of his red cells have no shield, and a scan of the belly shows no clot. He starts folic acid and iron, is given a transfusion once, and learns which pain must never wait. The family and the hospital are working out whether he can get the newer medicine. He has a name for his tiredness, and he eats lunch again.
+In Malda, the man's sister sees the photo when she borrows his phone. She takes him to the medical college with a bottle of the morning urine. The young doctor there holds it up to the window and calls her senior. There is haemoglobin in it and no blood cells. The flow test shows that more than half of his red cells have no shield, and a scan of the belly shows no clot. He starts folic acid and iron, is given a transfusion once, and learns which pain must never wait. The family and the hospital are working out whether he can get a complement-blocking medicine. He has a name for his tiredness, and he eats lunch again.
 
 In Durgapur, the woman takes nine questions to her next visit, and the doctor answers all of them. Her clone is small. No red cells are breaking. She has the aplastic anaemia she always had, with a few unshielded cells in it. The test will be repeated twice a year. She has put the list of clot signs on the fridge, and she has stopped reading at night.
 
@@ -113,7 +151,8 @@ Do not drive yourself. Say at once that you have PNH and that it causes clots, b
 - How large is my PNH clone, and is it changing?
 - Are my red cells breaking now, and how will you follow it?
 - How likely am I to get a clot, and do I need a blood thinner?
-- Is my marrow working well?
+- Is my marrow working well? Which is stronger in me, the breaking or a weak marrow?
+- If I am given a steroid, for how long, and what comes after it?
 - Would a complement-blocking medicine help me, can I get it here, and what does it cost?
 - Which vaccines do I need, and when?
 - Whom do we call at night?
@@ -136,6 +175,10 @@ Most often it is something else, such as too little water, an infection, a liver
 
 Much longer than they used to. With today's medicines many people live close to an ordinary lifespan. It depends on clots, on the marrow, and on which treatment can be had, so ask about your own case.
 
+## I was given steroids. Was that wrong?
+
+No, being given steroids does not mean a mistake was made. Some people with PNH do improve on them for a while. If your blood count keeps falling, or you have been on them for months, see the hematologist soon, without waiting for the next visit. If the urine is dark again, tell the doctor the same day. Do not stop the steroid or cut it down on your own.
+
 ## Should I take iron or a tonic for the tiredness?
 
 Ask first. Some people with PNH need iron and others already have too much, above all after many transfusions. A blood test tells the doctor which.
@@ -146,5 +189,7 @@ Some of the advice and warning signs here come from clinical practice, not from 
 
 - Paroxysmal nocturnal haemoglobinuria, Nature Reviews Disease Primers 2017 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7879566/
 - PNH in people seen at AIIMS, Delhi, Indian Journal of Hematology and Blood Transfusion | https://pmc.ncbi.nlm.nih.gov/articles/PMC8012435/
-- PNH: where we stand, American Journal of Hematology 2023 | https://doi.org/10.1002/ajh.26832
+- Paroxysmal nocturnal hemoglobinuria, Blood 2014 | https://pmc.ncbi.nlm.nih.gov/articles/PMC4215311/
+- Bone marrow transplant in PNH, Frontiers in Immunology 2024 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11747312/
+- Blood clots in PNH, International Journal of Molecular Sciences 2024 | https://pmc.ncbi.nlm.nih.gov/articles/PMC11594924/
 - Iptacopan by mouth in PNH, two trials, New England Journal of Medicine 2024 | https://doi.org/10.1056/NEJMoa2308695
