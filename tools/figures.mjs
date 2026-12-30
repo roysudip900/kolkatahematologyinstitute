@@ -3580,7 +3580,7 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'এমন হলে কী করবেন?', sub: 'অটোইমিউন হিমোলাইটিক অ্যানিমিয়া নিয়ে রোজকার ছ\'টা অবস্থা', pick: 'একটা বেছে নিন।', rows: ['কী জানা দরকার', 'কী করবেন'],
           p: [['শরীর এখন ভালো', 'টের পাওয়ার আগেই রক্ত কমতে শুরু করতে পারে।', 'রক্ত পরীক্ষাগুলো বাদ দেবেন না। স্টেরয়েড নিজে থেকে বন্ধ করবেন না।'],
-            ['চোখ আবার হলুদ', 'হতে পারে কণিকা আবার ভাঙছে।', 'সেদিনই ডাক্তার দেখান। হাঁফ, বুকে ব্যথা বা কোলার মতো প্রস্রাব থাকলে এখনই হাসপাতালে যান।'],
+            ['চোখ আবার হলুদ', 'হতে পারে কণিকা আবার ভাঙছে।', 'সেদিনই ডাক্তার দেখান। সঙ্গে হাঁফ, বুকে ব্যথা, কোলার মতো প্রস্রাব, কালশিটে বা লাল ফুটকি থাকলে, বা প্লেটলেট কম থাকলে, এখনই হাসপাতালে যান।'],
             ['জ্বর এসেছে', 'সংক্রমণে অসুখটা আবার বাড়তে পারে।', 'সেদিনই জানান। খুব জ্বর বা কাঁপুনি দিয়ে জ্বর হলে এখনই হাসপাতালে যান। প্লীহা না থাকলে, শ্বেত কণিকা কম থাকলে, সিএলএল থাকলে, ট্রান্সপ্লান্ট হয়ে থাকলে, এইচএলএইচ থাকলে বা আগে হয়ে থাকলে, বা ব্লাড ক্যান্সারের চিকিৎসা চললে, যেকোনো জ্বরেই এখনই যান।'],
             ['খুব ঠান্ডা পড়েছে', 'কোল্ড ধরনে ঠান্ডা লাগলে কণিকা ভাঙে।', 'দস্তানা, মোজা, কান ঢাকা টুপি পরুন। কুসুম গরম জল ব্যবহার করুন। গরম করার পরেও হাত বা পায়ের আঙুল নীল হয়ে থাকলে, অসাড় লাগলে বা ব্যথা করলে এখনই হাসপাতালে যান।'],
             ['রক্ত নিতে হবে', 'ব্যাগ মেলাতে বেশি সময় লাগতে পারে।', 'অসুখের নাম, আগের রক্ত নেওয়া আর গর্ভধারণের কথা ব্লাড ব্যাঙ্ককে জানান।'],
@@ -3588,7 +3588,7 @@ const TRY = {
           cap: 'যেটা আপনার সামনে, সেটায় আঙুল দিন।' }
       : { h: 'What if this happens?', sub: 'Six ordinary situations with autoimmune haemolytic anaemia', pick: 'Choose one.', rows: ['What to know', 'What to do'],
           p: [['I feel well now', 'The count can begin to fall before you feel it.', 'Keep going for the blood tests. Do not stop a steroid on your own.'],
-            ['Yellow eyes again', 'The red cells may be breaking again.', 'See a doctor the same day. With breathlessness, chest pain or cola-coloured urine, go to a hospital now.'],
+            ['Yellow eyes again', 'The red cells may be breaking again.', 'See a doctor the same day. With breathlessness, chest pain, cola-coloured urine, bruises, red dots or low platelets, go to a hospital now.'],
             ['I have a fever', 'An infection can set the illness off again.', 'Tell your doctor the same day. For a high fever, or a fever with shivering, go to a hospital now. Go now for any fever if you have no spleen, low white cells or CLL, have had a transplant, have or had HLH, or are being treated for a blood cancer.'],
             ['It is very cold', 'In the cold kind, a chill makes red cells break.', 'Wear gloves, socks and a cap over the ears. Use warm water. If fingers or toes stay blue, numb or painful after warming, go to a hospital now.'],
             ['I need blood', 'It can take longer to find a bag that suits you.', 'Give the blood bank the name of your illness, past transfusions and pregnancies.'],

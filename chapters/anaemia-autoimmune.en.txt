@@ -70,7 +70,7 @@ The aim is to stop the red cells breaking, and to treat whatever set it off. The
 
 If you have, or once had, TB or hepatitis B, say so before a steroid or rituximab, even if it was long ago. These germs can stay quiet for years and wake up when the immune system is held down. Everyone should have a blood test for hepatitis B before rituximab, and some people need a medicine to keep the virus from waking. If treatment has begun and you never mentioned it, do not stop anything on your own. Call your doctor within a day or two, and in any case before the next drip of rituximab. When the anaemia is severe, the steroid may be started at once, with the tests done alongside.
 
-During the treatment, and in the months after it, tell your doctor about a cough for more than two weeks, night sweats, or losing weight without trying, because TB can wake that way. If you cough up blood, go to a hospital now. Yellow eyes can mean that the red cells are breaking again, or that hepatitis B has woken. Either way, see a doctor the same day.
+During the treatment, and in the months after it, tell your doctor about a cough for more than two weeks, night sweats, or losing weight without trying, because these can be signs that TB has woken. If you cough up blood, go to a hospital now. Yellow eyes can mean that the red cells are breaking again, or that hepatitis B has woken. See a doctor the same day. If your platelets are low, or you also have bruises, red dots, dark urine or breathlessness, go to a hospital now.
 
 In the cold kind, steroids work poorly and removing the spleen does not usually help. Some people need only to keep warm and have their counts checked. Others need rituximab or other medicines.
 
@@ -122,6 +122,7 @@ If you have this illness, or you are pale with yellow eyes, go at once, and do n
 - a high fever, or a fever with shivering
 - any fever, if you have no spleen, your white cells are low, you have CLL, you have had a transplant, you have or had HLH, or you are being treated for a blood cancer
 - bruises, red dots or bleeding, together with yellow eyes, dark urine, a fever or great tiredness
+- yellow eyes, if your platelets are low
 - bleeding for no reason, such as from the gums or nose, or bleeding that does not stop, several large bruises without a knock, or one that keeps growing
 - any knock to the head, if your platelets are low, even if you feel well
 - after a blow to the belly, a fall or an accident, even days or weeks later: pain behind the left ribs, dizziness or a racing heartbeat, any one of them
