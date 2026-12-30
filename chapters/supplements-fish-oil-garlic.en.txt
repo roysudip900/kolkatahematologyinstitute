@@ -48,7 +48,7 @@ The caretaker goes to the hospital the day he sees the big bruise, and takes the
 - you vomit or cough up blood, or your stool is black or bloody, or your urine is red
 - you have had a blow to the head and take a blood thinner, even if you feel well
 - you have a sudden, very bad headache, or an arm or leg turns weak, the face droops or speech is slurred
-- you have chest pain, trouble breathing, or a leg that is swollen, warm and painful
+- you have chest pain, trouble breathing, or a leg or arm that is swollen, warm and painful
 - large bruises or tiny red dots appear on the skin for no reason
 
 # Take these questions to your doctor
@@ -75,6 +75,8 @@ Ask the doctor who prescribed them. The extra risk may be small, but it depends 
 Ask your hematologist first. With few platelets, even a small extra effect on them can matter.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NCCIH, NIH: Garlic | https://www.nccih.nih.gov/health/garlic
 - NCCIH, NIH: Flaxseed and flaxseed oil | https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil

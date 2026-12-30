@@ -4194,12 +4194,12 @@ const TRY = {
           c: [['tired', 'কেমোর সময় ক্লান্তি তো হবেই, বলার দরকার নেই', 'সত্যি?', 'ডাক্তারবাবুকে বলুন। অ্যানিমিয়া হতে পারে, আর এমন চিকিৎসা আছে যাতে উপকার হতে পারে।'],
             ['therm', 'আগে জ্বরের ট্যাবলেট, পরে ডাক্তার', 'সত্যি?', 'চিকিৎসার মধ্যে জ্বর হলে তখনই ক্যান্সারের টিম বা হাসপাতালে যোগাযোগ করুন। ট্যাবলেটে ইনফেকশন চাপা পড়তে পারে।'],
             ['leg', 'লম্বা অপেক্ষার পর পা ফোলা তেল মালিশে সেরে যাবে', 'সত্যি?', 'এক পায়ে ব্যথা, ফোলা আর গরম ভাব জমাট বাঁধা হতে পারে। এখনই হাসপাতালে যান।']],
-          cap: 'জ্বর, পা ফোলা, হঠাৎ শ্বাসকষ্ট বা না থামা রক্ত পড়া হলে তখনই হাসপাতালে যান।' }
+          cap: 'জ্বর, পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট বা না থামা রক্ত পড়া হলে তখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['tired', 'Tiredness during chemo is normal, no need to mention it', 'True?', 'Tell your doctor. It can be anaemia, and there are treatments that may help.'],
             ['therm', 'A fever tablet first, the doctor later', 'True?', 'A fever during treatment needs your cancer team or a hospital at once. The tablet can hide an infection.'],
             ['leg', 'A leg swollen after a long wait will settle with oil', 'True?', 'Pain, swelling and warmth in one leg can be a clot. Go to a hospital now.']],
-          cap: 'Fever, a swollen leg, sudden breathlessness or bleeding that will not stop needs a hospital at once.' };
+          cap: 'Fever, a painful swollen leg or arm, sudden breathlessness or bleeding that will not stop needs a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5067,12 +5067,12 @@ const TRY = {
           c: [['report', 'রিপোর্টে একটা মান দাগানো মানেই রোগ', 'সত্যি?', 'একটা ফল দিয়ে রোগ ধরা যায় না। ডাক্তার রক্ত পড়ার ইতিহাস আর ওষুধ মিলিয়ে দেখেন, দরকারে আবার করান।'],
             ['pill', 'আইএনআর দেখে নিজেই ওয়ারফারিন বাড়ানো-কমানো যায়', 'সত্যি?', 'কতটা খাবেন, ঠিক করেন ডাক্তার বা ওয়ারফারিন ক্লিনিক। পরীক্ষাও বাদ দেবেন না।'],
             ['drop', 'পরীক্ষা সীমার মধ্যে এলে রক্ত পড়ার সমস্যা থাকতেই পারে না', 'সত্যি?', 'কিছু অসুখে স্ক্রিনিং পরীক্ষা সীমার মধ্যে আসে। সহজে রক্ত পড়লে ডাক্তারকে বলুন।']],
-          cap: 'রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে বা একটা বাড়তেই থাকলে, বমি বা পায়খানায় রক্ত, হঠাৎ খুব মাথাব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা একটা পা ফুলে ব্যথা হলে এখনই হাসপাতালে যান। সহজে রক্ত পড়লে বা রক্ত পাতলা করার ওষুধ খেলে মাথায় যেকোনো চোটেও এখনই যান।' }
+          cap: 'রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে বা একটা বাড়তেই থাকলে, বমি বা পায়খানায় রক্ত, হঠাৎ খুব মাথাব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা, বা একটা পা বা হাত ফুলে ব্যথা হলে এখনই হাসপাতালে যান। সহজে রক্ত পড়লে বা রক্ত পাতলা করার ওষুধ খেলে মাথায় যেকোনো চোটেও এখনই যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['report', 'A value marked on the report means a disease', 'True?', 'A single result does not make a diagnosis. The doctor reads it with your bleeding history and medicines, and may repeat it.'],
             ['pill', 'You can adjust warfarin yourself from the INR', 'True?', 'The doctor or warfarin clinic decides how much. Do not skip a test either.'],
             ['drop', 'Tests within range mean there can be no bleeding problem', 'True?', 'Screening tests can be within range in some bleeding disorders. Tell the doctor if you bleed easily.']],
-          cap: 'Go to a hospital now for bleeding that will not stop, several large bruises without a knock or one that keeps growing, blood in vomit or stools, a sudden severe headache, sudden breathlessness, chest pain or a painful swollen leg. If you bleed easily or take a blood thinner, go now for any knock to the head too.' };
+          cap: 'Go to a hospital now for bleeding that will not stop, several large bruises without a knock or one that keeps growing, blood in vomit or stools, a sudden severe headache, sudden breathlessness, chest pain or a painful swollen leg or arm. If you bleed easily or take a blood thinner, go now for any knock to the head too.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5522,17 +5522,17 @@ const TRY = {
   'dd-ask'(l) {
     const t = l === 'bn'
       ? { h: 'কোনটা আপনার মতো?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['ডি-ডাইমার এখানে কতটা কাজে লাগে', 'এখন কী করবেন'],
-          p: [['এক পা ফুলে ব্যথা, বা হঠাৎ হাঁফ', 'ডাক্তারবাবু দেখার পরে জমাট নেই কিনা বুঝতে সাহায্য করে। সন্দেহ জোরালো হলে স্ক্যানই করতে হয়।', 'রিপোর্টের জন্য বসে থাকবেন না। এখনই হাসপাতালে যান।'],
+          p: [['এক পা বা হাত ফুলে ব্যথা, বা হঠাৎ হাঁফ', 'ডাক্তারবাবু দেখার পরে জমাট নেই কিনা বুঝতে সাহায্য করে। সন্দেহ জোরালো হলে স্ক্যানই করতে হয়।', 'রিপোর্টের জন্য বসে থাকবেন না। এখনই হাসপাতালে যান।'],
             ['হেলথ চেকআপে বেশি এসেছে, শরীর ভালো', 'কাজে লাগে না বললেই চলে। নানা কারণে বাড়ে।', 'কয়েকদিনের মধ্যে ডাক্তারবাবুকে রিপোর্টটা দেখান। নিজে থেকে ওষুধ বা স্ক্যান নয়।'],
-            ['মা হতে চলেছি', 'গর্ভাবস্থায় এমনিতেই বাড়ে, তাই মানে বোঝা শক্ত।', 'পা ফুলে ব্যথা, হাঁফ বা বুকে ব্যথা হলে এখনই হাসপাতালে। কষ্ট না থাকলে যিনি দেখছেন তাঁকে রিপোর্টটা দেখান।'],
+            ['মা হতে চলেছি', 'গর্ভাবস্থায় এমনিতেই বাড়ে, তাই মানে বোঝা শক্ত।', 'পা বা হাত ফুলে ব্যথা, হাঁফ বা বুকে ব্যথা হলে এখনই হাসপাতালে। কষ্ট না থাকলে যিনি দেখছেন তাঁকে রিপোর্টটা দেখান।'],
             ['রক্ত পাতলা করার ওষুধ খাই', 'ওষুধের জন্য জমাট থাকলেও কম আসতে পারে।', 'ওষুধের নাম আগে বলুন। রিপোর্ট দেখে ওষুধ বন্ধ করবেন না।']],
-          cap: 'হঠাৎ হাঁফ, বুকে ব্যথা, কাশির সঙ্গে রক্ত, অজ্ঞান হওয়া বা এক পা ফুলে ব্যথা হলে ডি-ডাইমার যাই হোক, এখনই হাসপাতালে যান।' }
+          cap: 'হঠাৎ হাঁফ, বুকে ব্যথা, কাশির সঙ্গে রক্ত, অজ্ঞান হওয়া, বা এক পা বা হাত ফুলে ব্যথা হলে ডি-ডাইমার যাই হোক, এখনই হাসপাতালে যান।' }
       : { h: 'Which one is closest to you?', sub: 'Tap the one that matches.', pick: 'Choose one above.', rows: ['How much D-dimer helps here', 'What to do now'],
-          p: [['One leg swollen and sore, or sudden breathlessness', 'After a doctor has examined you, it can help to say that there is no clot. If the suspicion is strong, only a scan will do.', 'Do not wait for a report. Go to a hospital now.'],
+          p: [['One leg or arm swollen and sore, or sudden breathlessness', 'After a doctor has examined you, it can help to say that there is no clot. If the suspicion is strong, only a scan will do.', 'Do not wait for a report. Go to a hospital now.'],
             ['High in a health check, and I feel well', 'Hardly at all. Many things raise it.', 'Show the report to a doctor in the next few days. No medicine or scan on your own.'],
-            ['I am pregnant', 'It rises in pregnancy anyway, so it is hard to read.', 'A painful swollen leg, breathlessness or chest pain means a hospital now. If you have no symptoms, show it to the doctor who sees you in pregnancy.'],
+            ['I am pregnant', 'It rises in pregnancy anyway, so it is hard to read.', 'A painful swollen leg or arm, breathlessness or chest pain means a hospital now. If you have no symptoms, show it to the doctor who sees you in pregnancy.'],
             ['I take a blood thinner', 'The medicine can make it low even when there is a clot.', 'Say the name of the medicine first. Do not stop it because of the report.']],
-          cap: 'Sudden breathlessness, chest pain, coughing blood, fainting, or one painful swollen leg needs a hospital now, whatever the D-dimer is.' };
+          cap: 'Sudden breathlessness, chest pain, coughing blood, fainting, or one painful swollen leg or arm needs a hospital now, whatever the D-dimer is.' };
     return pickList(t, [
       `<path d="M14 6v22c0 6 2 9 8 12l10 5M26 6v20c0 5 3 7 8 9" fill="none" stroke="${C.teal}" stroke-width="5" stroke-linecap="round"/><circle cx="20" cy="22" r="7" fill="${C.red}" opacity=".8"/>`,
       `<rect x="11" y="7" width="30" height="38" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M17 17h18M17 25h18" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/><path d="M17 34h18" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
@@ -5545,13 +5545,13 @@ const TRY = {
             ['রক্ত পাতলা করার ওষুধ খাই', 'ওয়ারফারিন, নতুন ট্যাবলেট আর হেপারিনে কোনো কোনো পরীক্ষা গোলমেলে হয়।', 'ওষুধ বন্ধ করবেন না। নামটা ফর্মে লিখে দিন।'],
             ['গর্ভাবস্থা, বা এই সবে বাচ্চা হয়েছে', 'প্রোটিন এস এই সময় এমনিতেই কমে।', 'কত সপ্তাহ চলছে বা কবে প্রসব হয়েছে, জানান। পরে আবার করাতে হতে পারে।'],
             ['জন্মনিয়ন্ত্রণের বড়ি বা হরমোন', 'এতেও প্রোটিন এস কমতে পারে, আবার জমাটের ঝুঁকিও বাড়তে পারে।', 'ওষুধটা দেখান, নিজে থেকে বন্ধ করবেন না, আর জেনে নিন এটা আপনার জন্য ঠিক কিনা।']],
-          cap: 'পরিষ্কার রিপোর্টের জন্য রক্ত পাতলা করার ওষুধ নিজে থেকে একদিনও বাদ দেবেন না। এক পা ফুলে ব্যথা, হঠাৎ হাঁফ বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+          cap: 'পরিষ্কার রিপোর্টের জন্য রক্ত পাতলা করার ওষুধ নিজে থেকে একদিনও বাদ দেবেন না। এক পা বা হাত ফুলে ব্যথা, হঠাৎ হাঁফ বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'What should you tell them before the test?', sub: 'Tap the one that fits you.', pick: 'Choose one above.', rows: ['Why it matters', 'What to do'],
           p: [['I had a clot recently', 'The proteins that work as brakes may be used up and look low.', 'Ask which tests can be done now and which should wait for some months.'],
             ['I take a blood thinner', 'Warfarin, the newer tablets and heparin disturb some of the tests.', 'Do not stop the medicine. Write its name on the form.'],
             ['I am pregnant, or have just had a baby', 'Protein S is low at this time anyway.', 'Say how many weeks it is, or when the baby was born. The test may have to be repeated later.'],
             ['I take the contraceptive pill or hormones', 'These can lower protein S too, and they can also raise the risk of a clot.', 'Show the medicine, do not stop it on your own, and ask whether it is right for you.']],
-          cap: 'Never miss even a day of a blood thinner on your own to get a cleaner report. A painful swollen leg, sudden breathlessness or chest pain needs a hospital now.' };
+          cap: 'Never miss even a day of a blood thinner on your own to get a cleaner report. A painful swollen leg or arm, sudden breathlessness or chest pain needs a hospital now.' };
     return pickList(t, [
       `<rect x="10" y="12" width="32" height="30" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M10 21h32M18 8v8M34 8v8" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/><circle cx="26" cy="32" r="6" fill="${C.red}"/>`,
       SI.tab, SI.preg,
@@ -5895,7 +5895,7 @@ const TRY = {
             ["ফ্যাট বার্নার, জিমের আগের গুঁড়ো", "লুকোনো ওষুধ এই ধরনের জিনিসেই বেশি পাওয়া গেছে।", "এতে আমার বুক ধড়ফড় করতে পারে?"],
             ["বিসিএএ বা মাস গেনার", "রক্ত ভালো হয়, এমন ভালো গবেষণা পাইনি। মাস গেনারে চিনি বা শর্করা বেশি থাকে।", "সুগার থাকলে এটা কি খাওয়া যায়?"],
             ["নুন-জলের ড্রিঙ্ক", "ইলেকট্রোলাইট মানে জলে গোলা নুন। কিডনি বা হার্টের অসুখ থাকলে আগে জিজ্ঞেস করুন।", "এগুলো কি আমার চলে?"]],
-          cap: "বুকে ব্যথা, শ্বাসকষ্ট, হঠাৎ খুব মাথা ব্যথা, হাত বা পা দুর্বল, বা একটা পা ফুলে ব্যথা হলে এখনই হাসপাতালে যান।" }
+          cap: "বুকে ব্যথা, শ্বাসকষ্ট, হঠাৎ খুব মাথা ব্যথা, হাত বা পা দুর্বল, বা একটা পা বা হাত ফুলে ব্যথা হলে এখনই হাসপাতালে যান।" }
       : { h: "What is in the tub?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["Whey or plant protein", "It is food. A low hemoglobin needs its own treatment.", "Do I need extra protein?"],
             ["\"Medical\" protein", "For patients, on the advice of a doctor or dietitian.", "Does our patient need one, and which?"],
@@ -5903,7 +5903,7 @@ const TRY = {
             ["Pre-workout, fat burner", "Hidden drugs were found most often in products like these.", "Could this make my heart race?"],
             ["BCAA or mass gainer", "We found no good study showing it helps the blood. Mass gainers hold a lot of sugar or starch.", "Can I have this with diabetes?"],
             ["Electrolytes", "Salts in water. With kidney or heart disease, ask first.", "Are these all right for me?"]],
-          cap: "For chest pain, trouble breathing, a sudden very bad headache, a weak arm or leg, or one swollen, painful leg, go to a hospital now." };
+          cap: "For chest pain, trouble breathing, a sudden very bad headache, a weak arm or leg, or one swollen, painful leg or arm, go to a hospital now." };
     return pickList(t, [SI.tub, SI.med, SI.bot, SI.flash, SI.tab, SI.drip]);
   },
   'supp-hair-ask'(l) {

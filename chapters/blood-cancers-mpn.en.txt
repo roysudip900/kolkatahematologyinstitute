@@ -65,7 +65,7 @@ The woman's tests show ET. The hematologist plans her treatment and talks to her
 
 # Go to a hospital now if
 
-- pain, swelling, redness or warmth in one leg
+- pain, swelling, redness or warmth in one leg or arm
 - sudden breathlessness, chest pain, or coughing up blood
 - a face that droops, an arm or leg that goes weak, or speech that is slurred, which may be a stroke
 - bleeding that does not stop
@@ -101,3 +101,4 @@ The counts can change slowly, and some of these conditions can turn into myelofi
 - National Cancer Institute: Chronic myeloproliferative neoplasms treatment | https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq
 - National Cancer Institute: Drugs approved for myeloproliferative neoplasms or myelodysplastic syndromes | https://www.cancer.gov/about-cancer/treatment/drugs/myeloproliferative-neoplasms
 - NHS: Complications of a stem cell or bone marrow transplant | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/complications/
+- NHS: DVT (deep vein thrombosis) | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
