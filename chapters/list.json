@@ -586,7 +586,7 @@
  },
  {
   "id": "liver-blood",
-  "related": ["spleen", "low-platelets", "pancytopenia", "coagulation-pt-aptt", "dental-operations", "supplements-indian-herbs"],
+  "related": ["spleen", "low-platelets", "pancytopenia", "coagulation-pt-aptt", "dental-operations", "supplements-indian-herbs", "supplements-papaya-leaf"],
   "bn": "লিভারের অসুখ আর রক্তের রিপোর্ট",
   "en": "Liver disease and your blood counts",
   "desc_bn": "সিরোসিসে প্লেটলেট কেন কমে, পিলে কেন বড় হয়, রক্তপাত আর জমাট দুটোই কেন হতে পারে, কোন ওষুধে সাবধান, কী খাবেন, আর কখন এখনই হাসপাতাল।",

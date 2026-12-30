@@ -1,10 +1,10 @@
-> Steroids can calm an immune system that is destroying blood cells, and they are part of the treatment of some blood cancers. They have side effects, and stopping them suddenly can be dangerous. Do not start, change or stop them on your own. If you take them and keep vomiting, or faint, go to a hospital now.
+> Steroids can calm an immune system that is destroying blood cells, and they are part of the treatment of some blood cancers. They have side effects, and stopping them suddenly can be dangerous. Do not start, change or stop them on your own. If you take them and are vomiting, very weak or faint, go to a hospital now.
 
 The strip is in the drawer, under the electricity bills.
 
 In Barasat, a woman of thirty-six has ITP, an illness in which the body destroys its own platelets. Six weeks on the tablets have brought her count up. They have also made her face round. She wakes at three in the morning, hungry. At a cousin's wedding an aunt looked at her and asked if there was good news. The bruises have gone, so she thinks the medicine has done its work. Two days ago she stopped, and told nobody.
 
-In Bolpur, a man of sixty-two wants the same tablet back. A hematologist gave it to him two years ago, and what he remembers is how well he felt: a good appetite, no aches, quick on the stairs. This month he is tired again. The old prescription is in a biscuit tin, and the medicine shop near the station does not ask many questions.
+In Bolpur, a man of sixty-two wants the same tablet back. A hematologist gave it to him two years ago, and what he remembers is how well he felt: a good appetite, no aches, quick on the stairs. This month he is tired again. The old prescription is in a biscuit tin, and he thinks the medicine shop near the station will not ask many questions.
 
 She thinks she can stop because she is better. He thinks he can start because he once was.
 
@@ -43,7 +43,7 @@ When it goes on longer, the doctor also looks for:
 - cataract or glaucoma in the eyes
 - slower growth in a child
 
-A round face is caused by the medicine. The woman in Barasat did nothing wrong at the dinner table. Many of these effects settle once the medicine is brought down and finished. Thin bones and damage from glaucoma may not, which is why they are looked for early.
+A round face is caused by the medicine. The woman in Barasat did nothing wrong at the dinner table. Many of these effects settle once the medicine is brought down and finished. Thin bones, a damaged hip joint, a cataract and damage from glaucoma may not, which is why they are looked for early.
 
 # Why stopping suddenly is dangerous
 
@@ -61,7 +61,7 @@ You forgot a tablet. Take it when you remember, unless it is nearly time for the
 
 You cannot keep the tablets down. If you are vomiting, or have loose motions again and again, the body may be getting no steroid at all. Go to a hospital now. You may need it as an injection.
 
-You have a fever. Do not stop the steroid. Call your doctor the same day for any fever, and go to a hospital now for a high fever with shivering. Steroids can hide a fever, so if you feel very ill without one, go as well.
+You have a fever. Do not stop the steroid. Call your doctor the same day for any fever, and go to a hospital now for a high fever with shivering. Some people must go now for any fever at all: anyone who has or had HLH, has CLL, has had a transplant, is being treated for a blood cancer, has low white cells, or has no spleen. Steroids can hide a fever, so if you feel very ill without one, go as well.
 
 An operation, a tooth to be taken out, or a birth is coming. The body needs more steroid at such times, and yours may not make enough. Tell everyone who treats you, even if you finished the tablets some months ago. The doctor may raise the dose for a short time.
 
@@ -86,7 +86,7 @@ Some tablets and injections bought for pain, asthma or itching contain a steroid
 - Do not take ibuprofen, similar painkillers or aspirin on your own. Together with a steroid they make a stomach ulcer more likely. If a doctor has already given you aspirin, do not stop it. Ask.
 - Tell every doctor and every medicine shop that you take a steroid. Medicines for diabetes, epilepsy and tuberculosis, some antibiotics and blood thinners can all be affected.
 - Walk every day if you are able to, and eat food that has calcium, such as milk, curd or small fish eaten with the bones. The doctor may add a medicine for the bones or the stomach.
-- The NHS in Britain asks people on prednisolone not to eat real liquorice, because it can raise the amount of the medicine in the body. Jashtimadhu is liquorice. Ask your doctor before taking it for a cough or a sore throat.
+- Do not eat real liquorice while you take prednisolone, because it can raise the amount of the medicine in the body. Jashtimadhu is liquorice. Ask your doctor before taking it for a cough or a sore throat.
 - If you are pregnant or hoping to be, tell your doctor early. Prednisolone can be used in pregnancy when it is needed. Do not stop it on your own.
 
 Families often see a change of mood before the person does. If someone hardly sleeps for nights, talks without a pause, or becomes very low or suspicious, call the doctor the same day. It can be the medicine, and it can be treated.
@@ -101,10 +101,10 @@ At the medicine shop, the owner's son reads the date on the paper and asks the m
 
 If you take a steroid, or stopped one in the last few months, go at once, and do not drive yourself, for:
 
-- vomiting or loose motions again and again, so that the tablets do not stay down
+- vomiting, or loose motions again and again
 - severe weakness, dizziness, fainting, severe belly pain, unusual drowsiness or confusion
 - a high fever with shivering, or feeling very ill even without a fever
-- any fever, if your white cells are low, you are on chemotherapy, or your spleen has been removed
+- any fever, if you have or had HLH, have CLL, have had a transplant, are being treated for a blood cancer, are on chemotherapy, have low white cells, or have no spleen
 - black or bloody stools, or blood in vomit
 - sudden breathlessness or chest pain
 - great thirst and a lot of urine, together with vomiting or drowsiness
@@ -140,7 +140,7 @@ In many people the sugar comes back down when the dose is lowered or the treatme
 
 ## I use an inhaler or had an injection in my knee. Is that the same?
 
-It is the same family of medicine, and much less of it usually reaches the rest of the body. Strong inhalers, injections into a joint and strong creams used for a long time can still slow the adrenal glands. Do not stop an asthma inhaler because of this. Tell your doctor about it before an operation, or if you are very weak and vomiting.
+It is the same family of medicine, and much less of it usually reaches the rest of the body. Strong inhalers, injections into a joint and strong creams used for a long time can still slow the adrenal glands. Do not stop an asthma inhaler because of this. Tell your doctor about it before an operation. If you are very weak and vomiting, go to a hospital now and say that you use it.
 
 ## My count is normal now. Why must I go on?
 
@@ -151,7 +151,7 @@ The steroid may be what is holding the count up. The doctor lowers it in steps t
 Some of the advice and warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Steroids | https://www.nhs.uk/medicines/steroids/
-- NHS: Prednisolone tablets and liquid | https://www.nhs.uk/medicines/prednisolone/
+- NHS: Prednisolone tablets and liquid | https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/
 - European Society of Endocrinology and Endocrine Society: glucocorticoid-induced adrenal insufficiency. J Clin Endocrinol Metab. 2024. | https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/
 - Liu D and others. A practical guide to the monitoring and management of the complications of systemic corticosteroid therapy. Allergy Asthma Clin Immunol. 2013;9:30. | https://pmc.ncbi.nlm.nih.gov/articles/PMC3765115/
-- NHS: Treatment for Addison's disease | https://www.nhs.uk/conditions/addisons-disease/treatment/
+- NHS: Addison's disease | https://www.nhs.uk/conditions/addisons-disease/

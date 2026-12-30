@@ -2,7 +2,7 @@
 
 There was one blank line on the hospital form, and he left it blank.
 
-He is fifty-eight and has a stationery shop in Habra. The gallbladder operation is in nine days. The line said "Any other illness?" He has had ITP for six years, and he takes a small steroid tablet for it every morning. He held the pen over the line for a while. If he wrote it down, he thought, they would cancel, and he has waited since the Pujas for this date.
+He is fifty-eight and has a stationery shop in Habra. The gallbladder operation is in nine days. The line said "Any other illness?" He has had ITP for six years, and he takes a steroid tablet for it. He held the pen over the line for a while. If he wrote it down, he thought, they would cancel, and he has waited since the Pujas for this date.
 
 In Midnapore, a woman of forty-four starts chemotherapy for lymphoma in three weeks. A back tooth has been hurting for a month. She mentioned it at home, and her husband said what most people would say: first the cancer, then the tooth. She has begun to chew on the other side, and has not told the hematologist.
 
@@ -51,7 +51,7 @@ During treatment, dental work is timed for the days when the counts are better. 
 
 ## Medicines that strengthen the bones
 
-People with myeloma, or with cancer in the bones, may be given zoledronic acid, pamidronate or denosumab. Rarely, the jaw bone fails to heal after a tooth is removed, and a patch of bone stays bare. See the dentist before the first dose, so that bad teeth are dealt with early. If you already have these medicines, tell the dentist before any tooth is pulled. A sore in the gum that does not heal, or bone that you can feel with your tongue, needs to be shown within a day or two.
+People with myeloma, or with cancer in the bones, may be given zoledronic acid, pamidronate or denosumab. Rarely, the jaw bone fails to heal after a tooth is removed, and a patch of bone stays bare. See the dentist before the first dose, unless your doctor says the medicine cannot wait, so that bad teeth are dealt with early. If you already have these medicines, tell the dentist before any tooth is pulled. A sore in the gum that does not heal, or bone that you can feel with your tongue, needs to be shown within a day or two.
 
 ## Steroids for more than a few weeks
 
@@ -63,7 +63,7 @@ Say so every time, to dentists as well. Ask whether you need an antibiotic. Any 
 
 ## Sickle cell disease, thalassemia, PNH and G6PD deficiency
 
-Tell the person who will give the anaesthetic. In sickle cell disease the team keeps you warm, well filled with fluids and well supplied with oxygen, and blood may be given before. In PNH an operation can set off an attack or a clot. In G6PD deficiency some medicines must be avoided. In thalassemia the count is brought up first.
+Tell the person who will give the anaesthetic. In sickle cell disease the team keeps you warm, well filled with fluids and well supplied with oxygen, and blood may be given before. In PNH an operation can set off an attack or a clot. In G6PD deficiency some medicines must be avoided. In thalassemia the hemoglobin is checked first, and some people need blood before the operation. Carriers usually do not.
 
 [figure: dental-ask]
 
@@ -71,7 +71,7 @@ Tell the person who will give the anaesthetic. In sickle cell disease the team k
 
 Sometimes a tooth is the first test the blood has ever had. The dentist presses, stitches and presses again, and still it oozes on the third day.
 
-Mild haemophilia and von Willebrand disease can stay hidden until then. Doctors in China described two men, aged 29 and 41, whose clotting tests were normal before a tooth was removed. Both bled for days, and both turned out to have mild haemophilia.
+Mild haemophilia and von Willebrand disease can stay hidden until then. Doctors in China described two men, aged 29 and 41, whose clotting tests before a tooth was removed were recorded as normal. Both bled for days, and both turned out to have mild haemophilia. One of them had gone to a hospital a year earlier with bleeding gums, and a clotting test was abnormal that time.
 
 Your own story tells the dentist more than a routine test. Speak up if any of these is true of you or a close relative:
 
@@ -79,11 +79,11 @@ Your own story tells the dentist more than a routine test. Speak up if any of th
 - nosebleeds go on and on, or periods are very heavy
 - bruises come easily, or a joint has swollen with blood
 
-If a tooth bled for more than a day, or you had to go back to have it stopped, ask for a visit to a hematologist, even if it has healed.
+If a tooth bled for more than a day, or you had to go back to have it stopped, tell your doctor, even if it has healed, and ask whether your blood should be tested.
 
 # After the tooth is out
 
-- Bite firmly on the folded gauze for at least ten minutes without looking. If it still bleeds, take a clean piece and press again.
+- Bite firmly on the folded gauze for at least ten minutes without looking. If it still bleeds, take a clean piece and press again. If it still bleeds after the second time, go to a hospital now.
 - Sit up. Keep your head higher than your chest, in bed as well.
 - For the first day do not rinse, spit hard, use a straw or touch the place with your tongue. The clot in the socket is what is stopping the blood.
 - Eat soft food that has cooled. No hot tea, smoking, khaini or alcohol.
@@ -99,7 +99,7 @@ Before you leave, have three things in writing: which medicines to start again a
 
 # Teeth between visits
 
-Good teeth are the best way to stay out of the dentist's chair. Brush twice a day with a soft brush, also when your gums bleed a little, because gums bleed more when they are not cleaned. The National Cancer Institute says most people can brush and floss safely while their counts are low. If brushing starts bleeding that does not stop, tell your doctor. See a dentist regularly, and do not wait for pain.
+Good teeth are the best way to stay out of the dentist's chair. Brush twice a day with a soft brush, also when your gums bleed a little, because gums bleed more when they are not cleaned. The National Cancer Institute says most people can brush and floss safely while their counts are low. If your platelets are very low, ask first how to clean your teeth. If the bleeding does not stop, go to a hospital now. If your gums have newly begun to bleed, or bleed more than usual, see your doctor the same day. With a fever or great tiredness as well, go to a hospital now. See a dentist regularly, and do not wait for pain.
 
 # How the stories go on
 
@@ -113,7 +113,7 @@ After dental work or an operation, if you have a blood disease or take a blood t
 
 - bleeding that does not stop after you press on it firmly, or a mouth that keeps filling with blood
 - swelling under the tongue, or in the throat, jaw or neck, or trouble breathing, swallowing or opening the mouth
-- any fever, if your white cells are low, you are on chemotherapy, or your spleen has been removed
+- any fever, if you have or had HLH, have CLL, have had a transplant, are being treated for a blood cancer, are on chemotherapy, have low white cells, have no spleen, or take a complement blocker for PNH
 - a high fever with shivering, or a face that is swelling with fever
 - vomiting, great weakness or fainting, if you take a steroid or stopped one in the last few months
 - sudden breathlessness, chest pain, coughing of blood, or a painful, swollen leg or arm
@@ -124,7 +124,7 @@ After dental work or an operation, if you have a blood disease or take a blood t
 
 Go now as well if a tooth hurts and the face or the floor of the mouth is swelling, even if nothing has been done to the tooth yet.
 
-See a doctor or dentist the same day for pain that is getting worse after the second day, pus, a bad smell from the wound, or oozing that keeps coming back.
+See a doctor or dentist the same day for pain that is getting worse after the second day, pus, a bad smell from the wound, or oozing that keeps coming back. If you have haemophilia or von Willebrand disease, do not wait for that visit. Call your treatment centre at once if it bleeds again. If you cannot reach them, go to a hospital now.
 
 # Take these questions to your doctor
 
@@ -162,5 +162,5 @@ Some of the advice and warning signs here come from clinical practice, not from 
 - Complications and management of patients with inherited bleeding disorders during dental extractions. J Oral Maxillofac Res. 2021. | https://pmc.ncbi.nlm.nih.gov/articles/PMC8326879/
 - Uncontrollable bleeding after tooth extraction from asymptomatic mild hemophilia patients. BMC Oral Health. 2022. | https://pmc.ncbi.nlm.nih.gov/articles/PMC8919556/
 - National Cancer Institute: Oral complications of cancer therapies | https://www.cancer.gov/about-cancer/treatment/side-effects/mouth-throat/oral-complications-pdq
-- NHS: Wisdom tooth removal | https://www.nhs.uk/conditions/wisdom-tooth-removal/
+- NHS: Wisdom tooth removal | https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/
 - European Society of Endocrinology and Endocrine Society: glucocorticoid-induced adrenal insufficiency. J Clin Endocrinol Metab. 2024. | https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/

@@ -63,7 +63,7 @@ After that, doctors look for the cause. This may mean more blood tests, a scan, 
 The aim is to stop the red cells breaking, and to treat whatever set it off. The hematologist chooses among these:
 
 - A steroid is usually the first medicine for the warm kind. More than eight in ten people respond, often within one or two weeks. It is then brought down slowly over some months. It must never be stopped suddenly.
-- Rituximab, given through a drip, lowers the cells that make the antibodies. It is often the next choice when a steroid is not enough or the illness returns. In studies about seven or eight in ten people respond.
+- Rituximab, given through a drip, lowers the cells that make the antibodies. It is often the next choice when a steroid is not enough or the illness returns. In studies of the warm kind, about seven or eight in ten people responded. In the cold kind it was about half. It can make infections more likely, so report a fever at once.
 - Other medicines that calm the immune system.
 - An operation to remove the spleen, for some people with the warm kind. It brings a higher risk of serious infection and of clots for life, so vaccines are given first, and any fever after it needs a hospital now.
 - Folic acid, a vitamin the marrow uses up quickly when it is making red cells fast. Take it if your doctor gives it. On its own it does not stop the illness.
@@ -86,7 +86,7 @@ The new red cells will also be broken before long. A transfusion buys time in an
 
 It may sound strange that anaemia can bring clots. When red cells break inside the blood, clots form more easily, often in the lungs. In some studies up to one in five patients had one. Learn the signs in the hospital list below. Your doctor may give a medicine to prevent clots while the cells are breaking fast.
 
-Some people also lose their platelets, at the same time or months later. This is called Evans syndrome. New bruises, red dots on the legs or bleeding gums need a doctor the same day, and with yellow eyes, dark urine, fever or great tiredness they need a hospital now.
+Some people also lose their platelets, at the same time or months later. This is called Evans syndrome. A few new red dots or one new bruise need a doctor the same day. Bleeding for no reason, such as from the gums or nose, needs a hospital now. So do bruises or red dots that come with yellow eyes, dark urine, fever or great tiredness.
 
 [figure: aiha-ask]
 
@@ -96,7 +96,7 @@ Go for the blood tests even when you feel well, because the count often falls be
 
 For the cold kind, wear gloves, socks and something over the ears. Wash and bathe with warm water. Take care with ice, cold drinks and a fridge or an air conditioner in the face. Before an operation or a drip, say that you have cold antibodies, so that fluids and blood can be warmed.
 
-Keep a card or a photo on the phone that says "autoimmune haemolytic anaemia, blood is hard to match", with the hospital's number. On a bad night it will save the blood bank hours.
+Keep a card or a photo on the phone that says "autoimmune haemolytic anaemia, blood is hard to match", with the hospital's number. On a bad night it can save the blood bank time.
 
 # How the stories go on
 
@@ -114,13 +114,17 @@ If you have this illness, or you are pale with yellow eyes, go at once, and do n
 - confusion, unusual drowsiness or a fit
 - sudden breathlessness with coughing of blood, or a painful, swollen leg or arm
 - one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
-- a high fever with shivering, or any fever if your spleen has been removed or your white cells are low
+- a high fever, or a fever with shivering
+- any fever, if your spleen has been removed, your white cells are low, you have CLL, or you are being treated for a blood cancer
 - bruises, red dots or bleeding, together with yellow eyes, dark urine, a fever or great tiredness
-- vomiting again and again while you take a steroid, so that the tablets do not stay down
+- bleeding for no reason or that does not stop, several large bruises without a knock, or one that keeps growing
+- any knock to the head, if your platelets are low, even if you feel well
+- after a blow to the belly, a fall or an accident, even days or weeks later: pain behind the left ribs, dizziness or a racing heartbeat, any one of them
+- vomiting while you take a steroid, or loose motions again and again
 
 A child needs to go now if they are very pale, very sleepy, breathing fast, or not feeding.
 
-During a transfusion, or in the days after it, go now or call the nurse at once for fever, shivering, back or chest pain, breathlessness, a rash, dark urine or newly yellow eyes.
+During a transfusion, or in the days after it, go now or call the nurse at once for fever, shivering, back or chest pain, breathlessness, a rash, swelling of the mouth or throat, dark urine, very little urine or newly yellow eyes.
 
 If your eyes are yellow, or your count is low and the direct Coombs test is positive, see a doctor the same day even with none of these signs.
 
@@ -150,7 +154,7 @@ They do not stop red cells breaking. Some people are short of iron as well, and 
 
 ## Can it be cured?
 
-Some people have it once and never again. In others it returns after years. Treatment can bring most people's counts back to a level where they live and work as before, and the blood tests go on so that a return is caught early.
+Some people have it once and never again. In others it returns after years. Treatment brings the count up in most people with the warm kind, and the blood tests go on so that a return is caught early. A severe attack can threaten life, so do not wait with any sign in the hospital list.
 
 # Sources
 
@@ -159,5 +163,5 @@ Some of the advice and warning signs here come from clinical practice, not from 
 - Autoimmune hemolytic anemias: challenges in diagnosis and therapy. Transfus Med Hemother. 2024. | https://pmc.ncbi.nlm.nih.gov/articles/PMC11452171/
 - Autoimmune hemolytic anemia: from lab to bedside. Asian J Transfus Sci. 2014. | https://pmc.ncbi.nlm.nih.gov/articles/PMC3943148/
 - National Heart, Lung, and Blood Institute: Hemolytic anemia | https://www.nhlbi.nih.gov/health/anemia/hemolytic-anemia
-- NHS: Spleen problems and spleen removal | https://www.nhs.uk/conditions/spleen-problems-and-spleen-removal/
+- NHS: Spleen problems and spleen removal | https://www.nhs.uk/tests-and-treatments/spleen-problems-and-spleen-removal/
 - NHS: Steroids | https://www.nhs.uk/medicines/steroids/

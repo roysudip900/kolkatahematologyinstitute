@@ -70,7 +70,7 @@ The liver clears most medicines, and a scarred liver clears them slowly. Ask you
 
 - Painkillers. Ibuprofen and similar ones can cause bleeding and harm the kidneys. Paracetamol may be allowed, but ask how much is safe for you.
 - Sleeping tablets and medicines for anxiety. They can bring on confusion.
-- Herbal medicines, bhasma and "liver tonics". Many families trust them, and they are usually given out of care. Some preparations have harmed the liver, and a scarred liver has little to spare. Show the packet to your doctor before the first dose.
+- Herbal medicines, bhasma and "liver tonics". Many families trust them, and they are usually given out of care. Some herbal medicines have harmed the liver, and a scarred liver has little to spare. Show the packet to your doctor before the first dose.
 - Vitamins, iron and protein powders.
 
 Tell the dentist and any surgeon about your liver when you book, and take your last blood report.
@@ -101,16 +101,19 @@ If you have liver disease, go at once, and do not drive yourself, for:
 - black, sticky or bloody stools
 - sudden confusion, slurred speech, unusual drowsiness, or strange behaviour
 - a fever, with or without shivering, or belly pain when the belly is swollen
-- bleeding that does not stop after pressing on it firmly, or a nosebleed that lasts more than ten to fifteen minutes
+- bleeding that does not stop after pressing on it firmly, or a nosebleed that lasts more than ten to fifteen minutes, or more than ten if you take a blood thinner
 - any knock to the head, even if you feel well, if your platelets are low
 - eyes that have turned yellow or become more yellow, or dark urine, together with a low count, bruises or red dots
+- yellow eyes or dark urine after a herbal medicine or a new medicine
 - a large bruise that keeps growing, or several large bruises that came without a knock
 - breathlessness, chest pain or fainting
 - sudden severe belly pain, or a painful, swollen leg or arm
+- after a blow to the belly, a fall or an accident, even days or weeks later: pain behind the left ribs, dizziness or a racing heartbeat, any one of them
+- a fit, or bad shaking or confusion after stopping alcohol
 - very little urine through the day
 - one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
 
-See a doctor the same day if your eyes turn yellow, if your belly or both feet begin to swell, or for one large bruise that came without a knock.
+See a doctor the same day if your eyes turn yellow or your urine turns dark, if your belly or both feet begin to swell, or for one large bruise that came without a knock.
 
 # Take these questions to your doctor
 
@@ -126,7 +129,7 @@ See a doctor the same day if your eyes turn yellow, if your belly or both feet b
 
 ## Will my platelets come back up?
 
-They may rise if the cause can be treated and the liver recovers some of its strength. In many people they stay a little low for years and do no harm. Your doctor will watch the trend.
+They may rise if the cause can be treated and the liver recovers some of its strength. In many people they stay a little low for years, and often this causes no trouble by itself. Your doctor will watch the trend.
 
 ## Should the large spleen be removed?
 
@@ -138,7 +141,7 @@ Fat in the liver, hepatitis B and hepatitis C can all scar it. Tell people at ho
 
 ## Does papaya leaf raise platelets in liver disease?
 
-We found no good study of it in cirrhosis. The platelets are low because of the spleen and the liver. Ask your doctor before giving any leaf juice or extract to someone with a liver illness.
+We searched PubMed, a large library of medical papers, in December 2026 and found no study of it in cirrhosis. The platelets are low because of the spleen and the liver. Ask your doctor before giving any leaf juice or extract to someone with a liver illness.
 
 # Sources
 
