@@ -74,6 +74,8 @@ The boy's count is very low, and the doctor thinks it is ITP after his cold. He 
 - blood in vomit, black or bloody stool, or blood in urine
 - bruises or bleeding for no reason, such as from the gums or nose, together with a fever or great tiredness
 - a sudden severe headache, or unusual drowsiness or confusion
+- one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
+- yellow eyes or dark urine, together with a low count, bruises or red dots
 - during or just after a fever: severe stomach pain, vomiting again and again, bleeding gums or nose, restlessness, or cold pale skin. These can come as the fever goes down.
 
 # Take these questions to your doctor
@@ -102,8 +104,11 @@ Blood cancers are one of many causes. Infections, medicines, ITP and a large spl
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - National Heart, Lung, and Blood Institute: Thrombocytopenia | https://www.nhlbi.nih.gov/health/thrombocytopenia
 - National Heart, Lung, and Blood Institute: Immune thrombocytopenia (ITP) | https://www.nhlbi.nih.gov/health/immune-thrombocytopenia
 - National Heart, Lung, and Blood Institute: Living with platelet disorders | https://www.nhlbi.nih.gov/health/platelet-disorders/living-with
+- National Heart, Lung, and Blood Institute: Thrombotic thrombocytopenic purpura (TTP) | https://www.nhlbi.nih.gov/health/thrombotic-thrombocytopenic-purpura
 - MedlinePlus: Immune thrombocytopenic purpura | https://medlineplus.gov/ency/article/000535.htm
 - World Health Organization: Dengue and severe dengue | https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue
