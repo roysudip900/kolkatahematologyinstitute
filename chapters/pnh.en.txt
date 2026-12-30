@@ -1,4 +1,4 @@
-> PNH is a rare blood disease, not a cancer, in which red cells break inside the blood vessels and the marrow may make too few cells. It can cause dark urine, great tiredness and dangerous clots, so a hematologist needs to look after you. Sudden belly pain or breathlessness needs a hospital now.
+> PNH is a rare blood disease, not a cancer, in which red cells break inside the blood vessels and the marrow may make too few cells. It can cause dark urine, great tiredness and dangerous clots, so it needs a hematologist. Sudden belly pain or breathlessness needs a hospital now.
 
 For a month he showed the photo to nobody: urine the colour of cola, taken at six in the morning.
 
@@ -43,7 +43,7 @@ When red cells break inside the vessels, haemoglobin spills into the blood and s
 
 Attacks often follow an infection, an operation or heavy drinking, and pregnancy can bring them on. If you need an operation, ask the surgeon to speak to your hematologist first. Some people have only one or two of these signs for years, which is why PNH is often found late.
 
-Over many years the breaking can also harm the kidneys. The doctor checks them with blood and urine tests.
+Over many years the breaking can also harm the kidneys. The doctor checks them with blood and urine tests. They can also fail suddenly, so very little urine means a hospital now.
 
 At AIIMS in Delhi, doctors looked at people whose blood showed PNH cells. Anaemia was the commonest finding, and in many of them the marrow was also failing.
 
@@ -51,13 +51,13 @@ At AIIMS in Delhi, doctors looked at people whose blood showed PNH cells. Anaemi
 
 PNH can make blood clot, and a clot is what most often threatens life. It may come in the leg or lung. In PNH it also comes in less usual places: the veins of the liver, the belly or the brain. A belly pain that does not go, or a belly that swells, can be a clot. So in PNH such a pain needs a scan, and should not be put down to acidity. Less often the clot is in an artery, and then it can cause a stroke or a heart attack.
 
-In the West, between three and four in ten people with the typical form get a clot. Fewer are reported from Asian countries. Of sixteen people at AIIMS with the typical form, four had a clot.
+The figures differ. One paper says up to three in ten people with PNH in Western countries get a clot, and fewer in Asian countries. Another says nearly four in ten of those with the typical form, where the main problem is red cells breaking. Of sixteen people at AIIMS with the typical form, four had a clot.
 
 The more cells there are without a shield, the higher the risk, but a clot can form with a small number too. The report calls these cells the PNH clone. Sometimes a clot is the very first sign of PNH. Before the complement-blocking medicines came, clots caused almost half of the deaths from PNH.
 
-After one clot, a blood thinner alone is often not enough to stop the next. Doctors add a complement-blocking medicine as early as possible, if it can be had. The blood thinner usually goes on too. If your platelets are low, the doctor decides whether it is safe for you, and how much. Never stop it or start it on your own, even if you feel well.
+After one clot, a blood thinner alone is often not enough to stop the next. Doctors add a complement-blocking medicine as early as possible, if it can be had. The blood thinner usually goes on too, and only the doctor can say when it may stop. If your platelets are low, the doctor decides whether it is safe for you, and how much. Never stop it or start it on your own, even if you feel well. Ask before you take ibuprofen or aspirin, because they make bleeding easier. If a doctor gave you aspirin, do not stop it on your own.
 
-If a complement-blocking medicine cannot be had and the clone is large, the doctor may talk with you about a blood thinner to prevent a first clot. It can cause bleeding, and it does not take the danger away fully.
+If a complement-blocking medicine cannot be had, the clone is large, your platelets are not low and nothing else makes you likely to bleed, the doctor may talk with you about a blood thinner to prevent a first clot. Doctors do not all agree on this, because it is not proven how much it helps. It can cause bleeding, and a clot can still form.
 
 # PNH and a weak marrow
 
@@ -76,8 +76,8 @@ Doctors think of PNH when red cells break without a clear reason, when a clot co
 It depends on what PNH is doing in you.
 
 - Blood transfusion helps when the anaemia is severe. It eases the emergency and does not treat the cause.
-- Folic acid, a vitamin, is needed because the marrow is working hard. Iron may be needed too, because iron is lost in the urine.
-- A clot is treated with a blood thinner at once, if your platelets allow it.
+- Folic acid, a vitamin, is needed because the marrow is working hard. Iron may be needed too, because iron is lost in the urine. Once a complement-blocking medicine starts, ask whether you still need iron.
+- A clot is treated at once, usually with a blood thinner. If your platelets are low, the doctor decides how to do it safely.
 - Steroids are sometimes tried. They help some people, though often not enough.
 - Complement-blocking medicines hold back the attack on the red cells. Eculizumab was the first. A newer one, iptacopan, is a capsule. In two trials published in 2024 it raised the blood count in many of the people who took it. These medicines do not cure PNH, and they make some serious infections more likely.
 - For a failing marrow, the treatment is that of aplastic anaemia.
@@ -89,7 +89,7 @@ The complement-blocking medicines cost a great deal. Ask which of them you can g
 
 # Why steroids are not always enough
 
-In some illnesses the body makes antibodies against its own red cells, and steroids calm that down. In PNH there is usually no such antibody, so the Coombs test, which looks for it, is usually negative. The red cells break because their shield is missing, and a steroid cannot put the shield back.
+In some illnesses the body makes antibodies against its own red cells, and steroids calm that down. In PNH there is usually no such antibody, so the Coombs test, which looks for it, is usually negative. On eculizumab it can turn positive. That does not mean the diagnosis was wrong. The red cells break because their shield is missing, and a steroid cannot put the shield back.
 
 In some people steroids do slow the breaking for a while, and the blood count rises. But they do not cure PNH. Taken for months, they can weaken the bones, raise the sugar and the blood pressure, harm the eyes and make infections easier. When the marrow is weak, a steroid may be given for a short time along with other medicines that calm the body's defence cells, as in aplastic anaemia.
 
@@ -105,7 +105,7 @@ It does not mend a weak marrow, and it does not remove the PNH cells, so it does
 
 This is for the drip and the capsule alike. Complement also protects you from some germs, above all the one that causes meningitis. You need vaccines, usually before you start, and the vaccine does not protect fully. Any fever, bad headache, stiff neck or rash means a hospital now, even if you feel fairly well. Carry a card that says which medicine you take.
 
-Do not miss or delay a dose, and do not stop on your own, because the red cells can then break again quickly.
+Do not miss or delay a dose, and do not stop on your own, because the red cells can then break again quickly. If you have missed one, call your doctor the same day.
 
 # Why a transplant is not simple
 
@@ -119,11 +119,11 @@ So a transplant is mostly for people with a badly failing marrow, or when the me
 
 # Pregnancy
 
-PNH makes pregnancy more dangerous for the mother and the baby, mostly because of clots. Some women with PNH do have healthy babies, with a hematologist and an obstetrician looking after them together, but the risk does not go away fully. The danger goes on in the weeks after the birth. Please see both before you try. If you are already pregnant, call them now, and do not change any medicine on your own. Ask the hematologist before you take contraceptive pills too, because some of them make clots more likely.
+PNH makes pregnancy more dangerous for the mother and the baby. Clots are a big part of the reason. Some women with PNH do have healthy babies, with a hematologist and an obstetrician looking after them together, but the risk does not go away fully. The danger goes on in the weeks after the birth. Please see both before you try. If you take blood thinner tablets, this matters even more, because some can harm the baby and the doctor may need to change them first. If you are already pregnant, call them now, and do not change any medicine on your own. Ask the hematologist before you take contraceptive pills too, because some of them make clots more likely.
 
 # How the stories go on
 
-In Malda, the man's sister sees the photo when she borrows his phone. She takes him to the medical college with a bottle of the morning urine. The young doctor there holds it up to the window and calls her senior. There is haemoglobin in it and no blood cells. The flow test shows that more than half of his red cells have no shield, and a scan of the belly shows no clot. He starts folic acid and iron, is given a transfusion once, and learns which pain must never wait. The family and the hospital are working out whether he can get a complement-blocking medicine. He has a name for his tiredness, and he eats lunch again.
+In Malda, the man's sister sees the photo when she borrows his phone. She takes him to the medical college with a bottle of the morning urine. The young doctor there holds it up to the window and calls her senior. There is haemoglobin in it and no blood cells. The flow test shows that more than half of his red cells have no shield, and a scan of the belly shows no clot. He starts folic acid and iron, is given a transfusion once, and learns which pain must never wait. The doctor also talks with him about whether he needs a blood thinner. The family and the hospital are working out whether he can get a complement-blocking medicine. He has a name for his tiredness, and he eats lunch again.
 
 In Durgapur, the woman takes nine questions to her next visit, and the doctor answers all of them. Her clone is small. No red cells are breaking. She has the aplastic anaemia she always had, with a few unshielded cells in it. The test will be repeated twice a year. She has put the list of clot signs on the fridge, and she has stopped reading at night.
 
@@ -134,15 +134,18 @@ You have PNH, or a PNH clone, and:
 - You have sudden or strong belly pain, belly pain that does not go, or a belly that swells.
 - One leg is painful, swollen or warm, or you have a painful, swollen arm.
 - You suddenly cannot breathe properly, have chest pain, cough up blood, or your heart beats very fast or unevenly.
+- You are very pale and weak, or breathless even at rest.
 - You get a sudden bad headache, trouble seeing, confusion or a fit.
 - One side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes.
 - Your urine turns very dark or red and you are also weak, breathless or yellow, or you pass very little urine.
+- You take a blood thinner and your urine is red or has clots in it. It may be bleeding.
 - You have a fever or shivering, above all on a complement-blocking medicine or when your white cells are low.
 - You have a stiff neck, or a rash with a fever. On a complement-blocking medicine, any rash or bad headache is enough.
 - Bleeding does not stop, or a nosebleed lasts more than ten to fifteen minutes (more than ten if you take a blood thinner).
 - You have new bruises or bleeding together with a fever or great tiredness.
 - Several large bruises come without a knock, or one keeps growing.
 - There is blood in your vomit, or your stools are black or bloody.
+- You take a blood thinner or your platelets are low, and you have much heavier periods than usual, vaginal bleeding outside a period, any bleeding in pregnancy, or a sudden severe back pain.
 - You get any knock to the head and you take a blood thinner or your platelets are low, even if you feel well.
 - You faint.
 
