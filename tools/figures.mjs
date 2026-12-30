@@ -5803,7 +5803,7 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'কোনটা হচ্ছে?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['জেনে রাখুন', 'কী করবেন'],
           p: [['পেটে ব্যথা যাচ্ছে না', 'পেট বা লিভারের শিরায় রক্ত জমাট বাঁধতে পারে।', 'এখনই হাসপাতালে যান, বলুন যে আপনার পিএনএইচ আছে। অ্যাসিডিটি ভেবে বসে থাকবেন না।'],
-            ['প্রস্রাব আবার গাঢ়', 'লোহিত কণিকা বেশি ভাঙছে।', 'সেদিনই ডাক্তারবাবুকে জানান, ছবি তুলে রাখুন। দুর্বল, হাঁফ ধরা বা হলুদ লাগলে, বা প্রস্রাব কমে গেলে এখনই হাসপাতালে যান।'],
+            ['প্রস্রাব আবার গাঢ়', 'লোহিত কণিকা বেশি ভাঙছে।', 'সেদিনই ডাক্তারবাবুকে জানান, ছবি তুলে রাখুন। দুর্বল, হাঁফ ধরা বা হলুদ লাগলে, বা প্রস্রাব কমে গেলে এখনই হাসপাতালে যান। রক্ত পাতলা করার ওষুধ চললে আর প্রস্রাব লাল হলেও এখনই যান।'],
             ['জ্বর এসেছে', 'সংক্রমণে কণিকা বেশি ভাঙে। কমপ্লিমেন্ট আটকানোর ওষুধে মেনিনজাইটিসের ভয়ও থাকে।', 'এখনই হাসপাতালে যান, ওষুধের কার্ড সঙ্গে নিন।'],
             ['রিপোর্টে ছোট ক্লোন', 'অ্যাপ্লাস্টিক অ্যানিমিয়ায় অনেকেরই থাকে। চিকিৎসা না-ও লাগতে পারে।', 'পরের পরীক্ষা কবে, জিজ্ঞেস করুন। জমাট বাঁধার লক্ষণগুলো জেনে রাখুন।'],
             ['অপারেশনের তারিখ পড়েছে', 'অপারেশনের পরে কণিকা বেশি ভাঙতে পারে, জমাটও বাঁধতে পারে।', 'অপারেশনের আগে সার্জনকে হেমাটোলজিস্টের সঙ্গে কথা বলতে বলুন।'],
@@ -5811,7 +5811,7 @@ const TRY = {
           cap: 'হঠাৎ পেটে ব্যথা, পা বা হাত ফুলে ব্যথা, শ্বাসকষ্ট, বুকে ব্যথা, খুব মাথাব্যথা বা জ্বর হলে এখনই হাসপাতালে যান।' }
       : { h: 'What is happening?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['Good to know', 'What to do'],
           p: [['A belly pain that does not go', 'It can be a clot in a vein of the belly or liver.', 'Go to a hospital now and say that you have PNH. Do not put it down to acidity.'],
-            ['My urine is dark again', 'More red cells are breaking.', 'Tell your doctor the same day and keep a photo. If you are weak, breathless or yellow, or pass little urine, go to a hospital now.'],
+            ['My urine is dark again', 'More red cells are breaking.', 'Tell your doctor the same day and keep a photo. If you are weak, breathless or yellow, or pass little urine, go to a hospital now. Go now too if it is red and you take a blood thinner.'],
             ['I have a fever', 'Infection makes more red cells break. On a complement-blocking medicine there is also a danger of meningitis.', 'Go to a hospital now and take your medicine card.'],
             ['The report says a small clone', 'Many people with aplastic anaemia have one. It may need no treatment.', 'Ask when the next test is due, and learn the signs of a clot.'],
             ['I have a date for an operation', 'After an operation more red cells can break, and a clot can form.', 'Ask the surgeon to speak to your hematologist before the operation.'],
