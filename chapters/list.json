@@ -521,6 +521,7 @@
  },
  {
   "id": "cancer-blood-clots",
+  "related": ["cancer-thrombosis"],
   "parent": "cancer-blood",
   "bn": "অন্য ক্যান্সারে রক্তের সমস্যা: রক্ত জমাট",
   "en": "Blood problems with other cancers: clots",
@@ -832,7 +833,7 @@
  },
  {
   "id": "clots",
-  "related": ["coagulation-d-dimer"],
+  "related": ["coagulation-d-dimer", "cancer-thrombosis"],
   "bn": "রক্ত জমাট বাঁধা ও রক্ত পাতলা করার ওষুধ",
   "en": "Blood clots and blood thinners",
   "desc_bn": "পায়ে জমাট (ডিভিটি) আর ফুসফুসে জমাট (পিই) কী, কাদের বেশি হয়, লক্ষণ, রক্ত পাতলা করার ওষুধ নিয়ে রোজকার জীবন, আর কেন নিজে থেকে বন্ধ নয়।",
@@ -868,6 +869,18 @@
   "card_bn": "ট্যাবলেট খেতে ভুলে গেছেন? দাঁত তুলতে হবে? শাক খাওয়া কি বারণ?",
   "card_en": "Forgot a tablet? A tooth has to come out? Are greens really forbidden?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E3EEF9\"/><rect x=\"11\" y=\"14\" width=\"20\" height=\"24\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"17\" cy=\"21\" r=\"2.5\" fill=\"#D7263D\"/><circle cx=\"25\" cy=\"21\" r=\"2.5\" fill=\"#D7263D\"/><circle cx=\"17\" cy=\"30\" r=\"2.5\" fill=\"#D7263D\"/><circle cx=\"25\" cy=\"30\" r=\"2.5\" fill=\"none\" stroke=\"#2D6E8E\" stroke-width=\"1.5\"/><circle cx=\"36\" cy=\"33\" r=\"8\" fill=\"#FFFFFF\" stroke=\"#C77800\" stroke-width=\"2\"/><path d=\"M36 28.500v5l3 2\" fill=\"none\" stroke=\"#C77800\" stroke-width=\"2\" stroke-linecap=\"round\"/>"
+ },
+ {
+  "id": "cancer-thrombosis",
+  "related": ["cancer-blood-clots", "clots", "clots-blood-thinners"],
+  "bn": "ক্যান্সারে রক্ত জমাট বাঁধা (থ্রম্বোসিস)",
+  "en": "Thrombosis in cancer: blood clots",
+  "desc_bn": "ক্যান্সারে শিরায় রক্ত জমাট বাঁধে কেন, স্ক্যানে হঠাৎ ধরা পড়লে, পিক লাইনের হাত ফুললে, ট্যাবলেট না ইনজেকশন, আর ওষুধ কতদিন চলে।",
+  "desc_en": "Why cancer makes blood clot, what to do when a scan finds a clot or the arm with a PICC line swells, tablets or injections, and how long treatment lasts.",
+  "card_bn": "ক্যান্সারের চিকিৎসার মধ্যে পা বা হাত ফুলেছে? স্ক্যানে জমাট রক্ত ধরা পড়েছে?",
+  "card_en": "Swollen leg or arm during cancer treatment? A scan found a clot?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M4 33c10-7 18 5 28-1 6-4 10-5 16-3\" fill=\"none\" stroke=\"#F08A93\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M17 6c0 12 2 22 12 25h12\" fill=\"none\" stroke=\"#126158\" stroke-width=\"3.500\" stroke-linecap=\"round\"/><circle cx=\"27\" cy=\"32\" r=\"6\" fill=\"#D7263D\"/>",
+  "group": "bleed"
  },
  {
   "id": "sickle-cell",
