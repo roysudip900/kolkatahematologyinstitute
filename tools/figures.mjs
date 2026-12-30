@@ -3466,17 +3466,17 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'কোন ইঞ্জেকশন?', sub: 'প্লেটলেট কম থাকলে কী জানবেন, কী করবেন', pick: 'একটা বেছে নিন।', rows: ['কী জানা দরকার', 'কী করবেন'],
           p: [['টিকা', 'অনেক টিকা মাংসপেশিতে দেওয়া হয়।', 'নিজে থেকে বাদ দেবেন না। কোনটা, কবে আর কীভাবে, আগে ডাক্তারবাবুর কাছে জেনে নিন।'],
-            ['জ্বর বা ব্যথার ইঞ্জেকশন', 'অনেকগুলো রক্তপাতের ভয় বাড়ায়, আর মাংসপেশিতে যায়।', 'ওষুধের দোকানে নেবেন না। আগে ডাক্তারবাবুকে জিজ্ঞেস করুন।'],
-            ['ভিটামিন ইঞ্জেকশন', 'এগুলোও অনেক সময় মাংসপেশিতে যায়।', 'এর বদলে ট্যাবলেট চলবে কি না, জেনে নিন।'],
-            ['ইনসুলিন', 'চামড়ার নিচে যায়। ছোট কালশিটে সাধারণ ব্যাপার।', 'চালিয়ে যান। জায়গাটা চেপে ধরুন, ডলবেন না।'],
+            ['জ্বর বা ব্যথার ইঞ্জেকশন', 'কিছু ইঞ্জেকশন রক্তপাতের ভয় বাড়ায়, আর মাংসপেশিতে যায়।', 'আগে ডাক্তারবাবুকে জিজ্ঞেস করুন। নিজে থেকে ওষুধের দোকানে নেবেন না।'],
+            ['ভিটামিন ইঞ্জেকশন', 'এগুলোও অনেক সময় মাংসপেশিতে যায়।', 'ডাক্তারবাবু দিয়ে থাকলে নিজে থেকে বন্ধ করবেন না। প্লেটলেট কমের কথা তাঁকে জানান।'],
+            ['ইনসুলিন', 'চামড়ার নিচে যায়। ছোট কালশিটে সাধারণ ব্যাপার।', 'ডাক্তারবাবু যেমন বলেছেন, চালিয়ে যান। জায়গাটা চেপে ধরুন, ডলবেন না।'],
             ['রক্ত পরীক্ষা, স্যালাইন', 'শিরায় যায়। সাধারণত অসুবিধা হয় না।', 'আগে প্লেটলেট কমের কথা বলুন। পরে একটু বেশিক্ষণ চেপে রাখুন।'],
             ['জন্তু কামড়েছে বা আঁচড়েছে', 'জলাতঙ্কের টিকা সময়মতো নিলে তবেই কাজ করে।', 'সাবান-জলে ধুয়ে এখনই হাসপাতালে যান। গিয়ে প্লেটলেট কমের কথা বলুন।']],
           cap: 'যেটা আপনার সামনে, সেটায় আঙুল দিন।' }
       : { h: 'Which injection is it?', sub: 'What to know and what to do when platelets are low', pick: 'Choose one.', rows: ['What to know', 'What to do'],
           p: [['A vaccine', 'Many vaccines go into a muscle.', 'Do not skip it on your own. Ask your doctor first which one, when and how.'],
-            ['For fever or pain', 'Many of these make bleeding more likely, and they go into a muscle.', 'Do not take one at a medicine shop. Ask your doctor first.'],
-            ['A vitamin injection', 'These often go into a muscle too.', 'Ask whether a tablet would do instead.'],
-            ['Insulin', 'It goes under the skin. A small bruise is common.', 'Go on with it. Press on the place and do not rub.'],
+            ['For fever or pain', 'Some of these make bleeding more likely, and they go into a muscle.', 'Ask your doctor first. Do not take one at a medicine shop on your own.'],
+            ['A vitamin injection', 'These often go into a muscle too.', 'If your doctor prescribed it, do not stop it on your own. Tell the doctor about the low count.'],
+            ['Insulin', 'It goes under the skin. A small bruise is common.', 'Go on with it as your doctor has told you. Press on the place and do not rub.'],
             ['Blood test or drip', 'It goes into a vein and is usually not a problem.', 'Say first that your platelets are low. Press a little longer afterwards.'],
             ['Animal bite or scratch', 'The rabies vaccine works only if it is given in time.', 'Wash with soap and water and go to a hospital now. Say there that your platelets are low.']],
           cap: 'Tap the one that is in front of you.' };
