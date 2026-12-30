@@ -65,10 +65,11 @@ The woman's tests show ET. The hematologist plans her treatment and talks to her
 
 # Go to a hospital now if
 
-- pain, swelling, redness or warmth in one leg or arm
+- pain, swelling, redness or warmth in one leg, or a painful, swollen arm
 - sudden breathlessness, chest pain, or coughing up blood
-- a face that droops, an arm or leg that goes weak, or speech that is slurred, which may be a stroke
-- bleeding that does not stop
+- signs of a stroke: one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
+- sudden confusion, blurred or lost sight, a severe headache or a fit
+- bleeding that does not stop, blood in vomit, or a stool that is black and tar-like, or has blood in it
 
 # Take these questions to your doctor
 
@@ -97,8 +98,11 @@ The counts can change slowly, and some of these conditions can turn into myelofi
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - NHS: Erythrocytosis (polycythaemia) | https://www.nhs.uk/conditions/erythrocytosis/
 - National Cancer Institute: Chronic myeloproliferative neoplasms treatment | https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq
 - National Cancer Institute: Drugs approved for myeloproliferative neoplasms or myelodysplastic syndromes | https://www.cancer.gov/about-cancer/treatment/drugs/myeloproliferative-neoplasms
 - NHS: Complications of a stem cell or bone marrow transplant | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/complications/
 - NHS: DVT (deep vein thrombosis) | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
+- NHS: Symptoms of a stroke | https://www.nhs.uk/conditions/stroke/symptoms/
