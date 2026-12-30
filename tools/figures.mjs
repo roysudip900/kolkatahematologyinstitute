@@ -1738,10 +1738,10 @@ const FIG = {
   // phone light up. No numbers, no days.
   'infection-window'(l) {
     const t = l === 'bn'
-      ? { y: 'শ্বেত কণিকা', x: 'কেমোথেরাপির একটা দফা', win: 'কণিকা কম', call: 'জ্বর হলেই ফোন',
-          cap: 'প্রতিটা দফার কেমোথেরাপিতে কিছু সময় শ্বেত কণিকা খুব কমে যায়, তখন সংক্রমণের ঝুঁকি সবচেয়ে বেশি। তখন জ্বর বা কাঁপুনি হলে সঙ্গে সঙ্গে হাসপাতালে ফোন করুন।' }
-      : { y: 'white cells', x: 'one round of chemotherapy', win: 'low count', call: 'fever? call now',
-          cap: 'In each round of chemotherapy there are times when the white cells are very low, and the risk of infection is highest. A fever or shivering then needs a call to the hospital at once.' };
+      ? { y: 'শ্বেত কণিকা', x: 'কেমোথেরাপির একটা দফা', win: 'কণিকা কম', call: 'জ্বর হলেই হাসপাতাল',
+          cap: 'প্রতিটা দফার কেমোথেরাপিতে কিছু সময় শ্বেত কণিকা খুব কমে যায়, তখন সংক্রমণের ঝুঁকি সবচেয়ে বেশি। তখন জ্বর বা কাঁপুনি হলে এখনই হাসপাতালে যান।' }
+      : { y: 'white cells', x: 'one round of chemotherapy', win: 'low count', call: 'fever? go now',
+          cap: 'In each round of chemotherapy there are times when the white cells are very low, and the risk of infection is highest. A fever or shivering then means a hospital now.' };
     const path = 'M30 70C90 70 110 72 140 150C160 196 210 196 230 150C258 86 290 72 340 70';
     let body = `<rect x="128" y="120" width="116" height="78" rx="10" fill="${C.roseBg}" stroke="${C.rose}" stroke-dasharray="4 4"/>` +
       T(186, 136, t.win, { a: 'middle', size: 11.5, fill: C.red, w: 700 }) +
@@ -4048,12 +4048,12 @@ const TRY = {
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [['leg', 'কিশোরের পায়ে ব্যথা মানেই বাড়ন্ত বয়সের ব্যথা', 'সত্যি?', 'বেশিরভাগ সময় তাই। কিন্তু সঙ্গে ফ্যাকাশে ভাব, ক্লান্তি আর অকারণ কালশিটে থাকলে সেই সপ্তাহেই রক্ত পরীক্ষা। সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে এখনই হাসপাতালে যান।'],
             ['cal', 'বিয়ে বা পুজোর পরে চিকিৎসা শুরু করলেও চলবে', 'সত্যি?', 'অ্যাকিউট লিউকেমিয়া কয়েক সপ্তাহে বাড়ে। চিকিৎসা সাধারণত সঙ্গে সঙ্গে শুরু করতে হয়।'],
-            ['therm', 'চিকিৎসার মধ্যে জ্বর এলে বাড়িতে দেখা যায়', 'সত্যি?', 'চিকিৎসার সময় শরীর সংক্রমণ সামলাতে পারে না। জ্বর এলেই সঙ্গে সঙ্গে হাসপাতালে ফোন করুন।']],
+            ['therm', 'চিকিৎসার মধ্যে জ্বর এলে বাড়িতে দেখা যায়', 'সত্যি?', 'চিকিৎসার সময় শরীর সংক্রমণ সামলাতে পারে না। যেকোনো জ্বরে এখনই হাসপাতালে যান, দিনে হোক বা রাতে।']],
           cap: 'যা-ই হোক, হেমাটোলজিস্টের দলকে জিজ্ঞেস করুন, আর হাসপাতালের নম্বর হাতের কাছে রাখুন।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['leg', 'Leg pain in a teenager is always growing pains', 'True?', 'Usually it is. But with paleness, tiredness and unexplained bruises, it needs a blood count the same week. With a fever or great tiredness too, go to a hospital now.'],
             ['cal', 'Treatment can wait until after the wedding or the puja', 'True?', 'Acute leukaemia grows over weeks. Treatment usually needs to start straight away.'],
-            ['therm', 'A fever during treatment can be watched at home', 'True?', 'During treatment the body fights infection poorly. Call the hospital as soon as a fever comes.']],
+            ['therm', 'A fever during treatment can be watched at home', 'True?', 'During treatment the body fights infection poorly. Any fever means going to a hospital now, day or night.']],
           cap: 'Whatever it is, ask the hematology team, and keep the hospital number close.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
@@ -4217,13 +4217,13 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['moon', 'রাতের জ্বর সকাল পর্যন্ত অপেক্ষা করতে পারে', 'সত্যি?', 'কেমোথেরাপির মধ্যে জ্বর হলে দিনে হোক বা রাতে, সঙ্গে সঙ্গে হাসপাতালে ফোন করুন।'],
-            ['therm', 'জ্বরের ওষুধ খেয়ে শুয়ে থাকলেই হবে', 'সত্যি?', 'জ্বরের কোনো ওষুধ খাওয়ার আগে টিমকে জিজ্ঞেস করুন, আর হাসপাতালে ফোন করুন।'],
+          c: [['moon', 'রাতের জ্বর সকাল পর্যন্ত অপেক্ষা করতে পারে', 'সত্যি?', 'কেমোথেরাপির মধ্যে জ্বর হলে দিনে হোক বা রাতে, এখনই হাসপাতালে যান।'],
+            ['therm', 'জ্বরের ওষুধ খেয়ে শুয়ে থাকলেই হবে', 'সত্যি?', 'এখনই হাসপাতালে যান, আর জ্বরের কোনো ওষুধ খাওয়ার আগে টিমকে জিজ্ঞেস করুন।'],
             ['door', 'চিকিৎসার সময় কারও আসা চলবে না', 'সত্যি?', 'সুস্থ অতিথি, যাঁরা হাত ধুয়ে নেন, আসতে পারেন। সর্দি-কাশি থাকলে ফোন করাই ভালো।']],
           cap: 'থার্মোমিটার আর হাসপাতালের নম্বর হাতের কাছে রাখুন।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['moon', 'A fever at night can wait until morning', 'True?', 'During chemotherapy, a fever needs a call to the hospital at once, day or night.'],
-            ['therm', 'A fever tablet and rest are enough', 'True?', 'Ask the team before taking any fever medicine, and call the hospital.'],
+          c: [['moon', 'A fever at night can wait until morning', 'True?', 'During chemotherapy, a fever means a hospital now, day or night.'],
+            ['therm', 'A fever tablet and rest are enough', 'True?', 'Go to a hospital now, and ask the team before taking any fever medicine.'],
             ['door', 'No one should visit during treatment', 'True?', 'Visitors who are well and wash their hands can come. Anyone with a cold can phone instead.']],
           cap: 'Keep a thermometer and the hospital number close.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
@@ -4680,12 +4680,12 @@ const TRY = {
     };
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [['boy', 'বাড়ি ফিরলে আর সংক্রমণের ভয় নেই', 'সত্যি?', 'ট্রান্সপ্লান্টের পর সংক্রমণের ঝুঁকি বেশি থাকে। জ্বর হলে এখনই হাসপাতালে যান বা টিমকে ফোন করুন।'],
+          c: [['boy', 'বাড়ি ফিরলে আর সংক্রমণের ভয় নেই', 'সত্যি?', 'ট্রান্সপ্লান্টের পর সংক্রমণের ঝুঁকি বেশি থাকে। জ্বর হলে এখনই হাসপাতালে যান।'],
             ['form', 'চামড়া শুকনো বা চোখ কিরকির করলে পরের ভিজিটে বললেই হবে', 'সত্যি?', 'দাতার কোষের ট্রান্সপ্লান্টের পর নতুন উপসর্গ হলে তাড়াতাড়ি টিমকে জানান। পরের চেকআপের জন্য অপেক্ষা করবেন না।'],
             ['kin', 'পরিবারের কিছু করার নেই', 'সত্যি?', 'ট্রান্সপ্লান্ট পরিবারের কাছ থেকে অনেক কিছু চায়। রোগীর কী সাহায্য লাগবে, টিমকে জিজ্ঞেস করুন। চাইলে টেলি-মানসেও কথা বলা যায়: 14416।']],
           cap: 'জ্বর, থামছে না এমন রক্ত, হাঁপ ধরা বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [['boy', 'Once I am home, there is no more risk of infection', 'True?', 'The risk of infection is higher after a transplant. With a fever, go to the hospital now or call the team.'],
+          c: [['boy', 'Once I am home, there is no more risk of infection', 'True?', 'The risk of infection is higher after a transplant. With a fever, go to a hospital now.'],
             ['form', 'Dry skin or gritty eyes can wait for the next visit', 'True?', 'After a donor transplant, tell the team about new symptoms early. Do not wait for the next check-up.'],
             ['kin', 'There is nothing the family can do', 'True?', 'A transplant asks a lot of a family. Ask the team what help the patient will need. Tele-MANAS on 14416 can also listen.']],
           cap: 'A fever, bleeding that does not stop, breathlessness or chest pain needs a hospital now.' };
@@ -5119,12 +5119,12 @@ const TRY = {
           c: [['cut', 'বোন ম্যারো ট্রান্সপ্লান্ট মানে হাড় কেটে অপারেশন', 'সত্যি?', 'নতুন কোষ সরু নল দিয়ে রক্তে দেওয়া হয়, রক্ত দেওয়ার মতো। ব্যথা লাগে না।'],
             ['kin', 'বাবা-মা সবসময় সবচেয়ে ভালো দাতা', 'সত্যি?', 'সবচেয়ে ভালো মিল সাধারণত ভাই বা বোন। এইচএলএ পরীক্ষায় মিল দেখা হয়।'],
             ['home', 'ছুটি পেলেই ট্রান্সপ্লান্ট শেষ', 'সত্যি?', 'পুরো সেরে উঠতে এক বছর পর্যন্ত লাগতে পারে। চেকআপ, সংক্রমণ থেকে সাবধানতা আর ওষুধ চলতে থাকে।']],
-          cap: 'ট্রান্সপ্লান্টের পর জ্বর হলে সঙ্গে সঙ্গে টিমকে জানান।' }
+          cap: 'ট্রান্সপ্লান্টের পর যেকোনো জ্বরে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['cut', 'A bone marrow transplant is an operation on the bones', 'True?', 'The new cells are given into the blood through a thin tube, like a transfusion. It is not painful.'],
             ['kin', 'Parents are always the best donors', 'True?', 'The best match is usually a brother or sister. HLA typing checks the match.'],
             ['home', 'Going home means the transplant is over', 'True?', 'Full recovery can take up to a year, with check-ups, care against infection and medicines.']],
-          cap: 'After a transplant, tell the team at once about any fever.' };
+          cap: 'After a transplant, any fever means going to a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +

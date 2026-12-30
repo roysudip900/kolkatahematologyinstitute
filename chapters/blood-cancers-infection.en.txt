@@ -1,4 +1,4 @@
-> Chemotherapy for blood cancers often lowers the white cells that fight infection, so an infection can turn serious fast. A fever, chills or feeling suddenly unwell during treatment needs a call to the hospital at once, and clean hands, safe food and careful visitors help keep infections away.
+> Chemotherapy for blood cancers often lowers the white cells that fight infection, so an infection can turn serious fast. A fever, chills or feeling suddenly unwell during treatment means going to a hospital now. Clean hands, safe food and careful visitors help keep infections away.
 
 He thought the fever could wait until morning.
 
@@ -20,7 +20,7 @@ Your blood tests show when the count is low. Sometimes the hematologist gives me
 
 An infection during cancer treatment can be life-threatening and needs urgent care. It can lead to sepsis, a serious reaction to an infection that develops very quickly and needs urgent treatment in hospital.
 
-The hospital tells each family what temperature to act on. The National Cancer Institute gives 38 °C (100.5 °F) or higher. Keep a thermometer at home and use it. Ask the team before taking any medicine for a fever, even paracetamol.
+The National Cancer Institute counts 38 °C (100.5 °F) or higher as a fever. If your hospital has given you a lower level, use that one. Keep a thermometer at home and use it. Ask the team before taking any medicine for a fever, even paracetamol.
 
 Signs of an infection can also be:
 
@@ -47,15 +47,15 @@ Visitors who are well, who wash their hands and who come a few at a time are a c
 
 # How the stories go on
 
-At two in the morning his wife calls the number on his hospital card. The nurse tells them to come in at once. He gets antibiotics through a drip, and the fever settles over the next days. Now the thermometer and the hospital number sit next to his bed.
+At two in the morning they set off for the hospital, and on the way his wife calls the number on his hospital card. The nurse is waiting for them. He gets antibiotics through a drip, and the fever settles over the next days. Now the thermometer and the hospital number sit next to his bed.
 
 The girl's mother asks the hematologist, who explains which visitors are safe. On Sundays the cousins now wave from the doorway when they have a cold, and everyone washes their hands at the tap before they sit with her.
 
 # Go to a hospital now if
 
-During treatment, call the hospital at once and go in if there is:
+During treatment, go to a hospital now, and call on the way, if there is:
 
-- a temperature at or above the level your hospital gave you, or shivering you cannot stop
+- any fever, or shivering
 - a temperature that is very low, or feeling suddenly very unwell even with no fever
 - difficulty breathing, or breathing very fast
 - confusion or slurred speech
@@ -68,7 +68,7 @@ Ask the hematologist or the nurse:
 
 - When in my treatment am I most at risk of infection?
 - What temperature should I act on, and whom do I call, day or night?
-- Should I take anything for a fever, or call first?
+- Should I take anything for a fever before I come in?
 - What food should I avoid while my count is low?
 - Who can visit, and when?
 - Will I get medicine to prevent infection or to raise my white cells?
@@ -77,7 +77,7 @@ Ask the hematologist or the nurse:
 
 ## Is one fever during chemotherapy really an emergency?
 
-Yes. During treatment an infection can become life-threatening and needs urgent care. Call the hospital at once, day or night.
+Yes. During treatment an infection can become life-threatening and needs urgent care. Go to a hospital now, day or night.
 
 ## Can I eat outside food during treatment?
 
@@ -88,6 +88,8 @@ Ask your team. Meat, fish and eggs should be well cooked, and raw fruit and vege
 No, but visitors should be well and wash their hands. Anyone with a cold, cough or fever can phone instead.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - National Cancer Institute: Infection and neutropenia during cancer treatment | https://www.cancer.gov/about-cancer/treatment/side-effects/infection
 - NHS: Chemotherapy | https://www.nhs.uk/tests-and-treatments/chemotherapy/
