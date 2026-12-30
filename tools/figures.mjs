@@ -516,6 +516,28 @@ const FIG = {
       '.piccw-f{animation:piccwf 1.6s linear infinite}@keyframes piccwf{to{stroke-dashoffset:-28}}.piccw-d{animation:piccwd 2.4s ease-in-out infinite}@keyframes piccwd{50%{opacity:.35}}',
       body1(2, t.a, t.x, 'M33 137C40 112 50 98 66 97C80 97 92 99 92 111V119', out) + body1(182, t.b, t.y, 'M58 110C60 100 64 97 70 97C82 97 92 99 92 111V119', disc)) };
   },
+  'needle-layers'(l) {
+    const t = l === 'bn'
+      ? { h: [['চামড়ার', 'মধ্যে'], ['চামড়ার', 'নিচে'], ['শিরায়', ''], ['মাংস-', 'পেশিতে']], r: ['চামড়া', 'চর্বি', 'মাংসপেশি'], n: 'লুকোনো কালশিটে',
+          cap: 'সুচ যত গভীরে যায়, রক্ত তত কম চোখে পড়ে। প্লেটলেট কম থাকলে মাংসপেশির ভিতরে কালশিটে চোখের আড়ালে বাড়তে পারে।' }
+      : { h: [['Into the', 'skin'], ['Under the', 'skin'], ['Into a', 'vein'], ['Into a', 'muscle']], r: ['skin', 'fat', 'muscle'], n: 'hidden bruise',
+          cap: 'The deeper the needle goes, the harder it is to see any bleeding. When platelets are low, a bruise inside a muscle can grow out of sight.' };
+    const X = [104, 172, 240, 314], D = [64, 100, 101, 166], V = '#8D6CC0';
+    const body =
+      `<rect x="70" y="54" width="286" height="22" fill="#F6D9C4"/><rect x="70" y="76" width="286" height="48" fill="${C.amberBg}"/><rect x="70" y="124" width="286" height="86" rx="0" fill="${C.vessel}"/>` +
+      [138, 152, 180, 196].map((y) => `<path d="M70 ${y}c48-7 96 7 143 0s96-7 143 0" fill="none" stroke="${C.rose}" stroke-width="1.4" opacity=".45"/>`).join('') +
+      [[69, t.r[0]], [104, t.r[1]], [170, t.r[2]]].map(([y, s]) => T(4, y, s, { a: 'start', size: 12.5, w: 600, fill: C.muted })).join('') +
+      `<rect x="212" y="91" width="56" height="20" rx="10" fill="#fff" stroke="${C.o2}" stroke-width="2.4"/>` +
+      `<g class="ndl-b"><ellipse cx="314" cy="168" rx="36" ry="24" fill="${V}" opacity=".45"/><ellipse cx="314" cy="168" rx="22" ry="14" fill="${V}" opacity=".6"/></g>` +
+      X.map((x, i) => T(x, 20, t.h[i][0], { size: 12.5, w: 700, fill: i === 3 ? C.red : C.teal }) + T(x, 37, t.h[i][1], { size: 12.5, w: 700, fill: i === 3 ? C.red : C.teal }) +
+        `<path d="M${x} 46V${D[i] - 9}" stroke="${C.teal2}" stroke-width="1.6" stroke-dasharray="2 4" stroke-linecap="round"/>` +
+        `<g transform="translate(${x},${D[i]})"><g class="ndl-d ndl-${i}"><path d="M0-9c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z" fill="${C.teal2}"/></g></g>`).join('') +
+      T(314, 228, t.n, { size: 12.5, w: 700, fill: '#6A4BA3', a: 'middle' });
+    return { cap: t.cap, svg: svg('ndl', 360, 236, t.cap,
+      '.ndl-d{animation:6s ease-out infinite}' + D.map((d, i) => `.ndl-${i}{animation-name:ndl${i}}@keyframes ndl${i}{0%{transform:translateY(${50 - d}px);opacity:0}6%{opacity:1}25%,90%{transform:translateY(0);opacity:1}100%{opacity:0}}`).join('') +
+      '.ndl-b{transform-origin:314px 168px;animation:ndlb 6s ease-out infinite}@keyframes ndlb{0%,26%{transform:scale(.2);opacity:0}34%{opacity:1}75%,92%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}',
+      body) };
+  },
   'g6pd-shield'(l) {
     const t = l === 'bn'
       ? { s: ['সাধারণ দিন', 'ধাক্কা', 'কণিকা ভাঙে'], a: ['এনজাইম কম,', 'তবু কাজ', 'চলে'], b: ['সংক্রমণ,', 'কিছু ওষুধ, বাকলা,', 'ন্যাপথলিন'], c: ['প্রস্রাব গাঢ়,', 'চোখ হলুদ', ''],
@@ -3440,6 +3462,29 @@ const SI = {
 };
 
 const TRY = {
+  'injection-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'কোন ইঞ্জেকশন?', sub: 'প্লেটলেট কম থাকলে কী জানবেন, কী করবেন', pick: 'একটা বেছে নিন।', rows: ['কী জানা দরকার', 'কী করবেন'],
+          p: [['টিকা', 'অনেক টিকা মাংসপেশিতে দেওয়া হয়।', 'নিজে থেকে বাদ দেবেন না। কোনটা, কবে আর কীভাবে, আগে ডাক্তারবাবুর কাছে জেনে নিন।'],
+            ['জ্বর বা ব্যথার ইঞ্জেকশন', 'অনেকগুলো রক্তপাতের ভয় বাড়ায়, আর মাংসপেশিতে যায়।', 'ওষুধের দোকানে নেবেন না। আগে ডাক্তারবাবুকে জিজ্ঞেস করুন।'],
+            ['ভিটামিন ইঞ্জেকশন', 'এগুলোও অনেক সময় মাংসপেশিতে যায়।', 'এর বদলে ট্যাবলেট চলবে কি না, জেনে নিন।'],
+            ['ইনসুলিন', 'চামড়ার নিচে যায়। ছোট কালশিটে সাধারণ ব্যাপার।', 'চালিয়ে যান। জায়গাটা চেপে ধরুন, ডলবেন না।'],
+            ['রক্ত পরীক্ষা, স্যালাইন', 'শিরায় যায়। সাধারণত অসুবিধা হয় না।', 'আগে প্লেটলেট কমের কথা বলুন। পরে একটু বেশিক্ষণ চেপে রাখুন।'],
+            ['জন্তু কামড়েছে বা আঁচড়েছে', 'জলাতঙ্কের টিকা সময়মতো নিলে তবেই কাজ করে।', 'সাবান-জলে ধুয়ে এখনই হাসপাতালে যান। গিয়ে প্লেটলেট কমের কথা বলুন।']],
+          cap: 'যেটা আপনার সামনে, সেটায় আঙুল দিন।' }
+      : { h: 'Which injection is it?', sub: 'What to know and what to do when platelets are low', pick: 'Choose one.', rows: ['What to know', 'What to do'],
+          p: [['A vaccine', 'Many vaccines go into a muscle.', 'Do not skip it on your own. Ask your doctor first which one, when and how.'],
+            ['For fever or pain', 'Many of these make bleeding more likely, and they go into a muscle.', 'Do not take one at a medicine shop. Ask your doctor first.'],
+            ['A vitamin injection', 'These often go into a muscle too.', 'Ask whether a tablet would do instead.'],
+            ['Insulin', 'It goes under the skin. A small bruise is common.', 'Go on with it. Press on the place and do not rub.'],
+            ['Blood test or drip', 'It goes into a vein and is usually not a problem.', 'Say first that your platelets are low. Press a little longer afterwards.'],
+            ['Animal bite or scratch', 'The rabies vaccine works only if it is given in time.', 'Wash with soap and water and go to a hospital now. Say there that your platelets are low.']],
+          cap: 'Tap the one that is in front of you.' };
+    const vial = `<rect x="18" y="7" width="16" height="7" rx="2" fill="${C.teal2}"/><rect x="14" y="15" width="24" height="30" rx="5" fill="#fff" stroke="${C.teal2}" stroke-width="2.2"/><path d="M15 29h22v11a4 4 0 0 1-4 4H19a4 4 0 0 1-4-4z" fill="${C.lung}"/>`;
+    const therm = `<path d="M22 11a4 4 0 0 1 8 0v18a8 8 0 1 1-8 0z" fill="#fff" stroke="${C.red}" stroke-width="2.2"/><path d="M26 18v16" stroke="${C.red}" stroke-width="3" stroke-linecap="round"/><circle cx="26" cy="36" r="4.500" fill="${C.red}"/>`;
+    const paw = `<path d="M26 26c6 0 11 6 11 11 0 4-3 6-6 6-2 0-3-1-5-1s-3 1-5 1c-3 0-6-2-6-6 0-5 5-11 11-11z" fill="${C.amber}"/>` + [[13, 24], [21, 15], [31, 15], [39, 24]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="4" ry="5.500" fill="${C.amber}"/>`).join('');
+    return pickList(t, [vial, therm, SI.cap, SI.oil, SI.drop, paw]);
+  },
   'llm-cards'(l) {
     const ic = {
       boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
