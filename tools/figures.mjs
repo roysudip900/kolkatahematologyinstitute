@@ -1310,25 +1310,6 @@ const FIG = {
         body),
     };
   },
-  'llm-cards'(l) {
-    const ic = {
-      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
-      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
-      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
-    };
-    const t = l === 'bn'
-      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
-          c: [["form", "ওয়াচ অ্যান্ড ওয়েট মানে কিছুই করা হচ্ছে না", "সত্যি?", "এটা দলের পরিকল্পনা। নিয়মিত পরীক্ষা চলে, আর কখন চিকিৎসা শুরু হবে তা আপনার ডাক্তার ঠিক করেন।"], ["boy", "চিকিৎসা শেষ হলে আর চেক-আপ লাগে না", "সত্যি?", "NCI বলে, লেট এফেক্ট দেখতে নিয়মিত ফলো-আপ জরুরি। তারিখগুলো রাখুন।"], ["kin", "মন খারাপ হলে একা সামলাতে হয়", "সত্যি?", "দল, পরিবার আর টেলি-মানস (14416) সাহায্য করতে পারে। কয়েক সপ্তাহ থাকলে ডাক্তারকে বলুন।"]],
-          cap: "কাঁপুনি দিয়ে জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা গ্রন্থি দ্রুত বাড়লে এখনই হাসপাতালে যান।" }
-      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
-          c: [["form", "Watch and wait means nothing is being done", "True?", "It is the team's plan. You have regular tests, and your doctor decides when treatment starts."], ["boy", "Once treatment ends, check-ups are not needed", "True?", "NCI says regular follow-up matters, to look for late effects. Keep your dates."], ["kin", "Feeling low means you must cope alone", "True?", "Your team, your family and Tele-MANAS (14416) can help. If it lasts for weeks, tell your doctor."]],
-          cap: "A fever with shivering, trouble breathing, sudden swelling of the face or neck, or a gland that grows fast needs a hospital now." };
-    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
-      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
-        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
-        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
-    return { cap: t.cap, cls: 'flipset', html };
-  },
   // High hemoglobin: two lanes of a blood vessel. Usual blood flows freely; thick blood has more red cells packed in
   // and moves more slowly. No numbers. Says only what the chapter says (more cells or less liquid, thicker, slower).
   'thick-blood'(l) {
@@ -1867,7 +1848,7 @@ const FIG = {
     const y3 = (x, y, k, d) => `<g transform="translate(${x},${y})"><g class="mb-y" style="animation-delay:-${d}s"><path d="M0 6V0M0 0l-4.500-5M0 0l4.500-5" fill="none" stroke="${k}" stroke-width="2.600" stroke-linecap="round"/></g></g>`;
     const P = [[34, 48], [78, 42], [122, 50], [50, 76], [98, 78], [140, 80]];
     const side = (ox, one) => P.map(([x, y], i) => pc(ox + x, y, one ? '#7A5AD1' : K[i])).join('') + P.map(([x, y], i) => y3(ox + x, 104, one ? '#7A5AD1' : K[i], (i * 0.7).toFixed(1))).join('');
-    const strip = (x) => `<rect x="${x}" y="152" width="156" height="34" rx="6" fill="#fff" stroke="${C.line}" stroke-width="1.5"/>` + [[14, 16], [44, 6], [66, 8]].map(([a, w]) => `<rect x="${x + a}" y="157" width="${w}" height="24" rx="3" fill="${C.teal}" opacity=".32"/>`).join('');
+    const strip = (x) => `<rect x="${x}" y="152" width="156" height="34" rx="6" fill="#fff" stroke="${C.mintLine}" stroke-width="1.5"/>` + [[14, 16], [44, 6], [66, 8]].map(([a, w]) => `<rect x="${x + a}" y="157" width="${w}" height="24" rx="3" fill="${C.teal}" opacity=".32"/>`).join('');
     return {
       cap: t.cap,
       svg: svg('mb', 360, 214, t.cap,
@@ -3388,6 +3369,25 @@ const SI = {
 };
 
 const TRY = {
+  'llm-cards'(l) {
+    const ic = {
+      boy: `<circle cx="20" cy="13" r="7" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M8 34c0-8 5-12 12-12s12 4 12 12" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      kin: `<circle cx="13" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><circle cx="27" cy="12" r="5" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M6 32c0-7 4-11 7-11s7 4 7 11M20 32c0-7 4-11 7-11s7 4 7 11" fill="none" stroke="${C.teal2}" stroke-width="2"/>`,
+      form: `<rect x="9" y="6" width="22" height="28" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h7" stroke="${C.teal2}" stroke-width="2" stroke-linecap="round"/>`,
+    };
+    const t = l === 'bn'
+      ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
+          c: [["form", "ওয়াচ অ্যান্ড ওয়েট মানে কিছুই করা হচ্ছে না", "সত্যি?", "এটা দলের পরিকল্পনা। নিয়মিত পরীক্ষা চলে, আর কখন চিকিৎসা শুরু হবে তা আপনার ডাক্তার ঠিক করেন।"], ["boy", "চিকিৎসা শেষ হলে আর চেক-আপ লাগে না", "সত্যি?", "NCI বলে, লেট এফেক্ট দেখতে নিয়মিত ফলো-আপ জরুরি। তারিখগুলো রাখুন।"], ["kin", "মন খারাপ হলে একা সামলাতে হয়", "সত্যি?", "দল, পরিবার আর টেলি-মানস (14416) সাহায্য করতে পারে। কয়েক সপ্তাহ থাকলে ডাক্তারকে বলুন।"]],
+          cap: "কাঁপুনি দিয়ে জ্বর, শ্বাস নিতে কষ্ট, মুখ বা গলা হঠাৎ ফুলে যাওয়া, বা গ্রন্থি দ্রুত বাড়লে এখনই হাসপাতালে যান।" }
+      : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
+          c: [["form", "Watch and wait means nothing is being done", "True?", "It is the team's plan. You have regular tests, and your doctor decides when treatment starts."], ["boy", "Once treatment ends, check-ups are not needed", "True?", "NCI says regular follow-up matters, to look for late effects. Keep your dates."], ["kin", "Feeling low means you must cope alone", "True?", "Your team, your family and Tele-MANAS (14416) can help. If it lasts for weeks, tell your doctor."]],
+          cap: "A fever with shivering, trouble breathing, sudden swelling of the face or neck, or a gland that grows fast needs a hospital now." };
+    const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
+      t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
+        `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
+        `<span class="fc back"><span class="k">${esc(t.sign)}</span><span>${esc(back)}</span></span></button>`).join('') + '</div>';
+    return { cap: t.cap, cls: 'flipset', html };
+  },
   // Anaemia, heart and nerves: a slider lowers the hemoglobin; red cells thin out and the heart speeds up.
   'heart-pace'(l) {
     const t = l === 'bn'
@@ -6373,5 +6373,7 @@ export function figure(name, l) {
   const f = FIG[name];
   if (!f) throw new Error(`[figure: ${name}] is not a known figure. Known: ${FIGURE_NAMES.join(', ')}`);
   const { svg: s, cap } = f(l);
+  // A touch piece (html) placed in FIG instead of TRY has no svg: stop here, or the page would print "undefined".
+  if (!s) throw new Error(`[figure: ${name}] has no svg. A touch piece belongs in TRY, not FIG.`);
   return `<figure class="fig">${s}<figcaption>${esc(cap)}</figcaption></figure>`;
 }
