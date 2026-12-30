@@ -4929,12 +4929,12 @@ const TRY = {
           c: [['drop', 'হিমোগ্লোবিন বেশি মানে তো রক্ত ভালো', 'সত্যি?', 'লোহিত কণিকা বেশি হলে রক্ত ঘন হয়, আর ঘন রক্তে জমাট বাঁধতে পারে। রিপোর্টটা ডাক্তারকে দেখান।'],
             ['calm', 'কোনো কষ্ট না থাকলে চিন্তার কিছু নেই', 'সত্যি?', 'কারও কারও কোনো কষ্ট থাকে না, রুটিন টেস্টে ধরা পড়ে। তবু রিপোর্ট বেশি এলে ডাক্তারকে দেখান।'],
             ['glass', 'বেশি জল খেলেই সব ঠিক হয়ে যাবে', 'সত্যি?', 'কম জল খাওয়া একটা কারণ হতে পারে, কিন্তু অন্য কারণও থাকে। কেন হয়েছে, ডাক্তার খুঁজে বের করবেন।']],
-          cap: 'হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা, বা মুখ বেঁকে যাওয়া কিংবা হাত দুর্বল লাগলে তখনই হাসপাতালে যান।' }
+          cap: 'হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা, বা স্ট্রোকের লক্ষণ (মুখ বেঁকে যাওয়া, এক হাত বা পা অবশ হওয়া বা তাতে জোর না পাওয়া, কথা জড়িয়ে যাওয়া) হলে, একটু পরে ঠিক হয়ে গেলেও, তখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['drop', 'High hemoglobin means strong blood', 'True?', 'Too many red cells make the blood thicker, and thick blood can lead to a clot. Show the report to a doctor.'],
             ['calm', 'No symptoms means nothing to worry about', 'True?', 'Some people feel nothing and it is found on a routine test. A high report should still go to a doctor.'],
             ['glass', 'Drinking more water will fix it', 'True?', 'Too little water can be one reason, but there are others. A doctor finds out why.']],
-          cap: 'Sudden breathlessness, chest pain, or a drooping face or weak arm needs a hospital at once.' };
+          cap: 'Sudden breathlessness, chest pain, or signs of a stroke (a drooping face, a weak or numb arm or leg, or slurred speech) need a hospital at once, even if they pass.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
