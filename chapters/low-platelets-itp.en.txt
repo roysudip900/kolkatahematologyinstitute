@@ -83,13 +83,19 @@ The teacher's ITP is still there after a year. She takes the medicine her hemato
 
 # Go to a hospital now if
 
-- bleeding that does not stop after pressing on it firmly
+- any knock to the head, even if you feel well, or a serious accident
+- bleeding that does not stop after pressing on it firmly, or a nosebleed that lasts more than ten to fifteen minutes
 - blood in vomit, black or bloody stool, or blood in the urine
+- a large bruise that keeps growing, or several large bruises that came without a knock
 - new bruises or bleeding, or more than usual for you, together with a fever or great tiredness
-- a sudden severe headache, vomiting, unusual sleepiness or confusion, especially after a fall or a knock on the head
+- a sudden severe headache, vomiting, unusual sleepiness, confusion or a fit
+- one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
+- yellow eyes, or dark urine like tea or cola, together with bruises or red dots
 - a period so heavy that you feel faint or dizzy
 - a fever, if the spleen has been removed
 - vomiting, severe weakness, dizziness or fainting while taking steroids, or soon after stopping them
+
+See a doctor the same day for one large bruise that came without a knock.
 
 # Take these questions to your doctor
 
@@ -117,6 +123,8 @@ In most children it goes away within a few weeks or months and does not return. 
 Yes, many do. Tell your hematologist before you plan a pregnancy. Your count will be checked often, and treatment before delivery is possible if it is very low.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - National Heart, Lung, and Blood Institute: Immune thrombocytopenia (ITP) | https://www.nhlbi.nih.gov/health/immune-thrombocytopenia
 - National Heart, Lung, and Blood Institute: Platelet disorders, treatment | https://www.nhlbi.nih.gov/health/platelet-disorders/treatment
