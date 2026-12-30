@@ -49,7 +49,7 @@ Acute leukaemia is often treatable. In children with ALL, where full treatment i
 
 Treatment is long and asks a great deal. It is usually chemotherapy, often given in hospital in several phases over months, and for ALL it includes steroids, taken only as the hematologist plans. Some people also need targeted medicines, immunotherapy, radiotherapy or a stem cell or bone marrow transplant. For some people with AML, gentler treatment at home aims to control the leukaemia for as long as possible.
 
-Alongside it come antibiotics to prevent and treat infections, blood transfusions, and medicines that help the marrow recover. During treatment the body fights infection poorly, so any fever needs a call to the hospital at once. Families learn to keep a thermometer, a notebook and the hospital's number close.
+Alongside it come antibiotics to prevent and treat infections, blood transfusions, and medicines that help the marrow recover. During treatment the body fights infection poorly, so any fever means going to a hospital now. Families learn to keep a thermometer, a notebook and the hospital's number close.
 
 # How the stories go on
 
@@ -59,7 +59,7 @@ The boy's blood count leads to a bone marrow test, and he is found to have ALL. 
 
 # Go to a hospital now if
 
-- a high fever or shivering, above all during treatment
+- any fever during treatment, or a high fever or shivering at any time
 - bleeding that does not stop, or blood in vomit, urine or stools
 - bruises or bleeding for no reason, such as from the gums or nose, together with a fever or great tiredness
 - very pale, drowsy, or breathless at rest
@@ -73,7 +73,7 @@ A hematologist leads the care of acute leukaemia. Ask:
 - Is this AML or ALL, and which type exactly?
 - How soon must treatment start, and where?
 - What does treatment aim for in my case?
-- What should we do when a fever comes, day or night?
+- If a fever comes, day or night, which hospital do we go to, and whom do we call?
 - How long will treatment take, and how will it affect work or school?
 - Is a transplant likely to be part of the plan?
 
@@ -92,6 +92,8 @@ Usually straight away. It grows over weeks, so treatment normally starts as soon
 Yes. ALL is most common in children and young people, but adults can get it too, and AML is more common in older people.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: What is acute myeloid leukaemia? | https://www.nhs.uk/conditions/acute-myeloid-leukaemia/what-is-acute-myeloid-leukaemia/
 - NHS: Symptoms of acute myeloid leukaemia | https://www.nhs.uk/conditions/acute-myeloid-leukaemia/symptoms/

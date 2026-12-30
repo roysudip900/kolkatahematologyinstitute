@@ -46,7 +46,7 @@ In Serampore, the woman and her daughter go to the next check-up together. The d
 
 # Go to a hospital now if
 
-- you have a high temperature, or feel hot, cold and shivery
+- you have any fever during treatment, or at any time a high fever, or feel hot, cold and shivery
 - you suddenly feel confused, very thirsty or very sick, or you pass very little urine
 - you suddenly lose feeling in the legs, cannot stand or walk, or cannot control your urine or stool
 - you have chest pain, or you are breathless at rest
@@ -80,6 +80,8 @@ Myeloma can come back after treatment, and then it is treated again. Check-ups a
 Yes. Many people with cancer feel sad, and it can return even after treatment ends. If it stays for weeks or gets in the way of daily life, tell your doctor. You can also call Tele-MANAS on 14416 or 1-800-891-4416.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Treatment for myeloma | https://www.nhs.uk/conditions/myeloma/treatment/
 - NHS: Tests and next steps for myeloma | https://www.nhs.uk/conditions/myeloma/tests-and-next-steps/

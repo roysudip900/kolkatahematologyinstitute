@@ -45,7 +45,7 @@ The woman's son goes with her to the first visit, and writes down the plan the t
 - sudden numbness or weakness in the legs, being unable to walk or stand, or losing control of urine or stools
 - sudden confusion, especially with thirst, vomiting or constipation
 - difficulty breathing
-- a high fever with shivering, in anyone with myeloma
+- in anyone with myeloma, any fever during treatment, or a high fever with shivering at any time
 - passing very little urine
 
 # Take these questions to your doctor
@@ -71,6 +71,8 @@ Steroids can treat myeloma and help the other medicines work. Take them only as 
 For some people in good general health, a stem cell transplant is considered after a course of chemotherapy or targeted medicines. The next part of this chapter describes it.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Treatment for myeloma | https://www.nhs.uk/conditions/myeloma/treatment/
 - National Cancer Institute: Plasma cell neoplasms (including multiple myeloma) treatment (patient version) | https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq

@@ -48,7 +48,7 @@ In Burdwan, the man tells his son how tired he is. The son comes to the next vis
 
 # Go to a hospital now if
 
-- you have a high temperature, or feel hot, cold and shivery
+- you have any fever during treatment, or at any time a high fever, or feel hot, cold and shivery
 - bleeding does not stop after a few minutes, or you have a rash like small bruises that does not fade when you press a glass on it
 - you look very pale and are breathless even at rest
 - you have chest pain, or you faint
@@ -82,6 +82,8 @@ CLL cannot be cured, but treatment can keep it under control, and many people li
 It can. Remission can last for years, but you may need treatment again. Your doctor may do more tests to help choose the treatment.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Symptoms of chronic lymphocytic leukaemia | https://www.nhs.uk/conditions/chronic-lymphocytic-leukaemia/symptoms/
 - NHS: Treatment for chronic lymphocytic leukaemia | https://www.nhs.uk/conditions/chronic-lymphocytic-leukaemia/treatment/

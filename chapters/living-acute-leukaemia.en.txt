@@ -48,7 +48,7 @@ In Malda, the girl tells her mother that she misses school. The mother asks the 
 
 # Go to a hospital now if
 
-- you have a high temperature, or feel hot, cold and shivery
+- you have any fever during treatment, or at any time a high fever, or feel hot, cold and shivery
 - bleeding does not stop after a few minutes, or there is blood in vomit, urine or stools
 - you look very pale, are drowsy, or are breathless even at rest
 - you have chest pain, or you faint
@@ -82,6 +82,8 @@ Intensive treatment, which aims to cure, is usually given in hospital. Your team
 Remission is when the treatment has worked well enough that blood counts are back to normal and there are no signs of leukaemia. Your doctor tells you what it means for you. The leukaemia can come back, so check-ups continue.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Treatment for acute myeloid leukaemia | https://www.nhs.uk/conditions/acute-myeloid-leukaemia/treatment/
 - NHS: Treatment for acute lymphoblastic leukaemia | https://www.nhs.uk/conditions/acute-lymphoblastic-leukaemia/treatment/

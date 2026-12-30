@@ -55,7 +55,7 @@ The woman's tests show low-risk MDS. She has regular check-ups and blood tests, 
 
 # Go to a hospital now if
 
-- a high fever or shivering
+- any fever during treatment, or a high fever or shivering at any time
 - bleeding that does not stop, or blood in vomit, urine or stools
 - very pale, drowsy, or breathless at rest
 - a rash like small bruises that does not fade under a glass
@@ -86,6 +86,8 @@ It cannot usually be cured. A stem cell transplant can sometimes cure it, but it
 Not for MDS itself, because the problem is in the marrow. Do not start or stop iron or tonics on your own. The hematologist will decide what you need.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: What is myelodysplastic syndrome (MDS)? | https://www.nhs.uk/conditions/myelodysplastic-syndrome-mds/what-is-mds/
 - NHS: Symptoms of myelodysplastic syndrome (MDS) | https://www.nhs.uk/conditions/myelodysplastic-syndrome-mds/symptoms/

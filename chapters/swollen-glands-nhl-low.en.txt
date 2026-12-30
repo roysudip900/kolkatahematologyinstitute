@@ -51,7 +51,7 @@ The woman learns the same, and writes down the signs to watch: a gland that grow
 
 # Go to a hospital now if
 
-- you have a high fever with shivering, above all during treatment
+- you have any fever during treatment, or a high fever with shivering at any time
 - breathing or swallowing becomes difficult
 - your face, neck or arms suddenly swell, or the veins in the neck or chest stand out
 - you have chest pain, or you faint
@@ -82,6 +82,8 @@ If you have no symptoms, the NHS says treatment can sometimes wait, with regular
 No. DLBCL grows fast and needs treatment straight away. Slow-growing lymphoma is a different illness, though sometimes it can become a faster-growing type.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Treatment for non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/treatment/
 - NHS: Causes of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/causes/
