@@ -496,6 +496,34 @@ const FIG = {
         body),
     };
   },
+  // Thrombosis in cancer: a clot around a PICC line, and the line staying while the medicine helps stop it growing.
+  'cthr-line'(l) {
+    const t = l === 'bn'
+      ? { v: 'হাতের শিরা', ln: 'লাইন', c: 'জমাট রক্ত', a: ['হাত ফোলে, ব্যথা হয়', 'ওষুধ বাড়তে বাধা দেয়'],
+          cap: 'লাইনের চারপাশে রক্ত জমাট বাঁধলে হাত ভারী লাগতে পারে, ফুলে ব্যথা হতে পারে। রক্ত পাতলা করার ওষুধ জমাট বাড়া আটকাতে সাহায্য করে, আর লাইনটা অনেক সময়েই রেখে দেওয়া যায়।' }
+      : { v: 'A vein in the arm', ln: 'the line', c: 'a clot', a: ['The arm swells and hurts', 'Medicine holds it back'],
+          cap: 'A clot around the line can make the arm heavy, painful and swollen. A blood thinner helps stop it growing, and the line can often stay.' };
+    let body = T(10, 28, t.v, { a: 'start', size: 14, w: 700, fill: C.red }) +
+      `<rect x="10" y="46" width="340" height="84" rx="42" fill="${C.vessel}"/>`;
+    [0, 1, 2, 3, 4].forEach((i) => { body += `<g transform="translate(26,${i % 2 ? 114 : 106})"><g class="cthr-mv" style="animation-delay:-${i * 1.4}s">${cell(8, false)}</g></g>`; });
+    body += `<g transform="translate(232,86)"><g class="cthr-clot"><path d="M-46-22L46 24M-46 22L46-24M-52 2H52M-20-32L18 34M22-32L-22 34" stroke="${C.amber}" stroke-width="2.4" stroke-linecap="round"/>` +
+      [[-34, -14], [-14, -22], [8, -21], [30, -13], [-36, 14], [-14, 22], [10, 23], [32, 14], [-46, 1], [46, 1]].map(([x, y]) => `<g transform="translate(${x},${y})">${cell(9, false)}</g>`).join('') + '</g></g>';
+    body += `<path d="M138 8C138 46 146 84 180 84H322" fill="none" stroke="${C.teal2}" stroke-width="11" stroke-linecap="round"/><path d="M138 8C138 46 146 84 180 84H322" fill="none" stroke="${C.mint}" stroke-width="5" stroke-linecap="round"/>`;
+    body += T(150, 28, t.ln, { a: 'start', size: 14, w: 700, fill: C.teal2 }) + T(262, 28, t.c, { a: 'start', size: 14, w: 700, fill: '#8A5A12' });
+    [[10, C.roseBg, C.red, 'a'], [184, C.mint, C.teal2, 'b']].forEach(([x, bg, ln, k], i) => {
+      body += `<rect x="${x}" y="146" width="166" height="38" rx="12" fill="#fff" stroke="${C.mintLine}" stroke-width="1.5"/><rect class="cthr-${k}" x="${x}" y="146" width="166" height="38" rx="12" fill="${bg}" stroke="${ln}" stroke-width="2"/>` +
+        T(x + 83, 170, t.a[i], { size: 13, w: 700, fill: C.ink });
+    });
+    return {
+      cap: t.cap,
+      svg: svg('cthr', 360, 194, t.cap,
+        '.cthr-mv{animation:cthrmv 7s linear infinite}@keyframes cthrmv{0%{transform:translateX(0);opacity:0}8%,88%{opacity:1}100%{transform:translateX(306px);opacity:0}}' +
+        '.cthr-clot{animation:cthrcl 12s ease-in-out infinite}@keyframes cthrcl{0%{transform:scale(.3)}50%,92%{transform:scale(1)}100%{transform:scale(.3)}}' +
+        '.cthr-a{animation:cthra 12s ease-in-out infinite}@keyframes cthra{0%,18%{opacity:0}28%,52%{opacity:1}60%,100%{opacity:0}}' +
+        '.cthr-b{animation:cthrb 12s ease-in-out infinite}@keyframes cthrb{0%,54%{opacity:0}64%,94%{opacity:1}100%{opacity:0}}',
+        body),
+    };
+  },
   // Cancer and clots: red cells flow along a vein; at one spot they slow and a clot builds up. Below, the four things in
   // cancer that push the blood towards clotting light up in turn. No numbers. Says only what the chapter says.
   'cb-clots-why'(l) {
@@ -5649,6 +5677,31 @@ const TRY = {
       `<rect x="10" y="12" width="32" height="30" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M10 21h32M18 8v8M34 8v8" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/><circle cx="26" cy="32" r="6" fill="${C.red}"/>`,
       SI.tab, SI.preg,
       `<rect x="8" y="13" width="36" height="26" rx="5" fill="#fff" stroke="${C.red}" stroke-width="2.4"/>${[0, 1, 2, 3].map((k) => `<circle cx="${15 + k * 7.4}" cy="22" r="2.600" fill="${C.red}"/><circle cx="${15 + k * 7.4}" cy="31" r="2.600" fill="${C.rose}"/>`).join('')}`]);
+  },
+  'cthr-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'আজ কোনটা হল?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['জেনে রাখুন', 'কী করবেন'],
+          p: [['রিপোর্টে ক্লট বা থ্রম্বাস লেখা', 'ব্যথা না থাকলেও সাধারণত চিকিৎসা হয়।', 'সেদিনই ক্যান্সারের টিমকে ফোন করুন। হাঁফ ধরলে, বুকে ব্যথা হলে বা মাথা ঘুরে পড়ে যাওয়ার মতো লাগলে এখনই হাসপাতালে যান।'],
+            ['লাইনের হাতটা ফুলেছে', 'লাইনের চারপাশে জমাট হতে পারে। লাইনটা অনেক সময়েই রেখে দেওয়া যায়।', 'এখনই হাসপাতালে যান। লাইন টানবেন না, হাত ডলবেন না।'],
+            ['ট্যাবলেট বমি হয়ে যাচ্ছে', 'ওষুধ হয়তো শরীরে ঠিকমতো ঢুকছে না।', 'সেদিনই ক্যান্সারের টিমকে ফোন করুন। বাড়তি ট্যাবলেট খাবেন না।'],
+            ['প্লেটলেট কমে গেছে', 'রক্ত পাতলা করার ওষুধে তখন সহজে রক্ত পড়ে।', 'সেদিনই ডাক্তারবাবুকে রিপোর্ট জানান। ওষুধ চলবে, কমবে না বন্ধ থাকবে, উনি ঠিক করবেন।'],
+            ['দাঁত তোলা বা বায়োপসি', 'কিছু ক্ষেত্রে আগে ওষুধ অল্প সময় বন্ধ রাখতে হয়।', 'তারিখ নেওয়ার সময়েই ওষুধের নাম বলুন। নিজে থেকে বন্ধ করবেন না।'],
+            ['চিকিৎসার জন্য লম্বা রাস্তা', 'চার ঘণ্টার বেশি বসে থাকলে জমাট বাঁধার ভয় বাড়ে।', 'আগে ডাক্তারবাবুকে জিজ্ঞেস করুন। রাস্তায় ঘণ্টায় একবার উঠুন, জল খান।']],
+          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, রক্ত পড়া না থামা, বা কেমোর মধ্যে বা শরীরে লাইন থাকলে জ্বর হলে এখনই হাসপাতালে যান।' }
+      : { h: 'What happened today?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['Good to know', 'What to do'],
+          p: [['The report says clot or thrombus', 'It is usually treated, even without pain.', 'Call your cancer team the same day. If you are breathless, have chest pain or feel faint, go to a hospital now.'],
+            ['The arm with the line is swollen', 'It may be a clot around the line. The line can often stay.', 'Go to a hospital now. Do not pull the line or rub the arm.'],
+            ['I keep vomiting the tablets', 'The medicine may not be getting into the body.', 'Call your cancer team the same day. Do not take extra tablets.'],
+            ['My platelets are low', 'A blood thinner then makes bleeding easier.', 'Tell your doctor the result the same day. The doctor decides whether to continue, lower or hold it.'],
+            ['A tooth or a biopsy', 'The medicine sometimes has to be paused for a short time.', 'Say its name when you book. Do not stop it on your own.'],
+            ['A long journey for treatment', 'Sitting for more than four hours makes a clot more likely.', 'Ask your doctor first. On the way, get up every hour or so and drink water.']],
+          cap: 'A painful swollen leg or arm, sudden breathlessness, bleeding that will not stop, or a fever during chemotherapy or while you have a line needs a hospital now.' };
+    return pickList(t, [
+      `<rect x="12" y="7" width="28" height="38" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M18 17h16M18 24h16M18 38h9" stroke="${C.muted}" stroke-width="2.4" stroke-linecap="round"/><path d="M17 31h18" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
+      `<path d="M8 15c8-3 14 0 19 5l16 13c3 3 0 8-4 6L22 31C15 29 10 28 8 28z" fill="${C.rose}" stroke="${C.red}" stroke-width="2" stroke-linejoin="round"/><path d="M20 6c0 8 2 13 9 18" fill="none" stroke="${C.teal2}" stroke-width="3.6" stroke-linecap="round"/>`,
+      SI.tab, SI.plt,
+      `<path d="M16 9c-7 0-9 7-7 14 2 6 3 20 8 20 4 0 4-12 9-12s5 12 9 12c5 0 6-14 8-20 2-7 0-14-7-14-5 0-7 3-10 3s-5-3-10-3z" fill="#fff" stroke="${C.teal2}" stroke-width="2.4" stroke-linejoin="round"/>`,
+      `<rect x="7" y="13" width="38" height="24" rx="5" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2.4"/><path d="M12 19h8v7h-8zM23 19h8v7h-8zM34 19h7v7h-7z" fill="${C.lung}"/><circle cx="16" cy="38" r="4.500" fill="${C.ink}"/><circle cx="36" cy="38" r="4.500" fill="${C.ink}"/>`]);
   },
   'thinner-ask'(l) {
     const t = l === 'bn'
