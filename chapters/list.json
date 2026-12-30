@@ -225,7 +225,10 @@
   "card_bn": "রিপোর্টে প্লেটলেটের পাশে L? পায়ে লাল ফুটকি? ভাবছেন ব্লাড ক্যান্সার কিনা?",
   "card_en": "An L next to platelets on your report? Red dots on a child's legs? Wondering if it is blood cancer?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><circle cx=\"18\" cy=\"20\" r=\"4\" fill=\"#7A5AD1\"/><circle cx=\"33\" cy=\"17\" r=\"3\" fill=\"#7A5AD1\"/><circle cx=\"30\" cy=\"33\" r=\"4.5\" fill=\"#7A5AD1\"/><circle cx=\"17\" cy=\"35\" r=\"2.5\" fill=\"#7A5AD1\"/>",
-  "group": "bleed"
+  "group": "bleed",
+  "related": [
+   "low-platelets-injections"
+  ]
  },
  {
   "id": "low-platelets-dengue",
@@ -236,11 +239,14 @@
   "desc_en": "Platelets falling in dengue? The risky days after the fever goes, the warning signs that need a hospital, care at home, and why platelets are not given for the number alone.",
   "card_bn": "রোজ প্লেটলেটের রিপোর্ট দেখে মন খারাপ? জ্বর ছাড়লেই কি নিশ্চিন্ত? পেঁপে পাতার রস দেবেন?",
   "card_en": "Watching the platelet count every day? Fever gone, so all clear? Thinking of papaya leaf juice?",
-  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><circle cx=\"18\" cy=\"20\" r=\"4\" fill=\"#7A5AD1\"/><circle cx=\"33\" cy=\"17\" r=\"3\" fill=\"#7A5AD1\"/><circle cx=\"30\" cy=\"33\" r=\"4.5\" fill=\"#7A5AD1\"/><circle cx=\"17\" cy=\"35\" r=\"2.5\" fill=\"#7A5AD1\"/>"
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><circle cx=\"18\" cy=\"20\" r=\"4\" fill=\"#7A5AD1\"/><circle cx=\"33\" cy=\"17\" r=\"3\" fill=\"#7A5AD1\"/><circle cx=\"30\" cy=\"33\" r=\"4.5\" fill=\"#7A5AD1\"/><circle cx=\"17\" cy=\"35\" r=\"2.5\" fill=\"#7A5AD1\"/>",
+  "related": [
+   "low-platelets-injections"
+  ]
  },
  {
   "id": "low-platelets-itp",
-  "related": ["living-itp"],
+  "related": ["living-itp", "low-platelets-injections"],
   "parent": "low-platelets",
   "bn": "প্লেটলেট কম: আইটিপি, শিশু ও বড়দের",
   "en": "Low platelets: ITP in children and adults",
@@ -261,6 +267,25 @@
   "card_bn": "প্লেটলেট কম, গায়ে ফুটকি, আর কথাবার্তা গুলিয়ে যাচ্ছে?",
   "card_en": "Low platelets, red dots, and suddenly mixing up words?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><path d=\"M8 36h36\" stroke=\"#D8323F\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M20 35c-5-8 5-12 0-22M31 35c5-8-5-12 0-22\" fill=\"none\" stroke=\"#8A5A12\" stroke-width=\"2.400\" stroke-linecap=\"round\"/><circle cx=\"19\" cy=\"27\" r=\"3.600\" fill=\"#7A5AD1\"/><circle cx=\"21\" cy=\"17\" r=\"3.600\" fill=\"#7A5AD1\"/><circle cx=\"32\" cy=\"26\" r=\"3.600\" fill=\"#7A5AD1\"/><circle cx=\"30\" cy=\"16\" r=\"3.600\" fill=\"#7A5AD1\"/>"
+ },
+ {
+  "id": "low-platelets-injections",
+  "related": [
+   "low-platelets",
+   "low-platelets-itp",
+   "living-itp",
+   "low-platelets-dengue",
+   "clots-blood-thinners",
+   "pnh"
+  ],
+  "bn": "প্লেটলেট কম থাকলে টিকা আর ইঞ্জেকশন",
+  "en": "Low platelets: vaccines and injections",
+  "desc_bn": "প্লেটলেট কম থাকলে টিকা নেওয়া যাবে? জ্বরের ইঞ্জেকশন নেবেন? সুচ কোথায় যায়, আগে কী বলবেন, পরে কী দেখবেন, আর কখন এখনই হাসপাতাল।",
+  "desc_en": "Can you have a vaccine or an injection when platelets are low? Where the needle goes, what to say before it, what to watch for after, and when to go to hospital.",
+  "card_bn": "বাচ্চার প্লেটলেট কম, সামনে টিকা? জ্বরের জন্য দোকানে ইঞ্জেকশন নিতে বলছে?",
+  "card_en": "A vaccine is due and the platelets are low? Told to take an injection for the fever?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><rect x=\"17\" y=\"10\" width=\"18\" height=\"6\" rx=\"2\" fill=\"#126158\"/><rect x=\"14\" y=\"17\" width=\"24\" height=\"26\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2.200\"/><circle cx=\"21\" cy=\"33\" r=\"3\" fill=\"#7A5AD1\"/><circle cx=\"30\" cy=\"36\" r=\"3.500\" fill=\"#7A5AD1\"/><circle cx=\"28\" cy=\"27\" r=\"2.500\" fill=\"#7A5AD1\"/>",
+  "group": "bleed"
  },
  {
   "id": "high-platelets",
@@ -694,7 +719,7 @@
 },
  {
   "id": "living-itp",
-  "related": ["low-platelets-itp"],
+  "related": ["low-platelets-itp", "low-platelets-injections"],
   "parent": "living-with-blood-disease",
   "slug": "itp",
   "bn": "রক্তের অসুখের সঙ্গে পথচলা: আইটিপি",
@@ -896,7 +921,7 @@
  },
  {
   "id": "pnh",
-  "related": ["anaemia-aplastic", "pancytopenia", "coombs-test", "clots", "immunophenotyping", "clots-blood-thinners", "transplant"],
+  "related": ["anaemia-aplastic", "pancytopenia", "coombs-test", "clots", "immunophenotyping", "clots-blood-thinners", "transplant", "low-platelets-injections"],
   "bn": "পিএনএইচ (PNH)",
   "en": "PNH: red cells break inside the vessels",
   "desc_bn": "সকালে প্রস্রাব কোলার মতো গাঢ়? পিএনএইচ কী, কেন রক্ত জমাট বাঁধে, স্টেরয়েড কেন সবসময় যথেষ্ট নয়, নতুন ওষুধ আর ট্রান্সপ্লান্ট কী পারে, কী পারে না, গর্ভাবস্থা, আর কখন এখনই হাসপাতাল।",
