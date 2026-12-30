@@ -61,7 +61,7 @@ Your doctor, or a hematologist if you are referred, can answer these.
 - What will treatment aim for, and what are the side effects?
 - Will treatment affect having children later?
 - How long will treatment last, and how often will check-ups be?
-- What should we do if a fever comes during treatment?
+- If a fever comes during treatment, which hospital do we go to, and whom do we call?
 - What follow-up will I need after treatment ends?
 
 # Common questions
@@ -79,6 +79,8 @@ Some treatment can affect your ability to have children. Speak to your specialis
 No. Both are cancers of the lymphocytes, but they are different illnesses, and your doctor will tell you which one you have.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: What is Hodgkin lymphoma? | https://www.nhs.uk/conditions/hodgkin-lymphoma/what-is-hodgkin-lymphoma/
 - NHS: Causes of Hodgkin lymphoma | https://www.nhs.uk/conditions/hodgkin-lymphoma/causes/

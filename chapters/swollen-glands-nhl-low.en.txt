@@ -83,6 +83,8 @@ No. DLBCL grows fast and needs treatment straight away. Slow-growing lymphoma is
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - NHS: Treatment for non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/treatment/
 - NHS: Causes of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/causes/
 - NHS: Symptoms of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/symptoms/

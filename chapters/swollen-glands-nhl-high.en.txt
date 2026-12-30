@@ -65,7 +65,7 @@ Your doctor, or a hematologist if you are referred, can answer these.
 - Which type is it, and what stage?
 - What will treatment aim for, and what are the side effects?
 - How many rounds will I need, and how long will it take?
-- What should we do if a fever comes during treatment?
+- If a fever comes during treatment, which hospital do we go to, and whom do we call?
 - If it comes back, which newer treatments or transplant could be considered?
 - What follow-up will I need after treatment ends?
 
@@ -84,6 +84,8 @@ Because it grows fast. The NHS says fast-growing non-Hodgkin lymphoma needs to b
 No. Both are cancers of the lymphocytes, but they are different illnesses, and your doctor will tell you which one you have.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Treatment for non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/treatment/
 - NHS: Causes of non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/causes/

@@ -58,7 +58,7 @@ In Chandannagar, the man asks his team what changes he should report and writes 
 - you have chest pain, or you faint
 - a gland grows fast, or you have drenching night sweats and weight loss with a fever
 
-Fever, night sweats and weight loss overlap with other illnesses, including tuberculosis, so on their own they do not prove the lymphoma is back. But they may be suggestive of it, and they need a doctor soon. Tell your team which you have noticed, and since when.
+Fever, night sweats and weight loss overlap with other illnesses, including tuberculosis, so on their own they do not prove the lymphoma is back. But they may be suggestive of it. When you are not on treatment, even one of them needs a doctor soon. During treatment, any fever means a hospital now. Tell your team which you have noticed, and since when.
 
 Questions about feelings, work and money can wait for your next visit. These signs cannot wait.
 
@@ -88,6 +88,8 @@ It can come back after treatment, and then it is treated again. Follow-up tests 
 Yes. Many people with cancer feel sad, and it can return even after treatment ends. If it stays for weeks or gets in the way of daily life, tell your doctor. You can also call Tele-MANAS on 14416 or 1-800-891-4416.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Tests and next steps for non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/tests-and-next-steps/
 - NHS: Treatment for non-Hodgkin lymphoma | https://www.nhs.uk/conditions/non-hodgkin-lymphoma/treatment/
