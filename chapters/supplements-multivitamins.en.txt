@@ -60,7 +60,8 @@ The mother rings her son's doctor with the vitamin C in her hand. The doctor tel
 - you have chest pain, or you are breathless even at rest, or your heart races and will not settle, or you faint
 - you have a fever and your white cells are low, or you are having chemotherapy
 - bleeding does not stop, or there is blood in vomit or stool
-- you have a sudden, very bad headache, or an arm or leg turns weak, the face droops or speech is slurred
+- you have a sudden, very bad headache
+- an arm or leg turns weak, the face droops or speech is slurred, even if it passes
 - a child has swallowed vitamin tablets or syrup that may contain iron, or you think so, even if the child looks well
 
 # Take these questions to your doctor
@@ -87,6 +88,8 @@ The reports are about vitamin C given as a medicine or a supplement, mostly in h
 Take the bottle to your doctor, and say how long you have taken it. If your counts are low, go this week. The doctor will tell you how to stop and whether you need copper.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Vitamins and minerals (zinc, copper, selenium) | https://www.nhs.uk/conditions/vitamins-and-minerals/others/
 - Biological Trace Element Research (2026): zinc excess, low copper and blood counts | https://pubmed.ncbi.nlm.nih.gov/42087025/

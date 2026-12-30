@@ -5972,14 +5972,14 @@ const TRY = {
             ["জিনসেং", "গবেষণাগুলো একমত নয়। অপারেশনের আগে জানিয়ে রাখুন।", "অপারেশনের আগে কবে ছাড়ব?"],
             ["মেলাটোনিন", "প্যাকেটের গায়ের লেখার সঙ্গে ভেতরের পরিমাণ প্রায়ই মেলে না। রক্ত পাতলা করার ওষুধ খেলে আগে জিজ্ঞেস করুন।", "আমার ঘুম না হওয়ার কারণ কী?"],
             ["কিছুই না, মনটা ভার", "লম্বা অসুখে এমন হয়, আর এর চিকিৎসা আছে। টেলি-মানস: ১৪৪১৬।", "কার সঙ্গে কথা বলতে পারি?"]],
-          cap: "রক্ত পড়া না থামলে, মাথায় চোট লাগলে, বা হাত-পা দুর্বল হয়ে কথা জড়িয়ে গেলে এখনই হাসপাতালে যান।" }
+          cap: "রক্ত পড়া না থামলে, মাথায় চোট লাগলে, হাত বা পা দুর্বল হলে, বা কথা জড়িয়ে গেলে, একটু পরে ঠিক হয়ে গেলেও, এখনই হাসপাতালে যান।" }
       : { h: "Which one fits?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["St John's wort", "It can weaken warfarin, imatinib, ciclosporin and the birth control pill. Do not stop it suddenly by yourself; call your doctor the same day.", "How do I come off it safely?"],
             ["Ginkgo", "It may add to the risk of bleeding with a blood thinner.", "Must I leave it out with my medicine?"],
             ["Ginseng", "The studies disagree. Mention it before an operation.", "When should I stop before the operation?"],
             ["Melatonin", "The amount inside often differs from the label. If you take a blood thinner, ask first.", "What is keeping me awake?"],
             ["None, but I feel low", "This happens in a long illness, and there is treatment. Tele-MANAS: 14416.", "Whom can I talk to?"]],
-          cap: "If bleeding does not stop, you have had a blow to the head, or an arm or leg turns weak and speech is slurred, go to a hospital now." };
+          cap: "If bleeding does not stop, you have had a blow to the head, or an arm or leg turns weak or speech is slurred, even if it passes, go to a hospital now." };
     return pickList(t, [SI.flower, SI.leaf, SI.bot, SI.moon, SI.cup]);
   },
   'supp-plant-ask'(l) {
