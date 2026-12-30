@@ -58,7 +58,8 @@ The farmer's daughter does what the voice on the phone tells her, and takes him 
 
 # Go to a hospital now if
 
-- bruises or bleeding for no reason, such as from the gums or nose, together with a fever or great tiredness
+- gums that bleed for no reason, not only when you brush
+- bruises, a nosebleed or other bleeding for no reason, together with a fever or great tiredness
 - new purple spots on the skin, with a low platelet count
 - a large bruise that keeps growing, or several large bruises that came without a knock
 - bleeding that will not stop after pressing firmly on it, or a nosebleed that lasts more than ten to fifteen minutes

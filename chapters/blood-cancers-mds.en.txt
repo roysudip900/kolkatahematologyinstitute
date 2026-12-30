@@ -56,6 +56,7 @@ The woman's tests show low-risk MDS. She has regular check-ups and blood tests, 
 # Go to a hospital now if
 
 - any fever during treatment, or a high fever or shivering at any time
+- gums that bleed for no reason, or more than usual for you, or a nosebleed that lasts more than ten to fifteen minutes
 - bleeding that does not stop, or blood in vomit, urine or stools
 - very pale, drowsy, or breathless at rest
 - a rash like small bruises that does not fade under a glass

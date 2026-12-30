@@ -58,6 +58,7 @@ The farmer's marrow test also shows aplastic anaemia. He starts treatment, his s
 # Go to a hospital now if
 
 - a fever or shivering, above all during treatment
+- gums that bleed for no reason, or more than usual for you, or a nosebleed that lasts more than ten to fifteen minutes
 - bleeding that does not stop, or blood in vomit, urine or stools
 - a sudden severe headache, which may be bleeding inside the head
 - very pale, or breathless at rest
