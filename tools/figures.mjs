@@ -3582,7 +3582,7 @@ const TRY = {
           p: [['শরীর এখন ভালো', 'টের পাওয়ার আগেই রক্ত কমতে শুরু করতে পারে।', 'রক্ত পরীক্ষাগুলো বাদ দেবেন না। স্টেরয়েড নিজে থেকে বন্ধ করবেন না।'],
             ['চোখ আবার হলুদ', 'হতে পারে কণিকা আবার ভাঙছে।', 'সেদিনই ডাক্তার দেখান। হাঁফ, বুকে ব্যথা বা কোলার মতো প্রস্রাব থাকলে এখনই হাসপাতালে যান।'],
             ['জ্বর এসেছে', 'সংক্রমণে অসুখটা আবার বাড়তে পারে।', 'সেদিনই জানান। খুব জ্বর বা কাঁপুনি দিয়ে জ্বর হলে এখনই হাসপাতালে যান। প্লীহা না থাকলে, শ্বেত কণিকা কম থাকলে, সিএলএল থাকলে বা ব্লাড ক্যান্সারের চিকিৎসা চললে যেকোনো জ্বরেই এখনই যান।'],
-            ['খুব ঠান্ডা পড়েছে', 'কোল্ড ধরনে ঠান্ডা লাগলে কণিকা ভাঙে।', 'দস্তানা, মোজা, কান ঢাকা টুপি পরুন। গরম জল ব্যবহার করুন।'],
+            ['খুব ঠান্ডা পড়েছে', 'কোল্ড ধরনে ঠান্ডা লাগলে কণিকা ভাঙে।', 'দস্তানা, মোজা, কান ঢাকা টুপি পরুন। গরম জল ব্যবহার করুন। গরম করার পরেও হাত বা পায়ের আঙুল নীল, অসাড় বা ব্যথা হয়ে থাকলে এখনই হাসপাতালে যান।'],
             ['রক্ত নিতে হবে', 'ব্যাগ মেলাতে বেশি সময় লাগতে পারে।', 'অসুখের নাম, আগের রক্ত নেওয়া আর গর্ভধারণের কথা ব্লাড ব্যাঙ্ককে জানান।'],
             ['নতুন ওষুধ দিয়েছে', 'কিছু ওষুধ থেকে এই অসুখ শুরু হতে পারে।', 'যিনি ওষুধ দিচ্ছেন, তাঁকে অসুখের নামটা বলুন। হেমাটোলজিস্টকেও জানান।']],
           cap: 'যেটা আপনার সামনে, সেটায় আঙুল দিন।' }
@@ -3590,7 +3590,7 @@ const TRY = {
           p: [['I feel well now', 'The count can begin to fall before you feel it.', 'Keep going for the blood tests. Do not stop a steroid on your own.'],
             ['Yellow eyes again', 'The red cells may be breaking again.', 'See a doctor the same day. With breathlessness, chest pain or cola-coloured urine, go to a hospital now.'],
             ['I have a fever', 'An infection can set the illness off again.', 'Tell your doctor the same day. For a high fever, or a fever with shivering, go to a hospital now. Go now for any fever if you have no spleen, low white cells, CLL or blood cancer treatment.'],
-            ['It is very cold', 'In the cold kind, a chill makes red cells break.', 'Wear gloves, socks and a cap over the ears. Use warm water.'],
+            ['It is very cold', 'In the cold kind, a chill makes red cells break.', 'Wear gloves, socks and a cap over the ears. Use warm water. If fingers or toes stay blue, numb or painful after warming, go to a hospital now.'],
             ['I need blood', 'It can take longer to find a bag that suits you.', 'Give the blood bank the name of your illness, past transfusions and pregnancies.'],
             ['A new medicine', 'Some medicines can start this illness.', 'Tell the doctor who prescribes it what you have, and tell your hematologist too.']],
           cap: 'Tap the one that is in front of you.' };
