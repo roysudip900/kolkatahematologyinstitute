@@ -3316,7 +3316,7 @@ const TRY = {
           g: [['বুক আর শ্বাস', ['বুক ধড়ফড়', 'অল্প পরিশ্রমেই হাঁফ ধরা', 'উঠে দাঁড়ালে মাথা ঘোরা', 'সব সময় ক্লান্ত লাগা']],
             ['নার্ভ', ['হাতে-পায়ে ঝিনঝিন বা অবশ ভাব', 'টলমল করে হাঁটা', 'ভুলে যাওয়া, মন খারাপ থাকা']],
             ['আরও কিছু লক্ষণ', ['ফ্যাকাশে দেখানো', 'কানে ভোঁ ভোঁ শব্দ', 'রাতে পায়ে টান বা পা অস্থির', 'শীত শীত করা, হাত-পা ঠান্ডা', 'জিভে বা ঠোঁটের কোণে ঘা', 'বারবার মাথাব্যথা', 'চুল ওঠা, নখ ভেঙে যাওয়া', 'বরফ, মাটি বা চক খেতে ইচ্ছে', 'খাবার গিলতে অসুবিধা']]],
-          red: ['আজ এর কোনোটা হচ্ছে?', ['বুকে ব্যথা', 'বসে থাকলেও শ্বাসকষ্ট', 'অজ্ঞান হয়ে যাওয়া', 'হঠাৎ মুখ, হাত বা শরীরের এক দিক দুর্বল']],
+          red: ['আজ এর কোনোটা হচ্ছে?', ['বুকে ব্যথা', 'বসে থাকলেও শ্বাসকষ্ট', 'অজ্ঞান হয়ে যাওয়া', 'হঠাৎ মুখ, হাত বা শরীরের এক দিক দুর্বল বা অবশ, বা কথা জড়িয়ে যাওয়া, একটু পরে ঠিক হয়ে গেলেও']],
           none: 'এখনও কিছু বাছেননি।',
           many: 'আপনি {n}টা লক্ষণ টের পেয়েছেন। এই তালিকা দেখে অ্যানিমিয়া আছে কিনা বলা যায় না, সেটা বোঝা যায় রক্ত পরীক্ষায়। তালিকাটা ডাক্তারবাবুকে দেখান।',
           warn: 'এখনই হাসপাতালে যান। অ্যাপয়েন্টমেন্টের জন্য অপেক্ষা করবেন না।',
@@ -3327,7 +3327,7 @@ const TRY = {
           g: [['Heart and breath', ['A racing or pounding heart', 'Breathless on small effort', 'Dizzy when you stand up', 'Tired all the time']],
             ['Nerves', ['Pins and needles or numbness', 'Unsteady walking', 'Forgetting things, low mood']],
             ['Other signs', ['Looking pale', 'Ringing in the ears', 'Cramps or restless legs at night', 'Feeling cold, cold hands and feet', 'Sore tongue or mouth corners', 'Headaches that keep coming back', 'Hair fall, nails that break', 'Craving ice, clay or chalk', 'Trouble swallowing']]],
-          red: ['Any of these today?', ['Chest pain', 'Breathless even sitting still', 'Fainting', 'Sudden weakness of the face, an arm or one side']],
+          red: ['Any of these today?', ['Chest pain', 'Breathless even sitting still', 'Fainting', 'Sudden weakness or numbness of the face, an arm or one side, or slurred speech, even if it passes']],
           none: 'Nothing ticked yet.',
           many: 'You have noticed {n}. A list like this cannot tell you whether you have anaemia. A blood count can. Show this list to your doctor.',
           warn: 'Go to a hospital now. Do not wait for an appointment.',
@@ -5122,7 +5122,7 @@ const TRY = {
             ['হাত-পা জ্বালা করে', 'তাড়াতাড়ি ডাক্তার দেখান। কখন হয়, আর লাল হয় কি না, বলুন।', 'প্লেটলেট বেশি বলেই কি এমন হচ্ছে?'],
             ['অ্যাসপিরিন কিনেছি', 'আগে ডাক্তারবাবুকে দেখান, তারপর খাবেন কি না ঠিক হবে। ডাক্তার আগে থেকে দিয়ে থাকলে নিজে বন্ধ করবেন না।', 'এটা কি আমার জন্য নিরাপদ?'],
             ['আগে রক্ত জমাট বেঁধেছে', 'তাড়াতাড়ি ডাক্তার দেখান, আর আগের সব কাগজ সঙ্গে নিন।', 'আমার আবার রক্ত জমাট বাঁধার ঝুঁকি কতটা?']],
-          cap: 'কারণ যা-ই মনে হোক, রিপোর্টটা ডাক্তারকে দেখান। মুখ বেঁকে গেলে, হঠাৎ এক হাত বা পা অবশ হলে বা জোর না পেলে, কথা জড়িয়ে গেলে, বা হঠাৎ শ্বাসকষ্ট কি বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+          cap: 'কারণ যা-ই মনে হোক, রিপোর্টটা ডাক্তারকে দেখান। হঠাৎ শ্বাসকষ্ট বা বুকে ব্যথা হলে, মুখ বেঁকে গেলে, হঠাৎ এক হাত বা পা অবশ হলে বা জোর না পেলে, বা কথা জড়িয়ে গেলে, একটু পরে ঠিক হয়ে গেলেও, এখনই হাসপাতালে যান।' }
       : { h: 'What else is there with the report?', sub: 'Tap the one that sounds like yours.', pick: 'Choose one above.', rows: ['What to do', 'Ask'],
           p: [['Low hemoglobin too', 'Show the report to a doctor, and mention heavy periods. If there is blood in the stool, go to a hospital now. Do not buy iron on your own.', 'Is my iron low, and if so, why?'],
             ['Just been ill', 'Show it to the doctor who treated you. Do not decide by yourself that the illness is the reason.', 'When should the test be repeated?'],
@@ -5130,7 +5130,7 @@ const TRY = {
             ['Burning hands or feet', 'See a doctor soon. Say when it comes, and whether the skin turns red.', 'Could the high platelets be causing this?'],
             ['I bought aspirin', 'Ask a doctor before you take it. If a doctor already prescribed it, do not stop it on your own.', 'Is this safe for me?'],
             ['A clot in the past', 'See a doctor soon, and take the old papers with you.', 'What is my risk of another clot?']],
-          cap: 'Whatever you think the reason is, show the report to a doctor. For a drooping face, a weak or numb arm or leg, slurred speech, sudden breathlessness or chest pain, go to a hospital now.' };
+          cap: 'Whatever you think the reason is, show the report to a doctor. Sudden breathlessness, chest pain, a drooping face, a weak or numb arm or leg, or slurred speech need a hospital now, even if they pass.' };
     const icon = [
       `<path d="M26 8c-8 11-12 17-12 23a12 12 0 0 0 24 0c0-6-4-12-12-23z" fill="${C.rose}" stroke="${C.red}" stroke-width="2"/><path d="M26 22v13M21 30l5 5 5-5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`,
       `<rect x="22" y="8" width="8" height="28" rx="4" fill="#fff" stroke="${C.red}" stroke-width="2"/><circle cx="26" cy="38" r="7" fill="${C.red}"/><rect x="24.5" y="22" width="3" height="14" fill="${C.red}"/>`,
@@ -5972,14 +5972,14 @@ const TRY = {
             ["জিনসেং", "গবেষণাগুলো একমত নয়। অপারেশনের আগে জানিয়ে রাখুন।", "অপারেশনের আগে কবে ছাড়ব?"],
             ["মেলাটোনিন", "প্যাকেটের গায়ের লেখার সঙ্গে ভেতরের পরিমাণ প্রায়ই মেলে না। রক্ত পাতলা করার ওষুধ খেলে আগে জিজ্ঞেস করুন।", "আমার ঘুম না হওয়ার কারণ কী?"],
             ["কিছুই না, মনটা ভার", "লম্বা অসুখে এমন হয়, আর এর চিকিৎসা আছে। টেলি-মানস: ১৪৪১৬।", "কার সঙ্গে কথা বলতে পারি?"]],
-          cap: "রক্ত পড়া না থামলে, মাথায় চোট লাগলে, হাত বা পা দুর্বল হলে, বা কথা জড়িয়ে গেলে, একটু পরে ঠিক হয়ে গেলেও, এখনই হাসপাতালে যান।" }
+          cap: "রক্ত পড়া না থামলে বা মাথায় চোট লাগলে এখনই হাসপাতালে যান। হঠাৎ হাত বা পা দুর্বল হলে, মুখ বেঁকে গেলে বা কথা জড়িয়ে গেলেও যান, একটু পরে তা ঠিক হয়ে গেলেও।" }
       : { h: "Which one fits?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["St John's wort", "It can weaken warfarin, imatinib, ciclosporin and the birth control pill. Do not stop it suddenly by yourself; call your doctor the same day.", "How do I come off it safely?"],
             ["Ginkgo", "It may add to the risk of bleeding with a blood thinner.", "Must I leave it out with my medicine?"],
             ["Ginseng", "The studies disagree. Mention it before an operation.", "When should I stop before the operation?"],
             ["Melatonin", "The amount inside often differs from the label. If you take a blood thinner, ask first.", "What is keeping me awake?"],
             ["None, but I feel low", "This happens in a long illness, and there is treatment. Tele-MANAS: 14416.", "Whom can I talk to?"]],
-          cap: "If bleeding does not stop, you have had a blow to the head, or an arm or leg turns weak or speech is slurred, even if it passes, go to a hospital now." };
+          cap: "If bleeding does not stop, or you have had a blow to the head, go to a hospital now. Go too if an arm or leg suddenly turns weak, the face droops or speech is slurred, even if it passes." };
     return pickList(t, [SI.flower, SI.leaf, SI.bot, SI.moon, SI.cup]);
   },
   'supp-plant-ask'(l) {

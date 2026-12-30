@@ -63,7 +63,8 @@ The man's second test is positive too. He had hoped to be told he could stop. Th
 # Go to a hospital now if
 
 - one side of the face droops, an arm or leg turns weak or numb, or speech is slurred, even if it passes
-- sight suddenly goes or blurs, or a sudden, very severe headache comes
+- sight suddenly goes or blurs, even if it passes
+- a sudden, very severe headache comes
 - you have trouble breathing, chest or upper back pain, or a racing heartbeat, or you cough up blood or faint
 - one leg or arm becomes swollen, warm and painful
 - you are pregnant or gave birth in the last few weeks, and have a severe headache, blurred sight or flashing lights, pain below the ribs, sudden swelling of the face, hands or feet, or heavy bleeding
