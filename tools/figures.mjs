@@ -499,7 +499,7 @@ const FIG = {
   // Thrombosis in cancer: a clot around a PICC line, and the line staying while the medicine helps stop it growing.
   'picc-way'(l) {
     const t = l === 'bn'
-      ? { a: 'পিক লাইন', b: 'পোর্ট', x: ['ওপরের হাত দিয়ে ঢোকে,', 'মাথাটা বাইরে থাকে'], y: ['চামড়ার নিচে চাকতি,', 'বাইরে কিছু থাকে না'],
+      ? { a: 'পিক লাইন', b: 'পোর্ট', x: ['কনুইয়ের ওপরে ঢোকে,', 'মাথাটা বাইরে থাকে'], y: ['চামড়ার নিচে চাকতি,', 'বাইরে কিছু থাকে না'],
           cap: 'দুটো নলই শেষ হয় হার্টের কাছের বড় শিরায়। ওখানে রক্ত জোরে বয়, তাই ওষুধ চট করে মিশে যায়।' }
       : { a: 'PICC line', b: 'Port', x: ['Goes in at the upper arm,', 'one end stays outside'], y: ['A disc under the skin,', 'nothing stays outside'],
           cap: 'Both tubes end in the large vein near the heart. Blood flows fast there, so the medicine is quickly diluted.' };
@@ -520,7 +520,7 @@ const FIG = {
     const t = l === 'bn'
       ? { s: ['সাধারণ দিন', 'ধাক্কা', 'কণিকা ভাঙে'], a: ['এনজাইম কম,', 'তবু কাজ', 'চলে'], b: ['সংক্রমণ,', 'কিছু ওষুধ, বাকলা,', 'ন্যাপথলিন'], c: ['প্রস্রাব গাঢ়,', 'চোখ হলুদ', ''],
           cap: 'বেশিরভাগ দিন কিছুই হয় না। কিছু একটা ধাক্কা দিলে অনেক লোহিত কণিকা একসঙ্গে ভেঙে যায়। তখন এখনই হাসপাতাল।' }
-      : { s: ['Ordinary day', 'The trigger', 'Cells break'], a: ['Little enzyme,', 'but the cells', 'still work'], b: ['Infection,', 'some medicines,', 'beans, mothballs'], c: ['Dark urine,', 'yellow eyes', ''],
+      : { s: ['Ordinary day', 'The trigger', 'Cells break'], a: ['Little enzyme,', 'but the cells', 'still work'], b: ['Infection, some', 'medicines, fava', 'beans, mothballs'], c: ['Dark urine,', 'yellow eyes', ''],
           cap: 'Most days nothing happens. When something puts strain on them, many red cells break at once. That needs a hospital now.' };
     const bit = (x, y, a) => `<path transform="translate(${x},${y}) rotate(${a})" d="M-9 5A10 10 0 0 1 6-7L1-1z" fill="${C.red}"/>`;
     let body = '';
@@ -5756,7 +5756,7 @@ const TRY = {
             ['ব্যান্ডেজ ভিজেছে বা উঠে গেছে', 'ফাঁক দিয়ে জীবাণু ঢুকতে পারে।', 'সেদিনই হাসপাতালে ফোন করে বদলে নিন। টেপ দিয়ে চেপে রাখবেন না। জ্বর থাকলে এখনই হাসপাতালে যান।'],
             ['লাইনের হাতটা ফুলেছে', 'নলের চারপাশে রক্ত জমাট বাঁধতে পারে। লাইনটা অনেক সময়েই রেখে দেওয়া যায়।', 'এখনই হাসপাতালে যান। হাত ডলবেন না, লাইন টানবেন না।'],
             ['নলটা একটু বেরিয়ে এসেছে', 'মাথাটা হয়তো আর ঠিক জায়গায় নেই।', 'ঠেলে ঢোকাবেন না, এ দিয়ে কিছু দিতে দেবেন না। এখনই হাসপাতালে যান।'],
-            ['চান করব', 'জলে ডোবালে জীবাণু ঢুকতে পারে।', 'পুকুর বা চৌবাচ্চা নয়। হাত শুকনো রেখে বালতি-মগে চান করুন, শাওয়ারে জল না ঢোকা কভার লাগান।'],
+            ['চান করব', 'জলে ডোবালে জীবাণু ঢুকতে পারে।', 'পুকুর বা চৌবাচ্চা নয়। হাত শুকনো রেখে বালতি-মগে চান করুন, শাওয়ারে ওয়াটারপ্রুফ কভার লাগান।'],
             ['কেউ ওই হাতে প্রেশার মাপবে', 'চাপে নলের ক্ষতি হতে পারে।', 'বলুন ওই হাতে লাইন আছে, অন্য হাতটা দিন।']],
           cap: 'লাইন বা পোর্ট থাকলে জ্বর, কাঁপুনি, হাত ফোলা, জায়গাটা লাল বা পুঁজ, বা লাইন বেরিয়ে এলে এখনই হাসপাতালে যান।' }
       : { h: 'What happened today?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['Good to know', 'What to do'],
@@ -5783,7 +5783,7 @@ const TRY = {
             ['জ্বর এসেছে', 'সংক্রমণ থেকেই রক্ত ভাঙতে পারে, ওষুধ না খেলেও।', 'ডাক্তার দেখান, কার্ডটা সঙ্গে নিন। প্রস্রাব গাঢ় বা চোখ হলুদ হলে এখনই হাসপাতালে যান।'],
             ['বাচ্চা ন্যাপথলিন গিলেছে', 'রক্ত ভাঙা শুরু হতে একটু সময় লাগতে পারে।', 'ভালো দেখালেও এখনই হাসপাতালে যান। প্যাকেটটা সঙ্গে নিন।'],
             ['বাকলা বা মেশানো নোনতা খাবার', 'বাকলায় হঠাৎ অনেক রক্ত ভাঙতে পারে। বাজারের চ্যাপ্টা শিম আলাদা।', 'বাকলা খাবেন না। খেয়ে শরীর খারাপ লাগলে এখনই হাসপাতালে যান।'],
-            ['ভিটামিন ড্রিপ নিতে বলছে', 'অনেক বেশি ভিটামিন সি-তে রক্ত ভাঙার ঘটনা আছে। ফল, সবজিতে অসুবিধা নেই।', 'হেমাটোলজিস্ট রাজি না হলে নেবেন না।']],
+            ['ভিটামিন ড্রিপ নিতে বলছে', 'বেশি মাত্রার ভিটামিন সি-তে রক্ত ভাঙার ঘটনা আছে, কয়েকজনের মুখে খেয়েও। ফল, সবজিতে অসুবিধা নেই।', 'ডাক্তারবাবু রাজি না হলে নেবেন না।']],
           cap: 'প্রস্রাব চায়ের মতো গাঢ়, চোখ হলুদ, হঠাৎ খুব ফ্যাকাশে ভাব বা হাঁফ ধরলে এখনই হাসপাতালে যান।' }
       : { h: 'What has happened?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['Good to know', 'What to do'],
           p: [['I was given malaria tablets', 'Primaquine and tafenoquine can make red cells break. Untreated malaria is dangerous too.', 'Show the doctor your G6PD report before you take them. The doctor decides which one, and how.'],
@@ -5791,7 +5791,7 @@ const TRY = {
             ['I have a fever', 'An infection alone can break red cells, even without any medicine.', 'See a doctor and take your card. If the urine is dark or the eyes are yellow, go to a hospital now.'],
             ['A child swallowed a naphthalene ball', 'It can take some time before red cells start to break.', 'Go to a hospital now, even if the child looks well. Take the packet with you.'],
             ['Fava beans or a mixed snack', 'Fava beans can break many red cells at once. The common flat shim is a different plant.', 'Do not eat fava beans. If you feel ill after eating them, go to a hospital now.'],
-            ['Someone offers a vitamin drip', 'Very large amounts of vitamin C have caused attacks. Fruit and vegetables are fine.', 'Say no unless your hematologist agrees.']],
+            ['Someone offers a vitamin drip', 'Large amounts of vitamin C have caused attacks, a few of them by mouth. Fruit and vegetables are fine.', 'Say no unless your doctor agrees.']],
           cap: 'Urine dark like tea, yellow eyes, sudden paleness or breathlessness needs a hospital now.' };
     return pickList(t, [SI.tab, SI.cap,
       `<rect x="21" y="6" width="10" height="28" rx="5" fill="#fff" stroke="${C.red}" stroke-width="2.4"/><circle cx="26" cy="39" r="8" fill="${C.red}"/><path d="M26 18v18" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
@@ -5806,7 +5806,7 @@ const TRY = {
             ['প্রস্রাব আবার গাঢ়', 'লোহিত কণিকা বেশি ভাঙছে।', 'সেদিনই ডাক্তারবাবুকে জানান, ছবি তুলে রাখুন। দুর্বল, হাঁফ ধরা বা হলুদ লাগলে, বা প্রস্রাব কমে গেলে এখনই হাসপাতালে যান।'],
             ['জ্বর এসেছে', 'সংক্রমণে কণিকা বেশি ভাঙে। কমপ্লিমেন্ট আটকানোর ওষুধে মেনিনজাইটিসের ভয়ও থাকে।', 'এখনই হাসপাতালে যান, ওষুধের কার্ড সঙ্গে নিন।'],
             ['রিপোর্টে ছোট ক্লোন', 'অ্যাপ্লাস্টিক অ্যানিমিয়ায় অনেকেরই থাকে। চিকিৎসা না-ও লাগতে পারে।', 'পরের পরীক্ষা কবে, জিজ্ঞেস করুন। জমাট বাঁধার লক্ষণগুলো জেনে রাখুন।'],
-            ['অপারেশনের তারিখ পড়েছে', 'অপারেশনের পরে কণিকা বেশি ভাঙতে পারে, জমাটও বাঁধতে পারে।', 'তারিখ নেওয়ার আগে সার্জনকে হেমাটোলজিস্টের সঙ্গে কথা বলতে বলুন।'],
+            ['অপারেশনের তারিখ পড়েছে', 'অপারেশনের পরে কণিকা বেশি ভাঙতে পারে, জমাটও বাঁধতে পারে।', 'অপারেশনের আগে সার্জনকে হেমাটোলজিস্টের সঙ্গে কথা বলতে বলুন।'],
             ['সন্তান চাইছি', 'গর্ভাবস্থায় জমাট বাঁধার ভয় বাড়ে।', 'আগে হেমাটোলজিস্ট আর স্ত্রীরোগ বিশেষজ্ঞ দুজনকেই দেখান।']],
           cap: 'হঠাৎ পেটে ব্যথা, পা বা হাত ফুলে ব্যথা, শ্বাসকষ্ট, বুকে ব্যথা, খুব মাথাব্যথা বা জ্বর হলে এখনই হাসপাতালে যান।' }
       : { h: 'What is happening?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['Good to know', 'What to do'],
@@ -5814,7 +5814,7 @@ const TRY = {
             ['My urine is dark again', 'More red cells are breaking.', 'Tell your doctor the same day and keep a photo. If you are weak, breathless or yellow, or pass little urine, go to a hospital now.'],
             ['I have a fever', 'Infection makes more red cells break. On a complement-blocking medicine there is also a danger of meningitis.', 'Go to a hospital now and take your medicine card.'],
             ['The report says a small clone', 'Many people with aplastic anaemia have one. It may need no treatment.', 'Ask when the next test is due, and learn the signs of a clot.'],
-            ['I have a date for an operation', 'After an operation more red cells can break, and a clot can form.', 'Ask the surgeon to speak to your hematologist before the date is fixed.'],
+            ['I have a date for an operation', 'After an operation more red cells can break, and a clot can form.', 'Ask the surgeon to speak to your hematologist before the operation.'],
             ['We want a baby', 'Pregnancy makes a clot more likely.', 'See the hematologist and the obstetrician first.']],
           cap: 'Sudden belly pain, a painful swollen leg or arm, breathlessness, chest pain, a very bad headache or a fever needs a hospital now.' };
     return pickList(t, [

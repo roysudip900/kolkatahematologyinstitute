@@ -1,10 +1,10 @@
-> HLH is a rare, life-threatening illness in which the body's own defence cells go out of control. The fever does not settle, blood counts fall and the liver or spleen may swell. It needs a hospital with a hematologist quickly, because treatment often has to begin before every test result is back.
+> HLH is a rare, life-threatening illness in which the body's own defence cells go out of control. The fever does not settle, blood counts fall and the liver or spleen may swell. It needs a hospital with a hematologist quickly, because treatment often has to begin before every test result is back. A fever that has lasted a week, or a fever with bleeding or confusion, needs a hospital now.
 
 On the ninth day of fever the family had an answer, and the reports were still getting worse.
 
-In Barasat, a woman of twenty-seven is in hospital with scrub typhus, an infection carried by tiny mites. The test was clear and she has had the right antibiotic for four days. It should have worked by now. Instead her platelets have halved, her white cells have dropped, and she has begun to answer questions slowly. Her husband keeps every report in a plastic folder. This morning a new doctor came, read them all in order, and used three letters nobody in the family knew.
+In Barasat, a woman of forty-four is in hospital with scrub typhus, an infection carried by tiny mites. The test was clear and she has had the right antibiotic for four days. It should have worked by now. Instead her platelets have halved, her white cells have dropped, and she has begun to answer questions slowly. Her husband keeps every report in a plastic folder. This morning a new doctor came, read them all in order, and used three letters nobody in the family knew.
 
-In a village near Bankura, a girl of fourteen months has had fever for eight days. She has stopped trying to walk, and her belly looks big. Two hospitals have looked for an infection and found none. Her parents have told the doctors everything except one thing, because nobody asked. Three years ago their first baby died of a fever that nobody could explain.
+In a village near Bankura, a girl of fourteen months has had fever for eight days. She has stopped trying to walk, and her belly looks big. Two hospitals have looked for an infection and found none. Her parents have told the doctors everything except one thing, because they did not think it mattered. Three years ago their first baby died of a fever that nobody could explain.
 
 The husband wants to know why the right medicine is not enough. The parents want to know if this is happening again.
 
@@ -67,7 +67,7 @@ Two things have to be done together: calm the defence cells, and treat what set 
 
 - Steroids are usually the first medicine to calm the defence cells. Expert groups say they should not be delayed in a very ill person.
 - Treatment for the cause goes on at the same time: antibiotics, medicines against tuberculosis, or treatment for a lymphoma.
-- Immunoglobulin through a drip, or newer medicines that block one part of the alarm, are added for some people.
+- Immunoglobulin through a drip, or newer medicines that block one of the chemicals these cells pour out, are added for some people.
 - Etoposide, a chemotherapy medicine, is used when the illness is severe or in the inherited form. It is given here to quieten the defence cells. It does not mean that the person has cancer.
 - Blood, platelets and plasma, oxygen and intensive care carry the person through the worst days. Transfusions help in the emergency and do not treat the cause.
 
@@ -75,11 +75,11 @@ Some people whose HLH follows an infection improve with treatment for the infect
 
 These medicines also lower the body's guard, so new infections are a real danger during treatment. Hand washing, masks and fewer visitors are part of the treatment.
 
-In the inherited form, and when HLH returns, a bone marrow transplant is the treatment that can cure it. Brothers and sisters are tested, both as possible donors and because they may carry the same fault.
+In the inherited form, a bone marrow transplant is the treatment that can cure it. It is also considered for some people whose HLH does not settle or keeps coming back. It has serious risks and needs a matching donor. After the team has explained it and the parents agree, brothers and sisters are tested too, as possible donors and because they may carry the same fault.
 
 # After the hospital
 
-Going home does not mean it is over. Medicines are usually brought down slowly over weeks, with blood tests in between. HLH can return, mostly in the first months, and an infection can look just the same.
+Going home does not mean it is over. Medicines are usually brought down slowly over weeks, with blood tests in between. HLH can return, and an infection can look just the same.
 
 Do not stop the steroid on your own, even if you feel well. Keep every report in one folder, in order of date. Ask before any vaccine. It can take months for strength to come back, and for the person to sleep, eat and think as before.
 
@@ -87,7 +87,7 @@ Do not stop the steroid on your own, even if you feel well. Keep every report in
 
 In Barasat, the new doctor sends a ferritin test and calls a hematologist the same afternoon. The marrow test is done that evening. They start a steroid before the last reports come, and go on with the antibiotic. For two days nothing seems to change, and the husband sleeps on a chair. On the third day the fever comes down. She goes home after four weeks, very thin, with a list of blood test dates. She will not have an ordinary week for some months.
 
-The girl from Bankura is sent on to a children's hospital in Kolkata. There a doctor asks how many children the parents have had, and the mother tells her. Treatment starts that night and blood goes for a gene test. The girl is very ill for ten days, and the doctors say so plainly. She improves. The gene test shows the inherited form, and a search for a donor begins, starting with the family. Her parents learn that the first baby may have had the same illness. They are told where to ask before they plan another child.
+The girl from Bankura is sent on to a bigger children's hospital. There a doctor asks how many children the parents have had, and the mother tells her. Treatment starts that night and blood goes for a gene test. The girl is very ill for ten days, and the doctors say so plainly. She improves. The gene test shows the inherited form, and a search for a donor begins, starting with the family. Her parents learn that the first baby may have had the same illness. They are told where to ask before they plan another child.
 
 # Go to a hospital now if
 
@@ -99,11 +99,11 @@ You or your child has a fever, and:
 - the eyes turn yellow, or the belly is swelling
 - breathing is difficult, or the person faints
 - there is very little urine
-- a report shows two or three low blood counts
+- a report shows all three blood counts low, or two counts that keep falling from one report to the next
 - a baby or small child is not feeding, is limp, or cannot be calmed
 - a brother or sister died young of an illness that nobody could explain.
 
-If you have had HLH, or are being treated for it, go to a hospital now for any fever or shivering, and for bleeding that will not stop.
+If you have had HLH, or are being treated for it, go to a hospital now for any fever or shivering, and also, even without a fever, for confusion, a fit, trouble breathing, or bleeding that will not stop. Steroids can hide a fever.
 
 Do not drive yourself. Take all the reports with you, the old ones too.
 
@@ -124,7 +124,7 @@ Usually not. Ferritin goes up in many ordinary infections. The doctor looks at t
 
 ## Is it because the infection was treated wrongly?
 
-No. HLH can follow an infection that was found early and treated correctly. The trouble lies in the defence cells that did not switch off.
+HLH by itself does not mean that. It can follow an infection that was found early and treated correctly. The trouble lies in the defence cells that did not switch off.
 
 ## They want to give chemotherapy. Does she have cancer?
 
@@ -136,7 +136,7 @@ If the person is getting worse, waiting can be more dangerous than starting. Ask
 
 ## Will our next child have it?
 
-Only if it is the inherited form. A gene test in the sick child and in both parents answers this. Meet a genetic counsellor or a hematologist before you plan another pregnancy.
+Only if it is the inherited form. A gene test in the sick child and in both parents usually helps to answer this. Meet a genetic counsellor or a hematologist before you plan another pregnancy.
 
 # Sources
 

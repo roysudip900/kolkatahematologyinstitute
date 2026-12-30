@@ -1,4 +1,4 @@
-> PNH is a rare blood disease in which red cells break inside the blood vessels. It is not a cancer. It can cause dark urine, great tiredness and dangerous blood clots. A blood test called flow cytometry finds it, and a hematologist should look after it. Sudden belly pain or breathlessness needs a hospital now.
+> PNH is a rare blood disease in which red cells break inside the blood vessels. It is not a cancer. It can cause dark urine, great tiredness and dangerous blood clots. A blood test called flow cytometry finds it, and your doctor will send you to a hematologist. Sudden belly pain or breathlessness needs a hospital now.
 
 For a month he showed the photo to nobody: urine the colour of cola, taken at six in the morning.
 
@@ -10,7 +10,7 @@ He wants to know why it is worst in the morning. She wants to know if she has a 
 
 # What PNH is
 
-The long name is paroxysmal nocturnal haemoglobinuria. It means attacks, at night, with haemoglobin in the urine. The name misleads, because many people never see dark urine, and red cells break in the daytime too. More of them seem to break during sleep, and nobody fully knows why.
+The long name is paroxysmal nocturnal haemoglobinuria. It means attacks, at night, with haemoglobin in the urine. The name misleads, because many people never see dark urine, and red cells break by day as well as by night. The first urine of the morning often looks darkest because it has collected and become concentrated overnight.
 
 Your blood has a set of proteins, called complement, that punches holes in germs. Healthy blood cells carry a shield on their surface, so complement leaves them alone. In PNH, one cell in the bone marrow has lost the instruction for fixing that shield in place. All the blood cells that grow from it have no shield either. Complement then attacks your own red cells and breaks them, inside the blood vessels.
 
@@ -32,7 +32,7 @@ When red cells break inside the vessels, haemoglobin spills into the blood and s
 - trouble swallowing
 - in men, trouble with erections. Tell the doctor, because it is part of the illness.
 
-Attacks often follow an infection, an operation or heavy drinking, and pregnancy can bring them on. Some people have only one or two of these signs for years, which is why PNH is often found late.
+Attacks often follow an infection, an operation or heavy drinking, and pregnancy can bring them on. If you need an operation, ask the surgeon to speak to your hematologist first. Some people have only one or two of these signs for years, which is why PNH is often found late.
 
 At AIIMS in Delhi, doctors looked at people whose blood showed PNH cells. Anaemia was the commonest finding, and in many of them the marrow was also failing.
 
@@ -61,7 +61,7 @@ It depends on what PNH is doing in you.
 - Blood transfusion helps when the anaemia is severe. It eases the emergency and does not treat the cause.
 - Folic acid, a vitamin, is needed because the marrow is working hard. Iron may be needed too, because iron is lost in the urine.
 - A clot is treated with a blood thinner at once. Blood thinners alone often do not keep new clots away in PNH.
-- Complement-blocking medicines stop the attack on the red cells. Eculizumab was the first. It goes in by drip every two weeks, for as long as it is needed, which can mean for life. With it, clots and transfusions become fewer and many people feel much better. In trials published in 2024, a newer one taken as a capsule, iptacopan, raised the blood count.
+- Complement-blocking medicines hold back the attack on the red cells. Eculizumab was the first. It goes in by drip at regular hospital visits, for as long as it is needed, which can mean for life. With it, clots and transfusions usually become fewer and many people feel much better, though some still need blood. A newer one, iptacopan, is a capsule. In two trials published in 2024 it raised the blood count in many of the people who took it.
 - For a failing marrow, the treatment is that of aplastic anaemia.
 - A bone marrow transplant is the only treatment that can cure PNH. It carries serious risks, so it is kept for people with a badly failing marrow, or when other treatment is not possible or does not work.
 
@@ -71,13 +71,13 @@ The complement-blocking medicines cost a great deal. Ask which of them you can g
 
 # If you take a complement-blocking medicine
 
-Complement also protects you from some germs, above all the one that causes meningitis. You need vaccines, usually before you start, and the vaccine does not protect fully. Any fever, bad headache, stiff neck or rash means a hospital now, even if you feel fairly well. Carry a card that says which medicine you take.
+This is for the drip and the capsule alike. Complement also protects you from some germs, above all the one that causes meningitis. You need vaccines, usually before you start, and the vaccine does not protect fully. Any fever, bad headache, stiff neck or rash means a hospital now, even if you feel fairly well. Carry a card that says which medicine you take.
 
 Do not miss or delay a dose, and do not stop on your own, because the red cells can then break again quickly.
 
 # Pregnancy
 
-PNH makes pregnancy more dangerous for the mother and the baby, mostly because of clots. Women with PNH do have healthy babies, with a hematologist and an obstetrician looking after them together. Please see both before you try. If you are already pregnant, call them now, and do not change any medicine on your own. Ask the hematologist before you take contraceptive pills too, because some of them make clots more likely.
+PNH makes pregnancy more dangerous for the mother and the baby, mostly because of clots. Some women with PNH do have healthy babies, with a hematologist and an obstetrician looking after them together, but the risk does not go away fully. Please see both before you try. If you are already pregnant, call them now, and do not change any medicine on your own. Ask the hematologist before you take contraceptive pills too, because some of them make clots more likely.
 
 # How the stories go on
 
@@ -91,18 +91,22 @@ You have PNH, or a PNH clone, and:
 
 - You have sudden or strong belly pain, belly pain that does not go, or a belly that swells.
 - One leg is painful, swollen or warm, or you have a painful, swollen arm.
-- You suddenly cannot breathe properly, have chest pain, or cough up blood.
+- You suddenly cannot breathe properly, have chest pain, cough up blood, or your heart beats very fast or unevenly.
 - You get a sudden bad headache, trouble seeing, confusion or a fit.
 - One side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes.
 - Your urine turns very dark or red and you are also weak, breathless or yellow, or you pass very little urine.
 - You have a fever or shivering, above all on a complement-blocking medicine or when your white cells are low.
-- You have a stiff neck, or a rash with a fever.
-- Bleeding does not stop, or a nosebleed lasts more than ten minutes.
+- You have a stiff neck, or a rash with a fever. On a complement-blocking medicine, any rash or bad headache is enough.
+- Bleeding does not stop, or a nosebleed lasts more than ten to fifteen minutes (more than ten if you take a blood thinner).
 - You have new bruises or bleeding together with a fever or great tiredness.
+- Several large bruises come without a knock, or one keeps growing.
+- There is blood in your vomit, or your stools are black or bloody.
 - You get any knock to the head and you take a blood thinner or your platelets are low, even if you feel well.
 - You faint.
 
-Do not drive yourself. Say at once that you have PNH and that it causes clots, because many doctors have never met it.
+If your urine is dark again but you feel as usual, tell your doctor the same day.
+
+Do not drive yourself. Say at once that you have PNH and that it causes clots, because it is rare.
 
 # Take these questions to your doctor
 
@@ -118,7 +122,7 @@ Do not drive yourself. Say at once that you have PNH and that it causes clots, b
 
 ## Is PNH a cancer?
 
-No. It is a change in one marrow cell and the cells that come from it, and they do not spread like a cancer. Rarely, it turns into another marrow disease, so the check-ups go on.
+No. It is a change in one marrow cell and the cells that come from it, and they do not spread like a cancer. In a few people MDS, another marrow disease, or leukaemia can come later, so the check-ups go on.
 
 ## Can my family catch it or inherit it?
 

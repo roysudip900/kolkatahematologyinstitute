@@ -20,9 +20,9 @@ A port, or chemo port, is a small round disc placed under the skin, usually belo
 
 # How they are put in
 
-For a PICC line you lie down with your arm out. The skin is cleaned and numbed, and the doctor or a trained nurse finds the vein with an ultrasound machine and slides the tube in. In one Indian hospital that wrote down the time for 500 lines, it took about half an hour on average. You are awake. There can be some soreness and a little bruising for a few days. The position of the tip is checked before the line is used.
+For a PICC line you lie down with your arm out. The skin is cleaned and numbed, and the doctor or a trained nurse finds the vein with an ultrasound machine and slides the tube in. In one Indian hospital that wrote down the time for 500 lines, it took about half an hour on average. You are awake. There can be some soreness and a little bruising for a few days. Before the line is used, the position of the tip is checked, because a tip that lies too far in can disturb the heartbeat.
 
-A port needs a small operation, because the disc sits under the skin. That usually means a numbed area, sometimes medicine to make you sleepy, and two small cuts that heal over some days.
+A port needs a small operation, because the disc sits under the skin. That usually means a numbed area, sometimes medicine to make you sleepy, and two small cuts that heal over some days. As with any small operation there can be bleeding or infection, and rarely harm to the lung. Ask the team about this before you sign.
 
 Before either of them, tell the team if you take a blood thinner, bleed easily, have had a clot before, or have had an operation or radiation on that side.
 
@@ -54,7 +54,7 @@ Germs that get in at the skin or through the cap can travel straight into the bl
 
 In some hospitals a family member or a health worker near home is taught this care. If the hospital is far, ask about it before you go home.
 
-You can cook, write, go to work and use the arm in the usual way. Ask before you lift anything heavy, and before anyone takes your blood pressure or puts a needle in that arm.
+You can cook, write, go to work and use the arm in the usual way. Ask before you lift anything heavy. Do not let anyone take your blood pressure or put a needle in that arm. Give the other one. If the glands in the other armpit have been operated on, ask the team first.
 
 A port asks for much less. When the needle is out and the skin has healed, you can bathe as usual. Ask how often it has to be flushed if there is a long gap in the treatment.
 
@@ -68,11 +68,11 @@ Do not take a fever medicine and wait. It can bring the fever down and hide an i
 
 # When the arm swells, or the line will not work
 
-A clot can form in the vein around the tube. The arm feels heavy or painful and swells, and rings or bangles get tight. Go to a hospital now. An ultrasound scan shows it, and the line can often stay in while a blood thinner treats the clot. You can read more in "Thrombosis in cancer".
+A clot can form in the vein around the tube. The arm feels heavy or painful and swells, and rings or bangles get tight. Go to a hospital now. Do not rub the arm. An ultrasound scan shows it, and the line can often stay in while a blood thinner treats the clot. You can read more in "Thrombosis in cancer".
 
 Sometimes a line stops working, or blood cannot be drawn from it. Nobody should push hard on it with a syringe. A trained nurse can often open it again.
 
-If the tube slips out a little, do not push it back in. If it comes out completely, press on the place with clean gauze. If it breaks or leaks, fold the tube above the break, on the side nearer your body, and hold it shut. In all three cases go to a hospital now and take any piece with you.
+If the tube slips out a little, do not push it back in, and let nobody put anything through it. If it comes out completely, press on the place with clean gauze. If it breaks or leaks, fold the tube above the break, on the side nearer your body, and hold it shut. In all three cases go to a hospital now and take any piece with you.
 
 # How long does it stay, and how does it come out?
 
@@ -90,10 +90,10 @@ In Canning, the wife calls. The nurse asks two questions, about fever and about 
 
 - You have a fever, or feel hot, cold or shivery, while you have a line or a port, even if there is no other sign.
 - You start shivering or feel ill during or soon after the line is flushed or used.
-- The skin around the line or port is red, hot, swollen or painful, or there is pus.
+- The skin around the line or port is red, hot or swollen, there is pus, or the pain there is new or getting worse.
 - One arm is painful and swollen, or the arm with your line swells, even if it hurts only a little.
 - Your face or neck swells, or the veins of the neck or chest stand out.
-- You suddenly cannot breathe properly, have chest pain, cough up blood or faint.
+- You suddenly cannot breathe properly, have chest pain, cough up blood or faint, or your heart beats very fast or unevenly.
 - One leg is painful, swollen or warm.
 - The line comes out, slips out a little, breaks or leaks.
 - The place where the line went in keeps bleeding when you press on it.
@@ -113,7 +113,7 @@ Do not drive yourself. Take your line card or your papers with you, and say at o
 
 ## Does it hurt?
 
-Going in, there is the sting of the numbing injection and then some pushing. After a few days most people hardly notice it. Pain that comes later, or gets worse, is not normal, so have it seen.
+Going in, there is the sting of the numbing injection and then some pushing. After a few days most people hardly notice it. Pain that comes later, or gets worse, is not normal. Go to a hospital now.
 
 ## Can I sleep on that side?
 
@@ -129,7 +129,7 @@ Often, yes, by someone trained to do it. If a laboratory near home wants to use 
 
 ## Is the line put in because my cancer is worse?
 
-No. It is chosen for the medicine, for the length of the treatment and for the state of your veins. People whose treatment is going well have them too.
+A line by itself does not mean that. It is chosen for the medicine, for the length of the treatment and for the state of your veins. People whose treatment is going well have them too.
 
 # Sources
 

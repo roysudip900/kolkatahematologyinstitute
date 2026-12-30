@@ -25,7 +25,7 @@ It is common. Almost five in a hundred people in the world are thought to have i
 - An infection. This can do it even when no medicine was taken.
 - Some medicines, listed below.
 - Fava beans, called bakla in Bengali and broad beans in English. An attack after eating them can be dangerous, mostly in children.
-- Naphthalene balls, the white mothballs kept in almirahs. A child who swallows one can become very ill, and with G6PD deficiency it is worse. Keep them out of the house, or where no child can reach.
+- Naphthalene balls, the white mothballs kept in almirahs. A child who swallows one can become very ill, and with G6PD deficiency it is worse. It can take some time before red cells start to break. Keep them out of the house, or where no child can reach.
 
 How strong the attack is depends on how low the enzyme is, how much of the medicine was taken, and whether there is an infection at the same time.
 
@@ -40,7 +40,7 @@ An international expert group read the studies for each medicine. These are the 
 
 With nitrofurantoin, often given for urine infections, it advises care and close checks.
 
-If one of these is on your prescription, show the doctor your G6PD report before you take it. If you are already taking one, do not stop on your own. Call the doctor the same day. Sometimes a doctor still gives such a medicine, in a different way and with blood tests in between, because the illness is more dangerous than the risk. Primaquine is an example.
+If one of these is on your prescription, show the doctor your G6PD report before you take it. If you are already taking one, do not stop on your own. Call the doctor now, before the next tablet is due. If your urine is dark, your eyes are yellow or you feel weak, go to a hospital now and take the strip. Sometimes a doctor still gives such a medicine, in a different way and with blood tests in between, because the illness is more dangerous than the risk. Primaquine is an example.
 
 Older lists on the internet and in some leaflets are much longer. The same group found that many medicines on them have little or no proof against them at usual doses. Going without a medicine that you need is also a risk, so let the doctor decide with the report in hand.
 
@@ -65,9 +65,9 @@ So if the story fits and the test is normal, the doctor may repeat it later, usu
 
 # Newborn babies
 
-Many healthy newborns turn a little yellow. A baby with G6PD deficiency is more likely to have strong jaundice, and if it is not treated, very strong jaundice can harm the brain. Light treatment in hospital works well for most babies.
+Many healthy newborns turn a little yellow. A baby with G6PD deficiency is more likely to have strong jaundice, and if it is not treated, very strong jaundice can harm the brain. The usual treatment is light, given in hospital.
 
-If your baby has G6PD deficiency, ask when the jaundice level should be checked again after you go home, and learn the danger signs in the list below. Do not put naphthalene balls among the baby's clothes and blankets. Please do not wait for sunlight or a home remedy to clear the yellow colour.
+If your baby has G6PD deficiency, ask when the jaundice level should be checked again after you go home, and learn the danger signs in the list below. If the baby turns yellow at home, or the yellow deepens or spreads, have the jaundice measured the same day. If that is not possible, go to a hospital now. Do not put naphthalene balls among the baby's clothes and blankets. Please do not wait for sunlight or a home remedy to clear the yellow colour.
 
 # Boys, girls and families
 
@@ -79,29 +79,30 @@ It is not catching, and nobody caused it. It is no reason to call off a marriage
 
 # Ordinary days
 
-Between attacks there is usually no treatment to take. A child can go to school, play, get the usual vaccines and eat what the family eats, apart from fava beans. The expert group found no good proof against other foods. Fruit and vegetables with vitamin C are fine. Very large amounts of vitamin C, above all through a drip, have caused attacks, so say no to a "vitamin drip" until your doctor agrees.
+Between attacks there is usually no treatment to take. A child can go to school, play, get the usual vaccines and eat what the family eats, apart from fava beans. The expert group found no good proof against other foods. Fruit and vegetables with vitamin C are fine. Ask the doctor before any vitamin C tablet, syrup or drip. Large amounts, above all through a drip, have caused attacks, and a few came after vitamin C taken by mouth.
 
 Keep a copy of the report in your phone and a card in your wallet. Tell the doctor, the dentist, the chemist and the school.
 
 # How the stories go on
 
-The father in Cooch Behar takes the paper to the child doctor. The doctor checks the baby's jaundice, which is mild, and gives a date for the next check. He writes "G6PD deficiency" in red on the first page of the vaccination card. The grandmother asks again which side it came from. The doctor says it came with the X chromosome, that it is nobody's fault, and that the mother and her sisters may like to be tested. That night the grandmother empties the naphthalene balls out of the almirah.
+The father in Cooch Behar takes the paper to the child doctor. The doctor checks the baby's jaundice, which is mild, and gives a date for the next check. He writes "G6PD deficiency" in red on the first page of the vaccination card. The grandmother asks again which side it came from. The doctor says it came with the X chromosome, that it is nobody's fault, and that the mother and her brothers and sisters may like to be tested. That night the grandmother empties the naphthalene balls out of the almirah.
 
 In Purulia, the van driver is taken to the district hospital the same evening. He has his medicine strip in his pocket. The doctor looks at it, sends blood tests, changes his treatment and keeps him in for five days. His urine clears. His first G6PD test is close to normal, so the doctor asks him to repeat it in three months, and that one is low. He now carries a card behind his driving licence.
 
 # Go to a hospital now if
 
-You have G6PD deficiency, or it runs in your family, and:
+You have G6PD deficiency, or it runs in your family, or you have lately had an infection or a new medicine, and:
 
 - Your urine turns dark like tea or cola, or red.
-- Your eyes or skin turn yellow.
+- The eyes or skin of a child or grown-up turn yellow.
 - You suddenly become very pale, weak or breathless, or your heart beats very fast.
 - You have chest pain, faint, or become confused.
 - You pass very little urine.
-- A child has swallowed a naphthalene ball, even if the child looks well.
 - Someone feels ill after eating fava beans.
 
-For a baby: jaundice in the first day of life, or jaundice with a baby who is very sleepy or hard to wake, not feeding, floppy or stiff, jerking, has a fever or feels cold, has no wet nappies, or is breathing fast or with difficulty.
+Any child who has swallowed a naphthalene ball needs a hospital now, even if the child looks well, with or without G6PD deficiency.
+
+For a baby: jaundice in the first day of life, or jaundice with a baby who is very sleepy or hard to wake, not feeding, floppy or stiff, jerking, has a fever or feels cold, has no wet nappies, or is breathing fast or with difficulty. If the baby only looks yellow, have the jaundice measured the same day, and if that is not possible, go to a hospital now.
 
 Do not drive yourself. Take every medicine from the last two weeks with you, and the G6PD report if you have it.
 
@@ -144,4 +145,5 @@ Some of the advice and warning signs here come from clinical practice, not from 
 - G6PD deficiency in newborns, Delhi study 2023, PubMed | https://pubmed.ncbi.nlm.nih.gov/37674284/
 - Looking after a person with G6PD deficiency: a review, Anesthesia Progress 2009 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2749581/
 - Naphthalene poisoning in clinical practice, PGIMER Chandigarh 2020, PubMed | https://pubmed.ncbi.nlm.nih.gov/31755382/
-- NHS: Newborn jaundice | https://www.nhs.uk/conditions/jaundice-newborn/
+- Vitamin C and red cell breakdown, Indian Journal of Critical Care Medicine 2022 | https://pmc.ncbi.nlm.nih.gov/articles/PMC8857720/
+- NHS: Jaundice in babies | https://www.nhs.uk/conditions/jaundice-in-babies/
