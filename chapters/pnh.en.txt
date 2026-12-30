@@ -1,4 +1,4 @@
-> PNH is a rare blood disease in which red cells break inside the blood vessels. It is not a cancer. It can cause dark urine, great tiredness and dangerous blood clots. A blood test called flow cytometry finds it, and your doctor will send you to a hematologist. Sudden belly pain or breathlessness needs a hospital now.
+> PNH is a rare blood disease, not a cancer, in which red cells break inside the blood vessels and the marrow may make too few cells. It can cause dark urine, great tiredness and dangerous clots, so a hematologist needs to look after you. Sudden belly pain or breathlessness needs a hospital now.
 
 For a month he showed the photo to nobody: urine the colour of cola, taken at six in the morning.
 
@@ -16,7 +16,7 @@ Your blood has a set of proteins, called complement, that punches holes in germs
 
 The change happens in one marrow cell during life. You were not born with it, you did not get it from your parents, and your children cannot get it from you. It is not catching.
 
-It is rare. The estimate is one or a little more new cases a year in a million people, and it seems to be somewhat commoner in parts of Asia.
+It is rare. The estimate is one or a little more new cases a year in a million people, and it seems to be somewhat commoner in parts of Asia. It is mostly found in adults, and is rare in children.
 
 [figure: pnh-shield]
 
@@ -24,7 +24,7 @@ It is rare. The estimate is one or a little more new cases a year in a million p
 
 PNH can trouble the blood in two ways, and one person can have both.
 
-- Red cells break too fast. The report may call it hemolysis. It brings dark urine, yellow eyes, tiredness and belly pain, and most of the clots come with it.
+- Red cells break too fast. The report may call it hemolysis. Most of the clots come with it.
 - The marrow makes too few cells. When red cells, white cells and platelets are all low, the report says pancytopenia. It brings tiredness, infections and bleeding.
 
 The doctor finds out which of the two is stronger in you, because the treatment is different. The balance can change over the years.
@@ -43,17 +43,21 @@ When red cells break inside the vessels, haemoglobin spills into the blood and s
 
 Attacks often follow an infection, an operation or heavy drinking, and pregnancy can bring them on. If you need an operation, ask the surgeon to speak to your hematologist first. Some people have only one or two of these signs for years, which is why PNH is often found late.
 
+Over many years the breaking can also harm the kidneys. The doctor checks them with blood and urine tests.
+
 At AIIMS in Delhi, doctors looked at people whose blood showed PNH cells. Anaemia was the commonest finding, and in many of them the marrow was also failing.
 
 # Clots are the biggest danger
 
-PNH can make blood clot, and a clot is what most often threatens life. It may come in the leg or lung. In PNH it also comes in less usual places: the veins of the liver, the belly or the brain. A belly pain that does not go, or a belly that swells, can be a clot. So in PNH such a pain needs a scan, and should not be put down to acidity.
+PNH can make blood clot, and a clot is what most often threatens life. It may come in the leg or lung. In PNH it also comes in less usual places: the veins of the liver, the belly or the brain. A belly pain that does not go, or a belly that swells, can be a clot. So in PNH such a pain needs a scan, and should not be put down to acidity. Less often the clot is in an artery, and then it can cause a stroke or a heart attack.
 
-Clots are reported less often from Asian countries than from the West, where up to three in ten people with PNH get one. Of sixteen people at AIIMS with the typical form, four had a clot.
+In the West, between three and four in ten people with the typical form get a clot. Fewer are reported from Asian countries. Of sixteen people at AIIMS with the typical form, four had a clot.
 
 The more cells there are without a shield, the higher the risk, but a clot can form with a small number too. The report calls these cells the PNH clone. Sometimes a clot is the very first sign of PNH. Before the complement-blocking medicines came, clots caused almost half of the deaths from PNH.
 
-After one clot, a blood thinner alone is often not enough to stop the next. Doctors add a complement-blocking medicine as early as possible, if it can be had. You still need the blood thinner. Never stop it on your own, even if you feel well.
+After one clot, a blood thinner alone is often not enough to stop the next. Doctors add a complement-blocking medicine as early as possible, if it can be had. The blood thinner usually goes on too. If your platelets are low, the doctor decides whether it is safe for you, and how much. Never stop it or start it on your own, even if you feel well.
+
+If a complement-blocking medicine cannot be had and the clone is large, the doctor may talk with you about a blood thinner to prevent a first clot. It can cause bleeding, and it does not take the danger away fully.
 
 # PNH and a weak marrow
 
@@ -73,9 +77,9 @@ It depends on what PNH is doing in you.
 
 - Blood transfusion helps when the anaemia is severe. It eases the emergency and does not treat the cause.
 - Folic acid, a vitamin, is needed because the marrow is working hard. Iron may be needed too, because iron is lost in the urine.
-- A clot is treated with a blood thinner at once.
+- A clot is treated with a blood thinner at once, if your platelets allow it.
 - Steroids are sometimes tried. They help some people, though often not enough.
-- Complement-blocking medicines hold back the attack on the red cells. Eculizumab was the first, and it goes in by drip. A newer one, iptacopan, is a capsule. In two trials published in 2024 it raised the blood count in many of the people who took it. These medicines do not cure PNH, and they make some serious infections more likely.
+- Complement-blocking medicines hold back the attack on the red cells. Eculizumab was the first. A newer one, iptacopan, is a capsule. In two trials published in 2024 it raised the blood count in many of the people who took it. These medicines do not cure PNH, and they make some serious infections more likely.
 - For a failing marrow, the treatment is that of aplastic anaemia.
 - A bone marrow transplant is the only treatment that can cure PNH, but it carries serious risks.
 
@@ -93,9 +97,9 @@ So if you are given a steroid, ask what comes after it. Do not stop a steroid or
 
 # What eculizumab does, and what it does not
 
-Eculizumab blocks complement, so far fewer red cells break inside the vessels. Clots and transfusions usually become fewer, and many people feel much better. It goes in at regular hospital visits, for as long as it is needed, which can mean for life.
+Eculizumab blocks complement, so far fewer red cells break inside the vessels. Clots and transfusions usually become fewer, and many people feel much better. It goes in by drip at regular hospital visits, for as long as it is needed, which can mean for life.
 
-It does not mend a weak marrow, and it does not remove the PNH cells, so it does not cure. Many people stay somewhat anaemic on it, and some still need blood. If that happens to you, ask the doctor why. There can be more than one reason. It also makes meningitis more likely. The next part says what to watch for.
+It does not mend a weak marrow, and it does not remove the PNH cells, so it does not cure. Many people stay somewhat anaemic on it, and some still need blood. If that happens to you, ask the doctor why. The marrow may be weak, or the liver and spleen may be removing some of the red cells. Eculizumab also makes meningitis more likely. The next part says what to watch for.
 
 # If you take a complement-blocking medicine
 
@@ -115,7 +119,7 @@ So a transplant is mostly for people with a badly failing marrow, or when the me
 
 # Pregnancy
 
-PNH makes pregnancy more dangerous for the mother and the baby, mostly because of clots. Some women with PNH do have healthy babies, with a hematologist and an obstetrician looking after them together, but the risk does not go away fully. Please see both before you try. If you are already pregnant, call them now, and do not change any medicine on your own. Ask the hematologist before you take contraceptive pills too, because some of them make clots more likely.
+PNH makes pregnancy more dangerous for the mother and the baby, mostly because of clots. Some women with PNH do have healthy babies, with a hematologist and an obstetrician looking after them together, but the risk does not go away fully. The danger goes on in the weeks after the birth. Please see both before you try. If you are already pregnant, call them now, and do not change any medicine on your own. Ask the hematologist before you take contraceptive pills too, because some of them make clots more likely.
 
 # How the stories go on
 
@@ -154,6 +158,7 @@ Do not drive yourself. Say at once that you have PNH and that it causes clots, b
 - Is my marrow working well? Which is stronger in me, the breaking or a weak marrow?
 - If I am given a steroid, for how long, and what comes after it?
 - Would a complement-blocking medicine help me, can I get it here, and what does it cost?
+- How are my kidneys, and how often will you check them?
 - Which vaccines do I need, and when?
 - Whom do we call at night?
 

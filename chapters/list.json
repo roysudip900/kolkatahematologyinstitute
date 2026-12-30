@@ -330,7 +330,8 @@
   "related": [
    "anaemia-jaundice",
    "blood-transfusion",
-   "before-birth"
+   "before-birth",
+   "pnh"
   ],
   "bn": "কুম্বস টেস্ট (DCT আর ICT)",
   "en": "The Coombs test (DCT and ICT)",
@@ -895,7 +896,7 @@
  },
  {
   "id": "pnh",
-  "related": ["anaemia-aplastic", "pancytopenia", "coombs-test", "clots", "immunophenotyping"],
+  "related": ["anaemia-aplastic", "pancytopenia", "coombs-test", "clots", "immunophenotyping", "clots-blood-thinners", "transplant"],
   "bn": "পিএনএইচ (PNH)",
   "en": "PNH: red cells break inside the vessels",
   "desc_bn": "সকালে প্রস্রাব কোলার মতো গাঢ়? পিএনএইচ কী, কেন রক্ত জমাট বাঁধে, স্টেরয়েড কেন সবসময় যথেষ্ট নয়, নতুন ওষুধ আর ট্রান্সপ্লান্ট কী পারে, কী পারে না, গর্ভাবস্থা, আর কখন এখনই হাসপাতাল।",
@@ -1104,7 +1105,7 @@
  },
  {
   "id": "pancytopenia",
-  "related": ["anaemia-b12", "anaemia-aplastic", "marrow", "hlh"],
+  "related": ["anaemia-b12", "anaemia-aplastic", "marrow", "hlh", "pnh"],
   "bn": "রক্তের তিন কণিকাই কম (প্যানসাইটোপেনিয়া)",
   "en": "All three counts low (pancytopenia)",
   "desc_bn": "রিপোর্টে হিমোগ্লোবিন, শ্বেতকণিকা, প্লেটলেট তিনটেই কম? কী কী কারণে হয়, কোন পরীক্ষায় ধরা পড়ে, আর কখন সঙ্গে সঙ্গে হাসপাতাল।",
