@@ -48,7 +48,7 @@ In Burdwan, the man tells his son how tired he is. The son comes to the next vis
 
 # Go to a hospital now if
 
-- you have any fever during treatment, or at any time a high fever, or feel hot, cold and shivery
+- you have any fever, or feel hot, cold and shivery, whether you are on treatment or not
 - bleeding does not stop after a few minutes, or you have a rash like small bruises that does not fade when you press a glass on it
 - you look very pale and are breathless even at rest
 - you have chest pain, or you faint
