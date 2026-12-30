@@ -1,0 +1,98 @@
+> HPLC sorts the different kinds of hemoglobin in your blood, and shows whether you may carry thalassemia or hemoglobin E. It is best done before a pregnancy, and before any blood transfusion if that is possible, and a doctor should read your report together with your partner's. Do not start iron tablets because of an HPLC report, and do not stop iron that a doctor or health worker has given you.
+
+Her mother put the report behind the calendar and told her not to mention it to anyone.
+
+She is twenty and studies geography in Krishnanagar. A camp came to the college, they were all tested, and most of her friends have forgotten about it. Her paper says "HbA2 raised, suggestive of beta thalassemia trait". She feels perfectly well. She plays kho kho. But two families have already asked about her, and at home the word thalassemia is spoken with the door closed.
+
+In Kakdwip, a boy of two had become so pale that the grandmother of the boy next door noticed. At the hospital they gave him blood that same night, because he could not wait. A week later someone sent his blood for HPLC. The report has a table, a drawing like a row of hills, and a sentence that his father has read out to three people: "Recent transfusion, interpret with caution".
+
+She has a clear answer and nobody will talk about it. He has a report, and no answer.
+
+# How the machine sorts hemoglobin
+
+Hemoglobin is the red substance in blood that carries oxygen. It comes in a few kinds, which look the same to the eye. HPLC is short for high performance liquid chromatography. The laboratory pushes a little of your blood through a thin packed tube, and each kind of hemoglobin comes out at its own time. Think of a local train leaving Sealdah. Everyone gets in together, and each person gets down at their own station. If you counted people on every platform, you would know who had been on the train.
+
+The machine counts what comes out and draws it. Every kind makes a hill, and a tall hill means a lot of it.
+
+[figure: hplc-peaks]
+
+# The names on the paper
+
+- HbA is the main hemoglobin of grown-up people.
+- HbA2 is a small part of everybody's hemoglobin. In people who carry beta thalassemia it is usually raised, and this is how most carriers are found.
+- HbF is the hemoglobin of a baby in the womb. A newborn has mostly HbF. It falls over the first year, so the same number means different things at two months and at twenty years.
+- HbE is a changed hemoglobin that is common in our part of India. On this test it comes out at the same place as HbA2, and the laboratory recognises it because there is so much of it.
+- HbS is the hemoglobin of sickle cell.
+
+At one large hospital in West Bengal, close to 1.2 lakh people were tested over ten years, many of them pregnant women. Between four and five in every hundred carried beta thalassemia, and three in every hundred carried HbE.
+
+# Trait means carrier
+
+"Trait" and "carrier" mean the same thing. A carrier has one changed copy of a gene and one that works. Carriers are usually well, they do not become thalassemia patients later, and most need no treatment for it.
+
+It matters when two carriers have children together. If both parents carry beta thalassemia, each pregnancy has a 1 in 4 chance of a child with thalassemia major, who needs blood regularly. A beta thalassemia carrier and an HbE carrier can also have a child with an illness that needs treatment. If only one parent is a carrier, a child may become a carrier like that parent. Two carriers can still marry and have healthy children. They plan each pregnancy with a doctor.
+
+So one report is half an answer. When yours says trait, your partner needs the test too, and your brothers and sisters may want it.
+
+# What can blur the picture
+
+- A blood transfusion. The report then shows the donor's hemoglobin mixed with your own. If someone may need the test and also needs blood, ask whether a sample can be taken first. Blood that is needed urgently should never wait for this.
+- Too little iron. Iron deficiency can lower HbA2 and hide a carrier. A shortage of vitamin B12 or folate can raise it. The doctor may check these and then repeat the HPLC.
+- A baby's age. A test done in the first months often has to be done again after the first birthday.
+- A result on the border. Some reports say "borderline HbA2". This is neither yes nor no.
+- Carriers that HPLC cannot see. Alpha thalassemia and some silent forms of beta thalassemia give an ordinary-looking report.
+
+In the last two cases a DNA test of your own blood can usually settle it. It is needed most when the partner is a known carrier or a pregnancy has begun.
+
+Before the test, tell the laboratory about any transfusion, with the date. If you have been given iron by a doctor, tell them that too, and do not start or stop it on your own.
+
+[figure: hplc-ask]
+
+# If a baby is already on the way
+
+Do the test as early as you can, at the first visit if possible, and ideally before ten weeks. If the mother is a carrier, the father should be tested that same week and not at the next visit. When both are carriers, there are tests that show whether the baby has the illness, and they have to be done at particular times in the pregnancy. This test looks only for the blood condition. It is not used to tell whether the baby is a boy or a girl. The doctor first explains the small risk of miscarriage, and the test is done only if the pregnant woman agrees in writing. A hematologist or a genetic counsellor explains what each result would mean, and the team supports whatever the couple decide.
+
+# How the stories go on
+
+The girl from Krishnanagar takes the paper out from behind the calendar and goes to the thalassemia centre of the district hospital with her aunt. The counsellor draws two circles on the back of an envelope and explains it in ten minutes. She is a carrier, she is healthy, and it will help if the man she marries one day agrees to have the same test, best of all before the date is fixed. Her brother is tested the next Saturday. Her mother asked the counsellor only one thing, whether it came from her side. The counsellor said that it comes from either side in thousands of families here, and that nobody chooses it.
+
+The boy's HPLC could not be read, so the doctors tested his parents. Both are carriers. A DNA test was done for him too, and it showed beta thalassemia major. His father had wanted the hills on the paper to say something else. The boy now has a date every few weeks at a thalassemia unit, a file with his name on it, and a favourite chair.
+
+# Go to a hospital now if
+
+- a baby or young child becomes very pale, too tired to feed, or unusually drowsy
+- anyone who is very pale is breathless at rest, has chest pain or a racing heartbeat, or faints
+- a child with thalassemia has a fever, especially if the spleen has been removed
+- there is fever, shivering, back or chest pain, a rash, breathlessness or dark urine during a blood transfusion or in the days after it
+- someone has jaundice together with dark, red or cola-coloured urine
+
+# Take these questions to your doctor
+
+- Am I a carrier? Of what?
+- Is this report clear, or do I need iron tests, another HPLC or a DNA test?
+- Should my partner, my brothers and sisters or my children be tested?
+- We both carry a trait. What are the chances for our children, and who can explain them to us?
+- I am pregnant. How soon must the father be tested?
+
+# Common questions
+
+## My report says thalassemia trait. Will I need blood transfusions?
+
+Carriers are usually well and do not need transfusions for this. If you are tired or your count has fallen, look for another reason with your doctor, because a carrier can fall ill like anybody else.
+
+## My blood count was fine. Can I still be a carrier?
+
+Yes. A blood count can miss carriers, above all of HbE. If a relative is a carrier, or your partner is, ask for the HPLC.
+
+## Do I have to repeat the test every year?
+
+No. Whether you are a carrier does not change with the years, so one clear HPLC report, done after babyhood, with no recent transfusion and no shortage of iron, is usually enough. Keep the paper safely and carry it to your first pregnancy visit. Repeat the test only if a doctor says that the first one was not clear.
+
+# Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
+
+- National Health Mission, Ministry of Health and Family Welfare, Government of India: Guidelines for prevention and control of hemoglobinopathies in India | https://nhm.gov.in/images/pdf/in-focus/NHM_Guidelines_on_Hemoglobinopathies_in_India.pdf
+- Mondal SK, Mandal S. Prevalence of thalassemia and hemoglobinopathy in eastern India: a 10-year high-performance liquid chromatography study of 119,336 cases. Asian J Transfus Sci. 2016;10(1):105-110. | https://pmc.ncbi.nlm.nih.gov/articles/PMC4782486/
+- National Heart, Lung, and Blood Institute: Thalassemia, diagnosis | https://www.nhlbi.nih.gov/health/thalassemia/diagnosis
+- NHS: Screening for sickle cell and thalassaemia | https://www.nhs.uk/pregnancy/your-pregnancy-care/screening-for-sickle-cell-and-thalassaemia/

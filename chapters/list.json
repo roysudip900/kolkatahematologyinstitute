@@ -126,6 +126,7 @@
  },
  {
   "id": "thalassemia-inheritance",
+  "related": ["hplc"],
   "parent": "thalassemia",
   "bn": "থ্যালাসেমিয়া: বংশে কীভাবে আসে",
   "en": "Thalassemia: how it runs in families",
@@ -251,6 +252,7 @@
  },
  {
   "id": "cbc",
+  "related": ["blood-smear"],
   "coauthor": "mridha",
   "bn": "রক্তের রিপোর্ট (সিবিসি)",
   "en": "Your blood report (CBC)",
@@ -260,6 +262,57 @@
   "card_en": "An H or L on your blood report? What does MCV mean? Which lines on the report matter?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><rect x=\"15\" y=\"12\" width=\"22\" height=\"28\" rx=\"3\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M19 19h14M19 25h14M19 31h9\" stroke=\"#126158\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"35\" cy=\"34\" r=\"5\" fill=\"#D8323F\"/>",
   "group": "tests"
+ },
+ {
+  "id": "blood-smear",
+  "coauthor": "mridha",
+  "group": "tests",
+  "related": [
+   "cbc",
+   "low-platelets",
+   "marrow"
+  ],
+  "bn": "ব্লাড স্মিয়ার (পেরিফেরাল স্মিয়ার)",
+  "en": "The blood smear (peripheral smear)",
+  "desc_bn": "পেরিফেরাল স্মিয়ার কী, যন্ত্র যা দেখে না মাইক্রোস্কোপে তা কীভাবে ধরা পড়ে, প্লেটলেট মিথ্যে কম আসে কেন, আর রিপোর্টের শক্ত শব্দগুলোর সহজ মানে।",
+  "desc_en": "What a peripheral smear is, what the microscope shows that the machine misses, why a platelet count can be falsely low, and what the words on the report mean.",
+  "card_bn": "সিবিসির পরে আবার স্মিয়ার কেন? রিপোর্টে platelet clumps লেখা?",
+  "card_en": "Why a smear after the blood count? The report says platelet clumps?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDEDEE\"/><rect x=\"8\" y=\"17\" width=\"36\" height=\"18\" rx=\"2.5\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"2\"/><path d=\"M16 21c10-2 18 2 24 5-6 3-14 7-24 5z\" fill=\"#D8323F\" opacity=\".6\"/><circle cx=\"16\" cy=\"26\" r=\"4\" fill=\"#D8323F\"/>"
+ },
+ {
+  "id": "hplc",
+  "coauthor": "mridha",
+  "group": "tests",
+  "related": [
+   "thalassemia-inheritance",
+   "thalassemia-hbe",
+   "genetic-counselling-marriage"
+  ],
+  "bn": "এইচপিএলসি: থ্যালাসেমিয়ার পরীক্ষা",
+  "en": "HPLC: the thalassemia test",
+  "desc_bn": "এইচপিএলসি রিপোর্টে HbA2, HbF, HbE মানে কী, ট্রেট মানে কী, কীসে ফল গোলমেলে হয়, কখন ডিএনএ পরীক্ষা লাগে, আর স্বামী-স্ত্রী দুজনেরই কেন করাতে হয়।",
+  "desc_en": "What HbA2, HbF and HbE mean on an HPLC report, what trait means, what can blur the result, when a DNA test is needed, and why both partners need the test.",
+  "card_bn": "রিপোর্টে HbA2 বেশি? ট্রেট লেখা? স্বামীরও কি করাতে হবে?",
+  "card_en": "HbA2 raised on your report? It says trait? Does your partner need the test too?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FFF3D6\"/><path d=\"M12 37c6 0 6-23 11-23s5 23 11 23z\" fill=\"#D8323F\"/><path d=\"M31 37c3 0 3-10 6-10s3 10 6 10z\" fill=\"#7A5AD1\"/><path d=\"M9 37.500h34\" stroke=\"#15211F\" stroke-width=\"2\" stroke-linecap=\"round\"/>"
+ },
+ {
+  "id": "coombs-test",
+  "coauthor": "mridha",
+  "group": "tests",
+  "related": [
+   "anaemia-jaundice",
+   "blood-transfusion",
+   "before-birth"
+  ],
+  "bn": "কুম্বস টেস্ট (DCT আর ICT)",
+  "en": "The Coombs test (DCT and ICT)",
+  "desc_bn": "ডাইরেক্ট আর ইনডাইরেক্ট কুম্বস টেস্ট কী খোঁজে, পজিটিভ এলে কী বোঝায় আর কী বোঝায় না, আর প্রেগন্যান্সির কার্ডে ICT negative লেখা থাকলে তার মানে।",
+  "desc_en": "What the direct and indirect Coombs tests look for, what a positive result does and does not tell, and what ICT negative means on an antenatal card.",
+  "card_bn": "DCT পজিটিভ? প্রেগন্যান্সির কার্ডে ICT negative? ভালো না খারাপ?",
+  "card_en": "DCT positive? ICT negative on the antenatal card? Is that good or bad?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EEE9FB\"/><circle cx=\"19\" cy=\"22\" r=\"8\" fill=\"#D8323F\"/><circle cx=\"19\" cy=\"22\" r=\"3.5\" fill=\"#F08A93\"/><circle cx=\"34\" cy=\"31\" r=\"8\" fill=\"#D8323F\"/><circle cx=\"34\" cy=\"31\" r=\"3.500\" fill=\"#F08A93\"/><path d=\"M25 25l3.500 2.500\" stroke=\"#7A5AD1\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M13 34l-4 6M39 19l4-6\" stroke=\"#7A5AD1\" stroke-width=\"3\" stroke-linecap=\"round\"/>"
  },
  {
   "id": "blood-cancers",
@@ -487,6 +540,7 @@
  },
  {
   "id": "before-birth",
+  "related": ["coombs-test"],
   "bn": "জন্মের আগে শিশুর রক্তের সমস্যা",
   "en": "Blood problems in the baby before birth",
   "desc_bn": "নেগেটিভ ব্লাড গ্রুপ, অ্যান্টিবডি পজিটিভ রিপোর্ট, বা মা-বাবা দুজনেই থ্যালাসেমিয়ার বাহক? জন্মের আগে শিশুর রক্তে কী হতে পারে, কীভাবে নজর রাখা হয়, কী করা যায়।",
@@ -752,6 +806,7 @@
  },
  {
   "id": "clots",
+  "related": ["coagulation-d-dimer"],
   "bn": "রক্ত জমাট বাঁধা ও রক্ত পাতলা করার ওষুধ",
   "en": "Blood clots and blood thinners",
   "desc_bn": "পায়ে জমাট (ডিভিটি) আর ফুসফুসে জমাট (পিই) কী, কাদের বেশি হয়, লক্ষণ, রক্ত পাতলা করার ওষুধ নিয়ে রোজকার জীবন, আর কেন নিজে থেকে বন্ধ নয়।",
@@ -765,7 +820,7 @@
   "id": "clots-antiphospholipid",
   "related": [
    "pregnancy-blood",
-   "coagulation"
+   "coagulation", "coagulation-thrombophilia"
   ],
   "parent": "clots",
   "bn": "রক্ত জমাট বাঁধা: বারবার জমাট বা গর্ভপাত (অ্যান্টিফসফোলিপিড সিনড্রোম)",
@@ -913,6 +968,35 @@
   "desc_en": "Why factor may stop working, what an inhibitor is, how screening and the Bethesda assay are done, what low and high titre mean, and what treatment there is.",
   "card_bn": "ফ্যাক্টর দিয়েও রক্ত থামছে না? হঠাৎ বড় বড় কালশিটে?",
   "card_en": "Factor given and the bleed goes on? Sudden large bruises?",
+  "coauthor": "mridha"
+ },
+ {
+  "id": "coagulation-d-dimer",
+  "related": [
+   "clots"
+  ],
+  "parent": "coagulation",
+  "bn": "রক্ত জমাট বাঁধার পরীক্ষা: ডি-ডাইমার",
+  "en": "Blood clotting tests: D-dimer",
+  "desc_bn": "ডি-ডাইমার বেশি মানে কি রক্ত জমাট বেঁধেছে? কম এলে কী বোঝা যায়, আর কী কী কারণে বাড়ে, স্ক্যান কখন লাগে, আর হেলথ চেকআপে বেশি এলে কী করবেন।",
+  "desc_en": "Does a high D-dimer mean a blood clot? What a low result can settle, what else raises it, when a scan is needed, and what to do if a health check finds it high.",
+  "card_bn": "হেলথ চেকআপে ডি-ডাইমার বেশি? জমাট বেঁধেছে নাকি?",
+  "card_en": "D-dimer high in a health check? Does it mean a clot?",
+  "coauthor": "mridha"
+ },
+ {
+  "id": "coagulation-thrombophilia",
+  "related": [
+   "clots",
+   "clots-antiphospholipid"
+  ],
+  "parent": "coagulation",
+  "bn": "রক্ত জমাট বাঁধার পরীক্ষা: থ্রম্বোফিলিয়া টেস্ট",
+  "en": "Blood clotting tests: thrombophilia tests",
+  "desc_bn": "থ্রম্বোফিলিয়া প্রোফাইলে কী কী থাকে, কখন করালে ফল গোলমেলে আসে, চিকিৎসা এতে বদলায় কিনা, আর গর্ভ নষ্ট হলে MTHFR লেখা রিপোর্টের মানে কী।",
+  "desc_en": "What is in a thrombophilia profile, when the timing spoils the result, whether it changes treatment, and what an MTHFR line means after a miscarriage.",
+  "card_bn": "থ্রম্বোফিলিয়া প্রোফাইল করাতে বলেছে? রিপোর্টে MTHFR লেখা?",
+  "card_en": "Told to have a thrombophilia profile? The report says MTHFR?",
   "coauthor": "mridha"
  },
  {
@@ -1066,6 +1150,7 @@
  },
  {
   "id": "anaemia-jaundice",
+  "related": ["coombs-test"],
   "parent": "anaemia",
   "bn": "অ্যানিমিয়া: জন্ডিসের সঙ্গে অ্যানিমিয়া",
   "en": "Anaemia: jaundice with anaemia",

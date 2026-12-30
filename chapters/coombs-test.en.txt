@@ -1,0 +1,109 @@
+> The Coombs test looks for antibodies that stick to red blood cells, either already on your cells (direct) or loose in your blood (indirect). A positive result has to be read together with your blood count and how you feel, so see a doctor today or tomorrow, and go to a hospital at once if you are breathless, very pale and exhausted, or passing dark urine.
+
+The liver tests came back fine, and her eyes were still yellow.
+
+She is thirty-eight and teaches at a primary school in Berhampore. For three weeks she has had to stop halfway up the stairs. A neighbour is sure it is jaundice of the liver and has sent boiled food without oil or turmeric. Her blood count is low. Her doctor has now sent a second tube of blood, and the report that came by phone this morning says "Direct Coombs test: positive".
+
+In Contai, a woman of twenty-four is pregnant for the first time. Her blood group is A negative and her husband's is B positive. On her antenatal card, beside the blood group, somebody has written "ICT negative" and put two lines under it. She has been looking at the word negative since breakfast. She thinks it is bad news.
+
+The teacher wants to know what is positive. The young woman wants to know what is negative.
+
+# Looking for something stuck to the cells
+
+Antibodies are proteins that the body makes to hold on to germs. Sometimes they hold on to red blood cells. Think of walking through a field and coming out with chorkanta, the little grass seeds, all over your clothes. A few seeds are hard to see from a distance. The antibodies on a red cell cannot be seen at all, even with a microscope.
+
+So the laboratory washes the red cells and adds a liquid that grips the antibodies. If there are antibodies on the cells, the liquid ties one cell to the next and they gather in clumps. Clumps mean a positive test. If the cells stay apart, the test is negative.
+
+The test is named after Coombs, the scientist who described it in 1945.
+
+[figure: coombs-clump]
+
+# Direct and indirect
+
+The two tests share a method and answer different questions.
+
+- The direct Coombs test (DCT, or DAT on some reports) starts with your red cells. It asks whether antibodies are already stuck to them.
+- The indirect Coombs test (ICT, or IAT) starts with the clear part of your blood. It asks whether loose antibodies are floating there that could stick to somebody else's red cells, for example those in a bag of donated blood, or a baby's.
+
+A doctor asks for the direct test when red cells seem to be breaking down too early, when someone falls ill after a transfusion, or when a newborn is jaundiced. The indirect test is part of the checks before a transfusion, and in pregnancy it is done to look for antibodies that could reach the baby.
+
+# When the direct test is positive
+
+A positive direct test with anaemia and jaundice usually means that the body's own defences are breaking down its red cells. Doctors call this autoimmune haemolytic anaemia. It can come on over a few days or creep up over weeks. Sometimes an infection, another illness or a medicine has set it off, so take the names of everything you have taken in the last months, and do not stop a prescribed medicine until the doctor has seen the list.
+
+The blood count and a few other tests show how fast the cells are being lost. The laboratory may also report which kind of antibody it is, warm or cold, because the treatment is different. Many people with the warm kind are given steroid medicine first. Some need a transfusion in an emergency, when the anaemia is severe. A transfusion does not treat the cause, which still has to be treated. The blood bank may take longer to find suitable blood, so tell them about every earlier transfusion and pregnancy, including any that were lost.
+
+This anaemia can become dangerous quickly. If the eyes are yellow or the count is low, and the direct test is positive, see a doctor the same day, even without the signs in the hospital list below. Do not wait at home on a special diet for the yellow to go.
+
+# When the test and the person do not match
+
+The test can be positive in someone whose red cells are not being harmed. At a blood centre in Lucknow, 16 out of about one and a half lakh healthy donors had a positive direct test. It can also be positive after a recent transfusion.
+
+And it can be negative in someone who does have the illness. That happens in roughly 5 to 10 of every 100 people with autoimmune haemolytic anaemia. If your count is falling and the doctor still suspects it, a more sensitive test may be needed at a larger laboratory.
+
+This is why nobody should be treated from this one line alone, and nobody with yellow eyes and a falling count should be sent home because the line says negative.
+
+# ICT negative on an antenatal card
+
+A mother whose blood group is D negative, the "negative" in A negative or O negative, may carry a baby who is D positive. If she has met D positive blood, in an earlier pregnancy or a transfusion, she may have made antibodies against it, and these can harm the red cells of a D positive baby.
+
+ICT negative means that no such antibodies were found in her blood. That is what everyone hopes to see. It also means that the anti-D injection, which helps stop her from making them, can still do its work. The doctor decides when it is given, and may repeat the ICT later in the pregnancy.
+
+If the ICT is positive, the laboratory finds out which antibody it is, and a specialist team watches the baby more closely. "Blood problems in the baby before birth" explains what they can do.
+
+[figure: coombs-ask]
+
+# How the stories go on
+
+The teacher's doctor rings her before she can ring the doctor. That afternoon she is in a hospital in Berhampore, and the hematologist shows her the count, which has fallen again, and the Coombs report beside it. Her liver was never the trouble. She is given steroid medicine and is watched with a blood test every day until the count stops falling. It takes many weeks before she can climb to the second floor without a rest. She has been told that it can come back, and which signs to look for.
+
+In Contai the health worker reads the card and laughs, kindly. "This is the good answer," she says. The young woman gets the dates for her next blood test and for the anti-D injection written on the same card, and her husband takes a photo of it in case the card gets lost.
+
+# Go to a hospital now if
+
+Go at once, and do not drive yourself, if someone with yellow eyes, a falling blood count or a positive direct Coombs test has:
+
+- dark, red or cola-coloured urine, or very little urine
+- breathlessness, chest pain, a racing heartbeat, or fainting
+- very pale skin and extreme tiredness
+- a high fever, confusion or fits
+- bleeding for no reason
+
+During a blood transfusion or in the days after it, go at once, or call the nurse if you are still in the ward, for fever, shivering, back or chest pain, breathlessness, a rash, swelling of the mouth or throat, dark urine or very little urine, or yellow eyes.
+
+For a baby: jaundice in the first day of life, or jaundice with a baby who is very sleepy or hard to wake, looks pale, is not feeding, is floppy or stiff, is jerking, has a fever or feels cold, has no wet nappies, or is breathing fast or with difficulty.
+
+If you are pregnant: any bleeding from the vagina, a blow to the belly, fluid leaking, or a baby that moves less than usual or that you cannot feel moving. If your blood group is negative, say so as soon as you arrive, because you may need the anti-D injection.
+
+# Take these questions to your doctor
+
+- Was it the direct or the indirect test, and why was it done?
+- Are my red cells breaking down now, and how fast?
+- Could a medicine, an infection or a transfusion explain the result?
+- What kind of antibody is it, and does that change the treatment?
+- I am pregnant and D negative. When is my next antibody test, and when is the anti-D injection?
+
+# Common questions
+
+## Is a positive Coombs test an infection? Can my family catch it?
+
+No. The test looks for antibodies on your own red cells. It does not look for a germ, and the antibodies do not spread to the people you live with. If an infection set it off, ask your doctor about that infection.
+
+## My Coombs test is still positive, but my count is back to usual. Do I need more treatment?
+
+Not always. The test can be positive without red cells being broken down. The doctor looks at the count and at how you are, and decides. Do not stop or restart steroid medicine by yourself.
+
+## I am D positive. Do I need the ICT in pregnancy?
+
+Ask the doctor who sees you in pregnancy. Most of the worry is about D negative mothers, but there are other antibodies too, and someone who has had a transfusion, or whose earlier baby was badly jaundiced, should say so at the first visit.
+
+# Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
+
+- Voulgaridou A, Kalfa TA. Autoimmune hemolytic anemia in the pediatric setting. J Clin Med. 2021;10(2):216. | https://pmc.ncbi.nlm.nih.gov/articles/PMC7828053/
+- Fattizzo B and others. Difficult cases of autoimmune hemolytic anemia: a challenge for the internal medicine specialist. J Clin Med. 2020;9(12):3858. | https://pmc.ncbi.nlm.nih.gov/articles/PMC7760866/
+- Bharti J and others. Prevalence of direct antiglobulin test positive in whole blood donors: study at a tertiary blood center, Northern India. Asian J Transfus Sci. 2024;18(2):237-241. | https://pmc.ncbi.nlm.nih.gov/articles/PMC11734789/
+- National Heart, Lung, and Blood Institute: Hemolytic anemia | https://www.nhlbi.nih.gov/health/anemia/hemolytic-anemia
+- NHS: Haemolytic disease of the fetus and newborn (HDFN) | https://www.nhs.uk/conditions/rhesus-disease/
+- NHS: Newborn jaundice | https://www.nhs.uk/conditions/jaundice-newborn/
