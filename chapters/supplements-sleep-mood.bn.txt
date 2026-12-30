@@ -86,6 +86,8 @@
 
 # তথ্যসূত্র
 
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
+
 - NCCIH, NIH: St. John's wort | https://www.nccih.nih.gov/health/st-johns-wort
 - Clinical Pharmacology and Therapeutics (2004): St John's wort and imatinib | https://pubmed.ncbi.nlm.nih.gov/15470331/
 - NCCIH, NIH: Ginkgo | https://www.nccih.nih.gov/health/ginkgo

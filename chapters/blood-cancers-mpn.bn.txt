@@ -65,7 +65,7 @@
 
 # এগুলো হলে এখনই হাসপাতালে যান
 
-- একটা পায়ে বা হাতে ব্যথা, ফোলা, লাল ভাব বা গরম ভাব
+- এক পায়ে বা এক হাতে ব্যথা, ফোলা, লাল ভাব বা গরম ভাব
 - হঠাৎ হাঁফ ধরা, বুকে ব্যথা, বা কাশির সঙ্গে রক্ত
 - মুখ বেঁকে যাওয়া, হাত বা পা দুর্বল হয়ে যাওয়া, বা কথা জড়িয়ে যাওয়া, যা স্ট্রোক হতে পারে
 - রক্তপাত যা থামছে না
@@ -101,3 +101,4 @@
 - National Cancer Institute: Chronic myeloproliferative neoplasms treatment | https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq
 - National Cancer Institute: Drugs approved for myeloproliferative neoplasms or myelodysplastic syndromes | https://www.cancer.gov/about-cancer/treatment/drugs/myeloproliferative-neoplasms
 - NHS: Complications of a stem cell or bone marrow transplant | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/complications/
+- NHS: DVT (deep vein thrombosis) | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/

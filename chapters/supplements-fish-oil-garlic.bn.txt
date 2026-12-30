@@ -76,6 +76,8 @@
 
 # তথ্যসূত্র
 
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
+
 - NCCIH, NIH: Garlic | https://www.nccih.nih.gov/health/garlic
 - NCCIH, NIH: Flaxseed and flaxseed oil | https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil
 - NCCIH, NIH: Coenzyme Q10 | https://www.nccih.nih.gov/health/coenzyme-q10

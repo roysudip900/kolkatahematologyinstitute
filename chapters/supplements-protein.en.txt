@@ -79,6 +79,8 @@ Tell the doctor that you take it, and let the doctor decide. The result can be r
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - Medicine (2025): whey protein powders tested in India
 - Frontiers in Sports and Active Living (2026): banned substances in supplements
 - JAMA Network Open (2018): unapproved drugs in supplements | https://pmc.ncbi.nlm.nih.gov/articles/PMC6324457/

@@ -96,6 +96,8 @@ Yes. PCR looks inside the gene, so it can find changes far too small to see on a
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - Zitella LJ. Molecular testing in hematologic malignancies. J Adv Pract Oncol. 2022;13(3):324-7. | https://pmc.ncbi.nlm.nih.gov/articles/PMC9126340/
 - Jitani A. The limitless potential of molecular diagnostics in hematology. J Hematol Allied Sci. 2023;3(1):1-2. | https://jhas-bsh.com/the-limitless-potential-of-molecular-diagnostics-in-hematology/
 - National Cancer Institute: Chronic myeloid leukemia treatment (health professional version) | https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq

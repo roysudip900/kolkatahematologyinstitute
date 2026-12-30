@@ -79,6 +79,8 @@
 
 # তথ্যসূত্র
 
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
+
 - Medicine (2025): whey protein powders tested in India
 - Frontiers in Sports and Active Living (2026): banned substances in supplements
 - JAMA Network Open (2018): unapproved drugs in supplements | https://pmc.ncbi.nlm.nih.gov/articles/PMC6324457/

@@ -86,6 +86,8 @@ If you take a blood thinner, have an illness where the body attacks itself, or h
 
 # Sources
 
+Some of the warning signs here come from clinical practice, not from the sources below.
+
 - NCCIH, NIH: St. John's wort | https://www.nccih.nih.gov/health/st-johns-wort
 - Clinical Pharmacology and Therapeutics (2004): St John's wort and imatinib | https://pubmed.ncbi.nlm.nih.gov/15470331/
 - NCCIH, NIH: Ginkgo | https://www.nccih.nih.gov/health/ginkgo
