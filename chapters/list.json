@@ -227,7 +227,9 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EDE7FB\"/><circle cx=\"18\" cy=\"20\" r=\"4\" fill=\"#7A5AD1\"/><circle cx=\"33\" cy=\"17\" r=\"3\" fill=\"#7A5AD1\"/><circle cx=\"30\" cy=\"33\" r=\"4.5\" fill=\"#7A5AD1\"/><circle cx=\"17\" cy=\"35\" r=\"2.5\" fill=\"#7A5AD1\"/>",
   "group": "bleed",
   "related": [
-   "low-platelets-injections"
+   "low-platelets-injections",
+   "liver-blood",
+   "dental-operations"
   ]
  },
  {
@@ -246,7 +248,7 @@
  },
  {
   "id": "low-platelets-itp",
-  "related": ["living-itp", "low-platelets-injections"],
+  "related": ["living-itp", "low-platelets-injections", "steroids"],
   "parent": "low-platelets",
   "bn": "প্লেটলেট কম: আইটিপি, শিশু ও বড়দের",
   "en": "Low platelets: ITP in children and adults",
@@ -276,7 +278,8 @@
    "living-itp",
    "low-platelets-dengue",
    "clots-blood-thinners",
-   "pnh"
+   "pnh",
+   "steroids"
   ],
   "bn": "প্লেটলেট কম থাকলে টিকা আর ইঞ্জেকশন",
   "en": "Low platelets: vaccines and injections",
@@ -356,7 +359,8 @@
    "anaemia-jaundice",
    "blood-transfusion",
    "before-birth",
-   "pnh"
+   "pnh",
+   "anaemia-autoimmune"
   ],
   "bn": "কুম্বস টেস্ট (DCT আর ICT)",
   "en": "The Coombs test (DCT and ICT)",
@@ -392,7 +396,7 @@
  },
  {
   "id": "blood-cancers-leukaemia",
-  "related": ["living-acute-leukaemia"],
+  "related": ["living-acute-leukaemia", "steroids"],
   "parent": "blood-cancers",
   "bn": "রক্তের ক্যান্সার: অ্যাকিউট লিউকেমিয়া",
   "en": "Blood cancers: acute leukaemia",
@@ -480,7 +484,7 @@
  },
  {
   "id": "blood-cancers-cll",
-  "related": ["living-cll"],
+  "related": ["living-cll", "anaemia-autoimmune"],
   "parent": "blood-cancers",
   "bn": "রক্তের ক্যান্সার: সিএলএল",
   "en": "Blood cancers: CLL",
@@ -579,6 +583,18 @@
   "card_bn": "ক্যান্সারের পরে কাউন্ট কম? এটা কি নতুন রক্তের ক্যান্সার?",
   "card_en": "Low counts after cancer? Is it a new blood cancer?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><rect x=\"12\" y=\"15\" width=\"28\" height=\"22\" rx=\"6\" fill=\"#E6F3EE\" stroke=\"#126158\" stroke-width=\"2\"/><circle cx=\"21\" cy=\"26\" r=\"4\" fill=\"#D8323F\"/><circle cx=\"31\" cy=\"26\" r=\"4\" fill=\"#FFF1DC\" stroke=\"#E39A2D\" stroke-width=\"2\"/>"
+ },
+ {
+  "id": "liver-blood",
+  "related": ["spleen", "low-platelets", "pancytopenia", "coagulation-pt-aptt", "dental-operations", "supplements-indian-herbs"],
+  "bn": "লিভারের অসুখ আর রক্তের রিপোর্ট",
+  "en": "Liver disease and your blood counts",
+  "desc_bn": "সিরোসিসে প্লেটলেট কেন কমে, পিলে কেন বড় হয়, রক্তপাত আর জমাট দুটোই কেন হতে পারে, কোন ওষুধে সাবধান, কী খাবেন, আর কখন এখনই হাসপাতাল।",
+  "desc_en": "Why cirrhosis lowers platelets and swells the spleen, why bleeding and clots can both happen, which medicines need care, what to eat, and when to go to hospital.",
+  "card_bn": "প্লেটলেট কম, অথচ ডাক্তার বলছেন লিভার দেখাতে? পিলে বড়, পা ফুলছে?",
+  "card_en": "Low platelets, and the doctor asks about your liver? Large spleen, swollen feet?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FBEFE6\"/><path d=\"M8 28c2-14 20-18 34-12 5 2 3 10-3 14-7 5-14 6-20 11-6 4-12-3-11-13z\" fill=\"#A9553F\"/><path d=\"M17 27c5 3 8-2 13 1M20 34c4-3 7 1 11-3\" fill=\"none\" stroke=\"#FBEFE6\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+  "group": "other"
  },
  {
   "id": "pregnancy-blood",
@@ -834,6 +850,7 @@
  },
  {
   "id": "haemophilia",
+  "related": ["dental-operations"],
   "bn": "হিমোফিলিয়া",
   "en": "Haemophilia",
   "desc_bn": "হিমোফিলিয়া কী, কেন বেশিরভাগ ছেলেদের হয়, জয়েন্টে রক্তক্ষরণ, ফ্যাক্টর আর অন্য চিকিৎসা, স্কুল আর খেলাধুলো, আর কখন সঙ্গে সঙ্গে হাসপাতাল।",
@@ -846,7 +863,8 @@
  {
   "id": "haemophilia-vwd",
   "related": [
-   "heavy-periods"
+   "heavy-periods",
+   "dental-operations"
   ],
   "parent": "haemophilia",
   "bn": "হিমোফিলিয়া: ভন উইলিব্র্যান্ড রোগ",
@@ -886,7 +904,7 @@
  },
  {
   "id": "clots-blood-thinners",
-  "related": ["clots-antiphospholipid", "coagulation-pt-aptt"],
+  "related": ["clots-antiphospholipid", "coagulation-pt-aptt", "dental-operations"],
   "parent": "clots",
   "bn": "রক্ত জমাট বাঁধা: রক্ত পাতলা করার ওষুধ নিয়ে রোজকার জীবন",
   "en": "Blood clots: living with a blood thinner",
@@ -921,7 +939,7 @@
  },
  {
   "id": "pnh",
-  "related": ["anaemia-aplastic", "pancytopenia", "coombs-test", "clots", "immunophenotyping", "clots-blood-thinners", "transplant", "low-platelets-injections"],
+  "related": ["anaemia-aplastic", "pancytopenia", "coombs-test", "clots", "immunophenotyping", "clots-blood-thinners", "transplant", "low-platelets-injections", "steroids"],
   "bn": "পিএনএইচ (PNH)",
   "en": "PNH: red cells break inside the vessels",
   "desc_bn": "সকালে প্রস্রাব কোলার মতো গাঢ়? পিএনএইচ কী, কেন রক্ত জমাট বাঁধে, স্টেরয়েড কেন সবসময় যথেষ্ট নয়, নতুন ওষুধ আর ট্রান্সপ্লান্ট কী পারে, কী পারে না, গর্ভাবস্থা, আর কখন এখনই হাসপাতাল।",
@@ -968,6 +986,7 @@
  },
  {
   "id": "blood-transfusion",
+  "related": ["anaemia-autoimmune"],
   "bn": "রক্ত নেওয়া",
   "en": "Getting a blood transfusion",
   "desc_bn": "রক্ত দেওয়া কী আর কেন লাগে, আগে, মাঝে আর পরে কী হয়, রক্ত কতটা নিরাপদ, পার্শ্বপ্রতিক্রিয়া, আর পরে কোন লক্ষণে হাসপাতালে যাবেন।",
@@ -1003,7 +1022,8 @@
  {
   "id": "coagulation-pt-aptt",
   "related": [
-   "low-platelets"
+   "low-platelets",
+   "liver-blood"
   ],
   "parent": "coagulation",
   "bn": "রক্ত জমাট বাঁধার পরীক্ষা: পিটি, এপিটিটি আর ফাইব্রিনোজেন",
@@ -1130,7 +1150,7 @@
  },
  {
   "id": "pancytopenia",
-  "related": ["anaemia-b12", "anaemia-aplastic", "marrow", "hlh", "pnh"],
+  "related": ["anaemia-b12", "anaemia-aplastic", "marrow", "hlh", "pnh", "liver-blood"],
   "bn": "রক্তের তিন কণিকাই কম (প্যানসাইটোপেনিয়া)",
   "en": "All three counts low (pancytopenia)",
   "desc_bn": "রিপোর্টে হিমোগ্লোবিন, শ্বেতকণিকা, প্লেটলেট তিনটেই কম? কী কী কারণে হয়, কোন পরীক্ষায় ধরা পড়ে, আর কখন সঙ্গে সঙ্গে হাসপাতাল।",
@@ -1142,7 +1162,7 @@
  },
  {
   "id": "hlh",
-  "related": ["pancytopenia", "spleen", "marrow"],
+  "related": ["pancytopenia", "spleen", "marrow", "steroids"],
   "bn": "এইচএলএইচ (HLH)",
   "en": "HLH: when a fever will not settle",
   "desc_bn": "চিকিৎসা চলছে, তবু জ্বর নামছে না, রক্তের কণিকা কমছে? এইচএলএইচ কী, কী থেকে হয়, কোন পরীক্ষা, আর কেন তাড়াতাড়ি চিকিৎসা শুরু হয়।",
@@ -1154,6 +1174,7 @@
  },
  {
   "id": "high-white-cells",
+  "related": ["steroids"],
   "bn": "রিপোর্টে শ্বেত রক্তকণিকা বেশি",
   "en": "High white cell count on a report",
   "desc_bn": "রিপোর্টে WBC বেশি মানেই কি ক্যান্সার? কেন শ্বেতকণিকা বাড়ে, কখন আবার পরীক্ষা লাগে, কখন হেমাটোলজিস্ট দেখাবেন, আর কখন এখনই হাসপাতালে যাবেন।",
@@ -1165,7 +1186,7 @@
  },
  {
   "id": "spleen",
-  "related": ["hlh"],
+  "related": ["hlh", "liver-blood", "anaemia-autoimmune"],
   "bn": "পিলে বড় হওয়া (স্প্লিনোমেগালি)",
   "en": "Enlarged spleen (splenomegaly)",
   "desc_bn": "পিলে কী করে, কেন বড় হয়, লক্ষণ, কীভাবে ধরা পড়ে, চিকিৎসা, কখন বাদ দেওয়া হয়, আর পিলে ছাড়া জীবন।",
@@ -1233,7 +1254,9 @@
   "id": "low-back-pain-treatment",
   "parent": "low-back-pain",
   "related": [
-   "low-back-pain-bones"
+   "low-back-pain-bones",
+   "steroids",
+   "dental-operations"
   ],
   "bn": "কোমরে ব্যথা ও মায়েলোমা: চিকিৎসা কী করতে পারে",
   "en": "Back pain and myeloma: what treatment can do",
@@ -1277,7 +1300,7 @@
  },
  {
   "id": "anaemia-jaundice",
-  "related": ["coombs-test", "g6pd"],
+  "related": ["coombs-test", "g6pd", "anaemia-autoimmune"],
   "parent": "anaemia",
   "bn": "অ্যানিমিয়া: জন্ডিসের সঙ্গে অ্যানিমিয়া",
   "en": "Anaemia: jaundice with anaemia",
@@ -1288,8 +1311,20 @@
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><ellipse cx=\"26\" cy=\"26\" rx=\"15\" ry=\"9\" fill=\"#F3D56B\" stroke=\"#1F3B4D\" stroke-width=\"2\"/><circle cx=\"26\" cy=\"26\" r=\"5\" fill=\"#1F3B4D\"/>"
  },
  {
+  "id": "anaemia-autoimmune",
+  "related": ["coombs-test", "steroids", "anaemia-jaundice", "blood-transfusion", "spleen", "low-platelets-itp", "blood-cancers-cll"],
+  "parent": "anaemia",
+  "bn": "অ্যানিমিয়া: অটোইমিউন হিমোলাইটিক অ্যানিমিয়া",
+  "en": "Anaemia: autoimmune haemolytic anaemia",
+  "desc_bn": "শরীর নিজের লোহিত কণিকা নিজেই ভাঙছে? ওয়ার্ম আর কোল্ড ধরন, কেন হয়, স্টেরয়েড ও অন্য চিকিৎসা, রক্তের ব্যাগ কেন মেলে না, আর কখন এখনই হাসপাতাল।",
+  "desc_en": "When the body breaks its own red cells: the warm and cold kinds, what starts it, steroids and other treatment, why no blood bag matches, and when to go to hospital.",
+  "card_bn": "চোখ হলুদ, হাঁফ ধরছে, ব্লাড ব্যাঙ্কে কোনো ব্যাগ মিলছে না?",
+  "card_en": "Yellow eyes, breathless, and the blood bank says no bag matches?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDECEE\"/><circle cx=\"26\" cy=\"28\" r=\"11\" fill=\"#D8323F\"/><circle cx=\"26\" cy=\"28\" r=\"5\" fill=\"#F08A93\"/><path d=\"M26 16v-4l-4-4M26 12l4-4M37 33l4 2 1 5M41 35l5-1M15 33l-4 2-1 5M11 35l-5-1\" fill=\"none\" stroke=\"#6A4BA3\" stroke-width=\"2.200\" stroke-linecap=\"round\"/>"
+ },
+ {
   "id": "chemotherapy",
-  "related": ["picc-line"],
+  "related": ["picc-line", "dental-operations"],
   "bn": "কেমোথেরাপি",
   "en": "Chemotherapy",
   "desc_bn": "ডাক্তার কেমোর কথা বলেছেন? চুল পড়া, বমি ভাব, জ্বর এলে কী করবেন, বাচ্চা হবে কিনা। কেমোথেরাপি সহজ ভাষায়, লিখেছেন কলকাতার হেমাটোলজিস্ট।",
@@ -1309,6 +1344,30 @@
   "card_bn": "পিক লাইন বা পোর্ট বসাতে বলেছে? ব্যান্ডেজ ভিজে গেছে?",
   "card_en": "Offered a PICC line or a port? The dressing got wet?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M5 32c10-8 19 3 29-3 6-4 9-5 14-4\" fill=\"none\" stroke=\"#F6C9CE\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M18 6c-3 11 0 21 11 24h13\" fill=\"none\" stroke=\"#126158\" stroke-width=\"3.600\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"13\" width=\"13\" height=\"10\" rx=\"2.500\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"1.800\"/><circle cx=\"18\" cy=\"6\" r=\"3\" fill=\"#E39A2D\"/>",
+  "group": "treat"
+ },
+ {
+  "id": "steroids",
+  "related": ["low-platelets-itp", "anaemia-autoimmune", "dental-operations", "low-platelets-injections", "hlh", "high-white-cells"],
+  "bn": "রক্তের অসুখে স্টেরয়েড",
+  "en": "Steroids for blood diseases",
+  "desc_bn": "রক্তের অসুখে স্টেরয়েড কেন দেয়, মুখ ফোলা, সুগার আর ঘুমের সমস্যা, হঠাৎ বন্ধ করলে বিপদ কেন, জ্বর বা বমি হলে কী করবেন, আর কখন এখনই হাসপাতাল।",
+  "desc_en": "Why steroids are given in blood diseases, the round face, sugar and sleep, why stopping suddenly is dangerous, what to do in a fever or vomiting, and when to go to hospital.",
+  "card_bn": "স্টেরয়েড খেয়ে মুখ ফুলে গেছে? ভালো আছেন বলে ছেড়ে দেবেন ভাবছেন?",
+  "card_en": "Face gone round on steroids? Feeling better and thinking of stopping?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M10 17h9v7h9v7h9v7h6\" fill=\"none\" stroke=\"#126158\" stroke-width=\"3.200\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"35\" cy=\"17\" r=\"7\" fill=\"#FFFFFF\" stroke=\"#E39A2D\" stroke-width=\"2.600\"/><path d=\"M30 17h10\" stroke=\"#E39A2D\" stroke-width=\"2.200\"/>",
+  "group": "treat"
+ },
+ {
+  "id": "dental-operations",
+  "related": ["low-platelets", "haemophilia", "haemophilia-vwd", "clots-blood-thinners", "chemotherapy", "steroids", "low-back-pain-treatment", "spleen"],
+  "bn": "রক্তের অসুখে দাঁত তোলা আর অপারেশন",
+  "en": "Dental work and operations with a blood disease",
+  "desc_bn": "প্লেটলেট কম, হিমোফিলিয়া, রক্ত পাতলা করার ওষুধ বা সামনে কেমো? দাঁত তোলা বা অপারেশনের আগে কাকে কী বলবেন, পরে কী করবেন, আর কখন এখনই হাসপাতাল।",
+  "desc_en": "Low platelets, haemophilia, a blood thinner or chemotherapy ahead? What to say before a tooth is taken out or an operation, what to do after, and when to go to hospital.",
+  "card_bn": "দাঁত তুলতে হবে, অথচ রক্তের অসুখ? অপারেশনের আগে বলবেন কি না ভাবছেন?",
+  "card_en": "A tooth has to come out and you have a blood disease? Wondering whether to tell the surgeon?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M14 20c0-8 6-10 12-7 6-3 12-1 12 7 0 6-2 8-3 13l-2 9c-1 4-4 4-5 0l-1-7c0-2-2-2-2 0l-1 7c-1 4-4 4-5 0l-2-9c-1-5-3-7-3-13z\" fill=\"#FFFFFF\" stroke=\"#126158\" stroke-width=\"2.400\" stroke-linejoin=\"round\"/>",
   "group": "treat"
  },
  {
