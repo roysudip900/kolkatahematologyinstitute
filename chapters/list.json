@@ -105,7 +105,7 @@
  },
  {
   "id": "anaemia-aplastic",
-  "related": ["pancytopenia"],
+  "related": ["pancytopenia", "pnh"],
   "parent": "anaemia",
   "bn": "অ্যানিমিয়া: অ্যাপ্লাস্টিক অ্যানিমিয়া",
   "en": "Anaemia: aplastic anaemia",
@@ -872,7 +872,7 @@
  },
  {
   "id": "cancer-thrombosis",
-  "related": ["cancer-blood-clots", "clots", "clots-blood-thinners"],
+  "related": ["cancer-blood-clots", "clots", "clots-blood-thinners", "picc-line"],
   "bn": "ক্যান্সারে রক্ত জমাট বাঁধা (থ্রম্বোসিস)",
   "en": "Thrombosis in cancer: blood clots",
   "desc_bn": "ক্যান্সারে শিরায় রক্ত জমাট বাঁধে কেন, স্ক্যানে হঠাৎ ধরা পড়লে, পিক লাইনের হাত ফুললে, ট্যাবলেট না ইনজেকশন, আর ওষুধ কতদিন চলে।",
@@ -891,6 +891,30 @@
   "card_bn": "বাচ্চার হাত-পা ফুলে ব্যথা? বারবার হাড়ে ব্যথা? পরিবারে কেউ বাহক?",
   "card_en": "A child with swollen, painful hands and feet? Repeated bone pain? A carrier in the family?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E3EEF9\"/><ellipse cx=\"18\" cy=\"20\" rx=\"7\" ry=\"6\" fill=\"#D7263D\" opacity=\".85\"/><path d=\"M20 36C25 26 37 26 42 36C37 31 25 31 20 36z\" fill=\"#8b1e2d\"/>",
+  "group": "red"
+ },
+ {
+  "id": "pnh",
+  "related": ["anaemia-aplastic", "clots", "immunophenotyping"],
+  "bn": "পিএনএইচ (PNH)",
+  "en": "PNH: red cells break inside the vessels",
+  "desc_bn": "সকালে প্রস্রাব কোলার মতো গাঢ়? পিএনএইচ কী, কেন রক্ত জমাট বাঁধে, কোন পরীক্ষায় ধরা পড়ে, চিকিৎসা, গর্ভাবস্থা, আর কখন এখনই হাসপাতাল।",
+  "desc_en": "Cola-coloured urine in the morning? What PNH is, why it causes blood clots, the flow cytometry test, treatment, pregnancy, and when to go to hospital.",
+  "card_bn": "সকালে প্রস্রাব গাঢ়? রিপোর্টে \"PNH clone\" লেখা?",
+  "card_en": "Dark urine in the morning? A report that says \"PNH clone\"?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FDEDEE\"/><circle cx=\"21\" cy=\"28\" r=\"11\" fill=\"#D7263D\"/><circle cx=\"21\" cy=\"28\" r=\"4.800\" fill=\"#F08A93\"/><path d=\"M33 13c4 2 7 2 9 1 0 9-2 14-9 18-7-4-9-9-9-18 2 1 5 1 9-1z\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><path d=\"M29 18l8 9M37 18l-8 9\" stroke=\"#D7263D\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>",
+  "group": "red"
+ },
+ {
+  "id": "g6pd",
+  "related": ["anaemia-jaundice", "supplements-multivitamins", "genetic-counselling"],
+  "bn": "জি৬পিডি কম (G6PD deficiency)",
+  "en": "G6PD deficiency",
+  "desc_bn": "বাচ্চার রিপোর্টে জি৬পিডি কম? কোন ওষুধ আগে ডাক্তারকে দেখাবেন, বাকলা, ন্যাপথলিন, নবজাতকের জন্ডিস, ছেলে আর মেয়ের বেলায় তফাত।",
+  "desc_en": "G6PD low on a newborn or adult report? Which medicines to show the doctor first, fava beans, mothballs, newborn jaundice, and boys, girls and family.",
+  "card_bn": "বাচ্চার রিপোর্টে জি৬পিডি কম? ওষুধ খেয়ে প্রস্রাব গাঢ় হয়েছে?",
+  "card_en": "G6PD low on your baby's report? Dark urine after a medicine?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#FFF1DC\"/><circle cx=\"19\" cy=\"22\" r=\"10\" fill=\"#D7263D\"/><circle cx=\"19\" cy=\"22\" r=\"4.400\" fill=\"#F08A93\"/><path d=\"M29 41a10 10 0 0 1 3-13l3 5 5-3a10 10 0 0 1-5 14z\" fill=\"#D7263D\"/><path d=\"M37 8l-7 11h6l-3 9 10-13h-6z\" fill=\"#E39A2D\" stroke=\"#B4692F\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/>",
   "group": "red"
  },
  {
@@ -1080,7 +1104,7 @@
  },
  {
   "id": "pancytopenia",
-  "related": ["anaemia-b12", "anaemia-aplastic", "marrow"],
+  "related": ["anaemia-b12", "anaemia-aplastic", "marrow", "hlh"],
   "bn": "রক্তের তিন কণিকাই কম (প্যানসাইটোপেনিয়া)",
   "en": "All three counts low (pancytopenia)",
   "desc_bn": "রিপোর্টে হিমোগ্লোবিন, শ্বেতকণিকা, প্লেটলেট তিনটেই কম? কী কী কারণে হয়, কোন পরীক্ষায় ধরা পড়ে, আর কখন সঙ্গে সঙ্গে হাসপাতাল।",
@@ -1088,6 +1112,18 @@
   "card_bn": "রিপোর্টে তিনটেই কম? এর মানে কী, ভাবছেন?",
   "card_en": "Three L's on one report? Wondering what it means?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E3EEF9\"/><circle cx=\"15\" cy=\"20\" r=\"6\" fill=\"#D8323F\"/><circle cx=\"15\" cy=\"20\" r=\"2.6\" fill=\"#F08A93\"/><circle cx=\"27\" cy=\"20\" r=\"5.500\" fill=\"#FFFFFF\" stroke=\"#2D6E8E\" stroke-width=\"2\"/><circle cx=\"27\" cy=\"20\" r=\"2\" fill=\"#2D6E8E\"/><ellipse cx=\"38\" cy=\"20\" rx=\"4.500\" ry=\"3.200\" fill=\"#7A5AD1\"/><path d=\"M15 30v9M11.500 35.500l3.500 3.500 3.500-3.500M27 30v9M23.500 35.500l3.500 3.500 3.500-3.500M38 30v9M34.500 35.500l3.500 3.500 3.500-3.500\" fill=\"none\" stroke=\"#0B3F3D\" stroke-width=\"2.200\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "group": "white"
+ },
+ {
+  "id": "hlh",
+  "related": ["pancytopenia", "spleen", "marrow"],
+  "bn": "এইচএলএইচ (HLH): জ্বর নামছে না, কণিকা কমছে",
+  "en": "HLH: when a fever will not settle",
+  "desc_bn": "চিকিৎসা চলছে, তবু জ্বর নামছে না, রক্তের কণিকা কমছে? এইচএলএইচ কী, কী থেকে হয়, কোন পরীক্ষা, আর কেন তাড়াতাড়ি চিকিৎসা শুরু হয়।",
+  "desc_en": "A fever that stays on treatment while blood counts fall? What HLH is, what sets it off, the tests, and why treatment starts quickly.",
+  "card_bn": "জ্বর নামছে না, কণিকা কমছে, ফেরিটিন খুব বেশি?",
+  "card_en": "A fever that stays, counts that fall, a very high ferritin?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#ECE6FA\"/><path d=\"M24 11c10-2 16 5 15 14 2 9-5 16-14 15-10 2-16-6-15-14-1-9 5-15 14-15z\" fill=\"#CFC2F0\" stroke=\"#7B62C4\" stroke-width=\"2.2\"/><circle cx=\"20\" cy=\"22\" r=\"5.500\" fill=\"#7B62C4\"/><circle cx=\"29\" cy=\"30\" r=\"6.500\" fill=\"#D7263D\"/><circle cx=\"29\" cy=\"30\" r=\"2.900\" fill=\"#F08A93\"/>",
   "group": "white"
  },
  {
@@ -1103,6 +1139,7 @@
  },
  {
   "id": "spleen",
+  "related": ["hlh"],
   "bn": "পিলে বড় হওয়া (স্প্লিনোমেগালি)",
   "en": "Enlarged spleen (splenomegaly)",
   "desc_bn": "পিলে কী করে, কেন বড় হয়, লক্ষণ, কীভাবে ধরা পড়ে, চিকিৎসা, কখন বাদ দেওয়া হয়, আর পিলে ছাড়া জীবন।",
@@ -1214,7 +1251,7 @@
  },
  {
   "id": "anaemia-jaundice",
-  "related": ["coombs-test"],
+  "related": ["coombs-test", "g6pd"],
   "parent": "anaemia",
   "bn": "অ্যানিমিয়া: জন্ডিসের সঙ্গে অ্যানিমিয়া",
   "en": "Anaemia: jaundice with anaemia",
@@ -1226,6 +1263,7 @@
  },
  {
   "id": "chemotherapy",
+  "related": ["picc-line"],
   "bn": "কেমোথেরাপি",
   "en": "Chemotherapy",
   "desc_bn": "ডাক্তার কেমোর কথা বলেছেন? চুল পড়া, বমি ভাব, জ্বর এলে কী করবেন, বাচ্চা হবে কিনা। কেমোথেরাপি সহজ ভাষায়, লিখেছেন কলকাতার হেমাটোলজিস্ট।",
@@ -1233,6 +1271,18 @@
   "card_bn": "ডাক্তার কেমোর কথা বলেছেন? চুল পড়বে কিনা ভাবছেন? কবিরাজি আগে করবেন কিনা?",
   "card_en": "Told you need chemo? Wondering about hair loss? Thinking of trying kabiraji first?",
   "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#EFE9FC\"/><rect x=\"18\" y=\"9\" width=\"16\" height=\"22\" rx=\"5\" fill=\"#FFFFFF\" stroke=\"#8D74D8\" stroke-width=\"2\"/><rect x=\"18\" y=\"19\" width=\"16\" height=\"12\" rx=\"4\" fill=\"#8D74D8\"/><rect x=\"23\" y=\"32\" width=\"6\" height=\"7\" rx=\"2\" fill=\"#C9B6F2\"/><path d=\"M26 39v5\" stroke=\"#8D74D8\" stroke-width=\"2\"/>",
+  "group": "treat"
+ },
+ {
+  "id": "picc-line",
+  "related": ["chemotherapy", "cancer-thrombosis", "low-white-cells"],
+  "bn": "পিক লাইন আর কেমো পোর্ট",
+  "en": "PICC line and chemo port",
+  "desc_bn": "কেমোর জন্য পিক লাইন বা পোর্ট বসাতে বলেছে? কীভাবে বসে, কোনটা কার জন্য, চান করবেন কীভাবে, আর জ্বর বা হাত ফুললে কী করবেন।",
+  "desc_en": "Offered a PICC line or a port for chemotherapy? How they go in, which one suits whom, how to bathe, and what to do for a fever or a swollen arm.",
+  "card_bn": "পিক লাইন বা পোর্ট বসাতে বলেছে? ব্যান্ডেজ ভিজে গেছে?",
+  "card_en": "Offered a PICC line or a port? The dressing got wet?",
+  "art": "<circle cx=\"26\" cy=\"26\" r=\"26\" fill=\"#E6F3EE\"/><path d=\"M5 32c10-8 19 3 29-3 6-4 9-5 14-4\" fill=\"none\" stroke=\"#F6C9CE\" stroke-width=\"13\" stroke-linecap=\"round\"/><path d=\"M18 6c-3 11 0 21 11 24h13\" fill=\"none\" stroke=\"#126158\" stroke-width=\"3.600\" stroke-linecap=\"round\"/><rect x=\"12\" y=\"13\" width=\"13\" height=\"10\" rx=\"2.500\" fill=\"#fff\" stroke=\"#126158\" stroke-width=\"1.800\"/><circle cx=\"18\" cy=\"6\" r=\"3\" fill=\"#E39A2D\"/>",
   "group": "treat"
  },
  {
@@ -1301,7 +1351,8 @@
   "related": [
    "immunohistochemistry",
    "blood-cancers",
-   "marrow"
+   "marrow",
+   "pnh"
   ],
   "bn": "ইমিউনোফেনোটাইপিং (ফ্লো সাইটোমেট্রি)",
   "en": "Immunophenotyping (flow cytometry)",
@@ -1388,7 +1439,8 @@
   "related": [
    "anaemia",
    "low-white-cells",
-   "blood-cancers-mds"
+   "blood-cancers-mds",
+   "g6pd"
   ],
   "bn": "মাল্টিভিটামিন, জিঙ্ক আর ভিটামিন সি",
   "en": "Zinc, vitamin C and multivitamins",
