@@ -497,6 +497,77 @@ const FIG = {
     };
   },
   // Thrombosis in cancer: a clot around a PICC line, and the line staying while the medicine helps stop it growing.
+  'picc-way'(l) {
+    const t = l === 'bn'
+      ? { a: 'পিক লাইন', b: 'পোর্ট', x: ['কনুইয়ের ওপরে ঢোকে,', 'মাথাটা বাইরে থাকে'], y: ['চামড়ার নিচে চাকতি,', 'বাইরে কিছু থাকে না'],
+          cap: 'দুটো নলই শেষ হয় হার্টের কাছের বড় শিরায়। ওখানে রক্ত জোরে বয়, তাই ওষুধ চট করে মিশে যায়।' }
+      : { a: 'PICC line', b: 'Port', x: ['Goes in at the upper arm,', 'one end stays outside'], y: ['A disc under the skin,', 'nothing stays outside'],
+          cap: 'Both tubes end in the large vein near the heart. Blood flows fast there, so the medicine is quickly diluted.' };
+    const body1 = (dx, title, two, way, extra) => `<g transform="translate(${dx},0)"><rect x="4" y="6" width="168" height="222" rx="16" fill="#fff" stroke="${C.mintLine}" stroke-width="1.5"/>` +
+      T(88, 30, title, { size: 15, w: 700, fill: C.teal2 }) +
+      `<circle cx="88" cy="58" r="17" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="1.5"/><path d="M76 74h24v10c14 3 34 5 42 18l16 62h-22l-10-34v48H50v-48l-10 34H18l16-62c8-13 28-15 42-18z" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="1.5" stroke-linejoin="round"/>` +
+      `<path d="M28 156C36 122 46 98 66 97c14 0 26 2 26 14v14" fill="none" stroke="${C.vessel}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>` +
+      `<path d="M92 124c7-9 22-5 20 8-1 10-12 16-20 22-8-6-19-12-20-22-2-13 13-17 20-8z" fill="${C.red}"/>` +
+      `<path d="${way}" fill="none" stroke="${C.teal2}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="piccw-f" d="${way}" fill="none" stroke="${C.mint}" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="3 11"/>` + extra +
+      T(88, 200, two[0], { size: 12.5 }) + T(88, 217, two[1], { size: 12.5 }) + '</g>';
+    const out = `<rect x="23" y="128" width="22" height="16" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="1.8" opacity=".9" transform="rotate(18 34 136)"/><path d="M33 137C26 142 16 142 14 152" fill="none" stroke="${C.teal2}" stroke-width="4" stroke-linecap="round"/><circle cx="14" cy="156" r="4" fill="${C.amber}"/>`;
+    const disc = `<circle cx="58" cy="110" r="9.500" fill="${C.mint}" stroke="${C.teal2}" stroke-width="3"/><circle class="piccw-d" cx="58" cy="110" r="4" fill="${C.teal2}"/>`;
+    return { cap: t.cap, svg: svg('piccw', 360, 234, t.cap,
+      '.piccw-f{animation:piccwf 1.6s linear infinite}@keyframes piccwf{to{stroke-dashoffset:-28}}.piccw-d{animation:piccwd 2.4s ease-in-out infinite}@keyframes piccwd{50%{opacity:.35}}',
+      body1(2, t.a, t.x, 'M33 137C40 112 50 98 66 97C80 97 92 99 92 111V119', out) + body1(182, t.b, t.y, 'M58 110C60 100 64 97 70 97C82 97 92 99 92 111V119', disc)) };
+  },
+  'g6pd-shield'(l) {
+    const t = l === 'bn'
+      ? { s: ['সাধারণ দিন', 'ধাক্কা', 'কণিকা ভাঙে'], a: ['এনজাইম কম,', 'তবু কাজ', 'চলে'], b: ['সংক্রমণ,', 'কিছু ওষুধ, বাকলা,', 'ন্যাপথলিন'], c: ['প্রস্রাব গাঢ়,', 'চোখ হলুদ', ''],
+          cap: 'বেশিরভাগ দিন কিছুই হয় না। কিছু একটা ধাক্কা দিলে অনেক লোহিত কণিকা একসঙ্গে ভেঙে যায়। তখন এখনই হাসপাতাল।' }
+      : { s: ['Ordinary day', 'The trigger', 'Cells break'], a: ['Little enzyme,', 'but the cells', 'still work'], b: ['Infection, some', 'medicines, fava', 'beans, mothballs'], c: ['Dark urine,', 'yellow eyes', ''],
+          cap: 'Most days nothing happens. When something puts strain on them, many red cells break at once. That needs a hospital now.' };
+    const bit = (x, y, a) => `<path transform="translate(${x},${y}) rotate(${a})" d="M-9 5A10 10 0 0 1 6-7L1-1z" fill="${C.red}"/>`;
+    let body = '';
+    [t.s, t.s, t.s].forEach((_, i) => { body += `<rect x="${4 + i * 119}" y="6" width="114" height="194" rx="14" fill="#fff" stroke="${C.mintLine}" stroke-width="1.5"/><rect class="g6s-${i}" x="${4 + i * 119}" y="6" width="114" height="194" rx="14" fill="${[C.mint, C.amberBg, C.roseBg][i]}" stroke="${[C.teal2, C.amber, C.red][i]}" stroke-width="2"/>` +
+      T(61 + i * 119, 30, t.s[i], { size: 13.5, w: 700, fill: [C.teal2, '#8A5A12', C.red][i] }) + [t.a, t.b, t.c][i].map((s, k) => (s ? T(61 + i * 119, 154 + k * 17, s, { size: 12.5 }) : '')).join(''); });
+    [[40, 66], [80, 62], [60, 92], [36, 116], [86, 112]].forEach(([x, y]) => { body += `<g transform="translate(${x},${y})">${cell(12, true)}</g>`; });
+    body += `<g transform="translate(180,86)"><g class="g6s-z"><path d="M6-38L-18 8H0l-6 32L22-10H4z" fill="${C.amber}" stroke="#B4692F" stroke-width="2" stroke-linejoin="round"/></g></g>`;
+    body += [[272, 62, 0], [300, 58, 120], [328, 66, 210], [276, 90, 60], [306, 88, 300], [334, 96, 20]].map((x) => bit(...x)).join('') +
+      `<path d="M284 106h34l-4 26a5 5 0 0 1-5 4h-16a5 5 0 0 1-5-4z" fill="#fff" stroke="${C.muted}" stroke-width="1.8"/><path d="M286 116h30l-3 16a4 4 0 0 1-4 3h-16a4 4 0 0 1-4-3z" fill="#7A3B1D"/>`;
+    return { cap: t.cap, svg: svg('g6s', 360, 206, t.cap,
+      '.g6s-0{animation:g6sa 9s infinite}.g6s-1{animation:g6sb 9s infinite}.g6s-2{animation:g6sc 9s infinite}@keyframes g6sa{0%,28%{opacity:1}36%,94%{opacity:0}100%{opacity:1}}@keyframes g6sb{0%,30%{opacity:0}38%,60%{opacity:1}68%,100%{opacity:0}}@keyframes g6sc{0%,62%{opacity:0}70%,92%{opacity:1}100%{opacity:0}}.g6s-z{animation:g6sz 1.5s ease-in-out infinite}@keyframes g6sz{50%{transform:scale(1.12)}}',
+      body) };
+  },
+  'pnh-shield'(l) {
+    const t = l === 'bn'
+      ? { a: 'সুস্থ লোহিত কণিকা', b: 'পিএনএইচ কণিকা', x: 'ঢাল আছে, আক্রমণ আটকায়', y: 'ঢাল নেই, কণিকা ভাঙে', k: 'কমপ্লিমেন্ট',
+          cap: 'কমপ্লিমেন্ট জীবাণু মারার প্রোটিন। সুস্থ কণিকার ঢাল তাকে ঠেকায়। পিএনএইচ-এ ঢালটা থাকে না, তাই রক্তনালির ভেতরেই কণিকা ভেঙে যায়।' }
+      : { a: 'A healthy red cell', b: 'A PNH red cell', x: 'The shield holds', y: 'No shield, the cell breaks', k: 'complement',
+          cap: 'Complement is a set of proteins that kills germs. A shield protects healthy red cells from it. In PNH the shield is missing, so red cells break inside the blood vessels.' };
+    const dart = (cls, from) => [0, 72, 144, 216, 288].map((a, i) => `<g transform="rotate(${a})"><path class="pnhs-${cls}" style="animation-delay:-${i * 0.5}s" d="M0-${from}l-5-10h10z" fill="${C.amber}" stroke="#B4692F" stroke-width="1.2" stroke-linejoin="round"/></g>`).join('');
+    const pane = (x, h, f, col, bg) => `<rect x="${x}" y="6" width="174" height="184" rx="16" fill="${bg}" stroke="${col}" stroke-width="1.5"/>` + T(x + 87, 30, h, { size: 14, w: 700, fill: col }) + T(x + 87, 178, f, { size: 12.5, w: 600 });
+    const frag = [[-14, -10, 0], [14, -12, 110], [18, 12, 200], [-10, 16, 300], [2, 2, 50]].map(([x, y, a]) => `<path transform="translate(${x},${y}) rotate(${a})" d="M-10 6A12 12 0 0 1 8-8L1-1z" fill="${C.red}"/>`).join('');
+    return { cap: t.cap, svg: svg('pnhs', 360, 218, t.cap,
+      '.pnhs-a{animation:pnhsa 2.500s ease-in-out infinite}@keyframes pnhsa{0%,100%{transform:translateY(-16px)}50%{transform:translateY(0)}}.pnhs-b{animation:pnhsb 5s ease-in infinite}@keyframes pnhsb{0%{transform:translateY(-16px);opacity:1}45%,100%{transform:translateY(20px);opacity:0}}.pnhs-c{animation:pnhsc 5s infinite}@keyframes pnhsc{0%,42%{opacity:1}52%,94%{opacity:0}100%{opacity:1}}.pnhs-d{animation:pnhsd 5s infinite}@keyframes pnhsd{0%,42%{opacity:0;transform:scale(.7)}54%,92%{opacity:1;transform:scale(1.15)}100%{opacity:0}}',
+      pane(3, t.a, t.x, C.teal2, C.mint) + pane(183, t.b, t.y, C.red, C.roseBg) +
+      `<g transform="translate(90,102)">${cell(24, false)}<circle r="32" fill="none" stroke="${C.teal2}" stroke-width="4.500"/>${dart('a', 37)}</g>` +
+      `<g transform="translate(270,102)"><g class="pnhs-c">${cell(24, false)}</g><g class="pnhs-d">${frag}</g>${dart('b', 37)}</g>` +
+      `<path d="M120 200l-5-10h10z" transform="translate(${l === 'bn' ? 10 : 6},10)" fill="${C.amber}" stroke="#B4692F" stroke-width="1.2"/>` + T(l === 'bn' ? 142 : 138, 210, t.k, { a: 'start', size: 13, w: 600, fill: '#8A5A12' })) };
+  },
+  'hlh-switch'(l) {
+    const t = l === 'bn'
+      ? { a: 'সাধারণ সংক্রমণে', b: 'এইচএলএইচ-এ', x: ['জীবাণু শেষ,', 'সুইচ বন্ধ'], y: ['সুইচ বন্ধ হয় না,', 'রক্তকণিকাও গিলে ফেলে'], on: 'চালু', off: 'বন্ধ',
+          cap: 'সাধারণত জীবাণু মরে গেলে প্রতিরোধ কোষ থেমে যায়। এইচএলএইচ-এ থামে না, নিজের রক্তকণিকাও গিলে ফেলে। চিকিৎসার কাজ সুইচটা বন্ধ করা।' }
+      : { a: 'An ordinary infection', b: 'In HLH', x: ['The germs are gone,', 'the switch goes off'], y: ['The switch stays on,', 'blood cells are swallowed'], on: 'on', off: 'off',
+          cap: 'Defence cells usually stop once the germs are dead. In HLH they do not stop, and they swallow healthy blood cells too. Treatment works to switch them off.' };
+    const def = (x, y, r, cls = '') => `<g transform="translate(${x},${y})"><g${cls ? ` class="${cls}"` : ''}><path d="${[[0, -1], [0.8, -1.15, 1.2, -0.4, 1, 0], [1.2, 0.8, 0.5, 1.1, 0, 1], [-0.8, 1.15, -1.2, 0.5, -1, 0], [-1.15, -0.7, -0.5, -1.1, 0, -1]].map((q, i) => (i ? 'C' : 'M') + q.map((v) => (v * r).toFixed(1)).join(' ')).join('')}z" fill="#CFC2F0" stroke="#7B62C4" stroke-width="2"/><ellipse cx="-${r * 0.2}" cy="-${r * 0.1}" rx="${r * 0.42}" ry="${r * 0.36}" fill="#7B62C4"/></g></g>`;
+    const germ = (x, y) => `<g transform="translate(${x},${y})"><circle r="6" fill="${C.lung}" stroke="${C.teal2}" stroke-width="1.6"/><path d="M0-6v-4M0 6v4M-6 0h-4M6 0h4" stroke="${C.teal2}" stroke-width="1.600" stroke-linecap="round"/></g>`;
+    const sw = (x, y, red) => `<g transform="translate(${x},${y})"><rect x="-26" y="-13" width="52" height="26" rx="13" fill="${red ? C.red : C.mint}" stroke="${red ? C.red : C.teal2}" stroke-width="2"/>` +
+      (red ? `<circle class="hlhs-p" cx="13" cy="0" r="9.500" fill="#fff"/>` : `<rect class="hlhs-r" x="-26" y="-13" width="52" height="26" rx="13" fill="${C.amber}"/><circle class="hlhs-k" cx="-13" cy="0" r="9.500" fill="#fff" stroke="${C.teal2}" stroke-width="1.5"/>`) + '</g>';
+    const pane = (x, h, f, col) => `<rect x="${x}" y="6" width="174" height="218" rx="16" fill="#fff" stroke="${col}" stroke-width="1.5"/>` + T(x + 87, 30, h, { size: 14, w: 700, fill: col }) + T(x + 87, 196, f[0], { size: 12.5 }) + T(x + 87, 212, f[1], { size: 12.5 });
+    return { cap: t.cap, svg: svg('hlhs', 360, 230, t.cap,
+      '.hlhs-g{animation:hlhsg 8s infinite}@keyframes hlhsg{0%,30%{opacity:1}48%,94%{opacity:0}100%{opacity:1}}.hlhs-k{animation:hlhsk 8s infinite}@keyframes hlhsk{0%,50%{transform:translateX(26px)}58%,96%{transform:translateX(0)}100%{transform:translateX(26px)}}.hlhs-r{animation:hlhsr 8s infinite}@keyframes hlhsr{0%,50%{opacity:1}58%,96%{opacity:0}100%{opacity:1}}.hlhs-p{animation:hlhsp 1s ease-in-out infinite}@keyframes hlhsp{50%{opacity:.55}}.hlhs-w{animation:hlhsw 1.3s ease-in-out infinite}@keyframes hlhsw{50%{transform:scale(1.13)}}.hlhs-e{animation:hlhse 4s ease-in infinite}@keyframes hlhse{0%,15%{transform:translate(0,0);opacity:1}70%,85%{transform:translate(var(--x),var(--y)) scale(.45);opacity:.9}100%{transform:translate(var(--x),var(--y)) scale(.3);opacity:0}}',
+      pane(3, t.a, t.x, C.teal2) + pane(183, t.b, t.y, C.red) + sw(90, 54, false) + sw(270, 54, true) +
+      def(70, 122, 23) + def(122, 140, 17) + `<g class="hlhs-g">${germ(98, 98)}${germ(40, 154)}${germ(98, 168)}${germ(140, 104)}</g>` +
+      def(222, 112, 23, 'hlhs-w') + def(286, 104, 21, 'hlhs-w') + def(254, 152, 23, 'hlhs-w') + def(322, 146, 20, 'hlhs-w') +
+      [[252, 88, -26, 22], [330, 108, -38, -6], [208, 160, 42, -8], [290, 166, 28, -18]].map(([x, y, a, b], i) => `<g transform="translate(${x},${y})"><g class="hlhs-e" style="--x:${a}px;--y:${b}px;animation-delay:-${i}s">${cell(9, false)}</g></g>`).join('')) };
+  },
   'cthr-line'(l) {
     const t = l === 'bn'
       ? { v: 'হাতের শিরা', ln: 'লাইন', c: 'জমাট রক্ত', a: ['হাত ফোলে, ব্যথা হয়', 'ওষুধ বাড়তে বাধা দেয়'],
@@ -5677,6 +5748,105 @@ const TRY = {
       `<rect x="10" y="12" width="32" height="30" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M10 21h32M18 8v8M34 8v8" stroke="${C.teal2}" stroke-width="2.4" stroke-linecap="round"/><circle cx="26" cy="32" r="6" fill="${C.red}"/>`,
       SI.tab, SI.preg,
       `<rect x="8" y="13" width="36" height="26" rx="5" fill="#fff" stroke="${C.red}" stroke-width="2.4"/>${[0, 1, 2, 3].map((k) => `<circle cx="${15 + k * 7.4}" cy="22" r="2.600" fill="${C.red}"/><circle cx="${15 + k * 7.4}" cy="31" r="2.600" fill="${C.rose}"/>`).join('')}`]);
+  },
+  'picc-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'আজ কী হল?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['জেনে রাখুন', 'কী করবেন'],
+          p: [['জ্বর এসেছে', 'লাইন থেকে রক্তে জীবাণু ঢুকলে জ্বরটাই একমাত্র লক্ষণ হতে পারে।', 'এখনই হাসপাতালে যান, রাত হলেও। জ্বরের ওষুধ খেয়ে অপেক্ষা করবেন না।'],
+            ['ব্যান্ডেজ ভিজেছে বা উঠে গেছে', 'ফাঁক দিয়ে জীবাণু ঢুকতে পারে।', 'সেদিনই হাসপাতালে ফোন করে বদলে নিন। টেপ দিয়ে চেপে রাখবেন না। জ্বর থাকলে এখনই হাসপাতালে যান।'],
+            ['লাইনের হাতটা ফুলেছে', 'নলের চারপাশে রক্ত জমাট বাঁধতে পারে। লাইনটা অনেক সময়েই রেখে দেওয়া যায়।', 'এখনই হাসপাতালে যান। হাত ডলবেন না, লাইন টানবেন না।'],
+            ['নলটা একটু বেরিয়ে এসেছে', 'মাথাটা হয়তো আর ঠিক জায়গায় নেই।', 'ঠেলে ঢোকাবেন না, এ দিয়ে কিছু দিতে দেবেন না। এখনই হাসপাতালে যান।'],
+            ['চান করব', 'জলে ডোবালে জীবাণু ঢুকতে পারে।', 'পুকুর বা চৌবাচ্চা নয়। হাত শুকনো রেখে বালতি-মগে চান করুন, শাওয়ারে ওয়াটারপ্রুফ কভার লাগান।'],
+            ['কেউ ওই হাতে প্রেশার মাপবে', 'চাপে নলের ক্ষতি হতে পারে।', 'বলুন ওই হাতে লাইন আছে, অন্য হাতটা দিন।']],
+          cap: 'লাইন বা পোর্ট থাকলে জ্বর, কাঁপুনি, হাত ফোলা, জায়গাটা লাল বা পুঁজ, বা লাইন বেরিয়ে এলে এখনই হাসপাতালে যান।' }
+      : { h: 'What happened today?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['Good to know', 'What to do'],
+          p: [['I have a fever', 'It may be the only sign that germs have entered the blood from the line.', 'Go to a hospital now, even at night. Do not take a fever medicine and wait.'],
+            ['The dressing is wet or loose', 'Germs can get in through the gap.', 'Call the unit the same day and have it changed. Do not tape it down. If you also have a fever, go to a hospital now.'],
+            ['The arm with the line is swollen', 'It may be a clot around the tube. The line can often stay.', 'Go to a hospital now. Do not rub the arm or pull the line.'],
+            ['The tube has slipped out a little', 'The tip may no longer be in the right place.', 'Do not push it back, and let nobody put anything through it. Go to a hospital now.'],
+            ['I want to bathe', 'Germs can get in if the line goes under water.', 'No pond or tub. Wash with a mug and keep the arm dry. In a shower, use a waterproof cover.'],
+            ['Someone wants to take my blood pressure', 'The pressure can harm the tube.', 'Say that there is a line in this arm, and give the other one.']],
+          cap: 'With a line or a port, a fever, shivering, a swollen arm, redness or pus, or a line that comes out needs a hospital now.' };
+    return pickList(t, [
+      `<rect x="21" y="6" width="10" height="28" rx="5" fill="#fff" stroke="${C.red}" stroke-width="2.4"/><circle cx="26" cy="39" r="8" fill="${C.red}"/><path d="M26 18v18" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
+      `<rect x="9" y="13" width="34" height="26" rx="6" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2.4"/><path d="M31 13l12 11V19a6 6 0 0 0-6-6z" fill="#fff" stroke="${C.teal2}" stroke-width="2.4" stroke-linejoin="round"/><path d="M19 22c4 6 6 8 6 11a6 6 0 0 1-12 0c0-3 2-5 6-11z" fill="${C.o2}"/>`,
+      `<path d="M8 15c8-3 14 0 19 5l16 13c3 3 0 8-4 6L22 31C15 29 10 28 8 28z" fill="${C.rose}" stroke="${C.red}" stroke-width="2" stroke-linejoin="round"/><path d="M20 6c0 8 2 13 9 18" fill="none" stroke="${C.teal2}" stroke-width="3.6" stroke-linecap="round"/>`,
+      `<path d="M6 34h40" stroke="${C.vessel}" stroke-width="12" stroke-linecap="round"/><path d="M14 8c0 12 6 22 26 26" fill="none" stroke="${C.teal2}" stroke-width="4" stroke-linecap="round"/><path d="M26 6v12M20 12l6-7 6 7" fill="none" stroke="${C.red}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`,
+      `<path d="M10 24h26l-3 18a4 4 0 0 1-4 3H17a4 4 0 0 1-4-3z" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2.4" stroke-linejoin="round"/><path d="M36 28h6a4 4 0 0 1 0 9h-7" fill="none" stroke="${C.teal2}" stroke-width="2.4"/><path d="M18 7c3 4 4 6 4 8a4 4 0 0 1-8 0c0-2 1-4 4-8zM30 9c2 3 3 4 3 6a3 3 0 0 1-6 0c0-2 1-3 3-6z" fill="${C.o2}"/>`,
+      `<rect x="8" y="15" width="24" height="20" rx="5" fill="${C.teal2}"/><path d="M32 25h6c5 0 6 4 6 8v6" fill="none" stroke="${C.teal2}" stroke-width="2.6" stroke-linecap="round"/><circle cx="20" cy="25" r="6" fill="#fff"/><path d="M20 25l3-3" stroke="${C.red}" stroke-width="2" stroke-linecap="round"/><ellipse cx="44" cy="42" rx="4" ry="5.500" fill="${C.amber}"/>`]);
+  },
+  'g6pd-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'কী হয়েছে?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['জেনে রাখুন', 'কী করবেন'],
+          p: [['ম্যালেরিয়ার ওষুধ দিয়েছে', 'প্রাইমাকুইন আর টাফেনোকুইনে রক্ত ভাঙতে পারে। আবার ম্যালেরিয়ার চিকিৎসা না হলেও বিপদ।', 'খাওয়ার আগে ডাক্তারবাবুকে জি৬পিডি রিপোর্ট দেখান। কোনটা, কীভাবে, উনি ঠিক করবেন।'],
+            ['প্রস্রাবের সংক্রমণ', 'নাইট্রোফিউরান্টয়েন সাবধানে দিতে হয়।', 'ওষুধ লেখার সময়েই জি৬পিডি-র কথা বলুন। নিজে দোকান থেকে অ্যান্টিবায়োটিক কিনবেন না।'],
+            ['জ্বর এসেছে', 'সংক্রমণ থেকেই রক্ত ভাঙতে পারে, ওষুধ না খেলেও।', 'ডাক্তার দেখান, কার্ডটা সঙ্গে নিন। প্রস্রাব গাঢ় বা চোখ হলুদ হলে এখনই হাসপাতালে যান।'],
+            ['বাচ্চা ন্যাপথলিন গিলেছে', 'রক্ত ভাঙা শুরু হতে একটু সময় লাগতে পারে।', 'ভালো দেখালেও এখনই হাসপাতালে যান। প্যাকেটটা সঙ্গে নিন।'],
+            ['বাকলা বা মেশানো নোনতা খাবার', 'বাকলায় হঠাৎ অনেক রক্ত ভাঙতে পারে। বাজারের চ্যাপ্টা শিম আলাদা।', 'বাকলা খাবেন না। খেয়ে শরীর খারাপ লাগলে এখনই হাসপাতালে যান।'],
+            ['ভিটামিন ড্রিপ নিতে বলছে', 'বেশি মাত্রার ভিটামিন সি-তে রক্ত ভাঙার ঘটনা আছে, মুখে খেয়েও অনেকের হয়েছে। ফল, সবজিতে অসুবিধা নেই।', 'ডাক্তারবাবু রাজি না হলে নেবেন না।']],
+          cap: 'প্রস্রাব চায়ের মতো গাঢ়, চোখ হলুদ, হঠাৎ খুব ফ্যাকাশে ভাব বা হাঁফ ধরলে এখনই হাসপাতালে যান।' }
+      : { h: 'What has happened?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['Good to know', 'What to do'],
+          p: [['I was given malaria tablets', 'Primaquine and tafenoquine can make red cells break. Untreated malaria is dangerous too.', 'Show the doctor your G6PD report before you take them. The doctor decides which one, and how.'],
+            ['A urine infection', 'Nitrofurantoin needs care.', 'Mention G6PD when the medicine is written. Do not buy an antibiotic on your own.'],
+            ['I have a fever', 'An infection alone can break red cells, even without any medicine.', 'See a doctor and take your card. If the urine is dark or the eyes are yellow, go to a hospital now.'],
+            ['A child swallowed a naphthalene ball', 'It can take some time before red cells start to break.', 'Go to a hospital now, even if the child looks well. Take the packet with you.'],
+            ['Fava beans or a mixed snack', 'Fava beans can break many red cells at once. The common flat shim is a different plant.', 'Do not eat fava beans. If you feel ill after eating them, go to a hospital now.'],
+            ['Someone offers a vitamin drip', 'Large amounts of vitamin C have caused attacks, many of them by mouth. Fruit and vegetables are fine.', 'Say no unless your doctor agrees.']],
+          cap: 'Urine dark like tea, yellow eyes, sudden paleness or breathlessness needs a hospital now.' };
+    return pickList(t, [SI.tab, SI.cap,
+      `<rect x="21" y="6" width="10" height="28" rx="5" fill="#fff" stroke="${C.red}" stroke-width="2.4"/><circle cx="26" cy="39" r="8" fill="${C.red}"/><path d="M26 18v18" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
+      `<circle cx="18" cy="32" r="10" fill="#fff" stroke="${C.muted}" stroke-width="2.4"/><circle cx="35" cy="34" r="8" fill="#fff" stroke="${C.muted}" stroke-width="2.4"/><circle cx="27" cy="17" r="9" fill="#fff" stroke="${C.muted}" stroke-width="2.4"/>`,
+      `<path d="M9 34C10 18 24 8 41 10c3 0 4 4 2 6-8 4-9 24-25 26-6 1-9-3-9-8z" fill="#A9C97F" stroke="#4F7A2E" stroke-width="2.4" stroke-linejoin="round"/><circle cx="19" cy="33" r="4" fill="#6E9A45"/><circle cx="26" cy="24" r="4" fill="#6E9A45"/><circle cx="34" cy="16" r="3.400" fill="#6E9A45"/>`,
+      SI.drip]);
+  },
+  'pnh-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'কোনটা হচ্ছে?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['জেনে রাখুন', 'কী করবেন'],
+          p: [['পেটে ব্যথা যাচ্ছে না', 'পেট বা লিভারের শিরায় রক্ত জমাট বাঁধতে পারে।', 'এখনই হাসপাতালে যান, বলুন যে আপনার পিএনএইচ আছে। অ্যাসিডিটি ভেবে বসে থাকবেন না।'],
+            ['প্রস্রাব আবার গাঢ়', 'লোহিত কণিকা বেশি ভাঙছে।', 'সেদিনই ডাক্তারবাবুকে জানান, ছবি তুলে রাখুন। দুর্বল, হাঁফ ধরা বা হলুদ লাগলে, বা প্রস্রাব কমে গেলে এখনই হাসপাতালে যান।'],
+            ['জ্বর এসেছে', 'সংক্রমণে কণিকা বেশি ভাঙে। কমপ্লিমেন্ট আটকানোর ওষুধে মেনিনজাইটিসের ভয়ও থাকে।', 'এখনই হাসপাতালে যান, ওষুধের কার্ড সঙ্গে নিন।'],
+            ['রিপোর্টে ছোট ক্লোন', 'অ্যাপ্লাস্টিক অ্যানিমিয়ায় অনেকেরই থাকে। চিকিৎসা না-ও লাগতে পারে।', 'পরের পরীক্ষা কবে, জিজ্ঞেস করুন। জমাট বাঁধার লক্ষণগুলো জেনে রাখুন।'],
+            ['অপারেশনের তারিখ পড়েছে', 'অপারেশনের পরে কণিকা বেশি ভাঙতে পারে, জমাটও বাঁধতে পারে।', 'অপারেশনের আগে সার্জনকে হেমাটোলজিস্টের সঙ্গে কথা বলতে বলুন।'],
+            ['সন্তান চাইছি', 'গর্ভাবস্থায় জমাট বাঁধার ভয় বাড়ে।', 'আগে হেমাটোলজিস্ট আর স্ত্রীরোগ বিশেষজ্ঞ দুজনকেই দেখান।']],
+          cap: 'হঠাৎ পেটে ব্যথা, পা বা হাত ফুলে ব্যথা, শ্বাসকষ্ট, বুকে ব্যথা, খুব মাথাব্যথা বা জ্বর হলে এখনই হাসপাতালে যান।' }
+      : { h: 'What is happening?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['Good to know', 'What to do'],
+          p: [['A belly pain that does not go', 'It can be a clot in a vein of the belly or liver.', 'Go to a hospital now and say that you have PNH. Do not put it down to acidity.'],
+            ['My urine is dark again', 'More red cells are breaking.', 'Tell your doctor the same day and keep a photo. If you are weak, breathless or yellow, or pass little urine, go to a hospital now.'],
+            ['I have a fever', 'Infection makes more red cells break. On a complement-blocking medicine there is also a danger of meningitis.', 'Go to a hospital now and take your medicine card.'],
+            ['The report says a small clone', 'Many people with aplastic anaemia have one. It may need no treatment.', 'Ask when the next test is due, and learn the signs of a clot.'],
+            ['I have a date for an operation', 'After an operation more red cells can break, and a clot can form.', 'Ask the surgeon to speak to your hematologist before the operation.'],
+            ['We want a baby', 'Pregnancy makes a clot more likely.', 'See the hematologist and the obstetrician first.']],
+          cap: 'Sudden belly pain, a painful swollen leg or arm, breathlessness, chest pain, a very bad headache or a fever needs a hospital now.' };
+    return pickList(t, [
+      `<path d="M17 7c2 9-6 13-6 24 0 9 7 14 15 14s15-5 15-14c0-11-8-15-6-24" fill="${C.amberBg}" stroke="${C.amber}" stroke-width="2.4" stroke-linecap="round"/><path d="M29 19l-8 10h7l-4 9" fill="none" stroke="${C.red}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`,
+      `<path d="M14 12h24l-3 30a4 4 0 0 1-4 3H21a4 4 0 0 1-4-3z" fill="#fff" stroke="${C.muted}" stroke-width="2.4" stroke-linejoin="round"/><path d="M16 23h20l-2 18a3 3 0 0 1-3 3H21a3 3 0 0 1-3-3z" fill="#7A3B1D"/>`,
+      `<rect x="21" y="6" width="10" height="28" rx="5" fill="#fff" stroke="${C.red}" stroke-width="2.4"/><circle cx="26" cy="39" r="8" fill="${C.red}"/><path d="M26 18v18" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
+      `<rect x="12" y="7" width="28" height="38" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M18 16h16M18 23h16" stroke="${C.muted}" stroke-width="2.4" stroke-linecap="round"/><circle cx="22" cy="35" r="4" fill="${C.red}"/><circle cx="32" cy="35" r="4" fill="none" stroke="${C.red}" stroke-width="2"/>`,
+      SI.op, SI.preg]);
+  },
+  'hlh-ask'(l) {
+    const t = l === 'bn'
+      ? { h: 'হাসপাতালে কী শুনলেন?', sub: 'যেটা মিলছে, সেটায় চাপ দিন।', pick: 'উপরে একটা বেছে নিন।', rows: ['এর মানে', 'কী জিজ্ঞেস করবেন'],
+          p: [['ওষুধ চলছে, জ্বর নামছে না', 'এর অনেক কারণ হয়। এইচএলএইচ তার একটা, বিরল।', 'রক্তের কণিকা কি রোজ কমছে? এটা কি এইচএলএইচ হতে পারে?'],
+            ['ফেরিটিন খুব বেশি', 'অনেক সংক্রমণেই বাড়ে। এইচএলএইচ-এ অনেক সময় খুব বেশি হয়, বাড়তেই থাকে।', 'আগের চেয়ে বাড়ছে, না কমছে? লিভার আর কণিকার রিপোর্ট কী বলছে?'],
+            ['ম্যারো পরীক্ষা করবে', 'কোষ অন্য রক্তকণিকা গিলছে কিনা, লিম্ফোমা আছে কিনা দেখা হয়।', 'আর কী কী খুঁজছেন? রিপোর্টের আগেই কি চিকিৎসা শুরু হবে?'],
+            ['স্টেরয়েড শুরু করবে', 'প্রতিরোধ কোষকে শান্ত করতে। খুব অসুস্থ রোগীর বেলায় দেরি করা হয় না।', 'সংক্রমণের চিকিৎসাও চলবে তো? কীভাবে নজর রাখবেন?'],
+            ['ইটোপোসাইড দেবে', 'কেমোর ওষুধ, এখানে প্রতিরোধ কোষকে শান্ত করতে। তার মানেই ক্যান্সার নয়।', 'কেন এটা লাগছে? লিম্ফোমা খুঁজে কী পাওয়া গেল?'],
+            ['জিনের পরীক্ষা', 'বংশগত ধরন কিনা, সেটা বোঝার জন্য।', 'ভাইবোনদেরও কি পরীক্ষা লাগবে? রিপোর্ট এলে কে বুঝিয়ে দেবেন?']],
+          cap: 'জ্বর এক সপ্তাহ ধরে চললে, বা জ্বরের সঙ্গে রক্ত পড়া, কালশিটে, ভুল বকা, খিঁচুনি বা হলুদ চোখ হলে এখনই হাসপাতালে যান।' }
+      : { h: 'What did you hear at the hospital?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['What it means', 'What to ask'],
+          p: [['The fever stays, on medicine', 'There are many reasons for this. HLH is one of them, and a rare one.', 'Are the blood counts falling day by day? Could this be HLH?'],
+            ['The ferritin is very high', 'It rises in many infections. In HLH it is often very high and keeps rising.', 'Is it going up or down? What do the liver tests and the counts say?'],
+            ['They want a marrow test', 'It looks for cells that swallow other blood cells, and for lymphoma.', 'What else are you looking for? Will treatment start before the report?'],
+            ['They want to start a steroid', 'It calms the defence cells. In a very ill person it is not delayed.', 'Will the infection be treated too? How will you watch for problems?'],
+            ['They want to give etoposide', 'A chemotherapy medicine, used here to quieten the defence cells. It does not by itself mean cancer.', 'Why is it needed? Did you look for lymphoma, and what did you find?'],
+            ['A gene test', 'It shows whether this is the inherited form.', 'Should brothers and sisters be tested? Who will explain the result to us?']],
+          cap: 'A fever that has gone on for a week, or a fever with bleeding, bruises, confusion, a fit or yellow eyes, needs a hospital now.' };
+    return pickList(t, [
+      `<rect x="21" y="6" width="10" height="28" rx="5" fill="#fff" stroke="${C.red}" stroke-width="2.4"/><circle cx="26" cy="39" r="8" fill="${C.red}"/><path d="M26 18v18" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
+      `<rect x="9" y="8" width="34" height="36" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M15 37l8-9 6 4 9-16" fill="none" stroke="${C.red}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 15h7v7" fill="none" stroke="${C.red}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`,
+      SI.bone, SI.tab, SI.drip,
+      `<path d="M17 6c0 10 18 12 18 20S17 36 17 46M35 6c0 10-18 12-18 20s18 10 18 20" fill="none" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round"/><path d="M20 12h12M22 20h8M22 32h8M20 40h12" stroke="${C.amber}" stroke-width="2.6" stroke-linecap="round"/>`]);
   },
   'cthr-ask'(l) {
     const t = l === 'bn'
