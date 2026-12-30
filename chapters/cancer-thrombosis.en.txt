@@ -1,8 +1,8 @@
-> Cancer and its treatment can make a clot form in a vein. A clot is usually treated even when a scan finds it by chance and nothing hurts. If a leg or arm swells and hurts, or breathing is suddenly hard, go to a hospital now. Never stop a blood thinner without asking your doctor.
+> Cancer and its treatment can make a clot form in a vein. A clot is usually treated even when a scan finds it by chance and nothing hurts. If a leg or arm swells and hurts, or you are suddenly breathless or have chest pain, go to a hospital now. Never stop a blood thinner without asking your doctor.
 
 The scan was done to see if the tumour had shrunk, and it had. Then they read the next line.
 
-In Kalyani, a man of sixty-one is halfway through chemotherapy for stomach cancer. His son read the good line aloud twice in the car. The line below it said that there is a small clot in the right lung. The man has no pain, and he climbed the stairs that evening as he always does. He is sure that line was meant for somebody else. The son has not said it aloud, but he is afraid that the cancer has reached the lung.
+In Kalyani, a man of sixty-one is halfway through chemotherapy for stomach cancer. His son read the good line aloud twice in the car. The line below it said that there is a small clot in the right lung. The man has no pain, and he climbs the stairs at home as he always does. He is sure that line was meant for somebody else. The son has not said it aloud, but he is afraid that the cancer has reached the lung.
 
 In Siliguri, a woman of forty-four is being treated for breast cancer. Her chemotherapy goes in through a PICC line, a thin soft tube placed in a vein of her upper arm so that she does not need a new needle every time. Since yesterday that arm has felt heavy. This morning it aches, and her bangles will not slide. She has told nobody. She thinks they will pull the line out and her treatment will stop.
 
@@ -10,9 +10,9 @@ He wonders why a clot that he cannot feel should need anything at all. She wants
 
 # Why cancer makes blood clot
 
-Blood is supposed to clot over a cut. When a clot forms inside a blood vessel, where there is no cut, doctors call it thrombosis. In people with cancer it usually begins in a deep vein of the leg. A piece can break away and travel to the lung. It can also begin in the arm, around a line.
+Blood is supposed to clot over a cut. When a clot forms inside a blood vessel, where there is no cut, doctors call it thrombosis. In people with cancer it usually begins in a deep vein of the leg. A piece can break away and travel to the lung, and without quick treatment that can be life-threatening. It can also begin in the arm, around a line.
 
-Cancer itself makes the blood clot more easily. Treatment can add to it, and so can lying still. More than half of these clots come in the first three months after the cancer is found, when treatment is only beginning. The chance is higher for some people:
+Cancer itself makes the blood clot more easily. Treatment can add to it, and so can lying still. More than half of these clots come in the first three months after the cancer is found, when treatment is usually under way. The chance is higher for some people:
 
 - after an operation, even weeks later, when you are already home
 - during a hospital stay, or when you are in bed most of the day
@@ -27,7 +27,7 @@ Many people with cancer never get a clot. It still helps to know the signs from 
 
 Not everyone needs a medicine for this. A blood thinner lowers the chance of a clot and raises the chance of bleeding, and the doctor weighs one against the other for each person.
 
-In hospital, and after a cancer operation, a blood thinner is often given for this reason, usually as an injection. After a big operation in the belly or pelvis the injections may go on for some weeks at home. People stop them early because the wound has healed. Please finish them, or ask before you stop.
+In hospital, and after a cancer operation, a blood thinner is often given for this reason, usually as an injection. After a big operation in the belly or pelvis the injections may go on for some weeks at home. A healed wound is not a reason to stop. Please finish them, or ask before you stop.
 
 During chemotherapy at home, people with a low chance of a clot usually need nothing. When the chance is high, the doctor may offer a preventive medicine. People with myeloma who take thalidomide, lenalidomide or pomalidomide are usually given one, sometimes aspirin and sometimes a blood thinner. Having a line is not enough reason by itself. Do not start aspirin on your own, because it can make you bleed.
 
@@ -37,7 +37,7 @@ You can help too. Walk as much as your team allows. Drink enough water, unless y
 
 Scans done for the tumour sometimes show a clot that nobody suspected. Doctors usually treat it, because a clot that causes no trouble today can grow or travel. When it is very small, or bleeding is a danger, they may decide differently.
 
-If your report mentions a clot, a thrombus or an embolism, call your cancer team the same day. Do not keep it for the next visit. If you are also breathless, have chest pain or feel faint, go to a hospital now.
+If your report mentions a clot, a thrombus or an embolism, call your cancer team the same day. If you cannot reach them, go to a hospital that day. Do not keep it for the next visit. If you are also breathless, have chest pain or feel faint, go to a hospital now.
 
 A clot in the lung is made of blood. It does not mean that the cancer has reached the lung, and the doctor can show you both things on the scan.
 
@@ -45,7 +45,7 @@ A clot in the lung is made of blood. It does not mean that the cancer has reache
 
 A clot can form in the vein around a PICC line or port. The arm feels heavy or painful and swells, and rings or bangles get tight. An ultrasound scan of the arm can show it.
 
-The line can often stay. If it still works, sits in the right place and is not infected, doctors usually give a blood thinner and leave it in. The blood thinner then goes on for at least three months, and for as long as the line is there.
+The line can often stay. If it still works, sits in the right place and is not infected, doctors usually give a blood thinner and leave it in. The blood thinner then goes on for at least three months, and for as long as the line is there. They keep watching the arm. If it does not get better, or the line gets infected, the line may have to come out.
 
 Please do not pull the line, rub the arm or press on it with oil. Go to a hospital now, and tell them which cancer hospital put the line in.
 
@@ -53,9 +53,9 @@ Please do not pull the line, rub the arm or press on it with oil. Go to a hospit
 
 # Tablets or injections
 
-A blood thinner stops the clot from growing and helps to stop new ones, while the body slowly clears the old one. For cancer there are two main kinds. One is a heparin injection under the skin, which many families learn to give at home. The other is a tablet such as apixaban, rivaroxaban or edoxaban.
+A blood thinner helps stop the clot from growing and helps stop new ones. When a person with cancer has a clot, two main kinds of blood thinner are used. One is a heparin injection under the skin, which someone at home can learn to give. The other is a tablet such as apixaban, rivaroxaban or edoxaban.
 
-Both work. A few things decide which one suits you:
+Both can work. A few things decide which one suits you:
 
 - Where the cancer is. With cancer of the stomach or bowel, and sometimes of the bladder or kidney, some of the tablets cause more bleeding than injections do.
 - Whether a tablet will be absorbed, if you vomit often or part of your stomach or bowel was removed.
@@ -66,34 +66,35 @@ This is why the person in the next bed may be on something different. If you kee
 
 # When platelets fall during treatment
 
-Chemotherapy can lower the platelets, the small cells that stop bleeding. A blood thinner is then more likely to make you bleed. The doctor may continue it, lower it, or hold it for a while until the platelets rise. This is decided from your blood test, so please do not skip the test, and do not change anything yourself.
+Chemotherapy can lower the platelets, the small cells that stop bleeding. A blood thinner is then more likely to make you bleed. The doctor may continue it, lower it, or hold it for a while until the platelets rise. This is decided from your blood test, so please do not skip the test, and do not change anything yourself. If a report shows low platelets, tell your doctor the same day.
 
-Tell your team about the blood thinner before a biopsy, a tooth removal or any small operation. Ask before you take a painkiller, because ibuprofen and aspirin make bleeding easier.
+Tell your team about the blood thinner before a biopsy, a tooth removal or any small operation. It sometimes has to be paused for a short time, and the doctor decides that. Ask before you take a painkiller, because ibuprofen and aspirin make bleeding easier. If a doctor has given you aspirin, for your heart or during myeloma treatment, do not stop it on your own. Tell both doctors.
 
 [figure: cthr-ask]
 
 # How long does it go on?
 
-Usually at least six months, and often longer while the cancer is active or still being treated. The doctor looks at it again from time to time, weighing the clot against the bleeding. The swelling may go long before the treatment ends, so feeling well is not a sign to stop.
+For a clot in the leg or lung, usually at least six months, and often longer while the cancer is active or still being treated. For a clot around a line the time can be different, as you read above. The doctor looks at it again from time to time, weighing the clot against the bleeding. The swelling may go long before the treatment ends, so feeling well is not a sign to stop.
 
 Sometimes a clot comes back while you are on the medicine. Tell the doctor honestly if you missed any. They can change the kind or the amount.
 
 # How the stories go on
 
-The son in Kalyani does not wait for the visit in two weeks. He calls the cancer unit that afternoon and they ask him to bring his father in. The doctor puts the scan on the screen and shows them the tumour, which is smaller, and then the clot. Because the cancer is in the stomach, she starts with injections. His daughter-in-law learns to give them. His next chemotherapy goes ahead, on a date the doctor sets.
+The son in Kalyani does not wait for the visit in two weeks. He calls the cancer unit that afternoon and they ask him to bring his father in the same day. The doctor puts the scan on the screen and shows them the tumour, which is smaller, and then the clot. Because the cancer is in the stomach, she starts with injections. The son's wife learns to give them. His next chemotherapy goes ahead, on a date the doctor sets.
 
 In Siliguri, her sister sees the bangles and asks. They are at the hospital before noon. The scan shows a clot around the line. The line still works and there is no fever, so it stays, and she starts a blood thinner. Her arm takes some weeks to feel like her own again, and her treatment goes on through the same line.
 
 # Go to a hospital now if
 
-- One leg or arm is painful, swollen or warm.
+- One leg is painful, swollen or warm.
+- One arm is painful and swollen, or the arm with your line swells, even if it hurts only a little.
 - You suddenly cannot breathe properly, or your heart beats very fast.
 - You have chest pain or upper back pain, especially when you breathe in.
 - You cough up blood, or vomit blood.
 - You have black, dark red or bloody stools, blood in your urine, bleeding that will not stop, or a nosebleed that lasts more than ten minutes or is very heavy.
-- You get any knock to the head and you take a blood thinner or your platelets are low, even if you feel well.
+- You get any knock to the head and you take a blood thinner or bleed easily, for example when your platelets are low, even if you feel well.
 - A large bruise keeps growing, or several large bruises came without a knock.
-- You have new bruises or bleeding, together with a fever or great tiredness.
+- You have new bruises or bleeding, or more than usual for you, together with a fever or great tiredness.
 - You get a sudden bad headache, trouble seeing or confusion.
 - One side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes.
 - On a blood thinner, you get sudden severe back pain.
@@ -123,19 +124,19 @@ Not by itself. Clots are more common when a cancer has spread, but they also com
 
 ## I had a clot for no clear reason. Could I have a hidden cancer?
 
-Most people with such a clot do not. When many studies were put together, cancer was found in about one in twenty over the next year, and more often in people over fifty. The doctor will ask questions, examine you and do some simple tests, and make sure your usual cancer checks are up to date. It is not clear that big scans for everyone help. Do tell the doctor about weight loss, a lump, blood in the stool or a cough that will not go.
+Most people with such a clot do not. When many studies were put together, cancer was found in about one in twenty over the next year, and much more often in people of fifty or older. The doctor will ask questions, examine you and do some simple tests, and make sure your usual cancer checks are up to date. It is not clear that big scans for everyone help. Do tell the doctor about weight loss, a lump, blood in the stool or a cough that will not go.
 
 ## Will my chemotherapy have to stop because of the clot?
 
-Often it can go on. Sometimes a date is moved, or a medicine is changed. Ask at the first visit, so that you are not left guessing.
+Often it can go on. Sometimes a date is moved, or a medicine is changed. Your cancer team decides. Ask at the first visit, so that you are not left guessing.
 
 ## Should I stay in bed so that the clot does not move?
 
-Usually not. Once treatment has begun, walking regularly is advised if you are able. Ask your doctor when you can start, and ask before a long journey, because it is usually better to wait at least two weeks after the medicine begins.
+Usually not. Once treatment has begun, walking regularly is advised if you are able. Ask your doctor when you can start. Ask before a long journey too, because it may have to wait.
 
 ## Can garlic, turmeric or a herbal medicine thin the blood instead?
 
-They cannot take the place of the treatment. Some herbal medicines change how a blood thinner works. Ask your cancer team first before you take any of them.
+Please do not take them in place of your blood thinner. Some herbal medicines can change how it works, so ask your cancer team first.
 
 # Sources
 
@@ -146,4 +147,4 @@ Some of the warning signs here come from clinical practice, not from the sources
 - Screening for hidden cancer after an unexplained clot, Annals of Internal Medicine 2017 | https://doi.org/10.7326/M17-0868
 - NHS: DVT (deep vein thrombosis) | https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/
 - NHS: Chemotherapy | https://www.nhs.uk/tests-and-treatments/chemotherapy/
-- NHS: Side effects of anticoagulant medicines | https://www.nhs.uk/medicines/anticoagulants/side-effects/
+- NHS: Anticoagulant medicines, with considerations and side effects | https://www.nhs.uk/medicines/anticoagulants/
