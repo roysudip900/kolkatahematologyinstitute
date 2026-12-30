@@ -78,9 +78,9 @@ const ID = { org: `${SITE}/#org`, author: `${SITE}/#author`, site: `${SITE}/#web
 const SITE_DESC = 'Blood diseases explained in plain words, in Bengali and English, by a clinical hematologist.';
 // The Bengali home page's own description (Dr. Roy, 2026-12-07: Google saw / and /en/ as copies).
 const SITE_DESC_BN = 'রক্তের রোগ সহজ ভাষায়, বাংলায় ও ইংরেজিতে, একজন ক্লিনিক্যাল হেমাটোলজিস্টের লেখা।';
-// The home pages' own title and description name the doctor (Dr. Roy, 2026-12-30: searches for his name and
+// The home pages' own title and description name the doctor, after the institute's name (Dr. Roy, 2026-12-30: searches for his name and
 // "hematologist" showed the home page 420 times in a week with no clicks, because the title named only the institute).
-const HOME_TITLE = { bn: 'ডাঃ সুদীপ রায়, হেমাটোলজিস্ট | কলকাতা হেমাটোলজি ইনস্টিটিউট', en: 'Dr. Sudip Roy, Hematologist | Kolkata Hematology Institute' };
+const HOME_TITLE = { bn: 'কলকাতা হেমাটোলজি ইনস্টিটিউট | ডাঃ সুদীপ রায়, হেমাটোলজিস্ট', en: 'Kolkata Hematology Institute | Dr. Sudip Roy, Hematologist' };
 const HOME_DESC = { bn: 'ডাঃ সুদীপ রায়, ক্লিনিক্যাল হেমাটোলজিস্ট, রক্তের রোগ বুঝিয়েছেন সহজ ভাষায়, বাংলায় ও ইংরেজিতে।', en: 'Blood diseases explained in plain words, in Bengali and English, by Dr. Sudip Roy, clinical hematologist.' };
 const AREA = { '@type': 'City', name: 'Kolkata' };
 // Profile links go into the schema as sameAs ("this is the same person / organization"),
