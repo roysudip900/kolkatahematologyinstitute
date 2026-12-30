@@ -65,10 +65,12 @@ The woman's tests show ET. The hematologist plans her treatment and talks to her
 
 # Go to a hospital now if
 
-- pain, swelling, redness or warmth in one leg, or a painful, swollen arm
+- pain, swelling, redness or warmth in one leg
+- a painful, swollen arm
 - sudden breathlessness, chest pain, or coughing up blood
 - signs of a stroke: one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
-- sudden confusion, blurred or lost sight, a severe headache or a fit
+- sudden confusion, or sight that suddenly blurs or goes, even if it passes
+- a severe headache or a fit
 - bleeding that does not stop, blood in vomit, or a stool that is black and tar-like, or has blood in it
 
 # Take these questions to your doctor

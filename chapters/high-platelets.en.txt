@@ -71,7 +71,8 @@ The tailor shows the strip to his doctor before opening it, and the doctor sends
 # Go to a hospital now if
 
 - one side of the face droops, an arm or leg suddenly goes weak or numb, or speech is slurred, even if it passes
-- there is sudden confusion, blurred or lost sight, a severe headache or a fit
+- there is sudden confusion, or sight suddenly blurs or goes, even if it passes
+- there is a severe headache or a fit
 - there is sudden breathlessness or chest pain
 - one leg or arm becomes painful and swollen
 - bleeding does not stop, there is blood in vomit, or the stool is black and tar-like, or has blood in it
