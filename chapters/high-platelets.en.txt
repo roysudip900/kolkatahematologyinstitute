@@ -75,7 +75,8 @@ The tailor shows the strip to his doctor before opening it, and the doctor sends
 - there is a severe headache or a fit
 - there is sudden breathlessness or chest pain
 - one leg or arm becomes painful and swollen
-- the gums bleed for no reason, not only when you brush, or a nosebleed lasts more than ten to fifteen minutes
+- the gums bleed for no reason, not only when you brush
+- a nosebleed lasts more than ten to fifteen minutes (more than ten if you take a blood thinner)
 - bleeding does not stop, there is blood in vomit, or the stool is black and tar-like, or has blood in it
 
 # Take these questions to your doctor
@@ -103,6 +104,8 @@ Thrombocytosis usually means something else, such as low iron, has raised the pl
 They can, mainly in ET. The risk is higher if you are older, have had a clot before, smoke, or have diabetes or high blood pressure. It is lower when something else has raised the count, but it is not zero.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - National Heart, Lung, and Blood Institute: Thrombocythemia and Thrombocytosis | https://www.nhlbi.nih.gov/health/thrombocythemia-thrombocytosis
 - National Cancer Institute: Chronic myeloproliferative neoplasms treatment | https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq

@@ -3649,7 +3649,7 @@ const TRY = {
       ? { h: 'কোন ইঞ্জেকশন?', sub: 'প্লেটলেট কম থাকলে কী জানবেন, কী করবেন', pick: 'একটা বেছে নিন।', rows: ['কী জানা দরকার', 'কী করবেন'],
           p: [['টিকা', 'অনেক টিকা মাংসপেশিতে দেওয়া হয়।', 'নিজে থেকে বাদ দেবেন না। কোনটা, কবে আর কীভাবে, আগে ডাক্তারবাবুর কাছে জেনে নিন।'],
             ['জ্বর বা ব্যথার ইঞ্জেকশন', 'কিছু ইঞ্জেকশন রক্তপাতের ভয় বাড়ায়, আর মাংসপেশিতে যায়।', 'আগে ডাক্তারবাবুকে জিজ্ঞেস করুন। নিজে থেকে ওষুধের দোকানে নেবেন না।'],
-            ['ভিটামিন ইঞ্জেকশন', 'এগুলোও অনেক সময় মাংসপেশিতে যায়।', 'ডাক্তারবাবু দিয়ে থাকলে নিজে থেকে বন্ধ করবেন না। প্লেটলেট কমের কথা তাঁকে জানান।'],
+            ['ভিটামিন ইঞ্জেকশন', 'এগুলোও অনেক সময় মাংসপেশিতে যায়।', 'ডাক্তারবাবু দিয়ে থাকলে নিজে থেকে বন্ধ করবেন না। প্লেটলেট কমের কথা সেদিনই তাঁকে জানান।'],
             ['ইনসুলিন', 'চামড়ার নিচে যায়। ছোট কালশিটে সাধারণ ব্যাপার।', 'ডাক্তারবাবু যেমন বলেছেন, চালিয়ে যান। জায়গাটা চেপে ধরুন, ডলবেন না।'],
             ['রক্ত পরীক্ষা, স্যালাইন', 'শিরায় যায়। সাধারণত অসুবিধা হয় না।', 'আগে প্লেটলেট কমের কথা বলুন। পরে একটু বেশিক্ষণ চেপে রাখুন।'],
             ['জন্তু কামড়েছে বা আঁচড়েছে', 'জলাতঙ্কের টিকা সময়মতো নিলে তবেই কাজ করে।', 'সাবান-জলে ধুয়ে এখনই হাসপাতালে যান। গিয়ে প্লেটলেট কমের কথা বলুন।']],
@@ -3657,7 +3657,7 @@ const TRY = {
       : { h: 'Which injection is it?', sub: 'What to know and what to do when platelets are low', pick: 'Choose one.', rows: ['What to know', 'What to do'],
           p: [['A vaccine', 'Many vaccines go into a muscle.', 'Do not skip it on your own. Ask your doctor first which one, when and how.'],
             ['For fever or pain', 'Some of these make bleeding more likely, and they go into a muscle.', 'Ask your doctor first. Do not take one at a medicine shop on your own.'],
-            ['A vitamin injection', 'These often go into a muscle too.', 'If your doctor prescribed it, do not stop it on your own. Tell the doctor about the low count.'],
+            ['A vitamin injection', 'These often go into a muscle too.', 'If your doctor prescribed it, do not stop it on your own. Tell the doctor about the low count the same day.'],
             ['Insulin', 'It goes under the skin. A small bruise is common.', 'Go on with it as your doctor has told you. Press on the place and do not rub.'],
             ['Blood test or drip', 'It goes into a vein and is usually not a problem.', 'Say first that your platelets are low. Press a little longer afterwards.'],
             ['Animal bite or scratch', 'The rabies vaccine works only if it is given in time.', 'Wash with soap and water and go to a hospital now. Say there that your platelets are low.']],
@@ -4590,12 +4590,12 @@ const TRY = {
           c: [['leg', 'বাচ্চা হওয়ার পর পা ফোলা নিয়ে ভাবার কিছু নেই', 'সত্যি?', 'এক পায়ে ব্যথা আর ফোলা জমাট হতে পারে। এখনই হাসপাতালে যান।'],
             ['pill', 'শরীর ভালো লাগলে রক্ত পাতলা করার ওষুধ বন্ধ করা যায়', 'সত্যি?', 'শুধু ডাক্তারের পরামর্শেই বন্ধ করুন। তাড়াতাড়ি বন্ধ করলে আবার জমাট বাঁধতে পারে।'],
             ['drop', 'রক্ত পাতলা করার ওষুধ রক্তকে জলের মতো করে দেয়', 'সত্যি?', 'এরা রক্ত জমাট বাঁধার গতি কমায়। তাই রক্ত পড়াই প্রধান সাইড এফেক্ট।']],
-          cap: 'অন্য যেকোনো ওষুধ খাওয়ার আগে ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞেস করুন। রক্ত পাতলা করার ওষুধ খেলে, আর তার মধ্যে রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, বা মাথায় যেকোনো চোট লাগলে এখনই হাসপাতালে যান।' }
+          cap: 'অন্য যেকোনো ওষুধ খাওয়ার আগে ডাক্তার বা ফার্মাসিস্টকে জিজ্ঞেস করুন। রক্ত পাতলা করার ওষুধ খেলে, আর তার মধ্যে রক্ত না থামলে, অকারণে মাড়ি থেকে রক্ত পড়লে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, বা মাথায় যেকোনো চোট লাগলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['leg', 'A swollen leg after a baby is nothing to worry about', 'True?', 'Pain and swelling in one leg can be a clot. Go to a hospital now.'],
             ['pill', 'Feeling well means the blood thinner can stop', 'True?', 'Only stop on your doctor\'s advice. Stopping early can let a clot form again.'],
             ['drop', 'Blood thinners make the blood watery', 'True?', 'They slow down clotting, which is why bleeding is the main side effect.']],
-          cap: 'Ask your doctor or pharmacist before taking any other medicine. If you take a blood thinner, go to a hospital now for bleeding that will not stop, several large bruises without a knock, one that keeps growing, or any knock to the head.' };
+          cap: 'Ask your doctor or pharmacist before taking any other medicine. If you take a blood thinner, go to a hospital now for bleeding that will not stop, gums that bleed for no reason, several large bruises without a knock, one that keeps growing, or any knock to the head.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4659,12 +4659,12 @@ const TRY = {
           c: [['drop', 'রক্ত পাতলা করার ওষুধে রক্ত জল হয়ে যায়, কদিন বন্ধ রাখো', 'সত্যি?', 'রক্ত জল হয় না। নিজে বন্ধ করবেন না। রক্ত পড়লে বা কালশিটে হলে আজই ক্যান্সারের টিমকে জানান।'],
             ['leg', 'অপারেশনের পরে পা ফোলা চেক-আপ অবধি রেখে দেওয়া যায়', 'সত্যি?', 'এক পায়ে ফোলা, ব্যথা আর গরম ভাব জমাট রক্ত হতে পারে। এখনই হাসপাতালে যান।'],
             ['bed', 'অপারেশনের পরে শুধু শুয়ে থাকাই বিশ্রাম', 'সত্যি?', 'নড়াচড়াও দরকার। কতটা হাঁটবেন, সার্জেনের কাছে জেনে নিন।']],
-          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা কাশির সঙ্গে রক্ত হলে এখনই হাসপাতালে যান। রক্ত পাতলা করার ওষুধ খেলে, আর তার মধ্যে রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, বা মাথায় যেকোনো চোট লাগলে এখনই হাসপাতালে যান।' }
+          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা বা কাশির সঙ্গে রক্ত হলে এখনই হাসপাতালে যান। রক্ত পাতলা করার ওষুধ খেলে, আর তার মধ্যে রক্ত না থামলে, অকারণে মাড়ি থেকে রক্ত পড়লে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে, একটা বাড়তেই থাকলে, বা মাথায় যেকোনো চোট লাগলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['drop', 'A blood thinner turns the blood to water, so stop it for a few days', 'True?', 'It does not turn the blood to water. Do not stop it yourself. Tell your cancer team today about bleeding or bruises.'],
             ['leg', 'A swollen leg after an operation can wait for the check-up', 'True?', 'Swelling, pain and warmth in one leg can be a clot. Go to a hospital now.'],
             ['bed', 'After an operation, rest means lying in bed all day', 'True?', 'Moving matters too. Ask the surgeon how much to walk.']],
-          cap: 'A painful swollen leg or arm, sudden breathlessness, chest pain or coughing up blood needs a hospital now. If you take a blood thinner, also go now for bleeding that will not stop, several large bruises without a knock, one that keeps growing, or any knock to the head.' };
+          cap: 'A painful swollen leg or arm, sudden breathlessness, chest pain or coughing up blood needs a hospital now. If you take a blood thinner, also go now for bleeding that will not stop, gums that bleed for no reason, several large bruises without a knock, one that keeps growing, or any knock to the head.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5486,12 +5486,12 @@ const TRY = {
           c: [['report', 'রিপোর্টে একটা মান দাগানো মানেই রোগ', 'সত্যি?', 'একটা ফল দিয়ে রোগ ধরা যায় না। ডাক্তার রক্ত পড়ার ইতিহাস আর ওষুধ মিলিয়ে দেখেন, দরকারে আবার করান।'],
             ['pill', 'আইএনআর দেখে নিজেই ওয়ারফারিন বাড়ানো-কমানো যায়', 'সত্যি?', 'কতটা খাবেন, ঠিক করেন ডাক্তার বা ওয়ারফারিন ক্লিনিক। পরীক্ষাও বাদ দেবেন না।'],
             ['drop', 'পরীক্ষা সীমার মধ্যে এলে রক্ত পড়ার সমস্যা থাকতেই পারে না', 'সত্যি?', 'কিছু অসুখে স্ক্রিনিং পরীক্ষা সীমার মধ্যে আসে। সহজে রক্ত পড়লে ডাক্তারকে বলুন।']],
-          cap: 'রক্ত না থামলে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে বা একটা বাড়তেই থাকলে, বমি বা পায়খানায় রক্ত, হঠাৎ খুব মাথাব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা, বা একটা পা বা হাত ফুলে ব্যথা হলে এখনই হাসপাতালে যান। সহজে রক্ত পড়লে বা রক্ত পাতলা করার ওষুধ খেলে মাথায় যেকোনো চোটেও এখনই যান।' }
+          cap: 'রক্ত না থামলে, অকারণে মাড়ি থেকে রক্ত পড়লে, চোট ছাড়া কয়েকটা বড় কালশিটে পড়লে বা একটা বাড়তেই থাকলে, বমি বা পায়খানায় রক্ত, হঠাৎ খুব মাথাব্যথা, হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা, বা একটা পা বা হাত ফুলে ব্যথা হলে এখনই হাসপাতালে যান। সহজে রক্ত পড়লে বা রক্ত পাতলা করার ওষুধ খেলে মাথায় যেকোনো চোটেও এখনই যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['report', 'A value marked on the report means a disease', 'True?', 'A single result does not make a diagnosis. The doctor reads it with your bleeding history and medicines, and may repeat it.'],
             ['pill', 'You can adjust warfarin yourself from the INR', 'True?', 'The doctor or warfarin clinic decides how much. Do not skip a test either.'],
             ['drop', 'Tests within range mean there can be no bleeding problem', 'True?', 'Screening tests can be within range in some bleeding disorders. Tell the doctor if you bleed easily.']],
-          cap: 'Go to a hospital now for bleeding that will not stop, several large bruises without a knock or one that keeps growing, blood in vomit or stools, a sudden severe headache, sudden breathlessness, chest pain or a painful swollen leg or arm. If you bleed easily or take a blood thinner, go now for any knock to the head too.' };
+          cap: 'Go to a hospital now for bleeding that will not stop, gums that bleed for no reason, several large bruises without a knock or one that keeps growing, blood in vomit or stools, a sudden severe headache, sudden breathlessness, chest pain or a painful swollen leg or arm. If you bleed easily or take a blood thinner, go now for any knock to the head too.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -6108,14 +6108,14 @@ const TRY = {
             ['ব্যথা বা জ্বর', 'আইবুপ্রোফেন আর অ্যাসপিরিনে রক্ত পড়া বাড়ে।', 'সাধারণত প্যারাসিটামল দেওয়া হয়, তবু আগে জিজ্ঞেস করুন।'],
             ['নতুন ওষুধ বা সাপ্লিমেন্ট', 'কিছু অ্যান্টিবায়োটিক আর জড়িবুটিতেও কাজ বদলে যায়।', 'কেনার আগে রক্ত পাতলা করার ওষুধের নামটা বলুন।'],
             ['মাসিকের তারিখ পেরিয়েছে', 'বেশিরভাগ রক্ত পাতলা করার ওষুধ গর্ভাবস্থায় চলে না।', 'সেদিনই ডাক্তারবাবুকে ফোন করুন। ট্যাবলেট নিজে থেকে বন্ধ করবেন না। ওঁকে না পেলে সেদিনই হাসপাতালে যান।']],
-          cap: 'মাথায় যেকোনো চোট, রক্ত পড়া না থামা, হঠাৎ খুব মাথা ব্যথা, বা হঠাৎ মুখ বেঁকে যাওয়া বা হাত-পা দুর্বল বা অবশ হওয়া, একটু পরে ঠিক হয়ে গেলেও, এখনই হাসপাতাল।' }
+          cap: 'মাথায় যেকোনো চোট, রক্ত পড়া না থামা, অকারণে মাড়ি থেকে রক্ত পড়া, হঠাৎ খুব মাথা ব্যথা, বা হঠাৎ মুখ বেঁকে যাওয়া বা হাত-পা দুর্বল বা অবশ হওয়া, একটু পরে ঠিক হয়ে গেলেও, এখনই হাসপাতাল।' }
       : { h: 'What happened today?', sub: 'Tap the one that matches.', pick: 'Choose one above.', rows: ['Good to know', 'What to do'],
           p: [['I forgot a tablet', 'Warfarin can be taken if you remember the same day. With the newer tablets it depends on how near the next one is. Leave out a missed edoxaban once it is the next day.', 'Never two doses together. If you are not sure, call your doctor.'],
             ['A tooth has to come out', 'You may not need to stop the tablets. You may need a blood test first.', 'Tell the dentist when you make the appointment. Do not stop on your own.'],
             ['I have pain or a fever', 'Ibuprofen and aspirin make bleeding easier.', 'Paracetamol is the usual choice, but ask first.'],
             ['A new medicine or supplement', 'Some antibiotics and herbal remedies change how a blood thinner works.', 'Say the name of your blood thinner before you buy.'],
             ['My period is late', 'Most blood thinners are not used in pregnancy.', 'Call your doctor the same day. Do not stop the tablets on your own. If you cannot reach the doctor, go to the hospital that day.']],
-          cap: 'Any knock to the head, bleeding that will not stop, a sudden severe headache, or a face that droops or an arm or leg that suddenly turns weak or numb, even if it passes, needs a hospital now.' };
+          cap: 'Any knock to the head, bleeding that will not stop, gums that bleed for no reason, a sudden severe headache, or a face that droops or an arm or leg that suddenly turns weak or numb, even if it passes, needs a hospital now.' };
     return pickList(t, [SI.tab,
       `<path d="M16 9c-7 0-9 7-7 14 2 6 3 20 8 20 4 0 4-12 9-12s5 12 9 12c5 0 6-14 8-20 2-7 0-14-7-14-5 0-7 3-10 3s-5-3-10-3z" fill="#fff" stroke="${C.teal2}" stroke-width="2.4" stroke-linejoin="round"/>`,
       SI.flash, SI.med,
@@ -6129,14 +6129,14 @@ const TRY = {
             ['কেমো বা অন্য ওষুধ চলছে', 'কোনো কোনো ওষুধ ম্যারোর কাজ কমিয়ে দেয়।', 'যিনি ওষুধ দিয়েছেন তাঁকে আজই জানান। নিজে থেকে বন্ধ করবেন না।'],
             ['লিভারের অসুখ আছে', 'প্লীহা বড় হয়ে কণিকা আটকে রাখতে পারে।', 'কদিনের মধ্যেই ডাক্তার দেখান, আলট্রাসাউন্ডের কথা জিজ্ঞেস করুন। পেটে চোটের পর বাঁ পাঁজরের নিচে ব্যথা, মাথা ঘোরা বা বুক ধড়ফড়, এর যেকোনো একটা হলে এখনই হাসপাতালে যান।'],
             ['শরীর ভালোই আছে', 'রিপোর্টটা আবার দেখে নিতে হতে পারে, তবে কারণ খোঁজা দরকার।', 'কদিনের মধ্যেই ডাক্তার দেখান, আর বিপদের লক্ষণগুলো চিনে রাখুন।']],
-          cap: 'তিনটেই কম থাকলে জ্বর, রক্ত পড়া না থামা, হঠাৎ খুব মাথা ব্যথা বা মাথায় যেকোনো চোট, এর যেকোনো একটাতেই এখনই হাসপাতালে যান।' }
+          cap: 'তিনটেই কম থাকলে জ্বর, রক্ত পড়া না থামা, অকারণে মাড়ি থেকে রক্ত পড়া, হঠাৎ খুব মাথা ব্যথা বা মাথায় যেকোনো চোট, এর যেকোনো একটাতেই এখনই হাসপাতালে যান।' }
       : { h: 'What comes with your three low counts?', sub: 'Tap the one closest to you.', pick: 'Choose one above.', rows: ['What the doctor may think of', 'What to do now'],
           p: [['A fever, or bleeding', 'Whatever the cause, the fever and the bleeding have to be treated first.', 'Do not wait for an appointment. Go to a hospital now.'],
             ['Tingling feet, a sore tongue', 'Vitamin B12 or folate may be low.', 'See a doctor within a few days for blood tests, before any tonic or injection.'],
             ['Chemo or another medicine', 'Some medicines slow the bone marrow.', 'Tell the doctor who prescribed it today. Do not stop it on your own.'],
             ['A liver disease', 'A large spleen may be holding the cells back.', 'See your doctor within a few days and ask about an ultrasound. After a blow to the belly, any one of pain behind the left ribs, dizziness or a racing heartbeat means a hospital now.'],
             ['I feel well', 'The count may have to be repeated, but the cause still has to be found.', 'See your doctor within a few days, and learn the warning signs.']],
-          cap: 'With all three counts low, a fever, bleeding that will not stop, a sudden severe headache or any knock to the head means a hospital now.' };
+          cap: 'With all three counts low, a fever, bleeding that will not stop, gums that bleed for no reason, a sudden severe headache or any knock to the head means a hospital now.' };
     return pickList(t, [
       `<rect x="22" y="6" width="8" height="28" rx="4" fill="#fff" stroke="${C.red}" stroke-width="2.4"/><circle cx="26" cy="39" r="8" fill="${C.red}"/><rect x="24.500" y="16" width="3" height="20" fill="${C.red}"/>`,
       SI.leaf, SI.tab, SI.liv,

@@ -54,8 +54,9 @@ And the young woman has one test, learns she is a carrier, and is told she can l
 - fainting, or a racing heartbeat that will not settle
 - vomiting blood, stools that are black like tar, or blood in the stool
 - heavy bleeding from anywhere that does not stop
-- gums that bleed for no reason, not only when you brush, or a nosebleed that lasts more than ten to fifteen minutes
-- bruises, a nosebleed or other bleeding for no reason, together with a fever or great tiredness
+- gums that bleed for no reason, not only when you brush
+- a nosebleed that lasts more than ten to fifteen minutes (more than ten if you take a blood thinner)
+- bruises, a nosebleed or other bleeding for no reason, or gums that bleed when you brush, together with a fever or great tiredness
 - a pregnant woman with anaemia who becomes breathless, dizzy or very weak
 
 # Take these questions to your doctor
@@ -97,6 +98,8 @@ It may not be only about your food. Eating well is good for you, and hemoglobin 
 So please do not blame your cooking, and do not wait to see whether more food will help. Take the report to a doctor, who can find out which reason is yours.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - WHO: Anaemia fact sheet | https://www.who.int/news-room/fact-sheets/detail/anaemia
 - NHS: Iron deficiency anaemia | https://www.nhs.uk/conditions/iron-deficiency-anaemia/

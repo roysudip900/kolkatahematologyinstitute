@@ -71,8 +71,9 @@ While you wait for a result, or during treatment, go to a hospital at once if:
 
 - there is a fever, or you feel hot, cold or shivery
 - there is bleeding that will not stop, blood in vomit, urine or stools, or many new bruises or red spots
-- the gums bleed for no reason, not only when you brush, or a nosebleed lasts more than ten to fifteen minutes
-- there are bruises, a nosebleed or other bleeding for no reason, with a fever or great tiredness
+- the gums bleed for no reason, not only when you brush
+- a nosebleed lasts more than ten to fifteen minutes (more than ten if you take a blood thinner)
+- there are bruises, a nosebleed or other bleeding for no reason, or gums that bleed when you brush, with a fever or great tiredness
 - you become very breathless, very pale or very drowsy
 - breathing or swallowing becomes difficult
 - your face, neck or arms suddenly swell, or the veins in the neck or chest stand out
@@ -108,6 +109,8 @@ Both look for markers with antibodies. Flow cytometry reads loose, living cells 
 A blood count can be normal, and the marrow can look clear under the microscope, while a small number of leukaemia cells remain. MRD looks for those few cells. The result helps your hematologist plan the next part of the treatment.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - National Cancer Institute: Chronic lymphocytic leukemia treatment | https://www.cancer.gov/types/leukemia/patient/cll-treatment-pdq
 - National Cancer Institute: Acute myeloid leukemia treatment (health professional version) | https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq
