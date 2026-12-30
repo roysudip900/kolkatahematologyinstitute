@@ -22,6 +22,12 @@
 
 স্টেরয়েডে রক্তের আয়রন বাড়ে না। কাউন্ট কম মানেই স্টেরয়েড নয়, অনেক ক্ষেত্রে এটা ভুল ওষুধ। আর পরীক্ষার আগেই খেয়ে ফেললে আসল কারণটা ধরা কঠিন হয়ে যায়।
 
+# টিবি বা হেপাটাইটিস বি থাকলে, বা আগে হয়ে থাকলে
+
+প্রথম ট্যাবলেটের আগেই ডাক্তারবাবুকে বলুন, অনেক বছর আগের কথা হলেও, চিকিৎসা শেষ হয়ে গিয়ে থাকলেও। এই জীবাণু শরীরে বছরের পর বছর চুপচাপ থেকে যেতে পারে, আর রোগ প্রতিরোধ ব্যবস্থাকে দাবিয়ে রাখলে আবার জেগে উঠতে পারে। আপনার পরীক্ষা লাগতে পারে। জীবাণু যাতে না জাগে, তার জন্য কাউকে কাউকে ওষুধও দেওয়া হয়। রক্তের অসুখ খুব বেড়ে থাকলে ডাক্তারবাবু হয়তো স্টেরয়েড তক্ষুনি শুরু করবেন, পরীক্ষা চলবে পাশাপাশি।
+
+স্টেরয়েড শুরু হয়ে গেছে, অথচ কথাটা বলা হয়নি, এমন হলে ট্যাবলেট বন্ধ করবেন না। দু'এক দিনের মধ্যে ডাক্তারবাবুকে ফোন করে জানান।
+
 # কী কী টের পেতে পারেন
 
 সবার পার্শ্বপ্রতিক্রিয়া হয় না। ডোজ বেশি হলে, বা অনেক সপ্তাহ ধরে চললে হওয়ার সম্ভাবনা বাড়ে।
@@ -122,6 +128,7 @@
 
 - আমার স্টেরয়েড কেন লাগছে, এতে কী হওয়ার আশা করছেন?
 - কতদিন খেতে হবে, কীভাবে কমবে? তারিখগুলো লিখে দেবেন?
+- আমার কি টিবি বা হেপাটাইটিস বি পরীক্ষা লাগবে?
 - ওষুধ চলার সময় কী কী পরীক্ষা লাগবে: সুগার, প্রেশার, চোখ, হাড়?
 - ট্যাবলেট বমি হয়ে গেলে বা রবিবার জ্বর এলে কী করব?
 - স্টেরয়েড তাড়াতাড়ি শেষ করা যায়, এমন অন্য ওষুধ আছে কি?
@@ -154,4 +161,5 @@
 - NHS: Prednisolone tablets and liquid | https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/
 - European Society of Endocrinology and Endocrine Society: glucocorticoid-induced adrenal insufficiency. J Clin Endocrinol Metab. 2024. | https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/
 - Liu D and others. A practical guide to the monitoring and management of the complications of systemic corticosteroid therapy. Allergy Asthma Clin Immunol. 2013;9:30. | https://pmc.ncbi.nlm.nih.gov/articles/PMC3765115/
+- Malpica L and others. Preventing infectious complications when treating non-malignant immune-mediated hematologic disorders. Am J Hematol. 2019. | https://pubmed.ncbi.nlm.nih.gov/31571266/
 - NHS: Addison's disease | https://www.nhs.uk/conditions/addisons-disease/

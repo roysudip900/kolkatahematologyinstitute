@@ -22,6 +22,12 @@ In blood diseases a hematologist may use a steroid in several ways:
 
 It does not put iron back in the blood. For many low counts it is the wrong medicine, and if it is taken before the tests are done, the cause becomes harder to find.
 
+# If you have, or once had, TB or hepatitis B
+
+Tell your doctor before the first tablet, even if it was long ago and you finished the treatment. These germs can stay quiet in the body for years, and they can wake up when the immune system is held down. You may need a test, and some people are given a medicine to keep the germ from waking. If your blood illness is severe, the doctor may start the steroid at once and do the tests alongside.
+
+If you are already on a steroid and never mentioned it, do not stop the tablets. Call your doctor within a day or two.
+
 # What you may notice
 
 Not everyone gets side effects. They are more likely with a high dose, or when the medicine goes on for weeks.
@@ -122,6 +128,7 @@ See a doctor the same day for any other fever, for sudden pain in the back, or i
 
 - Why do I need a steroid, and what do we expect it to do?
 - How long will I take it, and how will it be brought down? Can I have the dates in writing?
+- Do I need a test for TB or hepatitis B?
 - Which tests do I need while I take it: sugar, blood pressure, eyes, bones?
 - What do I do if I vomit the tablet, or get a fever on a Sunday?
 - Is there another medicine that would let me finish the steroid sooner?
@@ -154,4 +161,5 @@ Some of the advice and warning signs here come from clinical practice, not from 
 - NHS: Prednisolone tablets and liquid | https://www.nhs.uk/medicines/prednisolone-tablets-and-liquid/
 - European Society of Endocrinology and Endocrine Society: glucocorticoid-induced adrenal insufficiency. J Clin Endocrinol Metab. 2024. | https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/
 - Liu D and others. A practical guide to the monitoring and management of the complications of systemic corticosteroid therapy. Allergy Asthma Clin Immunol. 2013;9:30. | https://pmc.ncbi.nlm.nih.gov/articles/PMC3765115/
+- Malpica L and others. Preventing infectious complications when treating non-malignant immune-mediated hematologic disorders. Am J Hematol. 2019. | https://pubmed.ncbi.nlm.nih.gov/31571266/
 - NHS: Addison's disease | https://www.nhs.uk/conditions/addisons-disease/

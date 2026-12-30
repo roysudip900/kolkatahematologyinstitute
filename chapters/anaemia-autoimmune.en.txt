@@ -68,6 +68,8 @@ The aim is to stop the red cells breaking, and to treat whatever set it off. The
 - An operation to remove the spleen, for some people with the warm kind. It brings a higher risk of serious infection and of clots for life, so vaccines are given first, and any fever after it needs a hospital now.
 - Folic acid, a vitamin the marrow uses up quickly when it is making red cells fast. Take it if your doctor gives it. On its own it does not stop the illness.
 
+If you have, or once had, TB or hepatitis B, say so before a steroid or rituximab, even if it was long ago. These germs can stay quiet for years and wake up when the immune system is held down. Everyone should have a blood test for hepatitis B before rituximab, and some people need a medicine to keep the virus from waking. If treatment has begun and you never mentioned it, do not stop anything. Call your doctor within a day or two. When the anaemia is severe, the steroid may be started at once, with the tests done alongside.
+
 In the cold kind, steroids work poorly and removing the spleen does not usually help. Some people need only to keep warm and have their counts checked. Others need rituximab or other medicines.
 
 About one in three people with the warm kind has the illness come back after a steroid. It can be treated again.
@@ -134,6 +136,7 @@ If your eyes are yellow, or your count is low and the direct Coombs test is posi
 - How fast are my red cells breaking?
 - Is there another illness or a medicine behind it, and what tests will tell?
 - How will the steroid be brought down, and what comes next if it does not work?
+- Do I need a test for TB or hepatitis B before the treatment?
 - Do I need a medicine to prevent clots?
 - What should I tell the blood bank, and what should be on my card?
 - Which vaccines do I need, and when?
@@ -162,6 +165,7 @@ Some of the advice and warning signs here come from clinical practice, not from 
 
 - Autoimmune hemolytic anemias: challenges in diagnosis and therapy. Transfus Med Hemother. 2024. | https://pmc.ncbi.nlm.nih.gov/articles/PMC11452171/
 - Autoimmune hemolytic anemia: from lab to bedside. Asian J Transfus Sci. 2014. | https://pmc.ncbi.nlm.nih.gov/articles/PMC3943148/
+- Malpica L and others. Preventing infectious complications when treating non-malignant immune-mediated hematologic disorders. Am J Hematol. 2019. | https://pubmed.ncbi.nlm.nih.gov/31571266/
 - National Heart, Lung, and Blood Institute: Hemolytic anemia | https://www.nhlbi.nih.gov/health/anemia/hemolytic-anemia
 - NHS: Spleen problems and spleen removal | https://www.nhs.uk/tests-and-treatments/spleen-problems-and-spleen-removal/
 - NHS: Steroids | https://www.nhs.uk/medicines/steroids/
