@@ -58,6 +58,8 @@ The farmer's marrow test also shows aplastic anaemia. He starts treatment, his s
 # Go to a hospital now if
 
 - a fever or shivering, above all during treatment
+- gums that bleed for no reason, or more than usual for you
+- a nosebleed that lasts more than ten to fifteen minutes (more than ten if you take a blood thinner)
 - bleeding that does not stop, or blood in vomit, urine or stools
 - a sudden severe headache, which may be bleeding inside the head
 - very pale, or breathless at rest
@@ -87,6 +89,8 @@ Not for aplastic anaemia, because the marrow itself cannot make enough cells. Do
 A transplant may cure it in some people, but it needs a donor and carries serious risks. Medicines that calm the defence system are the other main treatment. The hematologist explains which is right for you.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - National Heart, Lung, and Blood Institute: Aplastic anemia | https://www.nhlbi.nih.gov/health/anemia/aplastic-anemia
 - National Cancer Institute: Chronic myelogenous leukemia treatment (bone marrow aspiration and biopsy) | https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq

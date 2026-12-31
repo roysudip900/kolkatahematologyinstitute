@@ -26,7 +26,7 @@ Haemophilia mostly affects boys. Von Willebrand disease is different. A mother o
 
 - you bruise easily, or the bruises are large
 - nosebleeds keep coming back
-- your gums bleed
+- your gums bleed when you brush
 - a cut, a pulled tooth or an operation bleeds for longer than it should
 - periods are heavy
 - a parent, brother, sister or child has the disease
@@ -73,6 +73,7 @@ His mother and sister are tested as well, and both have it. The sister's obstetr
 # Go to a hospital now if
 
 - a nosebleed lasts more than ten to fifteen minutes, or is very heavy
+- your gums bleed for no reason, or more than usual for you
 - bleeding from a cut, a tooth or an operation does not stop
 - you have had a blow to the head, even if you feel well
 - you vomit blood or cough up blood, there is blood in your urine, or your stool is black or dark red
@@ -113,6 +114,8 @@ Being active is good. Avoid games likely to cause injuries, especially if the bl
 No. Iron-rich food such as greens, meat and dal helps prevent anaemia from blood loss. It does not mend the clotting. If your doctor has given you iron tablets, keep taking them.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Von Willebrand disease | https://www.nhs.uk/conditions/von-willebrand-disease/
 - NHS: Nosebleed | https://www.nhs.uk/conditions/nosebleed/

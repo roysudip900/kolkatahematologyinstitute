@@ -72,7 +72,10 @@
 - বুকে ব্যথা
 - বসে বা শুয়ে থেকেও হাঁফ ধরা, বা বুক ধড়ফড় করে থামছে না
 - কয়েক মিনিটেও রক্ত পড়া বন্ধ না হওয়া
+- অকারণে মাড়ি থেকে রক্ত পড়া, শুধু ব্রাশ করার সময় নয়
 - কেমোথেরাপির মধ্যে জ্বর, বা গা গরম, শীত শীত, কাঁপুনি
+
+শুধু ব্রাশ করার সময় মাড়ি থেকে রক্ত পড়লে সেদিনই ডাক্তারবাবুকে জানান। সঙ্গে জ্বর বা খুব ক্লান্তি থাকলে এখনই হাসপাতালে যান।
 
 # এই প্রশ্নগুলো নিয়ে ডাক্তারবাবুর কাছে যান
 
@@ -100,6 +103,8 @@
 সবসময় নয়। কারণ খুঁজে তার চিকিৎসা করা হয়। রক্ত জরুরি অবস্থার জন্য, আর তাতে কারণের চিকিৎসা হয় না।
 
 # তথ্যসূত্র
+
+এখানে লেখা কিছু বিপদের লক্ষণ ডাক্তারদের চিকিৎসার অভিজ্ঞতা থেকে নেওয়া, নিচের তথ্যসূত্র থেকে নয়।
 
 - National Cancer Institute: Anemia, cancer treatment side effect | https://www.cancer.gov/about-cancer/treatment/side-effects/anemia
 - National Cancer Institute: Bleeding and bruising (thrombocytopenia) and cancer treatment | https://www.cancer.gov/about-cancer/treatment/side-effects/bleeding-bruising

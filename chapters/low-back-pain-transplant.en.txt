@@ -14,7 +14,7 @@ A transplant of your own stem cells is not a promise of a cure. It makes very st
 
 The hospital stay is usually several weeks, and you go home once the team thinks it is safe. Check-ups are usually weekly at first, and full recovery can take up to a year. Infection is a serious risk, because the chemotherapy weakens the body's defences. Bleeding, blood clots, a sore mouth, vomiting, diarrhoea, hair loss and tiredness are common too, and some chemotherapy can affect fertility. Ask your team about your own risks before you decide.
 
-After a transplant, go to a hospital now for fever or shivering, trouble breathing, chest pain, a swollen and painful arm or leg, or bleeding that does not stop.
+After a transplant, go to a hospital now for fever or shivering, trouble breathing, chest pain, a swollen and painful arm or leg, bleeding that does not stop, or gums that bleed for no reason.
 
 # What a transplant of your own cells means
 
@@ -64,6 +64,9 @@ After a transplant, call your care team or go to a hospital now if:
 - you have chest pain, sudden breathlessness, or you cough up blood
 - an arm or leg is swollen, warm and painful
 - you bleed and it does not stop
+- your gums bleed for no reason, not only when you brush
+
+If your gums bleed only when you brush, tell your doctor the same day. If you also have a fever or great tiredness, go to a hospital now.
 
 # Take these questions to your doctor
 
@@ -92,6 +95,8 @@ No. Your doctor, or a hematologist if you are referred, decides, based on your a
 Ask your cancer team first, before you take anything.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - National Cancer Institute: Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment (PDQ), patient version | https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq
 - NHS: What happens during a stem cell or bone marrow transplant | https://www.nhs.uk/tests-and-treatments/stem-cell-or-bone-marrow-transplants/how-its-done/

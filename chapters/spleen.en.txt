@@ -86,6 +86,7 @@ Go at once, and do not drive yourself, if:
 - someone with no spleen has a fever, shivering, a severe headache, or a headache with drowsiness or a rash
 - a child with sickle cell disease suddenly has a swollen belly, or becomes very pale and weak
 - there is bleeding that will not stop, or many bruises without injury
+- your gums bleed for no reason, not only when you brush
 
 # Take these questions to your doctor
 
@@ -111,6 +112,8 @@ Yes. The liver takes over many of its jobs. There is a small lifelong risk of se
 Not always. Adequate regular transfusions can help stop it growing and sometimes shrink it. The hematologist considers removal only for some patients, because it has risks of its own.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Spleen problems and spleen removal | https://www.nhs.uk/tests-and-treatments/spleen-problems-and-spleen-removal/
 - World Health Organization: Leishmaniasis | https://www.who.int/news-room/fact-sheets/detail/leishmaniasis
