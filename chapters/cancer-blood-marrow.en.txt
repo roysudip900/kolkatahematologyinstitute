@@ -62,9 +62,12 @@ Whichever story is closer to yours, the next step is the same. Ask the cancer te
 
 - You have a fever, or feel hot, cold and shivery.
 - Bleeding does not stop after a few minutes, from the nose, gums or anywhere.
+- Your gums bleed for no reason, not only when you brush.
 - You vomit blood, or your stools are black or bloody, or your urine is red.
 - You get a sudden bad headache, trouble seeing, or confusion.
 - You are suddenly breathless, have chest pain, or faint.
+
+If your gums bleed only when you brush, tell your doctor the same day.
 
 # Take these questions to your doctor
 
@@ -92,6 +95,8 @@ A scan shows the bones. The marrow test shows whether the cancer cells are in th
 Treatment often aims to slow or control it, and care for symptoms can be given at any stage. Ask your cancer team what is possible for yours.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - National Cancer Institute: Metastatic cancer, when cancer spreads | https://www.cancer.gov/types/metastatic-cancer
 - National Cancer Institute: Anemia, cancer treatment side effect | https://www.cancer.gov/about-cancer/treatment/side-effects/anemia

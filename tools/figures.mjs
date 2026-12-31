@@ -745,9 +745,9 @@ const FIG = {
   'cb-counts-cycle'(l) {
     const t = l === 'bn'
       ? { k: 'কাউন্ট', low: 'কম থাকার দিন', r: 'বিরতি', c: 'কেমো',
-          cap: 'প্রতিটা কেমোথেরাপি সাইকেলের পরে কয়েকদিন কাউন্ট কমে যেতে পারে, আর পরের সাইকেলের আগের বিরতিতে সাধারণত আবার বেড়ে ওঠে। জ্বর বা না থামা রক্তপাত হলে এখনই হাসপাতালে যান।' }
+          cap: 'প্রতিটা কেমোথেরাপি সাইকেলের পরে কয়েকদিন কাউন্ট কমে যেতে পারে, আর পরের সাইকেলের আগের বিরতিতে সাধারণত আবার বেড়ে ওঠে। জ্বর, না থামা রক্তপাত বা অকারণে মাড়ি থেকে রক্ত পড়া, এর কোনোটা হলে এখনই হাসপাতালে যান।' }
       : { k: 'Counts', low: 'Low days', r: 'Rest', c: 'Chemo',
-          cap: 'After each chemotherapy cycle the counts can fall for some days, and in the rest before the next cycle they usually come back up. A fever or bleeding that will not stop needs a hospital now.' };
+          cap: 'After each chemotherapy cycle the counts can fall for some days, and in the rest before the next cycle they usually come back up. A fever, bleeding that will not stop or gums that bleed for no reason need a hospital now.' };
     let body = '';
     [95, 205].forEach((x) => {
       body += `<rect x="${x}" y="40" width="55" height="104" rx="10" fill="${C.mint}"/>` + T(x + 27, 32, t.r, { size: 13, w: 700, fill: C.teal2 });
@@ -4613,12 +4613,12 @@ const TRY = {
           c: [['tired', 'কেমোর সময় ক্লান্তি তো হবেই, বলার দরকার নেই', 'সত্যি?', 'ডাক্তারবাবুকে বলুন। অ্যানিমিয়া হতে পারে, আর এমন চিকিৎসা আছে যাতে উপকার হতে পারে।'],
             ['therm', 'আগে জ্বরের ট্যাবলেট, পরে ডাক্তার', 'সত্যি?', 'চিকিৎসার মধ্যে জ্বর হলে তখনই ক্যান্সারের টিম বা হাসপাতালে যোগাযোগ করুন। ট্যাবলেটে ইনফেকশন চাপা পড়তে পারে।'],
             ['leg', 'লম্বা অপেক্ষার পর পা ফোলা তেল মালিশে সেরে যাবে', 'সত্যি?', 'এক পায়ে ব্যথা, ফোলা আর গরম ভাব জমাট বাঁধা হতে পারে। এখনই হাসপাতালে যান।']],
-          cap: 'জ্বর, পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট বা না থামা রক্ত পড়া হলে তখনই হাসপাতালে যান।' }
+          cap: 'জ্বর, পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, না থামা রক্ত পড়া বা অকারণে মাড়ি থেকে রক্ত পড়া, এর কোনোটা হলে তখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['tired', 'Tiredness during chemo is normal, no need to mention it', 'True?', 'Tell your doctor. It can be anaemia, and there are treatments that may help.'],
             ['therm', 'A fever tablet first, the doctor later', 'True?', 'A fever during treatment needs your cancer team or a hospital at once. The tablet can hide an infection.'],
             ['leg', 'A leg swollen after a long wait will settle with oil', 'True?', 'Pain, swelling and warmth in one leg can be a clot. Go to a hospital now.']],
-          cap: 'Fever, a painful swollen leg or arm, sudden breathlessness or bleeding that will not stop needs a hospital at once.' };
+          cap: 'Fever, a painful swollen leg or arm, sudden breathlessness, bleeding that will not stop or gums that bleed for no reason need a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4682,12 +4682,12 @@ const TRY = {
           c: [['cal', 'কেমো পিছিয়েছে মানে ক্যান্সার জিতে যাচ্ছে', 'সত্যি?', 'কাউন্ট কম মানে অস্থিমজ্জার আরও সময় লাগবে। শুধু এটুকু দেখে চিকিৎসা কাজ করছে কিনা বলা যায় না।'],
             ['leaf', 'টিমকে না জিজ্ঞেস করেও পেঁপে পাতার রস খাওয়া যায়', 'সত্যি?', 'কোনো রস, টনিক বা জড়িবুটির আগে ক্যান্সারের টিমকে জিজ্ঞেস করুন। কাউন্ট সাধারণত ফেরে দুই সাইকেলের মাঝের বিরতিতে।'],
             ['pill', 'মুখে ব্যথা? দোকান থেকে একটা ব্যথার ওষুধ কিনে নিলেই হল', 'সত্যি?', 'প্লেটলেট কম থাকলে দোকানের অনেক ব্যথার ওষুধে রক্ত পড়া বাড়ে। কোনটা নিরাপদ, টিমের কাছে জেনে নিন।']],
-          cap: 'চিকিৎসার মধ্যে জ্বর, না থামা রক্তপাত, রক্তবমি বা কালো পায়খানা হলে এখনই হাসপাতালে যান।' }
+          cap: 'চিকিৎসার মধ্যে জ্বর, না থামা রক্তপাত, অকারণে মাড়ি থেকে রক্ত পড়া, রক্তবমি বা কালো পায়খানা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['cal', 'Chemo was postponed, so the cancer is winning', 'True?', 'A low count means the marrow needs more time. On its own, it does not tell whether the treatment is working.'],
             ['leaf', 'Papaya leaf juice is fine to take without asking the team', 'True?', 'Ask the cancer team before any juice, tonic or herbal remedy. The counts usually come back in the rest between cycles.'],
             ['pill', 'A sore mouth? Just buy a painkiller from the shop', 'True?', 'With low platelets, many painkillers from the shop make bleeding more likely. Ask the team which one is safe.']],
-          cap: 'A fever during treatment, bleeding that will not stop, vomiting blood or black stools needs a hospital now.' };
+          cap: 'A fever during treatment, bleeding that will not stop, gums that bleed for no reason, vomiting blood or black stools needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4705,12 +4705,12 @@ const TRY = {
           c: [['drop', 'স্তন ক্যান্সারের পরে কাউন্ট কম মানে নতুন রক্তের ক্যান্সার', 'সত্যি?', 'ক্যান্সারের পরে কাউন্ট কমার কয়েকটা কারণ থাকতে পারে। কোনটা, ডাক্তারবাবু খুঁজে বের করেন, প্রায়ই বোন ম্যারো পরীক্ষা করে।'],
             ['scan', 'স্ক্যানে হাড় দেখা হয়ে গেছে, ম্যারো পরীক্ষার আর দরকার নেই', 'সত্যি?', 'স্ক্যান দেখায় হাড়। ক্যান্সার ম্যারোর ভেতরে আছে কিনা, দেখায় ম্যারো পরীক্ষা।'],
             ['hand', 'ম্যারোতে ক্যান্সার মানে আর কিছু করার নেই', 'সত্যি?', 'চিকিৎসার লক্ষ্য প্রায়ই ক্যান্সার নিয়ন্ত্রণে রাখা, আর কষ্ট কমানোর যত্ন যেকোনো পর্যায়ে দেওয়া যায়। ক্যান্সারের টিমকে জিজ্ঞেস করুন।']],
-          cap: 'জ্বর, না থামা রক্তপাত, হঠাৎ শ্বাসকষ্ট বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+          cap: 'জ্বর, না থামা রক্তপাত, অকারণে মাড়ি থেকে রক্ত পড়া, হঠাৎ শ্বাসকষ্ট বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['drop', 'Low counts after breast cancer mean a new blood cancer', 'True?', 'Low counts after cancer have several causes. The doctor finds which one, often with a bone marrow test.'],
             ['scan', 'The scan has looked at the bones, so the marrow test adds nothing', 'True?', 'A scan shows the bones. The marrow test shows whether the cancer is inside the marrow.'],
             ['hand', 'Cancer in the marrow means nothing more can be done', 'True?', 'Treatment often aims to control it, and care for symptoms can be given at any stage. Ask the cancer team.']],
-          cap: 'A fever, bleeding that will not stop, sudden breathlessness or chest pain needs a hospital now.' };
+          cap: 'A fever, bleeding that will not stop, gums that bleed for no reason, sudden breathlessness or chest pain needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4912,12 +4912,12 @@ const TRY = {
           c: [['boy', 'শরীর ভালো লাগলে ওষুধ বন্ধ করে দেওয়া যায়', 'সত্যি?', 'চিকিৎসা চালানো, বদলানো না বন্ধ করা, টিম টেস্টের ফল দেখে ঠিক করে। নিজে থেকে কখনও বন্ধ বা বদল করবেন না।'],
             ['form', 'উপসর্গ নেই মানে রিপোর্ট ভুল', 'সত্যি?', 'সিএমএল ধীরে বাড়ে, শুরুতে উপসর্গ নাও থাকতে পারে, তাই রুটিন রক্ত পরীক্ষাতেই ধরা পড়ে।'],
             ['kin', 'মন খারাপ হলে কাউকে বলার দরকার নেই', 'সত্যি?', 'দুই সপ্তাহের বেশি মন খারাপ থাকলে ডাক্তারকে বলুন। চাইলে টেলি-মানসেও কথা বলা যায়: 14416।']],
-          cap: 'চিকিৎসার সময় জ্বর, থামছে না এমন রক্ত বা হঠাৎ শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।' }
+          cap: 'চিকিৎসার সময় জ্বর, থামছে না এমন রক্ত, অকারণে মাড়ি থেকে রক্ত পড়া বা হঠাৎ শ্বাসকষ্ট হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'If I feel well, I can stop the medicine', 'True?', 'Only your doctor decides, from your test results, if anything should change. Never stop or change it on your own.'],
             ['form', 'No symptoms means the report is wrong', 'True?', 'CML usually develops slowly and may cause no symptoms early on, so a routine blood test can find it.'],
             ['kin', 'If I feel low, I need not tell anyone', 'True?', 'If low mood lasts more than two weeks, tell your doctor. You can also talk to Tele-MANAS on 14416.']],
-          cap: 'During treatment, a fever, bleeding that does not stop or sudden breathlessness needs a hospital now.' };
+          cap: 'During treatment, a fever, bleeding that does not stop, gums that bleed for no reason or sudden breathlessness needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4935,12 +4935,12 @@ const TRY = {
           c: [['boy', 'চিকিৎসা শুরু হয়নি মানে কেউ কিছু করছে না', 'সত্যি?', 'নজর রাখার সময় নিয়মিত চেকআপ আর রক্ত পরীক্ষাই চিকিৎসা। উপসর্গ, স্টেজ বা শরীর দেখে ডাক্তার ঠিক করেন কখন চিকিৎসা লাগবে।'],
             ['form', 'চিকিৎসার পর সিএলএল চিরতরে চলে যায়', 'সত্যি?', 'চিকিৎসায় সিএলএল নিয়ন্ত্রণে থাকে, রেমিশন কয়েক বছর চলতে পারে। কিন্তু ফিরে আসতে পারে, আর আবার চিকিৎসা লাগতে পারে।'],
             ['kin', 'সংক্রমণ নিয়ে চিন্তার কিছু নেই', 'সত্যি?', 'সিএলএলে সংক্রমণ ঠেকানো কঠিন হতে পারে। জ্বর বা গরম, ঠান্ডা আর কাঁপুনি লাগলে এখনই হাসপাতালে যান।']],
-          cap: 'জ্বর, থামছে না এমন রক্ত, হাঁপ ধরা বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+          cap: 'জ্বর, থামছে না এমন রক্ত, অকারণে মাড়ি থেকে রক্ত পড়া, হাঁপ ধরা বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'No treatment yet means nobody is doing anything', 'True?', 'While you are watched, regular check-ups and blood tests are the care. Your doctor decides when treatment is needed, from your symptoms, stage and health.'],
             ['form', 'After treatment, CLL is gone for good', 'True?', 'Treatment can control CLL, and remission can last for years. But it can come back, and you may need treatment again.'],
             ['kin', 'Infections are nothing to worry about', 'True?', 'With CLL, infections can be harder to fight. A fever, or feeling hot, cold and shivery, needs a hospital now.']],
-          cap: 'A fever, bleeding that does not stop, breathlessness or chest pain needs a hospital now.' };
+          cap: 'A fever, bleeding that does not stop, gums that bleed for no reason, breathlessness or chest pain needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4958,12 +4958,12 @@ const TRY = {
           c: [['boy', 'জ্বর এলে সকাল পর্যন্ত অপেক্ষা করা যায়', 'সত্যি?', 'চিকিৎসার সময় জ্বর মানে এখনই হাসপাতালে যাওয়া। সকালের জন্য অপেক্ষা করবেন না।'],
             ['form', 'চিকিৎসা শুরু করতে কিছুদিন দেরি করলেও চলে', 'সত্যি?', 'অ্যাকিউট লিউকেমিয়ার চিকিৎসা সাধারণত তাড়াতাড়ি শুরু করতে হয়। কখন শুরু হবে, টিম ঠিক করে।'],
             ['kin', 'বাবা-মা বা পরিবারের সাহায্য লাগে না', 'সত্যি?', 'পরিবারও ক্লান্ত হয়। টিমের কাছে নিজের জন্যও সাহায্য চাওয়া যায়। চাইলে টেলি-মানসেও কথা বলা যায়: 14416।']],
-          cap: 'জ্বর, থামছে না এমন রক্ত, হাঁপ ধরা বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+          cap: 'জ্বর, থামছে না এমন রক্ত, অকারণে মাড়ি থেকে রক্ত পড়া, হাঁপ ধরা বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'If I get a fever, I can wait until morning', 'True?', 'A fever during treatment means going to the hospital now. Do not wait for the morning.'],
             ['form', 'Treatment can wait a few days', 'True?', 'Treatment for acute leukaemia usually needs to start quickly. The team decides when.'],
             ['kin', 'The family does not need help', 'True?', 'Families get tired too. You can ask the team for help for yourself. Tele-MANAS on 14416 can also listen.']],
-          cap: 'A fever, bleeding that does not stop, breathlessness or chest pain needs a hospital now.' };
+          cap: 'A fever, bleeding that does not stop, gums that bleed for no reason, breathlessness or chest pain needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -4981,12 +4981,12 @@ const TRY = {
           c: [['boy', 'বাড়ি ফিরলে আর সংক্রমণের ভয় নেই', 'সত্যি?', 'ট্রান্সপ্লান্টের পর সংক্রমণের ঝুঁকি বেশি থাকে। জ্বর হলে এখনই হাসপাতালে যান।'],
             ['form', 'চামড়া শুকনো বা চোখ কিরকির করলে পরের ভিজিটে বললেই হবে', 'সত্যি?', 'দাতার কোষের ট্রান্সপ্লান্টের পর নতুন উপসর্গ হলে তাড়াতাড়ি টিমকে জানান। পরের চেকআপের জন্য অপেক্ষা করবেন না।'],
             ['kin', 'পরিবারের কিছু করার নেই', 'সত্যি?', 'ট্রান্সপ্লান্ট পরিবারের কাছ থেকে অনেক কিছু চায়। রোগীর কী সাহায্য লাগবে, টিমকে জিজ্ঞেস করুন। চাইলে টেলি-মানসেও কথা বলা যায়: 14416।']],
-          cap: 'জ্বর, থামছে না এমন রক্ত, হাঁপ ধরা বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
+          cap: 'জ্বর, থামছে না এমন রক্ত, অকারণে মাড়ি থেকে রক্ত পড়া, হাঁপ ধরা বা বুকে ব্যথা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'Once I am home, there is no more risk of infection', 'True?', 'The risk of infection is higher after a transplant. With a fever, go to a hospital now.'],
             ['form', 'Dry skin or gritty eyes can wait for the next visit', 'True?', 'After a donor transplant, tell the team about new symptoms early. Do not wait for the next check-up.'],
             ['kin', 'There is nothing the family can do', 'True?', 'A transplant asks a lot of a family. Ask the team what help the patient will need. Tele-MANAS on 14416 can also listen.']],
-          cap: 'A fever, bleeding that does not stop, breathlessness or chest pain needs a hospital now.' };
+          cap: 'A fever, bleeding that does not stop, gums that bleed for no reason, breathlessness or chest pain needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5050,12 +5050,12 @@ const TRY = {
           c: [['boy', 'ক্যান্সারের রোগীকে আলাদা থালা-গ্লাসে খেতে দিতে হয়', 'সত্যি?', 'সাধারণভাবে ক্যান্সার ছোঁয়াচে রোগ নয়, তাই সাধারণ কাছাকাছি থাকায় তা ছড়ায় না। চিকিৎসার জন্য আলাদা কিছু, যেমন অতিথি নিয়ে, থাকলে টিমকে জিজ্ঞেস করুন।'],
             ['form', 'বন্ধুরা দূরে সরেছে, মানে আমারই কোনো দোষ', 'সত্যি?', 'অনেকে ভালো চান, কিন্তু কী বলবেন জানেন না। ক্যান্সার হওয়া আপনার দোষ নয়।'],
             ['kin', 'কষ্টটা একা সামলাতে হবে', 'সত্যি?', 'কাছের বন্ধু, পরিবার, কাউন্সেলর বা সাপোর্ট গ্রুপের সঙ্গে কথা বলা যায়। চাইলে টেলি-মানসেও: 14416।']],
-          cap: 'জ্বর, থামছে না এমন রক্ত, বিশ্রামেও শ্বাসকষ্ট, বুকে ব্যথা বা অজ্ঞান হয়ে গেলে এখনই হাসপাতালে যান।' }
+          cap: 'জ্বর, থামছে না এমন রক্ত, অকারণে মাড়ি থেকে রক্ত পড়া, বিশ্রামেও শ্বাসকষ্ট, বুকে ব্যথা বা অজ্ঞান হয়ে গেলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['boy', 'A person with cancer needs a separate plate and cup', 'True?', 'In general, cancer is not a contagious disease, so everyday closeness does not spread it. Ask the team about anything particular to the treatment, such as visitors.'],
             ['form', 'My friends stayed away, so it must be my fault', 'True?', 'Many people mean well but do not know what to say. Having cancer is not your fault.'],
             ['kin', 'I have to carry this alone', 'True?', 'You can talk to a close friend, family, a counsellor or a support group. Tele-MANAS on 14416 can also listen.']],
-          cap: 'A fever, bleeding that will not stop, breathlessness at rest, chest pain or fainting needs a hospital now.' };
+          cap: 'A fever, bleeding that will not stop, gums that bleed for no reason, breathlessness at rest, chest pain or fainting needs a hospital now.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5213,10 +5213,10 @@ const TRY = {
     const t = l === 'bn'
       ? { h: 'সত্যি, না ভুল ধারণা?', sub: 'কার্ডে চাপ দিলে উল্টে যাবে।', sign: 'ভুল ধারণা',
           c: [["form", "ট্রান্সপ্লান্ট মানেই ডোনার লাগবে", "সত্যি?", "নিজের কোষের ট্রান্সপ্লান্টে ডোনার লাগে না। কোষ আপনার নিজের রক্ত থেকে নেওয়া হয়।"], ["kin", "ট্রান্সপ্লান্ট হলে মায়েলোমা আর ফিরবে না", "সত্যি?", "লক্ষ্য বাকি মায়েলোমা কোষ মারা। মায়েলোমা ফিরবে না, এমন কথা দেওয়া যায় না।"], ["boy", "ট্রান্সপ্লান্ট সবার জন্য", "সত্যি?", "না। বয়স, সাধারণ স্বাস্থ্য আর অন্য বিষয় দেখে ডাক্তার ঠিক করেন। না হলে অন্য চিকিৎসা আছে।"]],
-          cap: "ট্রান্সপ্লান্টের পর জ্বর, বুকে ব্যথা, হঠাৎ হাঁপানি বা থামে না এমন রক্তপাত হলে এখনই হাসপাতালে যান।" }
+          cap: 'ট্রান্সপ্লান্টের পর জ্বর, বুকে ব্যথা, হঠাৎ হাঁপানি, থামে না এমন রক্তপাত বা অকারণে মাড়ি থেকে রক্ত পড়া, এর কোনোটা হলে এখনই হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [["form", "A transplant always needs a donor", "True?", "A transplant of your own cells needs no donor. The cells come from your own blood."], ["kin", "A transplant means the myeloma will not come back", "True?", "It aims to kill remaining myeloma cells. It cannot promise the myeloma will not return."], ["boy", "A transplant is for everyone", "True?", "No. Your doctor decides from your age, general health and other factors. If not, other treatment is used."]],
-          cap: "After a transplant, fever, chest pain, sudden breathlessness or bleeding that does not stop needs a hospital now." };
+          cap: "After a transplant, fever, chest pain, sudden breathlessness, bleeding that does not stop or gums that bleed for no reason need a hospital now." };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5646,13 +5646,13 @@ const TRY = {
             ['hair', 'কেমোতে চুল গেলে আর ফেরে না', 'সত্যি?', 'সাধারণত চুল আবার গজায়, প্রায়ই চিকিৎসা শেষের দুই থেকে তিন মাসের মধ্যে।'],
             ['report', 'পার্শ্বপ্রতিক্রিয়া কম মানে কেমো কাজ করছে না', 'সত্যি?', 'পার্শ্বপ্রতিক্রিয়া দেখে বোঝা যায় না। ডাক্তার পরীক্ষা আর স্ক্যান করে দেখেন।'],
             ['leaf', 'আগে কবিরাজি করে দেখি, কেমো পরে', 'সত্যি?', 'কিছু ভেষজ ওষুধ ক্ষতি করতে পারে বা কেমোর কাজ কমায়। কিছু খাওয়ার আগে হেমাটোলজিস্টকে বলুন, কেমো পিছোবেন না।']],
-          cap: 'কেমো চলার সময় জ্বর, কাঁপুনি, হঠাৎ শ্বাসকষ্ট বা বন্ধ না হওয়া রক্তপাত হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'কেমো চলার সময় জ্বর, কাঁপুনি, হঠাৎ শ্বাসকষ্ট, বন্ধ না হওয়া রক্তপাত বা অকারণে মাড়ি থেকে রক্ত পড়া, এর কোনোটা হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['drip', 'Chemo ruins the body for good', 'True?', 'It can be hard on the body for a while, because it also hits healthy cells. Most side effects settle after treatment ends, but a few, such as on fertility, can last, so ask the team before you start.'],
             ['hair', 'Hair lost to chemo never comes back', 'True?', 'Hair usually grows back, often within two or three months after treatment ends.'],
             ['report', 'Mild side effects mean chemo is not working', 'True?', 'Side effects do not show that. The doctor checks with tests and scans.'],
             ['leaf', 'Try kabiraji first, chemo later', 'True?', 'Some herbal medicines can harm or stop chemo working. Tell the hematologist first, and do not delay chemo.']],
-          cap: 'During chemotherapy, a fever, shivering, sudden breathlessness or bleeding that will not stop need a hospital at once.' };
+          cap: 'During chemotherapy, a fever, shivering, sudden breathlessness, bleeding that will not stop or gums that bleed for no reason need a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5670,12 +5670,12 @@ const TRY = {
           c: [['flag', 'রেমিশন মানেই চিকিৎসা শেষ', 'সত্যি?', 'পরের ধাপগুলো লিউকেমিয়া ফিরে আসার সম্ভাবনা কমায়। পুরো পরিকল্পনা মেনে চলুন।'],
             ['bag', 'বারবার রক্ত লাগছে মানে কেমো কাজ করছে না', 'সত্যি?', 'কিছুদিন ম্যারো যথেষ্ট রক্ত বানাতে পারে না। সেরে না ওঠা পর্যন্ত রক্ত দিয়ে ঘাটতি মেটানো হয়।'],
             ['door', 'দেখতে এলে রোগীর মন ভালো থাকে, সবাই আসুক', 'সত্যি?', 'কণিকা কম থাকার দিনগুলোয় জীবাণু বিপজ্জনক। কে দেখতে আসবেন, টিমকে জিজ্ঞেস করুন। সর্দি-কাশি থাকলে কেউ আসবেন না।']],
-          cap: 'জ্বর, কাঁপুনি, শ্বাসকষ্ট, মাথা গুলিয়ে যাওয়া বা বন্ধ না হওয়া রক্তপাত হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'জ্বর, কাঁপুনি, শ্বাসকষ্ট, মাথা গুলিয়ে যাওয়া, বন্ধ না হওয়া রক্তপাত বা অকারণে মাড়ি থেকে রক্ত পড়া, এর কোনোটা হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['flag', 'Remission means treatment is over', 'True?', 'The later phases lower the chance of the leukaemia coming back. Keep to the whole plan.'],
             ['bag', 'Needing blood again and again means chemo is failing', 'True?', 'For a while the marrow cannot make enough blood. Transfusions fill the gap until it recovers.'],
             ['door', 'Visitors cheer the patient up, so let everyone come', 'True?', 'On the low days germs are dangerous. Ask the team about visitors, and anyone with a cold or cough stays away.']],
-          cap: 'A fever, shivering, difficult breathing, confusion or bleeding that will not stop needs a hospital at once.' };
+          cap: 'A fever, shivering, difficult breathing, confusion, bleeding that will not stop or gums that bleed for no reason need a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5693,12 +5693,12 @@ const TRY = {
           c: [['hand', 'প্যালিয়েটিভ মানে ডাক্তাররা হাল ছেড়ে দিয়েছেন', 'সত্যি?', 'যেকোনো পর্যায়ে, চিকিৎসার পাশাপাশি শুরু করা যায়। লক্ষ্য মানুষটাকে যতটা সম্ভব ভালো রাখা।'],
             ['drip', 'হালকা চিকিৎসায় কোনো লাভ নেই', 'সত্যি?', 'লক্ষ্য যতদিন সম্ভব ক্যান্সারকে আটকে রাখা আর কষ্ট কমানো, পার্শ্বপ্রতিক্রিয়াও কম। আপনার ক্ষেত্রে কী হতে পারে, জিজ্ঞেস করুন।'],
             ['wave', 'এই অসুখে ব্যথা সহ্য করতেই হয়', 'সত্যি?', 'ব্যথা আর শ্বাসকষ্ট কমানো যায়। ওষুধে কাজ না হলে টিমকে বলুন, নিজে বদলাবেন না।']],
-          cap: 'জ্বর, বন্ধ না হওয়া রক্তপাত, হঠাৎ শ্বাসকষ্ট বা হঠাৎ বেড়ে যাওয়া ব্যথা হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'জ্বর, বন্ধ না হওয়া রক্তপাত, অকারণে মাড়ি থেকে রক্ত পড়া, হঠাৎ শ্বাসকষ্ট বা হঠাৎ বেড়ে যাওয়া ব্যথা হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['hand', 'Palliative means the doctors have given up', 'True?', 'It can begin at any stage, alongside treatment. It aims to help the person feel as well as possible.'],
             ['drip', 'Gentler treatment is no use', 'True?', 'It aims to keep the cancer under control for as long as possible and ease symptoms, with fewer side effects. Ask what it can do for you.'],
             ['wave', 'Pain has to be borne with this illness', 'True?', 'Pain and breathlessness can be eased. If a medicine is not working, tell the team, and never change it yourself.']],
-          cap: 'A fever, bleeding that will not stop, sudden breathlessness or pain that suddenly gets much worse needs a hospital at once.' };
+          cap: 'A fever, bleeding that will not stop, gums that bleed for no reason, sudden breathlessness or pain that suddenly gets much worse needs a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5718,13 +5718,13 @@ const TRY = {
             ['ring', 'বিয়ের পর সব ঠিক হয়ে যাবে', 'সত্যি?', 'অপেক্ষায় কারণের চিকিৎসা হয় না, রক্তাল্পতা বাড়তে পারে।'],
             ['pill', 'আয়রন খেলেই সব মিটে যাবে', 'সত্যি?', 'আয়রনে রক্তাল্পতা সারাতে পারে, রক্তপাত থামে না। কারণটা খুঁজতে হবে।'],
             ['tree', 'এ বাড়ির মেয়েদের এমনই হয়, কিছু করার নেই', 'সত্যি?', 'বংশে চলা রক্তের অসুখ, যেমন ভন উইলিব্র্যান্ড ডিজিজ, হতে পারে। পরীক্ষা করান।']],
-          cap: 'মেয়ে অজ্ঞান হলে, খুব ফ্যাকাশে হলে, হাঁফ ধরলে বা রক্ত থামতে না চাইলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'মেয়ে অজ্ঞান হলে, খুব ফ্যাকাশে হলে, হাঁফ ধরলে, অকারণে মাড়ি থেকে রক্ত পড়লে বা অন্য সময়ের চেয়ে বেশি পড়লে, বা রক্ত থামতে না চাইলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
       : { h: 'True, or a myth?', sub: 'Tap a card to turn it over.', sign: 'A myth',
           c: [['girl', 'First periods are always this heavy, just wait', 'True?', 'A pad soaked every hour or two, or bleeding for more than seven days, needs a doctor, not waiting.'],
             ['ring', 'It will settle after marriage', 'True?', 'Waiting does not treat the cause, and the anaemia can grow worse.'],
             ['pill', 'Iron tablets will fix everything', 'True?', 'Iron can treat the anaemia, not the bleeding. The cause has to be found.'],
             ['tree', 'The women in our family are just like this', 'True?', 'An inherited bleeding disorder such as von Willebrand disease is possible. Ask for tests.']],
-          cap: 'If she faints, turns very pale, is breathless, or the bleeding will not stop, go to a hospital at once.' };
+          cap: 'If she faints, turns very pale, is breathless, her gums bleed for no reason or more than usual for her, or the bleeding will not stop, go to a hospital at once.' };
     const html = `<p class="try-h">${esc(t.h)}</p><p class="try-sub">${esc(t.sub)}</p><div class="flips">` +
       t.c.map(([i, front, tag, back]) => `<button type="button" class="flip" aria-pressed="false">` +
         `<span class="fc front"><svg viewBox="0 0 40 40" aria-hidden="true">${ic[i]}</svg><span class="q">${esc(front)}</span><span class="tag">${esc(tag)}</span></span>` +
@@ -5844,13 +5844,13 @@ const TRY = {
             ['এপিটিটি', 'ফ্যাক্টরের আর একটা দল দিয়ে কত সময় লাগে।', 'মিক্সিং টেস্ট বা ফ্যাক্টর পরীক্ষা কি লাগবে?'],
             ['ফাইব্রিনোজেন', 'জমাটের সুতো বানানোর প্রোটিনটা কতটা ভালো কাজ করছে।', 'আবার মাপা হবে কি, আর কবে?'],
             ['আইএনআর', 'পিটি থেকে বের করা, মূলত ওয়ারফারিন কেমন কাজ করছে দেখতে।', 'ওয়ারফারিন কতটা খাব, আর পরের পরীক্ষা কবে?']],
-          cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ শুরু, বন্ধ বা বদল করবেন না। রক্ত না থামলে, মাথায় চোট লাগলে বা পায়খানা কালো হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ শুরু, বন্ধ বা বদল করবেন না। রক্ত না থামলে, অকারণে মাড়ি থেকে রক্ত পড়লে, মাথায় চোট লাগলে বা পায়খানা কালো হলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
       : { h: 'Which one is marked on your report?', sub: 'Tap the name.', pick: 'Choose one above.', rows: ['What it looks at', 'What you can ask'],
           p: [['PT', 'How long blood takes to clot through one group of clotting factors.', 'Should it be repeated? Could one of my medicines be the reason?'],
             ['APTT', 'How long it takes through another group of factors.', 'Do I need a mixing test or factor tests?'],
             ['Fibrinogen', 'How well the protein that makes the threads of the clot is working.', 'Will it be measured again, and when?'],
             ['INR', 'Worked out from the PT, mostly to see how warfarin is working.', 'How much warfarin should I take, and when is my next test?']],
-          cap: 'Do not start, stop or change any medicine because of the report. Bleeding that will not stop, a knock to the head or black stools need a hospital at once.' };
+          cap: 'Do not start, stop or change any medicine because of the report. Bleeding that will not stop, gums that bleed for no reason, a knock to the head or black stools need a hospital at once.' };
     const w = (s) => `<rect x="8" y="10" width="36" height="32" rx="6" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><text x="26" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="${C.teal2}">${s}</text>`;
     return pickList(t, [w('PT'), w('aPTT').replace('font-size="13"', 'font-size="12"'),
       `<path d="M10 14c12 12 20-10 32 6M10 28c10-12 22 12 32-2M12 40c10-8 18 4 28-4" fill="none" stroke="${C.amber}" stroke-width="3.4" stroke-linecap="round"/><circle cx="26" cy="26" r="6" fill="#7A5AD1"/>`, w('INR')]);
@@ -5862,13 +5862,13 @@ const TRY = {
             ['Not corrected', 'কোন অ্যান্টিবডি জমাট বাঁধায় বাধা দিচ্ছে।', 'এটা কি সেই রকম, যাতে রক্ত পড়ে?'],
             ['দুবার মাপা', 'গরম রাখার পরে সময় বদলায় কিনা। কিছু অ্যান্টিবডি ধীরে কাজ করে।', 'দুবারের ফলে কি তফাত ছিল?'],
             ['Lupus anticoagulant', 'কয়েক মাস পরেও এটা থেকে গেছে কিনা।', 'আবার পরীক্ষা কবে, আর আমার জন্য এর মানে কী?']],
-          cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ বদলাবেন না। চোট ছাড়া বড় বড় কালশিটে পড়লে বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'রিপোর্ট দেখে নিজে থেকে কোনো ওষুধ বদলাবেন না। চোট ছাড়া বড় বড় কালশিটে পড়লে, অকারণে মাড়ি থেকে রক্ত পড়লে বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
       : { h: 'What does your report say?', sub: 'Tap the one that matches.', pick: 'Choose one above.', rows: ['What the doctor looks for next', 'What you can ask'],
           p: [['Corrected', 'Which clotting factor is low.', 'Which factors will be measured, and when?'],
             ['Not corrected', 'Which antibody is slowing the clot.', 'Is it the kind that causes bleeding?'],
             ['Two results', 'Whether the time changes after warming. Some antibodies act slowly.', 'Were the two results different?'],
             ['Lupus anticoagulant', 'Whether it is still there some months later.', 'When will it be repeated, and what does it mean for me?']],
-          cap: 'Do not change any medicine because of the report. Large bruises that came without a knock, or bleeding that will not stop, need a hospital at once.' };
+          cap: 'Do not change any medicine because of the report. Large bruises that came without a knock, gums that bleed for no reason, or bleeding that will not stop, need a hospital at once.' };
     const tb = (f, x = '') => `<path d="M17 8v26a9 9 0 0 0 18 0V8" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M19 18v16a7 7 0 0 0 14 0V18z" fill="${f}"/><path d="M13 8h26" stroke="${C.teal2}" stroke-width="3" stroke-linecap="round"/>${x}`;
     const yy = `<path d="M26 38v-8l-5-7M26 30l5-7" fill="none" stroke="${C.red}" stroke-width="2.8" stroke-linecap="round"/>`;
     return pickList(t, [tb('#E3AE55', `<path d="M19 24c5 5 9-4 14 2M20 33c4-4 8 3 12-1" fill="none" stroke="${C.ink}" stroke-width="1.8"/>`), tb('#F6E3B4', yy),
@@ -5882,13 +5882,13 @@ const TRY = {
             ['ব্যথার ওষুধ', 'কয়েকদিন আগে খেলেও কোনো কোনোটা ফল বদলে দিতে পারে।', 'নাম আর তারিখ লিখে রাখুন। কতদিন অপেক্ষা করবেন, ডাক্তারের কাছে জেনে নিন।'],
             ['ভেষজ জিনিস, সাপ্লিমেন্ট', 'কিছু কিছু প্লেটলেটের কাজে প্রভাব ফেলতে পারে।', 'কৌটো বা প্যাকেটটা সঙ্গে নিয়ে গিয়ে দেখান।'],
             ['প্লেটলেটের সংখ্যা কম', 'সংখ্যা কম থাকলে এই পদ্ধতি ভালো কাজ করে না।', 'শেষ সিবিসি রিপোর্ট নিয়ে যান, জেনে নিন অন্য পদ্ধতি লাগবে কিনা।']],
-          cap: 'হার্ট, স্টেন্ট বা স্ট্রোকের ওষুধ নিজে থেকে একদিনও বাদ দেবেন না। বুকে ব্যথা, বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
+          cap: 'হার্ট, স্টেন্ট বা স্ট্রোকের ওষুধ নিজে থেকে একদিনও বাদ দেবেন না। বুকে ব্যথা হলে, অকারণে মাড়ি থেকে রক্ত পড়লে, বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান।' }
       : { h: 'What should you tell them before the test?', sub: 'Tap the one that fits you.', pick: 'Choose one above.', rows: ['Why it matters', 'What to do'],
           p: [['Tablets for the heart, a stent or a stroke', 'Their job is to keep platelets from sticking.', 'Do not stop them. Tell the doctor who prescribed them and the doctor who asked for the test.'],
             ['Painkillers', 'Some can change the result even days later.', 'Write down the name and the date. Ask the doctor how long to wait.'],
             ['Herbal products and supplements', 'Some may affect how platelets work.', 'Take the bottle or packet with you and show it.'],
             ['A low platelet count', 'This method does not work well when the count is low.', 'Take your last blood count and ask whether another method is needed.']],
-          cap: 'Never miss even a day of a heart, stent or stroke medicine on your own. Chest pain, or bleeding that will not stop, needs a hospital at once.' };
+          cap: 'Never miss even a day of a heart, stent or stroke medicine on your own. Chest pain, gums that bleed for no reason, or bleeding that will not stop need a hospital at once.' };
     return pickList(t, [
       `<path d="M26 43C12 33 7 26 9 18c2-8 13-9 17-1 4-8 15-7 17 1 2 8-3 15-17 25z" fill="${C.red}"/>`,
       SI.tab, SI.leaf, SI.plt.replace(/<ellipse[^>]*>/g, (m, o, s) => (s.slice(0, o).split('<ellipse').length - 1) % 2 ? m : '')]);
@@ -5926,13 +5926,13 @@ const TRY = {
             ['ফ্যাক্টরে আগের মতো কাজ হচ্ছে না', 'হয়তো কোনো ইনহিবিটর ফ্যাক্টরকে আটকে দিচ্ছে।', 'রক্তক্ষরণ না কমলে এখনই হাসপাতালে যান, পথেই টিমকে ফোন করুন। শুধু আগের চেয়ে ঘনঘন রক্তক্ষরণ হলে আজই টিমকে ফোন করুন। নিজে থেকে ফ্যাক্টর বাড়াবেন না, বন্ধও করবেন না।'],
             ['সামনে অপারেশন', 'ইনহিবিটর থাকলে রক্তক্ষরণ আটকানোর পরিকল্পনা বদলে যায়।', 'দিন ঠিক হওয়ার আগেই পরীক্ষার কথা তুলুন।'],
             ['হিমোফিলিয়া নেই, হঠাৎ বড় কালশিটে', 'শরীর নিজের ফ্যাক্টরের বিরুদ্ধে অ্যান্টিবডি বানিয়ে থাকতে পারে।', 'কয়েকটা পড়লে, একটা বাড়তেই থাকলে বা রক্ত পড়লে এখনই হাসপাতালে যান। একটাই হলে আজই ডাক্তার দেখান।']],
-          cap: 'হিমোফিলিয়া বা ইনহিবিটর থাকলে, মাথায় চোট লাগলে বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান, আর প্রথমেই ইনহিবিটরের কথা বলুন।' }
+          cap: 'হিমোফিলিয়া বা ইনহিবিটর থাকলে, মাথায় চোট লাগলে, অকারণে মাড়ি থেকে রক্ত পড়লে বা রক্ত না থামলে সঙ্গে সঙ্গে হাসপাতালে যান, আর প্রথমেই ইনহিবিটরের কথা বলুন।' }
       : { h: 'Which is closest to yours?', sub: 'Tap it.', pick: 'Choose one above.', rows: ['Why an inhibitor is looked for', 'What to do now'],
           p: [['My child has just started factor', 'Inhibitors are more likely in the early part of treatment.', 'Ask the team on which dates the test will be done.'],
             ['The factor is not working as it used to', 'An inhibitor may be blocking it.', 'If a bleed is not settling, go to a hospital now and call the team on the way. If bleeds are only coming more often, call the team today. Do not give more factor or stop it on your own.'],
             ['An operation is coming', 'An inhibitor changes the plan for preventing bleeding.', 'Ask about the test before the date is fixed.'],
             ['No haemophilia, but sudden large bruises', 'The body may have made an antibody against its own factor.', 'If there are several, or one keeps growing, or there is bleeding, go to a hospital now. For a single bruise, see a doctor today.']],
-          cap: 'With haemophilia or an inhibitor, a knock to the head or bleeding that will not stop needs a hospital at once. Say the word inhibitor first.' };
+          cap: 'With haemophilia or an inhibitor, a knock to the head, gums that bleed for no reason or bleeding that will not stop need a hospital at once. Say the word inhibitor first.' };
     return pickList(t, [
       `<circle cx="26" cy="15" r="8" fill="${C.teal}"/><path d="M12 44c0-12 6-18 14-18s14 6 14 18z" fill="${C.teal}"/><circle cx="37" cy="34" r="6" fill="${C.amber}"/>`,
       `<circle cx="26" cy="19" r="10" fill="${C.amber}" stroke="#B8741B" stroke-width="2"/><path d="M26 46V35l-9-9M26 35l9-9" fill="none" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
@@ -6084,7 +6084,7 @@ const TRY = {
             ['প্লেটলেট কমে গেছে', 'রক্ত পাতলা করার ওষুধে তখন সহজে রক্ত পড়ে।', 'সেদিনই ডাক্তারবাবুকে রিপোর্ট জানান। ওষুধ চলবে, কমবে না বন্ধ থাকবে, উনি ঠিক করবেন।'],
             ['দাঁত তোলা বা বায়োপসি', 'কিছু ক্ষেত্রে আগে ওষুধ অল্প সময় বন্ধ রাখতে হয়।', 'তারিখ নেওয়ার সময়েই ওষুধের নাম বলুন। নিজে থেকে বন্ধ করবেন না।'],
             ['চিকিৎসার জন্য লম্বা রাস্তা', 'চার ঘণ্টার বেশি বসে থাকলে জমাট বাঁধার ভয় বাড়ে।', 'আগে ডাক্তারবাবুকে জিজ্ঞেস করুন। রাস্তায় ঘণ্টায় একবার উঠুন, জল খান।']],
-          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, রক্ত পড়া না থামা, বা কেমোর মধ্যে বা শরীরে লাইন থাকলে জ্বর হলে এখনই হাসপাতালে যান।' }
+          cap: 'এক পা বা হাত ফুলে ব্যথা, হঠাৎ শ্বাসকষ্ট, রক্ত পড়া না থামা, অকারণে মাড়ি থেকে রক্ত পড়া, বা কেমোর মধ্যে বা শরীরে লাইন থাকলে জ্বর হলে এখনই হাসপাতালে যান।' }
       : { h: 'What happened today?', sub: 'Tap the one that fits.', pick: 'Pick one above.', rows: ['Good to know', 'What to do'],
           p: [['The report says clot or thrombus', 'It is usually treated, even without pain.', 'Call your cancer team the same day. If you are breathless, have chest pain or feel faint, go to a hospital now.'],
             ['The arm with the line is swollen', 'It may be a clot around the line. The line can often stay.', 'Go to a hospital now. Do not pull the line or rub the arm.'],
@@ -6092,7 +6092,7 @@ const TRY = {
             ['My platelets are low', 'A blood thinner then makes bleeding easier.', 'Tell your doctor the result the same day. The doctor decides whether to continue, lower or hold it.'],
             ['A tooth or a biopsy', 'The medicine sometimes has to be paused for a short time.', 'Say its name when you book. Do not stop it on your own.'],
             ['A long journey for treatment', 'Sitting for more than four hours makes a clot more likely.', 'Ask your doctor first. On the way, get up every hour or so and drink water.']],
-          cap: 'A painful swollen leg or arm, sudden breathlessness, bleeding that will not stop, or a fever during chemotherapy or while you have a line needs a hospital now.' };
+          cap: 'A painful swollen leg or arm, sudden breathlessness, bleeding that will not stop, gums that bleed for no reason, or a fever during chemotherapy or while you have a line needs a hospital now.' };
     return pickList(t, [
       `<rect x="12" y="7" width="28" height="38" rx="4" fill="#fff" stroke="${C.teal2}" stroke-width="2.4"/><path d="M18 17h16M18 24h16M18 38h9" stroke="${C.muted}" stroke-width="2.4" stroke-linecap="round"/><path d="M17 31h18" stroke="${C.red}" stroke-width="4" stroke-linecap="round"/>`,
       `<path d="M8 15c8-3 14 0 19 5l16 13c3 3 0 8-4 6L22 31C15 29 10 28 8 28z" fill="${C.rose}" stroke="${C.red}" stroke-width="2" stroke-linejoin="round"/><path d="M20 6c0 8 2 13 9 18" fill="none" stroke="${C.teal2}" stroke-width="3.6" stroke-linecap="round"/>`,
@@ -6442,7 +6442,7 @@ const TRY = {
             ['ব্যথা বা জ্বর', 'অ্যাসপিরিন বা আইবুপ্রোফেন নিজে থেকে কিনে খাবেন না।', 'আমার জন্য কোন ব্যথার ওষুধ নিরাপদ?'],
             ['নাক দিয়ে রক্ত', 'বসে সামনে ঝুঁকুন, নাকের নরম জায়গাটা দশ-পনেরো মিনিট চেপে ধরুন। না থামলে হাসপাতালে যান।', 'বারবার হলে বাড়িতে কী ওষুধ রাখব?'],
             ['ভাই, বোন, সন্তান', 'শরীর ভালো থাকলেও ওঁদের পরীক্ষার কথা জিজ্ঞেস করুন।', 'ওদের কার কবে পরীক্ষা করানো উচিত?']],
-          cap: 'রক্ত পড়া না থামলে, বা মাথায় চোট লাগলে, এখনই হাসপাতালে যান।' }
+          cap: 'রক্ত পড়া না থামলে, অকারণে মাড়ি থেকে রক্ত পড়লে বা অন্য সময়ের চেয়ে বেশি পড়লে, বা মাথায় চোট লাগলে, এখনই হাসপাতালে যান।' }
       : { h: 'What is coming up?', sub: 'Tap the one that fits.', pick: 'Choose one above.', rows: ['What to do', 'Ask'],
           p: [['A tooth out', 'Tell the dentist before the date is fixed, and take a letter from the hematologist.', 'Do I need medicine before the tooth is pulled?'],
             ['An operation', 'Tell the surgeon early, even for a small one.', 'Which medicine will be ready if I bleed?'],
@@ -6450,7 +6450,7 @@ const TRY = {
             ['Pain or fever', 'Do not buy aspirin or ibuprofen for yourself.', 'Which painkiller is safe for me?'],
             ['A nosebleed', 'Sit, lean forward and pinch the soft part of the nose for ten to fifteen minutes. If it does not stop, go to a hospital.', 'If they keep coming, what should I have at home?'],
             ['Brother, sister, child', 'Ask about tests for them, even if they feel well.', 'Who should be tested, and when?']],
-          cap: 'If bleeding does not stop, or after a blow to the head, go to a hospital now.' };
+          cap: 'If bleeding does not stop, if your gums bleed for no reason or more than usual for you, or after a blow to the head, go to a hospital now.' };
     return pickList(t, [
       `<path d="M15 10c5-3 7 1 11 1s6-4 11-1c6 4 5 13 2 18-2 5-2 14-5 14-4 0-3-12-8-12s-4 12-8 12c-3 0-3-9-5-14-3-5-4-14 2-18z" fill="#fff" stroke="${C.teal2}" stroke-width="2.2" stroke-linejoin="round"/>`,
       `<rect x="9" y="12" width="34" height="28" rx="6" fill="${C.mint}" stroke="${C.teal2}" stroke-width="2"/><path d="M26 18v16M18 26h16" stroke="${C.teal2}" stroke-width="3.4" stroke-linecap="round"/>`,
@@ -6507,14 +6507,14 @@ const TRY = {
             ["ক্যালসিয়াম", "আয়রন ট্যাবলেটের সঙ্গে একসঙ্গে খাবেন না। মায়েলোমা থাকলে আগে জিজ্ঞেস করুন।", "আয়রনের কতটা তফাতে খাব?"],
             ["ম্যাগনেসিয়াম", "বেশি হলে পাতলা পায়খানা হতে পারে। রক্তে এর কোনো প্রমাণিত প্রভাব পাইনি।", "আমার কিডনির জন্য এটা কি ঠিক?"],
             ["গ্লুকোসামিন", "ওয়ারফারিন বা অ্যাসেনোকুমারলের জোর বাড়িয়ে দিতে পারে।", "হাঁটুর ব্যথায় আর কী করা যায়?"]],
-          cap: "রক্ত পাতলা করার ওষুধ খান আর রক্ত পড়া থামছে না বা মাথায় চোট লেগেছে, এমন হলে এখনই হাসপাতালে যান।" }
+          cap: "রক্ত পাতলা করার ওষুধ খান আর রক্ত পড়া থামছে না, অকারণে মাড়ি থেকে রক্ত পড়ছে বা মাথায় চোট লেগেছে, এমন হলে এখনই হাসপাতালে যান।" }
       : { h: "What does the label say?", sub: "Tap the one that fits.", pick: "Choose one above.", rows: ["Good to know", "Ask your doctor"],
           p: [["Vitamin D3", "Too much for a long time raises the calcium in the blood.", "Should my level be measured first?"],
             ["Vitamin K2", "It can weaken warfarin or acenocoumarol.", "I take a blood thinner. Can I have this at all?"],
             ["Calcium", "Do not take it together with an iron tablet. With myeloma, ask first.", "How far from my iron tablet should it be?"],
             ["Magnesium", "Too much can cause diarrhoea. We found no proven effect on the blood.", "Is it right for my kidneys?"],
             ["Glucosamine", "It can make warfarin or acenocoumarol too strong.", "What else can help my knees?"]],
-          cap: "If you take a blood thinner and bleeding does not stop, or you have had a blow to the head, go to a hospital now." };
+          cap: "If you take a blood thinner and bleeding does not stop, your gums bleed for no reason, or you have had a blow to the head, go to a hospital now." };
     return pickList(t, [SI.tab, SI.leaf, SI.bone, SI.bot, SI.cap]);
   },
   'supp-gym-ask'(l) {

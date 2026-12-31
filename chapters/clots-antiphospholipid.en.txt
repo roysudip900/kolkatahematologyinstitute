@@ -62,14 +62,16 @@ The man's second test is positive too. He had hoped to be told he could stop. Th
 
 # Go to a hospital now if
 
-- one side of the face droops, an arm or leg turns weak or numb, or speech is slurred, even if it passes
+- one side of the face droops, an arm or leg suddenly turns weak or numb, or speech is slurred, even if it passes
 - sight suddenly goes or blurs, even if it passes
 - a sudden, very severe headache comes
 - you have trouble breathing, chest or upper back pain, or a racing heartbeat, or you cough up blood or faint
 - one leg or arm becomes swollen, warm and painful
 - you are pregnant or gave birth in the last few weeks, and have a severe headache, blurred sight or flashing lights, pain below the ribs, sudden swelling of the face, hands or feet, or heavy bleeding
 - you are pregnant and have any bleeding from the vagina, fluid leaking, or a baby that moves less than usual
-- you take a blood thinner and have bleeding that does not stop, blood in vomit, black or bloody stool, or a blow to the head
+- you take a blood thinner and have bleeding that does not stop, gums that bleed for no reason and not only when you brush, blood in vomit, black or bloody stool, or a blow to the head
+
+If you take a blood thinner and your gums bleed only when you brush, tell your doctor the same day.
 
 # Take these questions to your doctor
 
@@ -95,6 +97,8 @@ No. The body's own defence system is acting against it. You cannot catch it.
 Only if your doctor decides it is safe. The antibodies may still be there even when you feel well, and the medicine is helping to hold clots off.
 
 # Sources
+
+Some of the warning signs here come from clinical practice, not from the sources below.
 
 - NHS: Antiphospholipid syndrome (APS) | https://www.nhs.uk/conditions/antiphospholipid-syndrome/
 - NHLBI, NIH: Antiphospholipid syndrome | https://www.nhlbi.nih.gov/health/antiphospholipid-syndrome
